@@ -193,7 +193,7 @@ flowchart TB
 
 ### 여덟 가지 편집 가능 구성 요소
 
-방법 논문과 정렬 — Sculpt가 읽고 쓰고 검증하는 표면 · [아키텍처](#아키텍처) · [paper notes](docs/papers/2610.14224_en.md):
+방법 논문과 정렬 — Sculpt가 읽고 쓰고 검증하는 표면 · [아키텍처](#아키텍처) · [paper notes](docs/papers/README.md):
 
 | 컨텍스트 (c1–c4) · [아키텍처](#아키텍처) | 도구 루프 (c5–c6) | 오케스트레이션 (c7–c8) |
 |----------|-----------|----------------|
@@ -470,7 +470,7 @@ Status는 **다국어 README · 8 locales** · **아키텍처 Mermaid (×4)** ·
 
 ## 인용
 
-기계 가독: [CITATION.cff](CITATION.cff) · 노트: [docs/papers](docs/papers/) · 태그: [RELEASING](docs/RELEASING.md).
+기계 가독: [CITATION.cff](CITATION.cff) · 노트: [docs/papers](docs/papers/README.md) · 태그: [RELEASING](docs/RELEASING.md).
 
 논문 노트: [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
 GitHub 「Cite this repository」는 [CITATION.cff](CITATION.cff).

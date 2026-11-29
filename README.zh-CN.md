@@ -191,7 +191,7 @@ flowchart TB
 
 ### 八个可编辑组件
 
-Sculpt 读写并校验的装具表面（与方法论文对齐） · [架构](#架构) · [论文笔记](docs/papers/Harness2_zh-CN.md)：
+Sculpt 读写并校验的装具表面（与方法论文对齐） · [架构](#架构) · [论文笔记](docs/papers/README.md)：
 
 | 上下文 (c1–c4) · [架构](#架构) | 工具环 (c5–c6) | 编排 (c7–c8) |
 |--------|--------|------|
@@ -465,7 +465,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 引用
 
-机器可读：[CITATION.cff](CITATION.cff) · 笔记：[docs/papers](docs/papers/) · 发版：[RELEASING](docs/RELEASING.md)。
+机器可读：[CITATION.cff](CITATION.cff) · 笔记：[docs/papers](docs/papers/README.md) · 发版：[RELEASING](docs/RELEASING.md)。
 
 仓库内论文笔记：[英文 Markdown](docs/papers/2610.14224_en.md) · [中文整理](docs/papers/Harness2_zh-CN.md)。
 GitHub「Cite this repository」见 [CITATION.cff](CITATION.cff)。

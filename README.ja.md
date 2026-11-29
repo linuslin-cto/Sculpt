@@ -193,7 +193,7 @@ flowchart TB
 
 ### 8 つの編集可能コンポーネント
 
-方法論文と揃えた、Sculpt が読み書き・検証する面 · [アーキテクチャ](#アーキテクチャ) · [paper notes](docs/papers/2610.14224_en.md)：
+方法論文と揃えた、Sculpt が読み書き・検証する面 · [アーキテクチャ](#アーキテクチャ) · [paper notes](docs/papers/README.md)：
 
 | 文脈 (c1–c4) · [アーキテクチャ](#アーキテクチャ) | ツールループ (c5–c6) | オーケストレーション (c7–c8) |
 |------|--------------|----------------------|
@@ -470,7 +470,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## 引用
 
-機械可読: [CITATION.cff](CITATION.cff) · ノート: [docs/papers](docs/papers/) · タグ: [RELEASING](docs/RELEASING.md)。
+機械可読: [CITATION.cff](CITATION.cff) · ノート: [docs/papers](docs/papers/README.md) · タグ: [RELEASING](docs/RELEASING.md)。
 
 論文ノート：[English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md)。
 GitHub「Cite this repository」は [CITATION.cff](CITATION.cff)。

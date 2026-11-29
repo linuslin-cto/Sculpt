@@ -191,7 +191,7 @@ See [Layout](#layout) · module [`go.mod`](go.mod) · offline `demo` → SCH · 
 
 ### Eight editable components
 
-The surface Sculpt reads, writes, and validates (aligned with the method paper) · [Architecture](#architecture) · [paper notes](docs/papers/2610.14224_en.md):
+The surface Sculpt reads, writes, and validates (aligned with the method paper) · [Architecture](#architecture) · [paper notes](docs/papers/README.md):
 
 | Context (c1–c4) · [Architecture](#architecture) | Tool loop (c5–c6) | Orchestration (c7–c8) |
 |---------|-----------|---------------|
@@ -455,7 +455,7 @@ Status tracks this as **Multilingual READMEs · 8 locales** · **Architecture Me
 
 ## Related
 
-Method: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · docs hub: [docs/README.md](docs/README.md) · plan: [ROADMAP](docs/ROADMAP.md).
+Method: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notes: [docs/papers](docs/papers/README.md) · docs hub: [docs/README.md](docs/README.md) · plan: [ROADMAP](docs/ROADMAP.md).
 
 - Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local`
 - Method research: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
@@ -465,7 +465,7 @@ Method: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · docs hub: [docs/
 
 ## Citation
 
-Machine-readable: [CITATION.cff](CITATION.cff) · notes: [docs/papers](docs/papers/) · tags: [RELEASING](docs/RELEASING.md).
+Machine-readable: [CITATION.cff](CITATION.cff) · notes: [docs/papers](docs/papers/README.md) · tags: [RELEASING](docs/RELEASING.md).
 
 Paper notes in-repo: [English markdown](docs/papers/2610.14224_en.md) · [中文整理](docs/papers/Harness2_zh-CN.md).
 GitHub “Cite this repository” uses [CITATION.cff](CITATION.cff).

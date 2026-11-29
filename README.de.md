@@ -194,7 +194,7 @@ Siehe [Layout](#layout) · Modul [`go.mod`](go.mod) · Offline-`demo` → SCH ·
 
 ### Acht editierbare Komponenten
 
-Am Methodenpaper ausgerichtet — die Oberfläche, die Sculpt liest, schreibt und validiert · [Architektur](#architektur) · [paper notes](docs/papers/2610.14224_en.md):
+Am Methodenpaper ausgerichtet — die Oberfläche, die Sculpt liest, schreibt und validiert · [Architektur](#architektur) · [paper notes](docs/papers/README.md):
 
 | Kontext (c1–c4) · [Architektur](#architektur) | Tool-Loop (c5–c6) | Orchestrierung (c7–c8) |
 |---------|-----------|----------------|
@@ -471,7 +471,7 @@ Methode: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · Docs: [docs/REA
 
 ## Zitation
 
-Maschinenlesbar: [CITATION.cff](CITATION.cff) · Notizen: [docs/papers](docs/papers/) · Tags: [RELEASING](docs/RELEASING.md).
+Maschinenlesbar: [CITATION.cff](CITATION.cff) · Notizen: [docs/papers](docs/papers/README.md) · Tags: [RELEASING](docs/RELEASING.md).
 
 Paper-Notes: [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
 GitHub „Cite this repository“ nutzt [CITATION.cff](CITATION.cff).

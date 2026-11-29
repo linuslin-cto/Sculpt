@@ -194,7 +194,7 @@ Ver [Layout](#layout) · módulo [`go.mod`](go.mod) · `demo` offline → SCH ·
 
 ### Ocho componentes editables
 
-Alineados con el paper — la superficie que Sculpt lee, escribe y valida · [Arquitectura](#arquitectura) · [paper notes](docs/papers/2610.14224_en.md):
+Alineados con el paper — la superficie que Sculpt lee, escribe y valida · [Arquitectura](#arquitectura) · [paper notes](docs/papers/README.md):
 
 | Contexto (c1–c4) · [Arquitectura](#arquitectura) | Bucle de herramientas (c5–c6) | Orquestación (c7–c8) |
 |----------|------------------------|--------------|
@@ -471,7 +471,7 @@ Método: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · docs: [docs/REA
 
 ## Cita
 
-Legible por máquina: [CITATION.cff](CITATION.cff) · notas: [docs/papers](docs/papers/) · tags: [RELEASING](docs/RELEASING.md).
+Legible por máquina: [CITATION.cff](CITATION.cff) · notas: [docs/papers](docs/papers/README.md) · tags: [RELEASING](docs/RELEASING.md).
 
 Notas del paper: [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
 GitHub “Cite this repository” usa [CITATION.cff](CITATION.cff).
