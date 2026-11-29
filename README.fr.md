@@ -70,6 +70,14 @@ fixes ; deux boucles imbriquées améliorent le harness — la même méthode qu
 | Smoke Live DeepSeek | **100/100** sur le même contrat Δ |
 | Pics du paper (qualitatifs) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** |
 
+### Pourquoi pas seulement du fine-tuning ?
+
+| Approche | Touche les poids ? | Coût d'adapter un nouveau domaine |
+|----------|--------------------|------------------------------------|
+| Fine-tuning / RL | Oui | Élevé — data, GPUs, redeploy |
+| Prompts seuls | Non | Faible — fragile, sans mémoire |
+| **Sculpt harnessing** | **Non** | **Recycle l'évidence dans une library de domaine** |
+
 ## Pourquoi Sculpt
 
 | | |

@@ -67,6 +67,14 @@ typed seams, fast tests, resume-safe CLIs, and a measurable base → refined **�
 | Live DeepSeek repair smoke | **100/100** on the same Δ contract |
 | Method paper peaks (qualitative) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** |
 
+### Why not just fine-tune?
+
+| Approach | Touches weights? | Cost to adapt to a new domain |
+|----------|------------------|-------------------------------|
+| Fine-tuning / RL | Yes | High — data, GPUs, redeploy |
+| Prompt-only edits | No | Low — but brittle, no memory |
+| **Sculpt harnessing** | **No** | **Recycle evidence into a domain library** |
+
 ## Why teams pick Sculpt
 
 | | |

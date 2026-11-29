@@ -70,6 +70,14 @@ fix; zwei verschachtelte Schleifen verbessern das Harness — dieselbe Methode w
 | Live-DeepSeek-Repair-Smoke | **100/100** unter demselben Δ-Vertrag |
 | Paper-Peaks (qualitativ) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** |
 
+### Warum nicht nur Fine-Tuning?
+
+| Ansatz | Gewichte anfassen? | Kosten für neue Domain |
+|--------|--------------------|------------------------|
+| Fine-Tuning / RL | Ja | Hoch — Daten, GPUs, Redeploy |
+| Nur Prompts | Nein | Niedrig — spröde, kein Memory |
+| **Sculpt-Harnessing** | **Nein** | **Evidenz in Domain-Library wiederverwenden** |
+
 ## Warum Sculpt
 
 | | |

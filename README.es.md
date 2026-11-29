@@ -70,6 +70,14 @@ y mejora el harness con dos bucles anidados — el mismo método que
 | Smoke Live DeepSeek | **100/100** con el mismo contrato Δ |
 | Picos del paper (cualitativos) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** |
 
+### ¿Por qué no solo fine-tuning?
+
+| Enfoque | ¿Toca pesos? | Coste de adaptar un dominio nuevo |
+|---------|--------------|-----------------------------------|
+| Fine-tuning / RL | Sí | Alto — datos, GPUs, redeploy |
+| Solo prompts | No | Bajo — frágil, sin memoria |
+| **Sculpt harnessing** | **No** | **Recicla evidencia en una library de dominio** |
+
 ## Por qué Sculpt
 
 | | |
