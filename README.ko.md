@@ -30,7 +30,7 @@
   <a href="https://go.dev/"><img src="https://img.shields.io/badge/go-1.22+-00ADD8?logo=go&logoColor=white" alt="Go" /></a>
   <a href="https://arxiv.org/abs/2610.14224"><img src="https://img.shields.io/badge/method-arXiv%3A2610.14224-EA4335?logo=arxiv&logoColor=white" alt="Paper" /></a>
   <a href="docs/EVAL.md"><img src="https://img.shields.io/badge/eval-base%20→%20refined%20Δ-FBBC04" alt="Eval" /></a>
-  <a href="#자기-진화"><img src="https://img.shields.io/badge/offline%20Δ-%2B100%20pt-brightgreen" alt="Offline delta" /></a>
+  <a href="#실증"><img src="https://img.shields.io/badge/offline%20Δ-%2B100%20pt-brightgreen" alt="Offline delta" /></a>
 </p>
 
 <p align="center">
@@ -148,10 +148,10 @@ flowchart TB
 
 - [왜 Sculpt인가](#왜-sculpt인가)
 - [아키텍처](#아키텍처)
+- [실증](#실증)
 - [상태](#상태)
 - [설치](#설치)
 - [빠른 시작](#빠른-시작)
-- [자기 진화](#자기-진화)
 - [벤치마크](#벤치마크)
 - [실험](#실험)
 - [레이아웃](#레이아웃)
@@ -160,6 +160,26 @@ flowchart TB
 - [기여](#기여)
 - [라이선스](#라이선스)
 - [면책](#면책)
+
+## 실증
+
+연구 데모 / 실험 가이드와 같은 평가 형태:
+
+1. **베이스 실패** — 양수만 더하는 `scripts/summarize.py`가 대변을 누락.
+2. **과제 수준 PPC** — `reference_answer.txt`를 읽지 않고 propose · probe · compose.
+3. **하네싱 수준** — 채택 하네스와 경험이 `library/`에 들어가 다음 과제를 안내.
+
+```bash
+go test ./demo -run TestSelfEvolution
+```
+
+| 단계 | 오프라인 계약 |
+|------|----------------|
+| 베이스 하네스 | **0%** |
+| PPC 1회 후 | **100%** |
+| Δ | **+100 pt** |
+
+라이브 벤치 논문 피크(정성 목표, CI 게이트 아님): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md).
 
 ## 상태
 
@@ -212,26 +232,6 @@ go run ./cmd/sculpt-report --bench demo --output runs/demo --k 1
 go run ./cmd/sculpt-check --bench demo --output runs/check-demo
 go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 ```
-
-## 자기 진화
-
-연구 데모 / 실험 가이드와 같은 평가 형태:
-
-1. **베이스 실패** — 양수만 더하는 `scripts/summarize.py`가 대변을 누락.
-2. **과제 수준 PPC** — `reference_answer.txt`를 읽지 않고 propose · probe · compose.
-3. **하네싱 수준** — 채택 하네스와 경험이 `library/`에 들어가 다음 과제를 안내.
-
-```bash
-go test ./demo -run TestSelfEvolution
-```
-
-| 단계 | 오프라인 계약 |
-|------|----------------|
-| 베이스 하네스 | **0%** |
-| PPC 1회 후 | **100%** |
-| Δ | **+100 pt** |
-
-라이브 벤치 논문 피크(정성 목표, CI 게이트 아님): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md).
 
 ## 벤치마크
 

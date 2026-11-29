@@ -30,7 +30,7 @@
   <a href="https://go.dev/"><img src="https://img.shields.io/badge/go-1.22+-00ADD8?logo=go&logoColor=white" alt="Go" /></a>
   <a href="https://arxiv.org/abs/2610.14224"><img src="https://img.shields.io/badge/method-arXiv%3A2610.14224-EA4335?logo=arxiv&logoColor=white" alt="Paper" /></a>
   <a href="docs/EVAL.md"><img src="https://img.shields.io/badge/eval-base%20→%20refined%20Δ-FBBC04" alt="Eval" /></a>
-  <a href="#selbst-evolution"><img src="https://img.shields.io/badge/offline%20Δ-%2B100%20pt-brightgreen" alt="Offline delta" /></a>
+  <a href="#nachweis"><img src="https://img.shields.io/badge/offline%20Δ-%2B100%20pt-brightgreen" alt="Offline delta" /></a>
 </p>
 
 <p align="center">
@@ -149,10 +149,10 @@ Am Methodenpaper ausgerichtet — die Oberfläche, die Sculpt liest, schreibt un
 
 - [Warum Sculpt](#warum-sculpt)
 - [Architektur](#architektur)
+- [Nachweis](#nachweis)
 - [Status](#status)
 - [Installation](#installation)
 - [Schnellstart](#schnellstart)
-- [Selbst-Evolution](#selbst-evolution)
 - [Benchmarks](#benchmarks)
 - [Experimente](#experimente)
 - [Layout](#layout)
@@ -161,6 +161,26 @@ Am Methodenpaper ausgerichtet — die Oberfläche, die Sculpt liest, schreibt un
 - [Mitwirken](#mitwirken)
 - [Lizenz](#lizenz)
 - [Haftungsausschluss](#haftungsausschluss)
+
+## Nachweis
+
+Gleiche Evaluationsform wie Demo / Experiment-Guide der Forschung:
+
+1. **Basis scheitert** — positiv-additives `scripts/summarize.py` lässt Credits fallen.
+2. **Task-Level-PPC** — propose · probe · compose ohne `reference_answer.txt` zu lesen.
+3. **Harnessing-Level** — adoptiertes Harness + Experience landen in `library/` für die nächste Task.
+
+```bash
+go test ./demo -run TestSelfEvolution
+```
+
+| Stufe | Offline-Vertrag |
+|-------|-----------------|
+| Basis-Harness | **0%** |
+| Nach einem PPC-Schritt | **100%** |
+| Δ | **+100 pt** |
+
+Paper-Peaks auf Live-Benches (qualitative Ziele, keine CI-Gates): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — siehe [docs/EVAL.md](docs/EVAL.md).
 
 ## Status
 
@@ -213,26 +233,6 @@ Preflight:
 go run ./cmd/sculpt-check --bench demo --output runs/check-demo
 go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 ```
-
-## Selbst-Evolution
-
-Gleiche Evaluationsform wie Demo / Experiment-Guide der Forschung:
-
-1. **Basis scheitert** — positiv-additives `scripts/summarize.py` lässt Credits fallen.
-2. **Task-Level-PPC** — propose · probe · compose ohne `reference_answer.txt` zu lesen.
-3. **Harnessing-Level** — adoptiertes Harness + Experience landen in `library/` für die nächste Task.
-
-```bash
-go test ./demo -run TestSelfEvolution
-```
-
-| Stufe | Offline-Vertrag |
-|-------|-----------------|
-| Basis-Harness | **0%** |
-| Nach einem PPC-Schritt | **100%** |
-| Δ | **+100 pt** |
-
-Paper-Peaks auf Live-Benches (qualitative Ziele, keine CI-Gates): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — siehe [docs/EVAL.md](docs/EVAL.md).
 
 ## Benchmarks
 

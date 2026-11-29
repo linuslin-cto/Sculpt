@@ -30,7 +30,7 @@
   <a href="https://go.dev/"><img src="https://img.shields.io/badge/go-1.22+-00ADD8?logo=go&logoColor=white" alt="Go" /></a>
   <a href="https://arxiv.org/abs/2610.14224"><img src="https://img.shields.io/badge/method-arXiv%3A2610.14224-EA4335?logo=arxiv&logoColor=white" alt="Paper" /></a>
   <a href="docs/EVAL.md"><img src="https://img.shields.io/badge/eval-base%20→%20refined%20Δ-FBBC04" alt="Eval" /></a>
-  <a href="#自己進化"><img src="https://img.shields.io/badge/offline%20Δ-%2B100%20pt-brightgreen" alt="Offline delta" /></a>
+  <a href="#実証"><img src="https://img.shields.io/badge/offline%20Δ-%2B100%20pt-brightgreen" alt="Offline delta" /></a>
 </p>
 
 <p align="center">
@@ -148,10 +148,10 @@ flowchart TB
 
 - [なぜ Sculpt か](#なぜ-sculpt-か)
 - [アーキテクチャ](#アーキテクチャ)
+- [実証](#実証)
 - [ステータス](#ステータス)
 - [インストール](#インストール)
 - [クイックスタート](#クイックスタート)
-- [自己進化](#自己進化)
 - [ベンチマーク](#ベンチマーク)
 - [実験](#実験)
 - [レイアウト](#レイアウト)
@@ -160,6 +160,26 @@ flowchart TB
 - [貢献](#貢献)
 - [ライセンス](#ライセンス)
 - [免責](#免責)
+
+## 実証
+
+研究デモ / 実験ガイドと同じ評価形：
+
+1. **ベース失敗** — 正の加算のみの `scripts/summarize.py` が貸方を落とす。
+2. **タスクレベル PPC** — `reference_answer.txt` を読まず propose · probe · compose。
+3. **ハーネス化レベル** — 採用ハーネスと経験が `library/` に入り次タスクを導く。
+
+```bash
+go test ./demo -run TestSelfEvolution
+```
+
+| 段階 | オフライン契約 |
+|------|----------------|
+| ベースハーネス | **0%** |
+| 1 回の PPC 後 | **100%** |
+| Δ | **+100 pt** |
+
+ライブベンチの論文ピーク（定性目標、CI ゲートではない）：WorkBuddy **+11.5**、JobBench **+4.5**、LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md)。
 
 ## ステータス
 
@@ -212,26 +232,6 @@ go run ./cmd/sculpt-report --bench demo --output runs/demo --k 1
 go run ./cmd/sculpt-check --bench demo --output runs/check-demo
 go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 ```
-
-## 自己進化
-
-研究デモ / 実験ガイドと同じ評価形：
-
-1. **ベース失敗** — 正の加算のみの `scripts/summarize.py` が貸方を落とす。
-2. **タスクレベル PPC** — `reference_answer.txt` を読まず propose · probe · compose。
-3. **ハーネス化レベル** — 採用ハーネスと経験が `library/` に入り次タスクを導く。
-
-```bash
-go test ./demo -run TestSelfEvolution
-```
-
-| 段階 | オフライン契約 |
-|------|----------------|
-| ベースハーネス | **0%** |
-| 1 回の PPC 後 | **100%** |
-| Δ | **+100 pt** |
-
-ライブベンチの論文ピーク（定性目標、CI ゲートではない）：WorkBuddy **+11.5**、JobBench **+4.5**、LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md)。
 
 ## ベンチマーク
 
