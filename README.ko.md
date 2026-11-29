@@ -248,7 +248,7 @@ make self-evolution
 | 오프라인 demo + Propose–Probe–Compose | ✅ Ready |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready |
 | Resume / selection failure / rejudge-merge | ✅ Tested |
-| 자기 진화 평가(`TestSelfEvolution*`) | ✅ 오프라인 **+100 pt** |
+| 자기 진화 평가(`make self-evolution` · `TestSelfEvolution*`) | ✅ 오프라인 **+100 pt** |
 | Live DeepSeek 수리 스모크 | ✅ **100/100** |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready |
 | JobBench / LAB / WorkBuddy 어댑터 | ✅ Wired |
@@ -267,8 +267,10 @@ make self-evolution
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt
-go test ./...
-# optional: make help · make self-evolution · make ci-local
+make help
+make self-evolution
+# or: go test ./...
+# also: make ci-local
 
 # 선택: CLI를 GOPATH/bin에 설치
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest

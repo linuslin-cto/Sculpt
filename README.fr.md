@@ -249,7 +249,7 @@ Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBud
 | Demo offline + Propose–Probe–Compose | ✅ Ready |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready |
 | Resume / selection failure / rejudge-merge | ✅ Tested |
-| Eval d'auto-évolution (`TestSelfEvolution*`) | ✅ Offline **+100 pt** |
+| Eval d'auto-évolution (`make self-evolution` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** |
 | Smoke Live DeepSeek | ✅ **100/100** |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready |
 | Adapters JobBench / LAB / WorkBuddy | ✅ Wired |
@@ -268,8 +268,10 @@ Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBud
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt
-go test ./...
-# optional: make help · make self-evolution · make ci-local
+make help
+make self-evolution
+# or: go test ./...
+# also: make ci-local
 
 # optionnel : installer les CLIs dans GOPATH/bin
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
