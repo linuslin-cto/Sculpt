@@ -388,7 +388,7 @@ Repita o mesmo comando para **retomar**. Use uma nova raiz de saída ao mudar mo
 |---------|-------|
 | `core/tree` | Superfície de harness c1–c8 |
 | `core/spec` | BenchSpec + seam do adapter |
-| `core/ledger` | Identidade `R=4k` / `P=3k` |
+| `core/ledger` | Identidade `R=4k` / `P=3k` · [API contract](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | PPC paralelo + sequencial |
 | `core/selection` | Escolha cega + reflexão |
 | `core/schedule` | Namespaces · streams · domínios |

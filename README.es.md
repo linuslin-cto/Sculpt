@@ -388,7 +388,7 @@ Repite el mismo comando para **reanudar**. Usa una raíz de salida nueva al camb
 |------|-----|
 | `core/tree` | Superficie de harness c1–c8 |
 | `core/spec` | BenchSpec + seam del adapter |
-| `core/ledger` | Identidad `R=4k` / `P=3k` |
+| `core/ledger` | Identidad `R=4k` / `P=3k` · [API contract](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | PPC paralelo + secuencial |
 | `core/selection` | Elección ciega + reflexión |
 | `core/schedule` | Namespaces · streams · dominios |

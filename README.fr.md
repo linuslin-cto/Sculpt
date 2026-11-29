@@ -388,7 +388,7 @@ Répétez la même commande pour **reprendre**. Utilisez une nouvelle racine de 
 |--------|------|
 | `core/tree` | Surface harness c1–c8 |
 | `core/spec` | BenchSpec + seam adapter |
-| `core/ledger` | Identité `R=4k` / `P=3k` |
+| `core/ledger` | Identité `R=4k` / `P=3k` · [API contract](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | PPC parallèle + séquentielle |
 | `core/selection` | Choix aveugle + réflexion |
 | `core/schedule` | Namespaces · streams · domaines |

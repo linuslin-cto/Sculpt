@@ -381,7 +381,7 @@ Repeat the same command to **resume**. Use a fresh output root when changing mod
 |------|------|
 | `core/tree` | c1–c8 harness surface |
 | `core/spec` | BenchSpec + adapter seam |
-| `core/ledger` | `R=4k` / `P=3k` identity |
+| `core/ledger` | `R=4k` / `P=3k` identity · [API contract](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | parallel + sequential PPC |
 | `core/selection` | Blind choice + reflection |
 | `core/schedule` | Namespaces · streams · domains |
