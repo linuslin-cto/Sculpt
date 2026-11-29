@@ -146,6 +146,8 @@ flowchart TB
   end
 ```
 
+Flag `--modes` · namespaces `agg` / `seq` · [FAQ · Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential).
+
 ### Package map
 
 ```mermaid

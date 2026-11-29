@@ -24,6 +24,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - FAQ / docs index: Offline-first ↔ SUPPORT + glossary cross-links
 - Install / EVAL / CONTRIBUTING: Offline-first SUPPORT pointer
 - Quick start CLI map: zero-key → Proof + SUPPORT; SETUP / ROADMAP Offline-first discoverability
+- Mermaid parallel/seq: caption with `--modes` · `agg`/`seq` · FAQ Parallel vs sequential
 
 #### Community & security
 

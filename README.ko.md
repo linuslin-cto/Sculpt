@@ -148,6 +148,8 @@ flowchart TB
   end
 ```
 
+Flag `--modes` · 네임스페이스 `agg` / `seq` · [FAQ · Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential).
+
 ### 패키지 맵
 
 ```mermaid
