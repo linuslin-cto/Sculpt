@@ -105,7 +105,7 @@ Harnessing column, offline: [Proof](#proof) · **+100 pt** without touching weig
 | **Go-native** | `BenchmarkAdapter` seams, single-binary CLIs, seconds-not-minutes tests · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Quick start](#quick-start) · [Layout](#layout) |
 | **Two recursion modes** | Parallel (`agg`) explores wider · sequential (`seq`) refines deeper · [Architecture](#parallel-explores--sequential-deepens) |
 | **Explicit budgets** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [API](docs/API_CONTRACT.md) |
-| **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · offline demo · [Benchmarks](#benchmarks) |
+| **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · offline demo · [Benchmarks](#benchmarks) · [EVAL](docs/EVAL.md) · [Proof](#proof) |
 | **Offline-first** | Prove **+100 pt** with zero API keys (`make self-evolution`) · [Proof](#proof) |
 
 ## Architecture

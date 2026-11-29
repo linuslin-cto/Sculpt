@@ -108,7 +108,7 @@ Coluna harnessing, offline: [Prova](#prova) · **+100 pt** sem tocar nos pesos.
 | **Nativo em Go** | Seams `BenchmarkAdapter`, CLIs mono-binário, testes em segundos · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Início rápido](#início-rápido) · [Layout](#layout) |
 | **Dois modos de recursão** | Paralelo (`agg`) explora · sequencial (`seq`) aprofunda · [Arquitetura](#paralelo-explora--sequencial-aprofunda) |
 | **Orçamentos explícitos** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [API](docs/API_CONTRACT.md) |
-| **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · demo offline · [Benchmarks](#benchmarks) |
+| **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · demo offline · [Benchmarks](#benchmarks) · [EVAL](docs/EVAL.md) · [Prova](#prova) |
 | **Offline-first** | Prova **+100 pt** sem API keys (`make self-evolution`) · [Prova](#prova) |
 
 ## Arquitetura

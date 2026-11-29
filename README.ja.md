@@ -107,7 +107,7 @@
 | **Go ネイティブ** | `BenchmarkAdapter` シーム、単一バイナリ CLI、秒単位のテスト · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [クイックスタート](#クイックスタート) · [レイアウト](#レイアウト) |
 | **2 つの再帰モード** | 並列（`agg`）は広く · 直列（`seq`）は深く · [アーキテクチャ](#並列は広く--直列は深く) |
 | **明示的予算** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [API](docs/API_CONTRACT.md) |
-| **ベンチ対応** | JobBench · LAB · WorkBuddy-Bench · オフライン demo · [ベンチマーク](#ベンチマーク) |
+| **ベンチ対応** | JobBench · LAB · WorkBuddy-Bench · オフライン demo · [ベンチマーク](#ベンチマーク) · [EVAL](docs/EVAL.md) · [実証](#実証) |
 | **オフライン優先** | API キーなしで **+100 pt** を実証（`make self-evolution`） · [実証](#実証) |
 
 ## アーキテクチャ

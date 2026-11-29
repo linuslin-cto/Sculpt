@@ -107,7 +107,7 @@
 | **Go 네이티브** | `BenchmarkAdapter` 시임, 단일 바이너리 CLI, 초 단위 테스트 · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [빠른 시작](#빠른-시작) · [레이아웃](#레이아웃) |
 | **두 가지 재귀 모드** | 병렬(`agg`)은 더 넓게 · 순차(`seq`)는 더 깊게 · [아키텍처](#병렬은-넓게--순차는-깊게) |
 | **명시적 예산** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [API](docs/API_CONTRACT.md) |
-| **벤치 준비** | JobBench · LAB · WorkBuddy-Bench · 오프라인 demo · [벤치마크](#벤치마크) |
+| **벤치 준비** | JobBench · LAB · WorkBuddy-Bench · 오프라인 demo · [벤치마크](#벤치마크) · [EVAL](docs/EVAL.md) · [실증](#실증) |
 | **오프라인 우선** | API 키 없이 **+100 pt** 입증 (`make self-evolution`) · [실증](#실증) |
 
 ## 아키텍처
