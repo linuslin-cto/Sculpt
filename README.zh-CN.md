@@ -366,7 +366,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 |----------|------|
 | `SCULPT_PHASE_WIDTH` | 提出/rollout 并发（默认 `2`） · [API 契约](docs/API_CONTRACT.zh-CN.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | 传输重试（默认 `2`） |
-| `SCULPT_IMPROVER_MODEL` | 改进器模型 id（OpenCode 需带 provider 前缀） |
+| `SCULPT_IMPROVER_MODEL` | 改进器模型 id（OpenCode 需带 provider 前缀） · [SETUP](docs/SETUP.zh-CN.md) |
 | `SCULPT_SOLVER_MODEL` | 在线执行求解模型 |
 | `SCULPT_JUDGE_MODEL` | Live judge 模型 id |
 | `SCULPT_RUNS_DIR` | 覆盖 runs 根目录 · [API 契约](docs/API_CONTRACT.zh-CN.md#env) |

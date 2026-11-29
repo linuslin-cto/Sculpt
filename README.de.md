@@ -373,7 +373,7 @@ Diagramm + FAQ: [Architektur · modes](#parallel-exploriert--sequenziell-vertief
 |-----|-------|
 | `SCULPT_PHASE_WIDTH` | Propose/Rollout-Concurrency (Default `2`) · [API contract](docs/API_CONTRACT.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | Transport-Retries (Default `2`) |
-| `SCULPT_IMPROVER_MODEL` | Improver-Modell-ID (Provider-Präfix für OpenCode) |
+| `SCULPT_IMPROVER_MODEL` | Improver-Modell-ID (Provider-Präfix für OpenCode) · [SETUP](docs/SETUP.md) |
 | `SCULPT_SOLVER_MODEL` | Solver-Modell für Live-Execute |
 | `SCULPT_JUDGE_MODEL` | Live-Judge-Modell-ID |
 | `SCULPT_RUNS_DIR` | Überschreibt Runs-Root · [API contract](docs/API_CONTRACT.md#env) |

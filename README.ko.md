@@ -372,7 +372,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 |-----------|------|
 | `SCULPT_PHASE_WIDTH` | Propose/rollout 동시성 (기본 `2`) · [API contract](docs/API_CONTRACT.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | 전송 재시도 (기본 `2`) |
-| `SCULPT_IMPROVER_MODEL` | 개선기 모델 id (OpenCode는 provider 접두사) |
+| `SCULPT_IMPROVER_MODEL` | 개선기 모델 id (OpenCode는 provider 접두사) · [SETUP](docs/SETUP.md) |
 | `SCULPT_SOLVER_MODEL` | 라이브 실행 솔버 모델 |
 | `SCULPT_JUDGE_MODEL` | Live judge 모델 id |
 | `SCULPT_RUNS_DIR` | runs 루트 재정의 · [API contract](docs/API_CONTRACT.md#env) |

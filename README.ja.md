@@ -372,7 +372,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 |----------|------|
 | `SCULPT_PHASE_WIDTH` | Propose/rollout 並列度（既定 `2`） · [API contract](docs/API_CONTRACT.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | 転送リトライ（既定 `2`） |
-| `SCULPT_IMPROVER_MODEL` | 改善器モデル id（OpenCode は provider 接頭辞） |
+| `SCULPT_IMPROVER_MODEL` | 改善器モデル id（OpenCode は provider 接頭辞） · [SETUP](docs/SETUP.md) |
 | `SCULPT_SOLVER_MODEL` | ライブ実行のソルバモデル |
 | `SCULPT_JUDGE_MODEL` | Live judge モデル id |
 | `SCULPT_RUNS_DIR` | runs ルートの上書き · [API contract](docs/API_CONTRACT.md#env) |
