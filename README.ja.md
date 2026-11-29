@@ -386,7 +386,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) |
 | [`CITATION.cff`](CITATION.cff) | GitHub「Cite this repository」 |
 | `.github/` | Issue / PR templates · CODEOWNERS · Dependabot |
-| `docs/` | Setup · eval · FAQ · roadmap · releasing · i18n · 論文ノート |
+| [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · 論文ノート |
 
 ## 国際化
 
