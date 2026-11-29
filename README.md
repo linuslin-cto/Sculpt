@@ -203,6 +203,7 @@ Implemented under `core/tree` — see [Layout](#layout) · method surface c1–c
 
 ## Contents
 
+- [Why not just fine-tune?](#why-not-just-fine-tune)
 - [Why teams pick Sculpt](#why-teams-pick-sculpt)
 - [Architecture](#architecture)
 - [Proof](#proof)

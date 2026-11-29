@@ -206,6 +206,7 @@ Implémenté sous `core/tree` — voir [Layout](#layout) · surface méthode c1�
 
 ## Sommaire
 
+- [Pourquoi pas seulement du fine-tuning ?](#pourquoi-pas-seulement-du-fine-tuning-)
 - [Pourquoi Sculpt](#pourquoi-sculpt)
 - [Architecture](#architecture)
 - [Preuve](#preuve)

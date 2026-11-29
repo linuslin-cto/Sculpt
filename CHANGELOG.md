@@ -10,6 +10,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- Hero subtitle Offline +100 pt · Headline→Proof · Parallel Mermaid→API_CONTRACT · package-map offline demo wires · c1–c8→EVAL · fine-tune→Proof · Why-teams Blind/budgets→Layout/FAQ · Contents fine-tune link (×8)
 - Hero: jump links · security / i18n-8 / `ci-local` / Mermaid ×4 badges · `Português (BR)` label · offline Δ → Proof
 - Experiments: modes table → Architecture Mermaid + FAQ Parallel vs sequential; repo description mentions Mermaid ×4
 - Benchmarks: offline `demo` row → Proof + SUPPORT Offline-first
