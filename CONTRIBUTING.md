@@ -10,10 +10,12 @@ recursive agent harnessing ideas; keep the surface small, tested, and named
 git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt
 go test ./...
+go test ./demo -run TestSelfEvolution -count=1
 ```
 
-Offline demo and most unit tests need Go + Python 3 on `PATH`. Do not commit
-`.env`, API keys, or run artifacts under `runs/`.
+Go module path: `github.com/linuslin-cto/Sculpt`. Offline demo and most unit
+tests need Go + Python 3 on `PATH`. Do not commit `.env`, API keys, or run
+artifacts under `runs/`.
 
 ## Workflow
 
@@ -24,7 +26,7 @@ Offline demo and most unit tests need Go + Python 3 on `PATH`. Do not commit
 
    ```bash
    go test ./...
-   go test ./demo -run TestSelfEvolution
+   go test ./demo -run TestSelfEvolution -count=1
    ```
 
 5. Update docs when behavior or flags change — English first, then locales

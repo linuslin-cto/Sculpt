@@ -24,9 +24,12 @@ cd Sculpt
 go test ./...
 go run ./cmd/sculpt-check --bench demo --output runs/check-demo
 go run ./cmd/sculpt-demo --output runs/demo --k 1
+
+# optional: install CLIs onto GOPATH/bin
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
 ```
 
-No cloud login is required for the deterministic demo.
+Module path: `github.com/linuslin-cto/Sculpt`. No cloud login is required for the deterministic demo.
 
 ## Environment variables
 

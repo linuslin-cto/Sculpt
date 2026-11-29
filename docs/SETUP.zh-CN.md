@@ -24,9 +24,12 @@ cd Sculpt
 go test ./...
 go run ./cmd/sculpt-check --bench demo --output runs/check-demo
 go run ./cmd/sculpt-demo --output runs/demo --k 1
+
+# 可选：安装 CLI 到 GOPATH/bin
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
 ```
 
-确定性 demo **不需要** 云登录。
+模块路径：`github.com/linuslin-cto/Sculpt`。确定性 demo **不需要** 云登录。
 
 ## 环境变量
 
