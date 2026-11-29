@@ -7,8 +7,9 @@ Language switchers on the root READMEs link here as **Docs**.
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git && cd Sculpt
-go test ./demo -run TestSelfEvolution -count=1
-# or: make self-evolution · make help · make ci-local
+make self-evolution
+# or: go test ./demo -run TestSelfEvolution -count=1
+# also: make help · make ci-local
 # or install: go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0
 ```
 
