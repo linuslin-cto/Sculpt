@@ -11,7 +11,8 @@ git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt
 go test ./...
 go test ./demo -run TestSelfEvolution -count=1
-# or: make test && make self-evolution
+# or: make help && make test && make self-evolution
+# also: make ci-local
 ```
 
 Go module path: `github.com/linuslin-cto/Sculpt`. Offline demo and most unit
