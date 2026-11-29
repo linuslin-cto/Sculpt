@@ -292,6 +292,7 @@ go run ./cmd/sculpt-report --bench demo --output runs/demo --k 1
 ```bash
 go run ./cmd/sculpt-check --bench demo --output runs/check-demo
 go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
+# or: make check   # demo bench
 ```
 
 ### CLI 맵
