@@ -181,7 +181,7 @@ flowchart TB
 
 方法論文と揃えた、Sculpt が読み書き・検証する面 · [アーキテクチャ](#アーキテクチャ) · [paper notes](docs/papers/2610.14224_en.md)：
 
-| 文脈 (c1–c4) | ツールループ (c5–c6) | オーケストレーション (c7–c8) |
+| 文脈 (c1–c4) · [アーキテクチャ](#アーキテクチャ) | ツールループ (c5–c6) | オーケストレーション (c7–c8) |
 |------|--------------|----------------------|
 | c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins · [レイアウト](#レイアウト) · [EVAL](docs/EVAL.md) |
 

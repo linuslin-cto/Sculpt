@@ -182,7 +182,7 @@ Ver [Layout](#layout) · módulo [`go.mod`](go.mod) · `demo` offline → SCH ·
 
 Alineados con el paper — la superficie que Sculpt lee, escribe y valida · [Arquitectura](#arquitectura) · [paper notes](docs/papers/2610.14224_en.md):
 
-| Contexto (c1–c4) | Bucle de herramientas (c5–c6) | Orquestación (c7–c8) |
+| Contexto (c1–c4) · [Arquitectura](#arquitectura) | Bucle de herramientas (c5–c6) | Orquestación (c7–c8) |
 |----------|------------------------|--------------|
 | c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins · [Layout](#layout) · [EVAL](docs/EVAL.md) |
 

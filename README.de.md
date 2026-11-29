@@ -182,7 +182,7 @@ Siehe [Layout](#layout) · Modul [`go.mod`](go.mod) · Offline-`demo` → SCH ·
 
 Am Methodenpaper ausgerichtet — die Oberfläche, die Sculpt liest, schreibt und validiert · [Architektur](#architektur) · [paper notes](docs/papers/2610.14224_en.md):
 
-| Kontext (c1–c4) | Tool-Loop (c5–c6) | Orchestrierung (c7–c8) |
+| Kontext (c1–c4) · [Architektur](#architektur) | Tool-Loop (c5–c6) | Orchestrierung (c7–c8) |
 |---------|-----------|----------------|
 | c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins · [Layout](#layout) · [EVAL](docs/EVAL.md) |
 

@@ -182,7 +182,7 @@ Veja [Layout](#layout) · módulo [`go.mod`](go.mod) · `demo` offline → SCH �
 
 Alinhados ao paper — a superfície que o Sculpt lê, escreve e valida · [Arquitetura](#arquitetura) · [paper notes](docs/papers/2610.14224_en.md):
 
-| Contexto (c1–c4) | Loop de ferramentas (c5–c6) | Orquestração (c7–c8) |
+| Contexto (c1–c4) · [Arquitetura](#arquitetura) | Loop de ferramentas (c5–c6) | Orquestração (c7–c8) |
 |----------|---------------------|--------------|
 | c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins · [Layout](#layout) · [EVAL](docs/EVAL.md) |
 

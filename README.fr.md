@@ -182,7 +182,7 @@ Voir [Layout](#layout) · module [`go.mod`](go.mod) · `demo` offline → SCH ·
 
 Alignés sur le paper — la surface que Sculpt lit, écrit et valide · [Architecture](#architecture) · [paper notes](docs/papers/2610.14224_en.md) :
 
-| Contexte (c1–c4) | Boucle d'outils (c5–c6) | Orchestration (c7–c8) |
+| Contexte (c1–c4) · [Architecture](#architecture) | Boucle d'outils (c5–c6) | Orchestration (c7–c8) |
 |----------|-----------------|---------------|
 | c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins · [Layout](#layout) · [EVAL](docs/EVAL.md) |
 
