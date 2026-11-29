@@ -91,7 +91,7 @@ y mejora el harness con dos bucles anidados — el mismo método que
 
 ### ¿Por qué no solo fine-tuning?
 
-| Enfoque | ¿Toca pesos? | Coste de adaptar un dominio nuevo |
+| Enfoque · [Prueba](#prueba) | ¿Toca pesos? | Coste de adaptar un dominio nuevo |
 |---------|--------------|-----------------------------------|
 | Fine-tuning / RL | Sí | Alto — datos, GPUs, redeploy · [Prueba](#prueba) |
 | Solo prompts | No | Bajo — frágil, sin memoria · [Library](docs/API_CONTRACT.md#library) |

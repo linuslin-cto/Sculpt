@@ -88,7 +88,7 @@ typed seams, fast tests, resume-safe CLIs, and a measurable base → refined **�
 
 ### Why not just fine-tune?
 
-| Approach | Touches weights? | Cost to adapt to a new domain |
+| Approach · [Proof](#proof) | Touches weights? | Cost to adapt to a new domain |
 |----------|------------------|-------------------------------|
 | Fine-tuning / RL | Yes | High — data, GPUs, redeploy · [Proof](#proof) |
 | Prompt-only edits | No | Low — but brittle, no memory · [Library](docs/API_CONTRACT.md#library) |

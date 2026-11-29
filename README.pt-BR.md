@@ -91,7 +91,7 @@ e melhora o harness com dois loops aninhados — o mesmo método de
 
 ### Por que não só fine-tuning?
 
-| Abordagem | Mexe nos pesos? | Custo de adaptar um novo domínio |
+| Abordagem · [Prova](#prova) | Mexe nos pesos? | Custo de adaptar um novo domínio |
 |-----------|-----------------|----------------------------------|
 | Fine-tuning / RL | Sim | Alto — dados, GPUs, redeploy · [Prova](#prova) |
 | Só prompts | Não | Baixo — frágil, sem memória · [Library](docs/API_CONTRACT.md#library) |

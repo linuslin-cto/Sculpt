@@ -91,7 +91,7 @@ fixes ; deux boucles imbriquées améliorent le harness — la même méthode qu
 
 ### Pourquoi pas seulement du fine-tuning ?
 
-| Approche | Touche les poids ? | Coût d'adapter un nouveau domaine |
+| Approche · [Preuve](#preuve) | Touche les poids ? | Coût d'adapter un nouveau domaine |
 |----------|--------------------|------------------------------------|
 | Fine-tuning / RL | Oui | Élevé — data, GPUs, redeploy · [Preuve](#preuve) |
 | Prompts seuls | Non | Faible — fragile, sans mémoire · [Library](docs/API_CONTRACT.md#library) |

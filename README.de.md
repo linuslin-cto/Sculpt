@@ -91,7 +91,7 @@ fix; zwei verschachtelte Schleifen verbessern das Harness — dieselbe Methode w
 
 ### Warum nicht nur Fine-Tuning?
 
-| Ansatz | Gewichte anfassen? | Kosten für neue Domain |
+| Ansatz · [Nachweis](#nachweis) | Gewichte anfassen? | Kosten für neue Domain |
 |--------|--------------------|------------------------|
 | Fine-Tuning / RL | Ja | Hoch — Daten, GPUs, Redeploy · [Nachweis](#nachweis) |
 | Nur Prompts | Nein | Niedrig — spröde, kein Memory · [Library](docs/API_CONTRACT.md#library) |
