@@ -380,7 +380,7 @@ Diagrama + FAQ: [Arquitectura · modes](#paralelo-explora--secuencial-profundiza
 
 Lista completa y provider keys: [docs/SETUP.md](docs/SETUP.md) · plantilla [`.env.example`](.env.example). Claves live solo tras `make self-evolution` · [Offline first](SUPPORT.md#offline-first).
 
-Repite el mismo comando para **reanudar**. Usa una raíz de salida nueva al cambiar modelos o selección de tareas.
+Repite el mismo comando para **reanudar** ([API contract](docs/API_CONTRACT.md#resume)). Usa una raíz de salida nueva al cambiar modelos o selección de tareas · [Env](docs/API_CONTRACT.md#env).
 
 ## Layout
 

@@ -379,7 +379,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 一覧と provider keys：[docs/SETUP.md](docs/SETUP.md) · 雛形 [`.env.example`](.env.example)。ライブキーは `make self-evolution` · [Offline first](SUPPORT.md#offline-first) の後で。
 
-同じコマンドを繰り返すと **再開** します。モデルやタスク選択を変えるときは新しい出力ルートを使ってください。
+同じコマンドを繰り返すと **再開** します（[API contract](docs/API_CONTRACT.md#resume)）。モデルやタスク選択を変えるときは新しい出力ルートを使ってください · [Env](docs/API_CONTRACT.md#env)。
 
 ## レイアウト
 

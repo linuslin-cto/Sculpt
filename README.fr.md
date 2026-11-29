@@ -380,7 +380,7 @@ Diagramme + FAQ : [Architecture · modes](#le-parallèle-explore--le-séquentiel
 
 Liste complète et provider keys : [docs/SETUP.md](docs/SETUP.md) · modèle [`.env.example`](.env.example). Clés live seulement après `make self-evolution` · [Offline first](SUPPORT.md#offline-first).
 
-Répétez la même commande pour **reprendre**. Utilisez une nouvelle racine de sortie si vous changez modèles ou sélection de tâches.
+Répétez la même commande pour **reprendre** ([API contract](docs/API_CONTRACT.md#resume)). Utilisez une nouvelle racine de sortie si vous changez modèles ou sélection de tâches · [Env](docs/API_CONTRACT.md#env).
 
 ## Layout
 

@@ -380,7 +380,7 @@ Diagramm + FAQ: [Architektur · modes](#parallel-exploriert--sequenziell-vertief
 
 Volle Liste + Provider-Keys: [docs/SETUP.md](docs/SETUP.md) · Vorlage [`.env.example`](.env.example). Live-Keys erst nach `make self-evolution` · [Offline first](SUPPORT.md#offline-first).
 
-Denselben Befehl wiederholen zum **Fortsetzen**. Bei Modell- oder Task-Änderungen neue Ausgabe-Root nutzen.
+Denselben Befehl wiederholen zum **Fortsetzen** ([API contract](docs/API_CONTRACT.md#resume)). Bei Modell- oder Task-Änderungen neue Ausgabe-Root nutzen · [Env](docs/API_CONTRACT.md#env).
 
 ## Layout
 

@@ -373,7 +373,7 @@ Diagram + FAQ: [Architecture · modes](#parallel-explores--sequential-deepens) �
 
 Full list + provider keys: [docs/SETUP.md](docs/SETUP.md) · starter [`.env.example`](.env.example). Live keys only after `make self-evolution` · [Offline first](SUPPORT.md#offline-first).
 
-Repeat the same command to **resume**. Use a fresh output root when changing models or task selection.
+Repeat the same command to **resume** ([API contract](docs/API_CONTRACT.md#resume)). Use a fresh output root when changing models or task selection · [Env](docs/API_CONTRACT.md#env).
 
 ## Layout
 
