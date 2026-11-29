@@ -8,48 +8,21 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 ### Added
 
-- Install docs note `@v0.1.0` pin beside `@latest`; Status tables link the release
-- Document `go install` for all five `cmd/sculpt*` CLIs in README / SETUP
-- Related / SUPPORT link the [v0.1.0 release](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0); repo homepage → arXiv method paper
-- [MAINTAINERS.md](MAINTAINERS.md); Related links to pkg.go.dev; Community / FAQ / CONTRIBUTING point at maintainers
-- [docs/RELEASING.md](docs/RELEASING.md) checklist for cutting the next SemVer tag; Layout / SUPPORT / CONTRIBUTING link it
-- GitHub Discussions enabled; Community / FAQ / SUPPORT route questions there
-- Discussions badge + issue-template contact link for Q&A
-- [docs/README.md](docs/README.md) documentation index / reading order (hero **Docs** · **i18n** links; 60-second start)
-- Hero language label `Português (BR)` aligned with the i18n table
-- SECURITY.md prefers GitHub private advisories; issue-template / SUPPORT / CoC / MAINTAINERS / CONTRIBUTING / FAQ / docs index link the advisory form
-- Layout “Community meta” rows link SUPPORT / SECURITY / CoC / CHANGELOG / CONTRIBUTING / NOTICE / MAINTAINERS across all README locales
-- Status tables note Discussions + SECURITY policy; PR template includes `ci-local` checkbox
-- Hero security badge (private advisories) on all README locales; ROADMAP notes advisory links
-- `.github/CODEOWNERS`; glossary terms for private advisory + ci-local (EN / zh-CN)
-- Bug template: Python version + local-CI checkboxes; feature template: Area + CONTRIBUTING ack
-- GitHub topics: add `apache2`, `harnessing`
-- Hero jump links (Proof / Status / Install / Quick start / Architecture / Citation) on all README locales
-- i18n style guide covers jump links + linked community-meta; Makefile help notes Windows `ci-local.ps1`; CONTRIBUTING links CODEOWNERS
-- SUPPORT pre-issue checklist: Python version + try `ci-local`
-- Proof blocks show `make self-evolution` beside the `go test` one-liner; EVAL docs match
-- Community CTAs point at SECURITY private advisories across locales
-- Enable Dependabot vulnerability alerts / automated security updates; clarify `ci-local` gate list + exit semantics
-- API_CONTRACT Related links: RELEASING · glossary · local CI
-- License sections show SPDX `Apache-2.0` id across README locales; docs index / i18n style updated
-- Status tables list `CITATION.cff` / Cite this repository
-- Package-map Mermaid includes `core/ledger` (linked from recursion + demo); i18n / RELEASING notes updated
-- Parallel/sequential Mermaid roots from `--modes` choice node across locales
-- Eight-component Mermaid + table use paper ids `c1`…`c8`; Layout `core/tree` uses en-dash `c1–c8`
-- Architecture notes `R=4k` / `P=3k` under the end-to-end Mermaid (+ API contract link)
-- Quick start shows `make demo` / `make check` shortcuts beside CLI one-liners; SETUP mirrors them
-- End-to-end Mermaid subgraph titles include PPC budgets + domain library hint
-- FAQ / i18n note `make self-evolution` · `make demo` beside offline one-liners
-- Install blocks hint `make help` · `make self-evolution` · `make ci-local`
-- Contributing sections remind `ci-local` before opening a PR
-- Layout tables list `.github/` (templates · CODEOWNERS · Dependabot); docs index links CODEOWNERS
-- GitHub repo description mentions offline +100 pt and 8 locales
-- Hero i18n badge (8 locales → docs/i18n) on all README locales
-- “Why teams pick Sculpt” adds Offline-first / +100 pt row across locales
-- Status tables list multilingual READMEs (8 locales); i18n style guide notes Offline-first + hero badges
-- Layout tables link `go.mod` · `Makefile` · `.editorconfig` · `.gitattributes` · `.env.example` · `CITATION.cff` · `docs/` · `.github/` (CODEOWNERS); Community meta includes LICENSE; list `runs/`; i18n guide lists linked Layout paths
-- Hero jump links include Layout across locales
-- SUPPORT translations row lists the eight README locales
+#### Docs & README (i18n)
+
+- Hero: jump links (Proof · Status · Install · Quick start · Architecture · Layout · Citation), security + i18n-8 badges, language label `Português (BR)`
+- Status: Discussions · SECURITY · CITATION.cff · 8-locale READMEs · Dependabot · release tag
+- Why-teams: Offline-first / +100 pt; License: SPDX `Apache-2.0`; Proof / Quick start / Install: `make self-evolution` · `make demo` · `make check` · `make help` · `ci-local`
+- Mermaid: `--modes` root · `core/ledger` · `c1`…`c8` · PPC budgets / domain library subgraph titles · `R=4k`/`P=3k` note
+- Layout: linked `go.mod` · `Makefile` · `.editorconfig` · `.gitattributes` · `.env.example` · `CITATION.cff` · `docs/` · `.github/` (CODEOWNERS); Community meta + LICENSE; `runs/`
+- Docs index / SETUP / EVAL / FAQ / API_CONTRACT / RELEASING / i18n style / SUPPORT translations (8 locales) / CONTRIBUTING (`ci-local`, CODEOWNERS, `.editorconfig`)
+- `go install` for five `cmd/sculpt*` CLIs; `@v0.1.0` pin; Related → release · pkg.go.dev · arXiv homepage
+
+#### Community & security
+
+- SECURITY private advisories linked from issue-template / SUPPORT / CoC / MAINTAINERS / CONTRIBUTING / FAQ / docs / Community CTAs / hero badge
+- [MAINTAINERS.md](MAINTAINERS.md); Discussions + badge; [CODEOWNERS](.github/CODEOWNERS); enriched bug/feature templates; topics `apache2` · `harnessing`
+- Dependabot vulnerability alerts / security updates; repo description mentions offline +100 pt and 8 locales
 
 ## [0.1.0] - 2026-11-29
 
