@@ -2,6 +2,8 @@
 
 [English](SETUP.md) · [简体中文](SETUP.zh-CN.md)
 
+本地安装与底物配置。[离线优先](../SUPPORT.md#offline-first) · 文档入口：[README.md](README.md) · [FAQ](FAQ.zh-CN.md)。本地门禁：`make ci-local`。
+
 如何在本地跑通 Sculpt：先 [离线优先](../SUPPORT.md#offline-first)，再按需接线上基准。
 文档索引：[README.md](README.md) · 常见问题：[FAQ.zh-CN.md](FAQ.zh-CN.md)。
 

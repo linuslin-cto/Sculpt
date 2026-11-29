@@ -1,5 +1,7 @@
 # Maintainers
 
+Primary contact for reviews and releases. Issues vs security: [SUPPORT.md](SUPPORT.md) · [SECURITY.md](SECURITY.md).
+
 | GitHub | Role |
 |--------|------|
 | [@linuslin-cto](https://github.com/linuslin-cto) | Primary maintainer |
