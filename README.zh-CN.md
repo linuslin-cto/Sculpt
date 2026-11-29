@@ -379,7 +379,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `scripts/` | 本地 CI 助手 — 见 [scripts/README.md](scripts/README.md) |
 | 社区元文件 | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) |
 | [`CITATION.cff`](CITATION.cff) | GitHub「Cite this repository」 |
-| `.github/` | Issue / PR 模板 · CODEOWNERS · Dependabot |
+| [`.github/`](.github/CODEOWNERS) | Issue / PR 模板 · CODEOWNERS · Dependabot |
 | [`docs/`](docs/README.md) | 安装 · 评测 · FAQ · 路线图 · 发版 · i18n · 论文笔记 |
 
 ## 国际化

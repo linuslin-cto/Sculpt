@@ -386,7 +386,7 @@ Repite el mismo comando para **reanudar**. Usa una raíz de salida nueva al camb
 | `scripts/` | Helpers CI local — [scripts/README.md](scripts/README.md) |
 | Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) |
 | [`CITATION.cff`](CITATION.cff) | GitHub “Cite this repository” |
-| `.github/` | Issue / PR templates · CODEOWNERS · Dependabot |
+| [`.github/`](.github/CODEOWNERS) | Issue / PR templates · CODEOWNERS · Dependabot |
 | [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · notas del paper |
 
 ## Internacionalización

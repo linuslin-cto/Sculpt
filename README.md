@@ -379,7 +379,7 @@ Repeat the same command to **resume**. Use a fresh output root when changing mod
 | `scripts/` | Local CI helpers — see [scripts/README.md](scripts/README.md) |
 | Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) |
 | [`CITATION.cff`](CITATION.cff) | GitHub “Cite this repository” |
-| `.github/` | Issue / PR templates · CODEOWNERS · Dependabot |
+| [`.github/`](.github/CODEOWNERS) | Issue / PR templates · CODEOWNERS · Dependabot |
 | [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · paper notes |
 
 ## Internationalization
