@@ -101,7 +101,7 @@ Harnessing-Spalte offline: [Nachweis](#nachweis) · **+100 pt** ohne Gewichtsanp
 
 ## Warum Sculpt
 
-| Fähigkeit | Warum es zählt |
+| Fähigkeit · [Architektur](#architektur) | Warum es zählt |
 |-----------|----------------|
 | **Gewichte eingefroren** | Alle Gewinne kommen vom System *um* das Modell · [Fine-Tuning](#warum-nicht-nur-fine-tuning) |
 | **Blinde Auswahl** | Improver sieht den Judge nicht — kein GT-Leak · `core/selection` · [Layout](#layout) · [Blind selection](docs/API_CONTRACT.md#blind-selection) |

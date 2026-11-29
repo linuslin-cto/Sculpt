@@ -101,7 +101,7 @@ Colonne harnessing, offline : [Preuve](#preuve) · **+100 pt** sans toucher les 
 
 ## Pourquoi Sculpt
 
-| Capacité | Pourquoi ça compte |
+| Capacité · [Architecture](#architecture) | Pourquoi ça compte |
 |----------|--------------------|
 | **Poids gelés** | Tous les gains viennent du système *autour* du modèle · [fine-tuning](#pourquoi-pas-seulement-du-fine-tuning-) |
 | **Sélection aveugle** | L'improver ne voit pas le juge — pas de fuite GT · `core/selection` · [Layout](#layout) · [Blind selection](docs/API_CONTRACT.md#blind-selection) |
