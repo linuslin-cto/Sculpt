@@ -45,6 +45,12 @@ body:
       placeholder: Windows 10 / macOS 14 / Ubuntu 22.04
     validations:
       required: true
+  - type: input
+    id: python_version
+    attributes:
+      label: Python version (demo / summarize.py)
+      description: Optional — needed when the offline demo materializes harness scripts.
+      placeholder: python --version
   - type: dropdown
     id: substrate
     attributes:
@@ -54,6 +60,14 @@ body:
         - oc (OpenCode)
         - cx (Codex)
         - other
+  - type: checkboxes
+    id: local_ci
+    attributes:
+      label: Local checks tried
+      options:
+        - label: `go test ./...`
+        - label: `go test ./demo -run TestSelfEvolution -count=1`
+        - label: `scripts/ci-local.sh` / `ci-local.ps1` / `make ci-local`
   - type: textarea
     id: extras
     attributes:

@@ -27,9 +27,22 @@ body:
     attributes:
       label: Alternatives considered
       description: Workarounds, other tools, or scope you intentionally left out.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - docs / i18n
+        - offline demo / eval
+        - CLI / flags
+        - adapters (jb / lab / wb)
+        - substrate (oc / cx)
+        - CI / releasing
+        - other
   - type: checkboxes
     id: willing
     attributes:
       label: Contribution
       options:
         - label: I am willing to open a PR for this
+        - label: I read [CONTRIBUTING.md](https://github.com/linuslin-cto/Sculpt/blob/main/CONTRIBUTING.md)

@@ -22,6 +22,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Status tables note Discussions + SECURITY policy; PR template includes `ci-local` checkbox
 - Hero security badge (private advisories) on all README locales; ROADMAP notes advisory links
 - `.github/CODEOWNERS`; glossary terms for private advisory + ci-local (EN / zh-CN)
+- Bug template: Python version + local-CI checkboxes; feature template: Area + CONTRIBUTING ack
 
 ## [0.1.0] - 2026-11-29
 
