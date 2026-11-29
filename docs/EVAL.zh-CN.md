@@ -23,6 +23,7 @@ Sculpt 对齐上游实验管线：
 
 `go test ./demo -run TestSelfEvolution`（或 `make self-evolution`）覆盖采纳与 library；
 `TestSelfEvolutionScored` 覆盖 judge → bases → report 计分。
+完整本地门禁：`make ci-local`（见 `make help`）。
 
 基线 harness 的正数-only `scripts/summarize.py` 位于 run 的 harness 树下（不在仓库根目录）。见 [FAQ.zh-CN.md](FAQ.zh-CN.md) ·
 [SUPPORT · 离线优先](../SUPPORT.md#offline-first)。
