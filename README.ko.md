@@ -326,7 +326,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 | `sculpt-report` | Δ 리포트 출력 · [EVAL](docs/EVAL.md) |
 | `sculpt-check` | 사전 점검 · [SETUP](docs/SETUP.md) |
 
-모든 CLI는 `--help`로 플래그와 재개 의미를 확인할 수 있습니다.
+모든 CLI는 `--help`로 플래그와 재개 의미를 확인할 수 있습니다 · [SETUP](docs/SETUP.md) · [Resume](docs/API_CONTRACT.md#resume).
 
 편의 타깃(GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local`.
 

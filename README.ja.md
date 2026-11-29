@@ -326,7 +326,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 | `sculpt-report` | Δ レポート出力 · [EVAL](docs/EVAL.md) |
 | `sculpt-check` | 事前チェック · [SETUP](docs/SETUP.md) |
 
-各 CLI は `--help` でフラグと再開セマンティクスを確認できます。
+各 CLI は `--help` でフラグと再開セマンティクスを確認できます · [SETUP](docs/SETUP.md) · [Resume](docs/API_CONTRACT.md#resume)。
 
 便利ターゲット（GNU Make）: `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local`。
 

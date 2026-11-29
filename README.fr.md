@@ -327,7 +327,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 | `sculpt-report` | Émettre le rapport Δ · [EVAL](docs/EVAL.md) |
 | `sculpt-check` | Préflight · [SETUP](docs/SETUP.md) |
 
-Chaque CLI accepte `--help` pour les flags et la sémantique de reprise.
+Chaque CLI accepte `--help` pour les flags et la sémantique de reprise · [SETUP](docs/SETUP.md) · [Resume](docs/API_CONTRACT.md#resume).
 
 Cibles pratiques (GNU Make) : `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local`.
 

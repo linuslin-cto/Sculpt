@@ -320,7 +320,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 | `sculpt-report` | 输出 Δ 报告 · [EVAL](docs/EVAL.zh-CN.md) |
 | `sculpt-check` | 就绪检查 · [SETUP](docs/SETUP.zh-CN.md) |
 
-所有 CLI 均支持 `--help`，可查看参数与续跑语义。
+所有 CLI 均支持 `--help`，可查看参数与续跑语义 · [SETUP](docs/SETUP.zh-CN.md) · [续跑](docs/API_CONTRACT.zh-CN.md#resume断点续跑)。
 
 便捷目标（GNU Make）：`make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local`。
 
