@@ -368,7 +368,7 @@ Diagram + FAQ: [Architecture · modes](#parallel-explores--sequential-deepens) �
 | `SCULPT_JUDGE_MODEL` | Live judge model id |
 | `SCULPT_RUNS_DIR` | Override runs root |
 
-Full list + provider keys: [docs/SETUP.md](docs/SETUP.md) · starter [`.env.example`](.env.example). Live keys only after [Offline first](SUPPORT.md#offline-first).
+Full list + provider keys: [docs/SETUP.md](docs/SETUP.md) · starter [`.env.example`](.env.example). Live keys only after `make self-evolution` · [Offline first](SUPPORT.md#offline-first).
 
 Repeat the same command to **resume**. Use a fresh output root when changing models or task selection.
 

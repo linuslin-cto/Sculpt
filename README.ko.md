@@ -374,7 +374,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | `SCULPT_JUDGE_MODEL` | Live judge 모델 id |
 | `SCULPT_RUNS_DIR` | runs 루트 재정의 |
 
-전체 목록과 provider keys: [docs/SETUP.md](docs/SETUP.md) · 템플릿 [`.env.example`](.env.example). 라이브 키는 [Offline first](SUPPORT.md#offline-first) 이후.
+전체 목록과 provider keys: [docs/SETUP.md](docs/SETUP.md) · 템플릿 [`.env.example`](.env.example). 라이브 키는 `make self-evolution` · [Offline first](SUPPORT.md#offline-first) 이후.
 
 같은 명령을 반복하면 **재개**됩니다. 모델이나 과제 선택을 바꿀 때는 새 출력 루트를 쓰세요.
 

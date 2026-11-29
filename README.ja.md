@@ -374,7 +374,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `SCULPT_JUDGE_MODEL` | Live judge モデル id |
 | `SCULPT_RUNS_DIR` | runs ルートの上書き |
 
-一覧と provider keys：[docs/SETUP.md](docs/SETUP.md) · 雛形 [`.env.example`](.env.example)。ライブキーは [Offline first](SUPPORT.md#offline-first) の後で。
+一覧と provider keys：[docs/SETUP.md](docs/SETUP.md) · 雛形 [`.env.example`](.env.example)。ライブキーは `make self-evolution` · [Offline first](SUPPORT.md#offline-first) の後で。
 
 同じコマンドを繰り返すと **再開** します。モデルやタスク選択を変えるときは新しい出力ルートを使ってください。
 

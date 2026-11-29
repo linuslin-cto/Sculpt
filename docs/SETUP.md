@@ -54,7 +54,7 @@ Module path: `github.com/linuslin-cto/Sculpt`. No cloud login is required for th
 
 Create a local `.env` in the repo root (gitignored). Start from [`.env.example`](../.env.example).
 Shell-exported values win over the file. Provider keys are for **live** benches only —
-finish [Offline first](../SUPPORT.md#offline-first) before enabling them.
+finish `make self-evolution` / [Offline first](../SUPPORT.md#offline-first) before enabling them.
 
 | Variable | Purpose |
 |----------|---------|

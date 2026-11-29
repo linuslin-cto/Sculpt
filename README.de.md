@@ -375,7 +375,7 @@ Diagramm + FAQ: [Architektur · modes](#parallel-exploriert--sequenziell-vertief
 | `SCULPT_JUDGE_MODEL` | Live-Judge-Modell-ID |
 | `SCULPT_RUNS_DIR` | Überschreibt Runs-Root |
 
-Volle Liste + Provider-Keys: [docs/SETUP.md](docs/SETUP.md) · Vorlage [`.env.example`](.env.example). Live-Keys erst nach [Offline first](SUPPORT.md#offline-first).
+Volle Liste + Provider-Keys: [docs/SETUP.md](docs/SETUP.md) · Vorlage [`.env.example`](.env.example). Live-Keys erst nach `make self-evolution` · [Offline first](SUPPORT.md#offline-first).
 
 Denselben Befehl wiederholen zum **Fortsetzen**. Bei Modell- oder Task-Änderungen neue Ausgabe-Root nutzen.
 
