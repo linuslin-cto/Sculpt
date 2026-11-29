@@ -86,8 +86,8 @@ y mejora el harness con dos bucles anidados — el mismo método que
 | Señal | Valor |
 |-------|-------|
 | Autoevolución offline (determinista) | **base 0% → refined 100% (+100 pt)** · 100/100 · [Prueba](#prueba) |
-| Smoke Live DeepSeek | **100/100** con el mismo contrato Δ |
-| Picos del paper (cualitativos) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** |
+| Smoke Live DeepSeek | **100/100** con el mismo contrato Δ · [Prueba](#prueba) |
+| Picos del paper (cualitativos) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** · [EVAL](docs/EVAL.md) |
 
 ### ¿Por qué no solo fine-tuning?
 

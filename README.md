@@ -83,8 +83,8 @@ typed seams, fast tests, resume-safe CLIs, and a measurable base → refined **�
 | Signal | Value |
 |--------|-------|
 | Offline self-evolution (deterministic) | **base 0% → refined 100% (+100 pt)** · 100/100 · [Proof](#proof) |
-| Live DeepSeek repair smoke | **100/100** on the same Δ contract |
-| Method paper peaks (qualitative) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** |
+| Live DeepSeek repair smoke | **100/100** on the same Δ contract · [Proof](#proof) |
+| Method paper peaks (qualitative) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** · [EVAL](docs/EVAL.md) |
 
 ### Why not just fine-tune?
 
