@@ -369,7 +369,7 @@ Judge e report devem reutilizar o mesmo bench, substrate, `--k`, modes e seed ·
 
 Diagrama + FAQ: [Arquitetura · modes](#paralelo-explora--sequencial-aprofunda) · [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential).
 
-| Env | Papel |
+| Env · [API](docs/API_CONTRACT.md#env) | Papel |
 |-----|-------|
 | `SCULPT_PHASE_WIDTH` | Concorrência Propose/rollout (padrão `2`) · [API contract](docs/API_CONTRACT.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | Retentativas de transporte (padrão `2`) · [SETUP](docs/SETUP.md) |

@@ -362,7 +362,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 示意图 + FAQ：[架构 · 模式](#并行更宽--串行更深) · [并行和串行](docs/FAQ.zh-CN.md#并行和串行有何区别)。
 
-| 环境变量 | 作用 |
+| 环境变量 · [API](docs/API_CONTRACT.zh-CN.md#env) | 作用 |
 |----------|------|
 | `SCULPT_PHASE_WIDTH` | 提出/rollout 并发（默认 `2`） · [API 契约](docs/API_CONTRACT.zh-CN.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | 传输重试（默认 `2`） · [SETUP](docs/SETUP.zh-CN.md) |

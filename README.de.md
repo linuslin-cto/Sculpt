@@ -369,7 +369,7 @@ Judge und Report müssen denselben Bench, Substrate, `--k`, Modes und Seed wiede
 
 Diagramm + FAQ: [Architektur · modes](#parallel-exploriert--sequenziell-vertieft) · [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential).
 
-| Env | Rolle |
+| Env · [API](docs/API_CONTRACT.md#env) | Rolle |
 |-----|-------|
 | `SCULPT_PHASE_WIDTH` | Propose/Rollout-Concurrency (Default `2`) · [API contract](docs/API_CONTRACT.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | Transport-Retries (Default `2`) · [SETUP](docs/SETUP.md) |

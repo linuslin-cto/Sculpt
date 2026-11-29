@@ -368,7 +368,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 다이어그램 + FAQ: [아키텍처 · modes](#병렬은-넓게--순차는-깊게) · [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential).
 
-| 환경 변수 | 역할 |
+| 환경 변수 · [API](docs/API_CONTRACT.md#env) | 역할 |
 |-----------|------|
 | `SCULPT_PHASE_WIDTH` | Propose/rollout 동시성 (기본 `2`) · [API contract](docs/API_CONTRACT.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | 전송 재시도 (기본 `2`) · [SETUP](docs/SETUP.md) |

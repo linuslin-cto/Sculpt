@@ -368,7 +368,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 図 + FAQ：[アーキテクチャ · modes](#並列は広く--直列は深く) · [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential)。
 
-| 環境変数 | 役割 |
+| 環境変数 · [API](docs/API_CONTRACT.md#env) | 役割 |
 |----------|------|
 | `SCULPT_PHASE_WIDTH` | Propose/rollout 並列度（既定 `2`） · [API contract](docs/API_CONTRACT.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | 転送リトライ（既定 `2`） · [SETUP](docs/SETUP.md) |
