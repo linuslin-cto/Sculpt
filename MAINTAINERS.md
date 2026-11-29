@@ -12,6 +12,6 @@
 
 Pull requests are welcome. Prefer focused changes and the local CI gate
 (`make ci-local` / `scripts/ci-local.sh` / `scripts/ci-local.ps1`; see `make help`).
-First-hour path: [SUPPORT · Offline first](SUPPORT.md#offline-first).
+First-hour path: `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first).
 
 Cutting a release: follow [docs/RELEASING.md](docs/RELEASING.md).
