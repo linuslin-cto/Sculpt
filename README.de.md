@@ -53,6 +53,7 @@
   <a href="#installation">Installation</a> ·
   <a href="#schnellstart">Schnellstart</a> ·
   <a href="#architektur">Architektur</a> ·
+  <a href="#layout">Layout</a> ·
   <a href="#zitation">Zitation</a>
 </p>
 

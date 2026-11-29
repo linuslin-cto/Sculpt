@@ -53,6 +53,7 @@
   <a href="#instalação">Instalação</a> ·
   <a href="#início-rápido">Início rápido</a> ·
   <a href="#arquitetura">Arquitetura</a> ·
+  <a href="#layout">Layout</a> ·
   <a href="#citação">Citação</a>
 </p>
 
