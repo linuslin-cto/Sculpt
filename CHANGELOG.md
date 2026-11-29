@@ -8,7 +8,8 @@ and this project follows [Semantic Versioning](https://semver.org/) once tagged 
 
 ### Added
 
-- Community health docs: `SUPPORT.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`
+- Community health docs: `SUPPORT.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `CHANGELOG.md`
+- GitHub issue templates (bug / feature) under `.github/ISSUE_TEMPLATE/`
 - Multilingual READMEs (`en`, `zh-CN`, `ja`, `ko`, `es`, `fr`, `de`, `pt-BR`) with shared Mermaid architecture diagrams
 - `Makefile` shortcuts (`test`, `self-evolution`, `demo`, `check`, `help`) and `.editorconfig`
 - Go module path `github.com/linuslin-cto/Sculpt` with `go install …@latest` docs

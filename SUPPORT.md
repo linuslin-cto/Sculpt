@@ -4,7 +4,7 @@
 
 | Need | Where |
 |------|--------|
-| Bugs, feature ideas, questions | [GitHub Issues](https://github.com/linuslin-cto/Sculpt/issues) |
+| Bugs, feature ideas, questions | [GitHub Issues](https://github.com/linuslin-cto/Sculpt/issues) (bug / feature templates) |
 | Docs / setup | [docs/SETUP.md](docs/SETUP.md) · [docs/EVAL.md](docs/EVAL.md) · [docs/API_CONTRACT.md](docs/API_CONTRACT.md) |
 | Translations | [docs/i18n/README.md](docs/i18n/README.md) |
 | Contributing | [CONTRIBUTING.md](CONTRIBUTING.md) |

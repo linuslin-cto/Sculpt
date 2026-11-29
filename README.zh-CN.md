@@ -379,7 +379,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 社区
 
-若 Sculpt 对你的智能体栈有帮助，欢迎 [⭐ Star](https://github.com/linuslin-cto/Sculpt)，并在 [Issues](https://github.com/linuslin-cto/Sculpt/issues) 提想法或缺陷。翻译贡献见 [docs/i18n](docs/i18n/README.md)。
+若 Sculpt 对你的智能体栈有帮助，欢迎 [⭐ Star](https://github.com/linuslin-cto/Sculpt)，并在 [Issues](https://github.com/linuslin-cto/Sculpt/issues) 提想法或缺陷（模板 + [SUPPORT.md](SUPPORT.md)）。翻译贡献见 [docs/i18n](docs/i18n/README.md)。
 
 ## 贡献
 

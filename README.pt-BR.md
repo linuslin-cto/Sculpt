@@ -386,7 +386,7 @@ Se você usa o método de harnessing recursivo, cite o trabalho original:
 
 ## Comunidade
 
-Se o Sculpt ajuda seu stack de agentes, [⭐ dê uma estrela](https://github.com/linuslin-cto/Sculpt) e abra uma [issue](https://github.com/linuslin-cto/Sculpt/issues). Traduções: [docs/i18n](docs/i18n/README.md).
+Se o Sculpt ajuda seu stack de agentes, [⭐ dê uma estrela](https://github.com/linuslin-cto/Sculpt) e abra uma [issue](https://github.com/linuslin-cto/Sculpt/issues) (templates + [SUPPORT.md](SUPPORT.md)). Traduções: [docs/i18n](docs/i18n/README.md).
 
 ## Contribuir
 

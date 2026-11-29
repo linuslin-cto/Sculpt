@@ -385,7 +385,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 커뮤니티
 
-Sculpt가 도움이 되었다면 [⭐ Star](https://github.com/linuslin-cto/Sculpt) 해 주시고, 아이디어나 버그는 [Issues](https://github.com/linuslin-cto/Sculpt/issues)로. 번역은 [docs/i18n](docs/i18n/README.md).
+Sculpt가 도움이 되었다면 [⭐ Star](https://github.com/linuslin-cto/Sculpt) 해 주시고, 아이디어나 버그는 [Issues](https://github.com/linuslin-cto/Sculpt/issues)로 (템플릿 + [SUPPORT.md](SUPPORT.md)). 번역은 [docs/i18n](docs/i18n/README.md).
 
 ## 기여
 

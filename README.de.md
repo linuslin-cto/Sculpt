@@ -386,7 +386,7 @@ Wenn du die rekursive Harnessing-Methode nutzt, zitiere bitte die Originalarbeit
 
 ## Community
 
-Wenn Sculpt deinem Agent-Stack hilft, [⭐ gib dem Repo einen Stern](https://github.com/linuslin-cto/Sculpt) und öffne ein [Issue](https://github.com/linuslin-cto/Sculpt/issues). Übersetzungen: [docs/i18n](docs/i18n/README.md).
+Wenn Sculpt deinem Agent-Stack hilft, [⭐ gib dem Repo einen Stern](https://github.com/linuslin-cto/Sculpt) und öffne ein [Issue](https://github.com/linuslin-cto/Sculpt/issues) (Vorlagen + [SUPPORT.md](SUPPORT.md)). Übersetzungen: [docs/i18n](docs/i18n/README.md).
 
 ## Mitwirken
 

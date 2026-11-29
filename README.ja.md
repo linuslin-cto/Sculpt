@@ -385,7 +385,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## コミュニティ
 
-Sculpt が役に立ったら [⭐ Star](https://github.com/linuslin-cto/Sculpt) を、アイデアや不具合は [Issues](https://github.com/linuslin-cto/Sculpt/issues) へ。翻訳は [docs/i18n](docs/i18n/README.md)。
+Sculpt が役に立ったら [⭐ Star](https://github.com/linuslin-cto/Sculpt) を、アイデアや不具合は [Issues](https://github.com/linuslin-cto/Sculpt/issues) へ（テンプレート + [SUPPORT.md](SUPPORT.md)）。翻訳は [docs/i18n](docs/i18n/README.md)。
 
 ## 貢献
 

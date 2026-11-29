@@ -1,0 +1,61 @@
+name: Bug report
+description: Something broken in Sculpt CLIs, demos, or docs
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for filing a bug. Scrub secrets from logs and `.env` values.
+        Prefer offline repros when possible (`go test ./demo -run TestSelfEvolution`).
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What went wrong in one or two sentences?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Exact commands (paths, flags, `--k`, modes, seed).
+      placeholder: |
+        go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual
+      description: What you expected and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: go_version
+    attributes:
+      label: Go version
+      placeholder: go version
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS
+      placeholder: Windows 10 / macOS 14 / Ubuntu 22.04
+    validations:
+      required: true
+  - type: dropdown
+    id: substrate
+    attributes:
+      label: Substrate (if live)
+      options:
+        - none / offline
+        - oc (OpenCode)
+        - cx (Codex)
+        - other
+  - type: textarea
+    id: extras
+    attributes:
+      label: Extra context
+      description: Links to `summary.json`, related PRs, screenshots (no secrets).
