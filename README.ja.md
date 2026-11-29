@@ -167,8 +167,7 @@ flowchart LR
     c7["subagents"] --- c8["plugins"]
   end
   C --- T --- O
-```n
-`
+```
 
 ## 目次
 
