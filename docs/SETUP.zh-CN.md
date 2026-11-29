@@ -36,10 +36,12 @@ make self-evolution
 
 ## 环境变量
 
-在仓库根目录创建本地 `.env`（已被 gitignore）。Shell 中已导出的变量优先于文件。
+在仓库根目录创建本地 `.env`（已被 gitignore）。可从 [`.env.example`](../.env.example) 复制。
+Shell 中已导出的变量优先于文件。
 
 | 变量 | 作用 |
 |------|------|
+| `DEEPSEEK_API_KEY` / `OPENAI_API_KEY` / `OPENAI_BASE_URL` | Live 提供商凭证（OpenAI 兼容） |
 | `SCULPT_PHASE_WIDTH` | Propose/rollout 并发（默认 `2`） |
 | `SCULPT_TRANSPORT_ATTEMPTS` | 传输重试（默认 `2`） |
 | `SCULPT_IMPROVER_MODEL` | Improver / OpenCode proposer 模型 |

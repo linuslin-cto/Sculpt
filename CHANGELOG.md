@@ -14,6 +14,7 @@ and this project follows [Semantic Versioning](https://semver.org/) once tagged 
 - Multilingual READMEs (`en`, `zh-CN`, `ja`, `ko`, `es`, `fr`, `de`, `pt-BR`) with shared Mermaid architecture diagrams
 - English i18n glossary (`docs/i18n/glossary.md`) as the canonical term list
 - `CITATION.cff` for GitHub “Cite this repository” (software + preferred Harness² paper)
+- Expanded `.env.example` aligned with `docs/SETUP.md` (provider keys + optional `SCULPT_*`)
 - `Makefile` shortcuts (`test`, `self-evolution`, `demo`, `check`, `help`) and `.editorconfig`
 - Go module path `github.com/linuslin-cto/Sculpt` with `go install …@latest` docs
 - Offline self-evolution demo and dual-track eval notes (deterministic + live DeepSeek smoke)

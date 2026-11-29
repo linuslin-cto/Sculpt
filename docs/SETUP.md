@@ -36,10 +36,12 @@ Module path: `github.com/linuslin-cto/Sculpt`. No cloud login is required for th
 
 ## Environment variables
 
-Create a local `.env` in the repo root (gitignored). Shell-exported values win over the file.
+Create a local `.env` in the repo root (gitignored). Start from [`.env.example`](../.env.example).
+Shell-exported values win over the file.
 
 | Variable | Purpose |
 |----------|---------|
+| `DEEPSEEK_API_KEY` / `OPENAI_API_KEY` / `OPENAI_BASE_URL` | Live provider credentials (OpenAI-compatible) |
 | `SCULPT_PHASE_WIDTH` | Propose/rollout concurrency (default `2`) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | Transport retries (default `2`) |
 | `SCULPT_IMPROVER_MODEL` | Improver / OpenCode proposer model |
