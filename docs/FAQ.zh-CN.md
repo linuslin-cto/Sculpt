@@ -2,7 +2,7 @@
 
 [English](FAQ.md) · [简体中文](FAQ.zh-CN.md)
 
-上手一小时内的短答。更细说明见 [SETUP](SETUP.zh-CN.md) · [EVAL](EVAL.zh-CN.md) · [SUPPORT](../SUPPORT.md) · [文档入口](README.md) · [论文笔记](papers/README.md)。本地门禁：`make ci-local`。
+上手一小时内的短答。更细说明见 [SETUP](SETUP.zh-CN.md) · [EVAL](EVAL.zh-CN.md) · [SUPPORT](../SUPPORT.md) · [文档入口](README.md) · [论文笔记](papers/README.md#sculpt--harness²)。本地门禁：`make ci-local`。
 
 ## 需要 API Key 吗？
 
@@ -55,7 +55,7 @@ make ci-local
 
 ## 如何引用 Sculpt / Harness²？
 
-用 GitHub **Cite this repository**（[CITATION.cff](../CITATION.cff) · [论文笔记](papers/README.md)），方法论文 BibTeX 见 README 引用区（[arXiv:2610.14224](https://arxiv.org/abs/2610.14224)）。
+用 GitHub **Cite this repository**（[CITATION.cff](../CITATION.cff) · [论文笔记](papers/README.md) · [对照](papers/README.md#sculpt--harness²)），方法论文 BibTeX 见 README 引用区（[arXiv:2610.14224](https://arxiv.org/abs/2610.14224)）。
 
 ## 去哪里求助？
 

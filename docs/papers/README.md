@@ -22,6 +22,8 @@ How the Go product surfaces the method (weights stay frozen):
 | Harness components c1–c8 | `core/tree` · [Architecture](../../README.md#architecture) · [EVAL](../EVAL.md) |
 | Experience / library | `core/library` · [API · Library](../API_CONTRACT.md#library) |
 | Live benches (qualitative peaks) | JobBench · LAB · WorkBuddy · [EVAL](../EVAL.md) · not CI gates |
+| Offline proof / local CI | `make self-evolution` · `make ci-local` · [SUPPORT · Offline first](../../SUPPORT.md#offline-first) |
+| Discoverability | Status papers row · [docs hub](../README.md) · FAQ [paper notes](../FAQ.md#where-are-the-method-paper-notes) |
 
 PDFs under this folder are convenience copies; prefer arXiv for the authoritative text.
 Upstream method code is **not** redistributed as Sculpt’s product surface · [NOTICE](../../NOTICE).

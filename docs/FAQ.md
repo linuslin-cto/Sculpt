@@ -2,7 +2,7 @@
 
 [English](FAQ.md) · [简体中文](FAQ.zh-CN.md)
 
-Short answers for first-hour setup. Deeper detail: [SETUP](SETUP.md) · [EVAL](EVAL.md) · [SUPPORT](../SUPPORT.md) · [docs hub](README.md) · [papers](papers/README.md). Local gate: `make ci-local`.
+Short answers for first-hour setup. Deeper detail: [SETUP](SETUP.md) · [EVAL](EVAL.md) · [SUPPORT](../SUPPORT.md) · [docs hub](README.md) · [papers](papers/README.md#sculpt--harness²). Local gate: `make ci-local`.
 
 ## Do I need API keys?
 
@@ -55,7 +55,7 @@ In-repo index: [docs/papers/README.md](papers/README.md) — English extract · 
 
 ## How do I cite Sculpt / Harness²?
 
-Use GitHub **Cite this repository** ([CITATION.cff](../CITATION.cff) · [paper notes](papers/README.md)) and the BibTeX block in the README Citation section for the method paper ([arXiv:2610.14224](https://arxiv.org/abs/2610.14224)).
+Use GitHub **Cite this repository** ([CITATION.cff](../CITATION.cff) · [paper notes](papers/README.md) · [map](papers/README.md#sculpt--harness²)) and the BibTeX block in the README Citation section for the method paper ([arXiv:2610.14224](https://arxiv.org/abs/2610.14224)).
 
 ## Where should I ask for help?
 

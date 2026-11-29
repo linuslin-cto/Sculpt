@@ -37,4 +37,4 @@
 | ci-local | 本地 CI（对齐草稿 Actions 门禁） | `make ci-local` · `scripts/ci-local.*` · `make help` · 徽章 → [scripts/README.md](../../scripts/README.md) |
 | Offline-first | 离线优先：零 API Key 先证明 +100 pt | `make self-evolution` · Why-teams / Status / Proof 节拍 |
 | Architecture Mermaid (×4) | 共用图：E2E PPC · --modes · 包图 · c1–c8 | Status / Internationalization 节拍；各语言保持 Mermaid 源同步 |
-| paper notes / Harness² | 仓库内方法笔记 + Sculpt↔论文对照 | [docs/papers/README.md](../papers/README.md) · arXiv:2610.14224 · 不重新分发上游代码 |
+| paper notes / Harness² | 仓库内方法笔记 + Sculpt↔论文对照 | [docs/papers/README.md](../papers/README.md#sculpt--harness²) · arXiv:2610.14224 · 不重新分发上游代码 |

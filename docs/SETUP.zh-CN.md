@@ -1,8 +1,8 @@
-# 安装与配置
+﻿# 安装与配置
 
 [English](SETUP.md) · [简体中文](SETUP.zh-CN.md)
 
-如何在本地跑通 Sculpt：先 [离线优先](../SUPPORT.md#offline-first)，再按需接线上基准。文档入口：[README.md](README.md) · [FAQ](FAQ.zh-CN.md) · [论文笔记](papers/README.md)。本地门禁：`make ci-local` · [scripts](../scripts/README.md)。
+如何在本地跑通 Sculpt：先 [离线优先](../SUPPORT.md#offline-first)，再按需接线上基准。文档入口：[README.md](README.md) · [FAQ](FAQ.zh-CN.md) · [论文笔记](papers/README.md) · [Sculpt ↔ Harness²](papers/README.md#sculpt--harness²)。本地门禁：`make ci-local` · [scripts](../scripts/README.md)。
 
 ## 环境要求
 
@@ -122,4 +122,6 @@ go run ./cmd/sculpt-report --bench demo --output runs/demo --k 1
 - [RELEASING.md](RELEASING.md) — 打 tag / 发版
 - [API_CONTRACT.zh-CN.md](API_CONTRACT.zh-CN.md) — 运行时不变量
 - [EVAL.zh-CN.md](EVAL.zh-CN.md) — judge / report 管线
+- [papers/README.md](papers/README.md) — 方法笔记 · [Sculpt ↔ Harness² 对照](papers/README.md#sculpt--harness²)
 - [i18n/README.md](i18n/README.md) — 文档多语言
+- [SUPPORT · 离线优先](../SUPPORT.md#offline-first) — 零 Key +100 pt
