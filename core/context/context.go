@@ -10,8 +10,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"sculpt/core/spec"
-	"sculpt/core/tree"
+	"github.com/linuslin-cto/Sculpt/core/spec"
+	"github.com/linuslin-cto/Sculpt/core/tree"
 )
 
 var graderTokens = []string{

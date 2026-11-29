@@ -9,11 +9,11 @@ import (
 	"os"
 	"path/filepath"
 
-	"sculpt/benchmarks/jobbench"
-	"sculpt/benchmarks/lab"
-	"sculpt/benchmarks/workbuddy"
-	"sculpt/demo"
-	"sculpt/internal/preflight"
+	"github.com/linuslin-cto/Sculpt/benchmarks/jobbench"
+	"github.com/linuslin-cto/Sculpt/benchmarks/lab"
+	"github.com/linuslin-cto/Sculpt/benchmarks/workbuddy"
+	"github.com/linuslin-cto/Sculpt/demo"
+	"github.com/linuslin-cto/Sculpt/internal/preflight"
 )
 
 func main() {

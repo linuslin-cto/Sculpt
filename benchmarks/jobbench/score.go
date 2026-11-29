@@ -13,7 +13,7 @@ import (
 	"strings"
 	"time"
 
-	"sculpt/internal/config"
+	"github.com/linuslin-cto/Sculpt/internal/config"
 )
 
 // Score judges one run. A nil map (with nil error) means the judge failed — not a zero.

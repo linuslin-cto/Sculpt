@@ -5,8 +5,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"sculpt/benchmarks/jobbench"
-	"sculpt/internal/config"
+	"github.com/linuslin-cto/Sculpt/benchmarks/jobbench"
+	"github.com/linuslin-cto/Sculpt/internal/config"
 )
 
 func TestBaseHarnessFromThirdParty(t *testing.T) {

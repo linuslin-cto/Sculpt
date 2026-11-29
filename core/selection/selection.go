@@ -15,11 +15,11 @@ import (
 	"sort"
 	"strings"
 
-	"sculpt/core/context"
-	"sculpt/core/prompts"
-	"sculpt/core/proposer"
-	"sculpt/core/spec"
-	"sculpt/core/tree"
+	"github.com/linuslin-cto/Sculpt/core/context"
+	"github.com/linuslin-cto/Sculpt/core/prompts"
+	"github.com/linuslin-cto/Sculpt/core/proposer"
+	"github.com/linuslin-cto/Sculpt/core/spec"
+	"github.com/linuslin-cto/Sculpt/core/tree"
 )
 
 func jsonMarshal(v any) ([]byte, error) { return json.MarshalIndent(v, "", "  ") }

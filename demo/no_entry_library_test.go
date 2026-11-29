@@ -7,10 +7,10 @@ import (
 	"strings"
 	"testing"
 
-	"sculpt/core/library"
-	"sculpt/core/proposer"
-	"sculpt/core/schedule"
-	"sculpt/demo"
+	"github.com/linuslin-cto/Sculpt/core/library"
+	"github.com/linuslin-cto/Sculpt/core/proposer"
+	"github.com/linuslin-cto/Sculpt/core/schedule"
+	"github.com/linuslin-cto/Sculpt/demo"
 )
 
 type noExperienceProposer struct {

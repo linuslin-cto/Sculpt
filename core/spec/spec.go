@@ -9,8 +9,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"sculpt/core/tree"
-	"sculpt/internal/config"
+	"github.com/linuslin-cto/Sculpt/core/tree"
+	"github.com/linuslin-cto/Sculpt/internal/config"
 )
 
 // Channels lists supported proposer/selector channel kinds.

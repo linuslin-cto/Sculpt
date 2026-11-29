@@ -10,13 +10,13 @@ import (
 	"regexp"
 	"sync"
 
-	"sculpt/core/context"
-	"sculpt/core/ledger"
-	"sculpt/core/prompts"
-	"sculpt/core/proposer"
-	"sculpt/core/spec"
-	"sculpt/core/tree"
-	"sculpt/internal/config"
+	"github.com/linuslin-cto/Sculpt/core/context"
+	"github.com/linuslin-cto/Sculpt/core/ledger"
+	"github.com/linuslin-cto/Sculpt/core/prompts"
+	"github.com/linuslin-cto/Sculpt/core/proposer"
+	"github.com/linuslin-cto/Sculpt/core/spec"
+	"github.com/linuslin-cto/Sculpt/core/tree"
+	"github.com/linuslin-cto/Sculpt/internal/config"
 )
 
 const stageAttempts = 2

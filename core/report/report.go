@@ -10,7 +10,7 @@ import (
 	"sort"
 	"strings"
 
-	"sculpt/core/judge"
+	"github.com/linuslin-cto/Sculpt/core/judge"
 )
 
 // ModeNames maps on-disk tokens to display names.

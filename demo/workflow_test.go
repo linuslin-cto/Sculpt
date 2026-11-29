@@ -6,11 +6,11 @@ import (
 	"path/filepath"
 	"testing"
 
-	"sculpt/core/context"
-	"sculpt/core/proposer"
-	"sculpt/core/schedule"
-	"sculpt/core/spec"
-	"sculpt/demo"
+	"github.com/linuslin-cto/Sculpt/core/context"
+	"github.com/linuslin-cto/Sculpt/core/proposer"
+	"github.com/linuslin-cto/Sculpt/core/schedule"
+	"github.com/linuslin-cto/Sculpt/core/spec"
+	"github.com/linuslin-cto/Sculpt/demo"
 )
 
 func TestRecursionBudgetAndResume(t *testing.T) {

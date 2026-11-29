@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"sculpt/benchmarks/jobbench"
+	"github.com/linuslin-cto/Sculpt/benchmarks/jobbench"
 )
 
 func TestIsolationEnvUsesPrivateSandbox(t *testing.T) {

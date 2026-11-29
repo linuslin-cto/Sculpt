@@ -12,9 +12,9 @@ import (
 	"sort"
 	"strings"
 
-	"sculpt/core/context"
-	"sculpt/core/runmark"
-	"sculpt/core/tree"
+	"github.com/linuslin-cto/Sculpt/core/context"
+	"github.com/linuslin-cto/Sculpt/core/runmark"
+	"github.com/linuslin-cto/Sculpt/core/tree"
 )
 
 // Slug replaces path separators in task ids.

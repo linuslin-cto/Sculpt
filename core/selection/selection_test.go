@@ -5,9 +5,9 @@ import (
 	"path/filepath"
 	"testing"
 
-	"sculpt/core/selection"
-	"sculpt/core/spec"
-	"sculpt/core/tree"
+	"github.com/linuslin-cto/Sculpt/core/selection"
+	"github.com/linuslin-cto/Sculpt/core/spec"
+	"github.com/linuslin-cto/Sculpt/core/tree"
 )
 
 type stubAdapter struct{}

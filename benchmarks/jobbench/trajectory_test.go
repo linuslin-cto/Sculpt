@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"sculpt/benchmarks/jobbench"
+	"github.com/linuslin-cto/Sculpt/benchmarks/jobbench"
 )
 
 func TestTrajectoryRendersNewestJSONL(t *testing.T) {

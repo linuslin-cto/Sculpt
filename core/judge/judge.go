@@ -13,7 +13,7 @@ import (
 	"sort"
 	"strings"
 
-	"sculpt/core/spec"
+	"github.com/linuslin-cto/Sculpt/core/spec"
 )
 
 // HasGrade reports whether a score has a numerator and positive denominator.

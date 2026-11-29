@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"strings"
 
-	"sculpt/core/spec"
+	"github.com/linuslin-cto/Sculpt/core/spec"
 )
 
 // Error is a failed improver call that must not be swallowed into an empty string.

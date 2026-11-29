@@ -225,6 +225,9 @@ go test ./demo -run TestSelfEvolution -count=1
 git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt
 go test ./...
+
+# 可选：安装 CLI 到 GOPATH/bin
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
 ```
 
 **依赖：** Go **1.22+** · `PATH` 上的 Python **3.x**（demo 跑 `scripts/summarize.py`） · 可选在线路径：OpenCode / Codex + `SCULPT_*` / 供应商密钥。

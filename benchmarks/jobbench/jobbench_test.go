@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"sculpt/benchmarks/jobbench"
-	"sculpt/substrate"
+	"github.com/linuslin-cto/Sculpt/benchmarks/jobbench"
+	"github.com/linuslin-cto/Sculpt/substrate"
 )
 
 func TestStubConstructs(t *testing.T) {

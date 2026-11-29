@@ -6,9 +6,9 @@ import (
 	"strings"
 	"testing"
 
-	"sculpt/core/proposer"
-	"sculpt/core/spec"
-	"sculpt/demo"
+	"github.com/linuslin-cto/Sculpt/core/proposer"
+	"github.com/linuslin-cto/Sculpt/core/spec"
+	"github.com/linuslin-cto/Sculpt/demo"
 )
 
 func deepSeekConfigured() bool {

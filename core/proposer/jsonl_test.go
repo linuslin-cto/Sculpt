@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	"sculpt/core/proposer"
+	"github.com/linuslin-cto/Sculpt/core/proposer"
 )
 
 func TestParseOpenCodeStdoutJoinsText(t *testing.T) {

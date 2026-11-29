@@ -8,8 +8,8 @@ import (
 	"fmt"
 	"strings"
 
-	"sculpt/core/spec"
-	"sculpt/core/tree"
+	"github.com/linuslin-cto/Sculpt/core/spec"
+	"github.com/linuslin-cto/Sculpt/core/tree"
 )
 
 // Propose builds an INV/DOM proposal mission.

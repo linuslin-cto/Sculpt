@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"sculpt/benchmarks/workbuddy"
+	"github.com/linuslin-cto/Sculpt/benchmarks/workbuddy"
 )
 
 func TestBaseHarnessMaterialises(t *testing.T) {

@@ -3,7 +3,7 @@ package judge_test
 import (
 	"testing"
 
-	"sculpt/core/judge"
+	"github.com/linuslin-cto/Sculpt/core/judge"
 )
 
 func TestMergeKeepsGradeOnFailedRejudge(t *testing.T) {

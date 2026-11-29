@@ -4,8 +4,8 @@ import (
 	"strings"
 	"testing"
 
-	"sculpt/core/judge"
-	"sculpt/core/report"
+	"github.com/linuslin-cto/Sculpt/core/judge"
+	"github.com/linuslin-cto/Sculpt/core/report"
 )
 
 func TestSummariseExcludesUngraded(t *testing.T) {

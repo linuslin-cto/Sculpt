@@ -13,8 +13,8 @@ import (
 	"sort"
 	"strings"
 
-	"sculpt/core/judge"
-	"sculpt/core/report"
+	"github.com/linuslin-cto/Sculpt/core/judge"
+	"github.com/linuslin-cto/Sculpt/core/report"
 )
 
 // PaperGains are published peak gains (percentage points over the base

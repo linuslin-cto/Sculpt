@@ -10,11 +10,11 @@ import (
 	"os/exec"
 	"runtime"
 
-	"sculpt/benchmarks/jobbench"
-	"sculpt/benchmarks/lab"
-	"sculpt/benchmarks/workbuddy"
-	"sculpt/core/spec"
-	"sculpt/substrate"
+	"github.com/linuslin-cto/Sculpt/benchmarks/jobbench"
+	"github.com/linuslin-cto/Sculpt/benchmarks/lab"
+	"github.com/linuslin-cto/Sculpt/benchmarks/workbuddy"
+	"github.com/linuslin-cto/Sculpt/core/spec"
+	"github.com/linuslin-cto/Sculpt/substrate"
 )
 
 // Check reports readiness issues for an adapter.

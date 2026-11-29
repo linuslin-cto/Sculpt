@@ -12,9 +12,9 @@ import (
 	"strings"
 	"time"
 
-	"sculpt/internal/config"
-	"sculpt/internal/runnerenv"
-	"sculpt/substrate"
+	"github.com/linuslin-cto/Sculpt/internal/config"
+	"github.com/linuslin-cto/Sculpt/internal/runnerenv"
+	"github.com/linuslin-cto/Sculpt/substrate"
 )
 
 func (a *Adapter) defaultLaunch(req substrate.RunRequest, install substrate.Install) ([]string, error) {

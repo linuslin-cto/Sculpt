@@ -14,7 +14,7 @@ import (
 	"strings"
 	"time"
 
-	"sculpt/internal/config"
+	"github.com/linuslin-cto/Sculpt/internal/config"
 )
 
 const openCodePrompt = "Read MISSION.md first. Do what it asks. Reply with the requested output as " +

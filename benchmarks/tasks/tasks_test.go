@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"sculpt/benchmarks/tasks"
+	"github.com/linuslin-cto/Sculpt/benchmarks/tasks"
 )
 
 func TestDiscoverJB(t *testing.T) {

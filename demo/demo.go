@@ -12,11 +12,11 @@ import (
 	"path/filepath"
 	"strings"
 
-	"sculpt/core/proposer"
-	"sculpt/core/spec"
-	"sculpt/core/tree"
-	"sculpt/internal/config"
-	"sculpt/substrate"
+	"github.com/linuslin-cto/Sculpt/core/proposer"
+	"github.com/linuslin-cto/Sculpt/core/spec"
+	"github.com/linuslin-cto/Sculpt/core/tree"
+	"github.com/linuslin-cto/Sculpt/internal/config"
+	"github.com/linuslin-cto/Sculpt/substrate"
 )
 
 // BaseScript is the buggy positive-only summarizer (matches Python BASE_SCRIPT).

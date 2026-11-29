@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"sculpt/benchmarks/jobbench"
+	"github.com/linuslin-cto/Sculpt/benchmarks/jobbench"
 )
 
 func TestScoreSoftFailsWithoutJudgeConfig(t *testing.T) {

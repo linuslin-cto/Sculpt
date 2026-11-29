@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"sculpt/core/runmark"
+	"github.com/linuslin-cto/Sculpt/core/runmark"
 )
 
 func TestInputsFingerprintStableAndSensitive(t *testing.T) {

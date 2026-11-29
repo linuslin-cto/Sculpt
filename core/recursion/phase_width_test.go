@@ -3,7 +3,7 @@ package recursion_test
 import (
 	"testing"
 
-	"sculpt/internal/config"
+	"github.com/linuslin-cto/Sculpt/internal/config"
 )
 
 func TestPhaseWidthDefault(t *testing.T) {

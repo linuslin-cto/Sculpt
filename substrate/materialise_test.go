@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"sculpt/substrate"
+	"github.com/linuslin-cto/Sculpt/substrate"
 )
 
 func TestOpencodeMaterialisePrivateCopy(t *testing.T) {

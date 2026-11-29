@@ -6,8 +6,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"sculpt/core/schedule"
-	"sculpt/demo"
+	"github.com/linuslin-cto/Sculpt/core/schedule"
+	"github.com/linuslin-cto/Sculpt/demo"
 )
 
 func TestSeedEntersNamespaceAndSummary(t *testing.T) {

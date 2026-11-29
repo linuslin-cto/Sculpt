@@ -13,7 +13,7 @@ import (
 	"strings"
 	"time"
 
-	"sculpt/internal/config"
+	"github.com/linuslin-cto/Sculpt/internal/config"
 )
 
 // SessionRunner executes one OpenCode CLI invocation (injectable for tests).

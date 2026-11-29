@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"sculpt/benchmarks/lab"
+	"github.com/linuslin-cto/Sculpt/benchmarks/lab"
 )
 
 func TestStubConstructs(t *testing.T) {

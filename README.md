@@ -225,6 +225,9 @@ Details: [docs/EVAL.md](docs/EVAL.md).
 git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt
 go test ./...
+
+# optional: install CLIs onto GOPATH/bin
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
 ```
 
 **Requirements:** Go **1.22+** · Python **3.x** on `PATH` (demo runs `scripts/summarize.py`) · optional live path: OpenCode / Codex + `SCULPT_*` / provider keys.

@@ -3,8 +3,8 @@ package schedule_test
 import (
 	"testing"
 
-	"sculpt/core/schedule"
-	"sculpt/demo"
+	"github.com/linuslin-cto/Sculpt/core/schedule"
+	"github.com/linuslin-cto/Sculpt/demo"
 )
 
 func TestTaskStreamSeedAndMaxTasks(t *testing.T) {

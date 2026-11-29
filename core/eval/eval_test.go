@@ -3,8 +3,8 @@ package eval_test
 import (
 	"testing"
 
-	"sculpt/core/eval"
-	"sculpt/core/judge"
+	"github.com/linuslin-cto/Sculpt/core/eval"
+	"github.com/linuslin-cto/Sculpt/core/judge"
 )
 
 func TestCompareBaseToRefinedDelta(t *testing.T) {

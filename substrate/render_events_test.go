@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"sculpt/substrate"
+	"github.com/linuslin-cto/Sculpt/substrate"
 )
 
 func TestRenderEventsErrorAndTool(t *testing.T) {

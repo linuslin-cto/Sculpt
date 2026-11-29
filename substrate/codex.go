@@ -10,8 +10,8 @@ import (
 	"path/filepath"
 	"runtime"
 
-	"sculpt/core/tree"
-	"sculpt/internal/config"
+	"github.com/linuslin-cto/Sculpt/core/tree"
+	"github.com/linuslin-cto/Sculpt/internal/config"
 )
 
 // Codex is the Codex CLI solver substrate.

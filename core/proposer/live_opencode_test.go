@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"sculpt/core/proposer"
+	"github.com/linuslin-cto/Sculpt/core/proposer"
 )
 
 func TestOpenCodeArgvShape(t *testing.T) {

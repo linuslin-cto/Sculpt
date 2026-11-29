@@ -5,8 +5,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"sculpt/core/proposer"
-	"sculpt/core/spec"
+	"github.com/linuslin-cto/Sculpt/core/proposer"
+	"github.com/linuslin-cto/Sculpt/core/spec"
 )
 
 func TestOpenCodeRunnerHarvest(t *testing.T) {

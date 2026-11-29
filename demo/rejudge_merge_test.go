@@ -5,9 +5,9 @@ import (
 	"path/filepath"
 	"testing"
 
-	"sculpt/core/judge"
-	"sculpt/core/schedule"
-	"sculpt/demo"
+	"github.com/linuslin-cto/Sculpt/core/judge"
+	"github.com/linuslin-cto/Sculpt/core/schedule"
+	"github.com/linuslin-cto/Sculpt/demo"
 )
 
 type flakyScoreAdapter struct {

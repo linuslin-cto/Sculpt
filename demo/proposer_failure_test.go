@@ -6,10 +6,10 @@ import (
 	"path/filepath"
 	"testing"
 
-	"sculpt/core/proposer"
-	"sculpt/core/schedule"
-	"sculpt/core/spec"
-	"sculpt/demo"
+	"github.com/linuslin-cto/Sculpt/core/proposer"
+	"github.com/linuslin-cto/Sculpt/core/schedule"
+	"github.com/linuslin-cto/Sculpt/core/spec"
+	"github.com/linuslin-cto/Sculpt/demo"
 )
 
 type firstCandidateSelector struct {

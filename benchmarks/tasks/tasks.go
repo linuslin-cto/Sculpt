@@ -12,7 +12,7 @@ import (
 	"sort"
 	"strings"
 
-	"sculpt/internal/config"
+	"github.com/linuslin-cto/Sculpt/internal/config"
 )
 
 // Discover returns sorted task IDs mapped to their dataset-provided domain.

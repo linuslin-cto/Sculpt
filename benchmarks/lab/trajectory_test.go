@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"sculpt/benchmarks/lab"
+	"github.com/linuslin-cto/Sculpt/benchmarks/lab"
 )
 
 func TestTrajectoryRendersOpenCodeSession(t *testing.T) {

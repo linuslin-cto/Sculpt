@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"sculpt/internal/preflight"
+	"github.com/linuslin-cto/Sculpt/internal/preflight"
 )
 
 func TestBenchmarkReadyJB(t *testing.T) {

@@ -4,7 +4,7 @@
 package substrate
 
 import (
-	"sculpt/core/tree"
+	"github.com/linuslin-cto/Sculpt/core/tree"
 )
 
 // Install is a materialised harness ready for a launcher.

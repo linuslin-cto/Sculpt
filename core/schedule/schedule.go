@@ -16,14 +16,14 @@ import (
 	"sync"
 	"time"
 
-	"sculpt/core/library"
-	"sculpt/core/proposer"
-	"sculpt/core/recursion"
-	"sculpt/core/runmark"
-	"sculpt/core/selection"
-	"sculpt/core/spec"
-	"sculpt/core/tree"
-	"sculpt/internal/config"
+	"github.com/linuslin-cto/Sculpt/core/library"
+	"github.com/linuslin-cto/Sculpt/core/proposer"
+	"github.com/linuslin-cto/Sculpt/core/recursion"
+	"github.com/linuslin-cto/Sculpt/core/runmark"
+	"github.com/linuslin-cto/Sculpt/core/selection"
+	"github.com/linuslin-cto/Sculpt/core/spec"
+	"github.com/linuslin-cto/Sculpt/core/tree"
+	"github.com/linuslin-cto/Sculpt/internal/config"
 )
 
 // Modes are the on-disk recursion tokens.

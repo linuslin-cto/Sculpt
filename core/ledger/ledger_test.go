@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"testing"
 
-	"sculpt/core/ledger"
+	"github.com/linuslin-cto/Sculpt/core/ledger"
 )
 
 func TestBudgetIdentity(t *testing.T) {

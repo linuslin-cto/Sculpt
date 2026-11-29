@@ -14,7 +14,7 @@ import (
 	"strings"
 	"time"
 
-	"sculpt/core/spec"
+	"github.com/linuslin-cto/Sculpt/core/spec"
 )
 
 // DeepSeek is an OpenAI-compatible chat improver (live model, no OpenCode binary).

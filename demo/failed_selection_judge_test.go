@@ -7,10 +7,10 @@ import (
 	"strings"
 	"testing"
 
-	"sculpt/core/judge"
-	"sculpt/core/proposer"
-	"sculpt/core/schedule"
-	"sculpt/demo"
+	"github.com/linuslin-cto/Sculpt/core/judge"
+	"github.com/linuslin-cto/Sculpt/core/proposer"
+	"github.com/linuslin-cto/Sculpt/core/schedule"
+	"github.com/linuslin-cto/Sculpt/demo"
 )
 
 type failedSelector struct {

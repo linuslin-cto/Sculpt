@@ -10,8 +10,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"sculpt/core/schedule"
-	"sculpt/demo"
+	"github.com/linuslin-cto/Sculpt/core/schedule"
+	"github.com/linuslin-cto/Sculpt/demo"
 )
 
 func main() {

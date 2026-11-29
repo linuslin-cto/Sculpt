@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"sculpt/benchmarks/workbuddy"
+	"github.com/linuslin-cto/Sculpt/benchmarks/workbuddy"
 )
 
 func TestDeliveredCountsArtifactBodies(t *testing.T) {

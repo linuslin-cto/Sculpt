@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"sculpt/core/schedule"
+	"github.com/linuslin-cto/Sculpt/core/schedule"
 )
 
 func TestNSAndModeToken(t *testing.T) {

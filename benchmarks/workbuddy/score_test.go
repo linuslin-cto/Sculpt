@@ -6,8 +6,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"sculpt/benchmarks/workbuddy"
-	"sculpt/core/judge"
+	"github.com/linuslin-cto/Sculpt/benchmarks/workbuddy"
+	"github.com/linuslin-cto/Sculpt/core/judge"
 )
 
 func TestScoreReadsVerifierScoreJSON(t *testing.T) {

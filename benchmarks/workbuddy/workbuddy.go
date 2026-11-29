@@ -12,11 +12,11 @@ import (
 	"strings"
 	"sync"
 
-	"sculpt/benchmarks/tasks"
-	"sculpt/core/spec"
-	"sculpt/core/tree"
-	"sculpt/internal/config"
-	"sculpt/substrate"
+	"github.com/linuslin-cto/Sculpt/benchmarks/tasks"
+	"github.com/linuslin-cto/Sculpt/core/spec"
+	"github.com/linuslin-cto/Sculpt/core/tree"
+	"github.com/linuslin-cto/Sculpt/internal/config"
+	"github.com/linuslin-cto/Sculpt/substrate"
 )
 
 // Name is the short bench token.

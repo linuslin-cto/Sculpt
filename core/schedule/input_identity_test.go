@@ -12,10 +12,10 @@ import (
 	"strings"
 	"testing"
 
-	"sculpt/core/runmark"
-	"sculpt/core/spec"
-	"sculpt/core/tree"
-	"sculpt/substrate"
+	"github.com/linuslin-cto/Sculpt/core/runmark"
+	"github.com/linuslin-cto/Sculpt/core/spec"
+	"github.com/linuslin-cto/Sculpt/core/tree"
+	"github.com/linuslin-cto/Sculpt/substrate"
 )
 
 // fakeInputAdapter only implements the methods task-input identity reads.

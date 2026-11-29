@@ -5,8 +5,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"sculpt/core/tree"
-	"sculpt/substrate"
+	"github.com/linuslin-cto/Sculpt/core/tree"
+	"github.com/linuslin-cto/Sculpt/substrate"
 )
 
 func TestNormalizeAndAllow(t *testing.T) {

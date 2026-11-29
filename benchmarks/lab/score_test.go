@@ -6,8 +6,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"sculpt/benchmarks/lab"
-	"sculpt/core/judge"
+	"github.com/linuslin-cto/Sculpt/benchmarks/lab"
+	"github.com/linuslin-cto/Sculpt/core/judge"
 )
 
 func TestScoreReadsCachedScoresJSON(t *testing.T) {

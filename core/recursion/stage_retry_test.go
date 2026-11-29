@@ -6,11 +6,11 @@ import (
 	"strings"
 	"testing"
 
-	"sculpt/core/proposer"
-	"sculpt/core/recursion"
-	"sculpt/core/spec"
-	"sculpt/core/tree"
-	"sculpt/demo"
+	"github.com/linuslin-cto/Sculpt/core/proposer"
+	"github.com/linuslin-cto/Sculpt/core/recursion"
+	"github.com/linuslin-cto/Sculpt/core/spec"
+	"github.com/linuslin-cto/Sculpt/core/tree"
+	"github.com/linuslin-cto/Sculpt/demo"
 )
 
 type retryProposer struct {

@@ -10,8 +10,8 @@ import (
 	"os/exec"
 	"path/filepath"
 
-	"sculpt/core/tree"
-	"sculpt/internal/config"
+	"github.com/linuslin-cto/Sculpt/core/tree"
+	"github.com/linuslin-cto/Sculpt/internal/config"
 )
 
 // Opencode is the OpenCode agent framework as a solver substrate.
