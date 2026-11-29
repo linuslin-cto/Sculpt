@@ -387,7 +387,7 @@ Repita o mesmo comando para **retomar**. Use uma nova raiz de saída ao mudar mo
 | Caminho | Papel |
 |---------|-------|
 | `core/tree` | Superfície de harness c1–c8 · [Arquitetura](#arquitetura) |
-| `core/spec` | BenchSpec + seam do adapter |
+| `core/spec` | BenchSpec + seam do adapter · [Benchmarks](#benchmarks) |
 | `core/ledger` | Identidade `R=4k` / `P=3k` · [API contract](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | PPC paralelo + sequencial · [Arquitetura](#arquitetura) |
 | `core/selection` | Escolha cega + reflexão · [API contract](docs/API_CONTRACT.md#blind-selection) |

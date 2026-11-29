@@ -387,7 +387,7 @@ Denselben Befehl wiederholen zum **Fortsetzen**. Bei Modell- oder Task-Änderung
 | Pfad | Rolle |
 |------|-------|
 | `core/tree` | c1–c8 Harness-Oberfläche · [Architektur](#architektur) |
-| `core/spec` | BenchSpec + Adapter-Seam |
+| `core/spec` | BenchSpec + Adapter-Seam · [Benchmarks](#benchmarks) |
 | `core/ledger` | `R=4k` / `P=3k`-Identität · [API contract](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | Paralleles + sequenzielles PPC · [Architektur](#architektur) |
 | `core/selection` | Blinde Wahl + Reflection · [API contract](docs/API_CONTRACT.md#blind-selection) |

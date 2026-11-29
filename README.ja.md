@@ -386,7 +386,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | パス | 役割 |
 |------|------|
 | `core/tree` | c1–c8 ハーネス面 · [アーキテクチャ](#アーキテクチャ) |
-| `core/spec` | BenchSpec + アダプタシーム |
+| `core/spec` | BenchSpec + アダプタシーム · [ベンチマーク](#ベンチマーク) |
 | `core/ledger` | `R=4k` / `P=3k` 恒等式 · [API contract](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | 並列 + 直列 PPC · [アーキテクチャ](#アーキテクチャ) |
 | `core/selection` | 盲目選択 + 反省 · [API contract](docs/API_CONTRACT.md#blind-selection) |

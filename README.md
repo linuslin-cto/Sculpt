@@ -380,7 +380,7 @@ Repeat the same command to **resume**. Use a fresh output root when changing mod
 | Path | Role |
 |------|------|
 | `core/tree` | c1–c8 harness surface · [Architecture](#architecture) |
-| `core/spec` | BenchSpec + adapter seam |
+| `core/spec` | BenchSpec + adapter seam · [Benchmarks](#benchmarks) |
 | `core/ledger` | `R=4k` / `P=3k` identity · [API contract](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | parallel + sequential PPC · [Architecture](#architecture) |
 | `core/selection` | Blind choice + reflection · [API contract](docs/API_CONTRACT.md#blind-selection) |
