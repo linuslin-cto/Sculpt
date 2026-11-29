@@ -353,7 +353,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | Deutsch | [README.de.md](README.de.md) |
 | Português (BR) | [README.pt-BR.md](README.pt-BR.md) |
 
-가이드: [docs/i18n/README.md](docs/i18n/README.md).
+가이드: [docs/i18n/README.md](docs/i18n/README.md) · 용어집: [glossary.md](docs/i18n/glossary.md).
 
 **규칙:** 명령, 경로, 플래그, `SCULPT_*` 이름은 번역하지 마세요.
 
@@ -365,6 +365,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 ## 인용
 
 논문 노트: [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
+GitHub 「Cite this repository」는 [CITATION.cff](CITATION.cff).
 
 재귀적 하네싱 방법을 사용할 경우 원작을 인용해 주세요:
 

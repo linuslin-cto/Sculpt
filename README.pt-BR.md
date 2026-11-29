@@ -354,7 +354,7 @@ Repita o mesmo comando para **retomar**. Use uma nova raiz de saída ao mudar mo
 | Deutsch | [README.de.md](README.de.md) |
 | Português (BR) | [README.pt-BR.md](README.pt-BR.md) |
 
-Guia: [docs/i18n/README.md](docs/i18n/README.md).
+Guia: [docs/i18n/README.md](docs/i18n/README.md) · glossário: [glossary.md](docs/i18n/glossary.md).
 
 **Regra:** não traduza comandos, caminhos, flags nem nomes `SCULPT_*`.
 
@@ -366,6 +366,7 @@ Guia: [docs/i18n/README.md](docs/i18n/README.md).
 ## Citação
 
 Notas do paper: [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
+GitHub “Cite this repository” usa [CITATION.cff](CITATION.cff).
 
 Se você usa o método de harnessing recursivo, cite o trabalho original:
 

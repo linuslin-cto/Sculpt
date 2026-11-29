@@ -353,7 +353,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | Deutsch | [README.de.md](README.de.md) |
 | Português (BR) | [README.pt-BR.md](README.pt-BR.md) |
 
-ガイド：[docs/i18n/README.md](docs/i18n/README.md)。
+ガイド：[docs/i18n/README.md](docs/i18n/README.md) · 用語集：[glossary.md](docs/i18n/glossary.md)。
 
 **規則：** コマンド、パス、フラグ、`SCULPT_*` 名は翻訳しない。
 
@@ -365,6 +365,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 ## 引用
 
 論文ノート：[English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md)。
+GitHub「Cite this repository」は [CITATION.cff](CITATION.cff)。
 
 再帰的ハーネス化手法を使う場合は原著を引用してください：
 

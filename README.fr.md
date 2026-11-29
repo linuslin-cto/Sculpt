@@ -354,7 +354,7 @@ Répétez la même commande pour **reprendre**. Utilisez une nouvelle racine de 
 | Deutsch | [README.de.md](README.de.md) |
 | Português (BR) | [README.pt-BR.md](README.pt-BR.md) |
 
-Guide : [docs/i18n/README.md](docs/i18n/README.md).
+Guide : [docs/i18n/README.md](docs/i18n/README.md) · glossaire : [glossary.md](docs/i18n/glossary.md).
 
 **Règle :** ne traduisez pas commandes, chemins, flags ni noms `SCULPT_*`.
 
@@ -366,6 +366,7 @@ Guide : [docs/i18n/README.md](docs/i18n/README.md).
 ## Citation
 
 Notes du paper : [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
+GitHub « Cite this repository » utilise [CITATION.cff](CITATION.cff).
 
 Si vous utilisez la méthode de harnessing récursif, citez l'œuvre originale :
 

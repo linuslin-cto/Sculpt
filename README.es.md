@@ -354,7 +354,7 @@ Repite el mismo comando para **reanudar**. Usa una raíz de salida nueva al camb
 | Deutsch | [README.de.md](README.de.md) |
 | Português (BR) | [README.pt-BR.md](README.pt-BR.md) |
 
-Guía: [docs/i18n/README.md](docs/i18n/README.md).
+Guía: [docs/i18n/README.md](docs/i18n/README.md) · glosario: [glossary.md](docs/i18n/glossary.md).
 
 **Regla:** no traduzcas comandos, rutas, flags ni nombres `SCULPT_*`.
 
@@ -366,6 +366,7 @@ Guía: [docs/i18n/README.md](docs/i18n/README.md).
 ## Cita
 
 Notas del paper: [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
+GitHub “Cite this repository” usa [CITATION.cff](CITATION.cff).
 
 Si usas el método de harnessing recursivo, cita el trabajo original:
 

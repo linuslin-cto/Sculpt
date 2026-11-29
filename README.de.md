@@ -354,7 +354,7 @@ Denselben Befehl wiederholen zum **Fortsetzen**. Bei Modell- oder Task-Änderung
 | Deutsch | [README.de.md](README.de.md) |
 | Português (BR) | [README.pt-BR.md](README.pt-BR.md) |
 
-Guide: [docs/i18n/README.md](docs/i18n/README.md).
+Guide: [docs/i18n/README.md](docs/i18n/README.md) · Glossar: [glossary.md](docs/i18n/glossary.md).
 
 **Regel:** Befehle, Pfade, Flags und `SCULPT_*`-Namen nicht übersetzen.
 
@@ -366,6 +366,7 @@ Guide: [docs/i18n/README.md](docs/i18n/README.md).
 ## Zitation
 
 Paper-Notes: [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
+GitHub „Cite this repository“ nutzt [CITATION.cff](CITATION.cff).
 
 Wenn du die rekursive Harnessing-Methode nutzt, zitiere bitte die Originalarbeit:
 

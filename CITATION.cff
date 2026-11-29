@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: >-
+  If you use Sculpt, please cite this software and the Harness² method paper
+  (preferred-citation below).
+type: software
+title: "Sculpt: Recursive Agent Harnessing in Go"
+abstract: >-
+  A Go framework for recursive agent harnessing — improve the system around a
+  model (Propose–Probe–Compose), then remember what worked in a domain library,
+  without touching model weights.
+authors:
+  - family-names: Lin
+    given-names: Linus
+    alias: linuslin-cto
+repository-code: "https://github.com/linuslin-cto/Sculpt"
+url: "https://github.com/linuslin-cto/Sculpt"
+license: Apache-2.0
+keywords:
+  - agent
+  - harnessing
+  - recursive
+  - golang
+  - propose-probe-compose
+preferred-citation:
+  type: article
+  title: "Harness²: Recursive Agent Harnessing for an Open World"
+  authors:
+    - family-names: Xu
+      given-names: Ruiyao
+    - family-names: Chen
+      given-names: Yanfei
+    - family-names: CuiZhu
+      given-names: Zhongying
+    - family-names: Dalvi Mishra
+      given-names: Bhavana
+    - family-names: Ming
+      given-names: Yifei
+    - family-names: Yu
+      given-names: Han
+    - family-names: Han
+      given-names: Rujun
+    - family-names: Lee
+      given-names: Chen-Yu
+    - family-names: Pfister
+      given-names: Tomas
+  year: 2026
+  journal: "arXiv preprint arXiv:2610.14224"
+  url: "https://arxiv.org/abs/2610.14224"
+  identifiers:
+    - type: other
+      value: "arXiv:2610.14224"
+      description: arXiv identifier

@@ -347,7 +347,7 @@ Repeat the same command to **resume**. Use a fresh output root when changing mod
 | Deutsch | [README.de.md](README.de.md) |
 | Português (BR) | [README.pt-BR.md](README.pt-BR.md) |
 
-Contributor guide: [docs/i18n/README.md](docs/i18n/README.md).
+Contributor guide: [docs/i18n/README.md](docs/i18n/README.md) · glossary: [glossary.md](docs/i18n/glossary.md).
 
 **Rule:** keep commands, paths, flags, and `SCULPT_*` names untranslated.
 
@@ -359,6 +359,7 @@ Contributor guide: [docs/i18n/README.md](docs/i18n/README.md).
 ## Citation
 
 Paper notes in-repo: [English markdown](docs/papers/2610.14224_en.md) · [中文整理](docs/papers/Harness2_zh-CN.md).
+GitHub “Cite this repository” uses [CITATION.cff](CITATION.cff).
 
 If you use the recursive harnessing method, please cite the original work:
 
