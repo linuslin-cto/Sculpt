@@ -280,7 +280,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
 **依赖：** Go **1.22+** · `PATH` 上的 Python **3.x**（demo 会在**每次 run 的 harness 内**生成 `scripts/summarize.py`，不在仓库根目录） · 可选在线路径：OpenCode / Codex + `SCULPT_*` / 供应商密钥。
 
-详见 [docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md) · [离线优先](SUPPORT.md#offline-first)。复制 [`.env.example`](.env.example) → `.env` —— 切勿提交密钥。
+详见 [docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md) · `make self-evolution` · [离线优先](SUPPORT.md#offline-first)。复制 [`.env.example`](.env.example) → `.env` —— 切勿提交密钥。
 
 ## 快速开始
 

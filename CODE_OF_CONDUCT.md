@@ -34,7 +34,8 @@ Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported to the project maintainers listed in [MAINTAINERS.md](MAINTAINERS.md)
 (prefer private GitHub contact). For security-sensitive reports, use
 [SECURITY.md](SECURITY.md) / [private advisories](https://github.com/linuslin-cto/Sculpt/security/advisories/new)
-instead of a public issue. For product help channels, see [SUPPORT.md](SUPPORT.md).
+instead of a public issue. For product help channels, see [SUPPORT.md](SUPPORT.md)
+([Offline first](SUPPORT.md#offline-first) · `make self-evolution`).
 All complaints will be reviewed and investigated promptly and fairly.
 
 ## Attribution
