@@ -50,8 +50,7 @@ Supporting docs for other locales may fall back to English until translated.
    <a href="README.fr.md">Français</a> ·
    <a href="README.de.md">Deutsch</a> ·
    <a href="README.pt-BR.md">Português</a> ·
-   <a href="docs/README.md">Docs</a> ·
-   <a href="docs/i18n/README.md">i18n</a>
+   <a href="docs/README.md">Docs</a> · <a href="docs/i18n/README.md">i18n</a>
    ```
 4. Add a row to the table above and link from [README.md](../../README.md).
 5. Prefer Mermaid diagrams over binary screenshots so locales share one source.
