@@ -371,7 +371,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | 環境変数 | 役割 |
 |----------|------|
 | `SCULPT_PHASE_WIDTH` | Propose/rollout 並列度（既定 `2`） · [API contract](docs/API_CONTRACT.md#env) |
-| `SCULPT_TRANSPORT_ATTEMPTS` | 転送リトライ（既定 `2`） |
+| `SCULPT_TRANSPORT_ATTEMPTS` | 転送リトライ（既定 `2`） · [SETUP](docs/SETUP.md) |
 | `SCULPT_IMPROVER_MODEL` | 改善器モデル id（OpenCode は provider 接頭辞） · [SETUP](docs/SETUP.md) |
 | `SCULPT_SOLVER_MODEL` | ライブ実行のソルバモデル · [SETUP](docs/SETUP.md) |
 | `SCULPT_JUDGE_MODEL` | Live judge モデル id · [SETUP](docs/SETUP.md) |
@@ -394,11 +394,11 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `core/library` | ドメイン別経験ストア · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | スコアと Δ · [EVAL](docs/EVAL.md) |
 | `demo` | 決定的アダプタ / proposer · [実証](#実証) |
-| `runs/` | Local output roots (gitignored — never commit) |
+| `runs/` | Local output roots (gitignored — never commit) · [API contract](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) |
-| `benchmarks/*` | jb · lab · wb · discovery |
-| `substrate` | OpenCode / Codex 面 |
-| `cmd/sculpt*` | CLI |
+| `benchmarks/*` | jb · lab · wb · discovery · [ベンチマーク](#ベンチマーク) |
+| `substrate` | OpenCode / Codex 面 · [SETUP](docs/SETUP.md) |
+| `cmd/sculpt*` | CLI · [SETUP](docs/SETUP.md) |
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |

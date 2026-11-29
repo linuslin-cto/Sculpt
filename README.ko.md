@@ -371,7 +371,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | 환경 변수 | 역할 |
 |-----------|------|
 | `SCULPT_PHASE_WIDTH` | Propose/rollout 동시성 (기본 `2`) · [API contract](docs/API_CONTRACT.md#env) |
-| `SCULPT_TRANSPORT_ATTEMPTS` | 전송 재시도 (기본 `2`) |
+| `SCULPT_TRANSPORT_ATTEMPTS` | 전송 재시도 (기본 `2`) · [SETUP](docs/SETUP.md) |
 | `SCULPT_IMPROVER_MODEL` | 개선기 모델 id (OpenCode는 provider 접두사) · [SETUP](docs/SETUP.md) |
 | `SCULPT_SOLVER_MODEL` | 라이브 실행 솔버 모델 · [SETUP](docs/SETUP.md) |
 | `SCULPT_JUDGE_MODEL` | Live judge 모델 id · [SETUP](docs/SETUP.md) |
@@ -394,11 +394,11 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | `core/library` | 도메인별 경험 저장소 · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | 점수와 Δ · [EVAL](docs/EVAL.md) |
 | `demo` | 결정적 어댑터 / proposer · [실증](#실증) |
-| `runs/` | Local output roots (gitignored — never commit) |
+| `runs/` | Local output roots (gitignored — never commit) · [API contract](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) |
-| `benchmarks/*` | jb · lab · wb · discovery |
-| `substrate` | OpenCode / Codex 표면 |
-| `cmd/sculpt*` | CLI |
+| `benchmarks/*` | jb · lab · wb · discovery · [벤치마크](#벤치마크) |
+| `substrate` | OpenCode / Codex 표면 · [SETUP](docs/SETUP.md) |
+| `cmd/sculpt*` | CLI · [SETUP](docs/SETUP.md) |
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |

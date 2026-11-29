@@ -365,7 +365,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | 环境变量 | 作用 |
 |----------|------|
 | `SCULPT_PHASE_WIDTH` | 提出/rollout 并发（默认 `2`） · [API 契约](docs/API_CONTRACT.zh-CN.md#env) |
-| `SCULPT_TRANSPORT_ATTEMPTS` | 传输重试（默认 `2`） |
+| `SCULPT_TRANSPORT_ATTEMPTS` | 传输重试（默认 `2`） · [SETUP](docs/SETUP.zh-CN.md) |
 | `SCULPT_IMPROVER_MODEL` | 改进器模型 id（OpenCode 需带 provider 前缀） · [SETUP](docs/SETUP.zh-CN.md) |
 | `SCULPT_SOLVER_MODEL` | 在线执行求解模型 · [SETUP](docs/SETUP.zh-CN.md) |
 | `SCULPT_JUDGE_MODEL` | Live judge 模型 id · [SETUP](docs/SETUP.zh-CN.md) |
@@ -388,11 +388,11 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `core/library` | 按领域的经验库 · [API 契约](docs/API_CONTRACT.zh-CN.md#library) |
 | `core/judge` · `eval` · `report` | 打分与 Δ · [EVAL](docs/EVAL.zh-CN.md) |
 | `demo` | 确定性适配器 / 提出器 · [实证](#实证) |
-| `runs/` | 本地输出目录（已 gitignore — 勿提交） |
+| `runs/` | 本地输出目录（已 gitignore — 勿提交） · [API 契约](docs/API_CONTRACT.zh-CN.md#env) |
 | [`.env.example`](.env.example) | 提供商密钥 + `SCULPT_*` 模板（复制为 `.env`） |
-| `benchmarks/*` | jb · lab · wb · 发现 |
-| `substrate` | OpenCode / Codex 表面 |
-| `cmd/sculpt*` | CLI |
+| `benchmarks/*` | jb · lab · wb · 发现 · [基准](#基准) |
+| `substrate` | OpenCode / Codex 表面 · [SETUP](docs/SETUP.zh-CN.md) |
+| `cmd/sculpt*` | CLI · [SETUP](docs/SETUP.zh-CN.md) |
 | [`go.mod`](go.mod) | 模块 `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist：优先统计 Go，而非 Markdown 文档 |

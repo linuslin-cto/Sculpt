@@ -372,7 +372,7 @@ Diagrama + FAQ: [Arquitectura · modes](#paralelo-explora--secuencial-profundiza
 | Env | Rol |
 |-----|-----|
 | `SCULPT_PHASE_WIDTH` | Concurrencia Propose/rollout (default `2`) · [API contract](docs/API_CONTRACT.md#env) |
-| `SCULPT_TRANSPORT_ATTEMPTS` | Reintentos de transporte (default `2`) |
+| `SCULPT_TRANSPORT_ATTEMPTS` | Reintentos de transporte (default `2`) · [SETUP](docs/SETUP.md) |
 | `SCULPT_IMPROVER_MODEL` | Id del modelo improver (prefijo provider para OpenCode) · [SETUP](docs/SETUP.md) |
 | `SCULPT_SOLVER_MODEL` | Modelo solver para execute live · [SETUP](docs/SETUP.md) |
 | `SCULPT_JUDGE_MODEL` | Id del modelo judge live · [SETUP](docs/SETUP.md) |
@@ -395,11 +395,11 @@ Repite el mismo comando para **reanudar**. Usa una raíz de salida nueva al camb
 | `core/library` | Store de experiencia por dominio · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Scores y Δ · [EVAL](docs/EVAL.md) |
 | `demo` | Adapter / proposer determinista · [Prueba](#prueba) |
-| `runs/` | Local output roots (gitignored — never commit) |
+| `runs/` | Local output roots (gitignored — never commit) · [API contract](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) |
-| `benchmarks/*` | jb · lab · wb · discovery |
-| `substrate` | Superficies OpenCode / Codex |
-| `cmd/sculpt*` | CLIs |
+| `benchmarks/*` | jb · lab · wb · discovery · [Benchmarks](#benchmarks) |
+| `substrate` | Superficies OpenCode / Codex · [SETUP](docs/SETUP.md) |
+| `cmd/sculpt*` | CLIs · [SETUP](docs/SETUP.md) |
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |

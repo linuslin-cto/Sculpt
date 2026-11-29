@@ -372,7 +372,7 @@ Diagramm + FAQ: [Architektur · modes](#parallel-exploriert--sequenziell-vertief
 | Env | Rolle |
 |-----|-------|
 | `SCULPT_PHASE_WIDTH` | Propose/Rollout-Concurrency (Default `2`) · [API contract](docs/API_CONTRACT.md#env) |
-| `SCULPT_TRANSPORT_ATTEMPTS` | Transport-Retries (Default `2`) |
+| `SCULPT_TRANSPORT_ATTEMPTS` | Transport-Retries (Default `2`) · [SETUP](docs/SETUP.md) |
 | `SCULPT_IMPROVER_MODEL` | Improver-Modell-ID (Provider-Präfix für OpenCode) · [SETUP](docs/SETUP.md) |
 | `SCULPT_SOLVER_MODEL` | Solver-Modell für Live-Execute · [SETUP](docs/SETUP.md) |
 | `SCULPT_JUDGE_MODEL` | Live-Judge-Modell-ID · [SETUP](docs/SETUP.md) |
@@ -395,11 +395,11 @@ Denselben Befehl wiederholen zum **Fortsetzen**. Bei Modell- oder Task-Änderung
 | `core/library` | Domainweise Experience-Store · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Scores und Δ · [EVAL](docs/EVAL.md) |
 | `demo` | Deterministischer Adapter / Proposer · [Nachweis](#nachweis) |
-| `runs/` | Local output roots (gitignored — never commit) |
+| `runs/` | Local output roots (gitignored — never commit) · [API contract](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) |
-| `benchmarks/*` | jb · lab · wb · discovery |
-| `substrate` | OpenCode- / Codex-Oberflächen |
-| `cmd/sculpt*` | CLIs |
+| `benchmarks/*` | jb · lab · wb · discovery · [Benchmarks](#benchmarks) |
+| `substrate` | OpenCode- / Codex-Oberflächen · [SETUP](docs/SETUP.md) |
+| `cmd/sculpt*` | CLIs · [SETUP](docs/SETUP.md) |
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |

@@ -372,7 +372,7 @@ Diagrama + FAQ: [Arquitetura · modes](#paralelo-explora--sequencial-aprofunda) 
 | Env | Papel |
 |-----|-------|
 | `SCULPT_PHASE_WIDTH` | Concorrência Propose/rollout (padrão `2`) · [API contract](docs/API_CONTRACT.md#env) |
-| `SCULPT_TRANSPORT_ATTEMPTS` | Retentativas de transporte (padrão `2`) |
+| `SCULPT_TRANSPORT_ATTEMPTS` | Retentativas de transporte (padrão `2`) · [SETUP](docs/SETUP.md) |
 | `SCULPT_IMPROVER_MODEL` | Id do modelo improver (prefixo provider para OpenCode) · [SETUP](docs/SETUP.md) |
 | `SCULPT_SOLVER_MODEL` | Modelo solver para execute live · [SETUP](docs/SETUP.md) |
 | `SCULPT_JUDGE_MODEL` | Id do modelo judge live · [SETUP](docs/SETUP.md) |
@@ -395,11 +395,11 @@ Repita o mesmo comando para **retomar**. Use uma nova raiz de saída ao mudar mo
 | `core/library` | Store de experiência por domínio · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Scores e Δ · [EVAL](docs/EVAL.md) |
 | `demo` | Adapter / proposer determinístico · [Prova](#prova) |
-| `runs/` | Local output roots (gitignored — never commit) |
+| `runs/` | Local output roots (gitignored — never commit) · [API contract](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) |
-| `benchmarks/*` | jb · lab · wb · discovery |
-| `substrate` | Superfícies OpenCode / Codex |
-| `cmd/sculpt*` | CLIs |
+| `benchmarks/*` | jb · lab · wb · discovery · [Benchmarks](#benchmarks) |
+| `substrate` | Superfícies OpenCode / Codex · [SETUP](docs/SETUP.md) |
+| `cmd/sculpt*` | CLIs · [SETUP](docs/SETUP.md) |
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |

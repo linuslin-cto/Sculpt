@@ -365,7 +365,7 @@ Diagram + FAQ: [Architecture · modes](#parallel-explores--sequential-deepens) �
 | Env | Role |
 |-----|------|
 | `SCULPT_PHASE_WIDTH` | Propose/rollout concurrency (default `2`) · [API contract](docs/API_CONTRACT.md#env) |
-| `SCULPT_TRANSPORT_ATTEMPTS` | Transport retries (default `2`) |
+| `SCULPT_TRANSPORT_ATTEMPTS` | Transport retries (default `2`) · [SETUP](docs/SETUP.md) |
 | `SCULPT_IMPROVER_MODEL` | Improver model id (provider-prefixed for OpenCode) · [SETUP](docs/SETUP.md) |
 | `SCULPT_SOLVER_MODEL` | Solver model for live execute · [SETUP](docs/SETUP.md) |
 | `SCULPT_JUDGE_MODEL` | Live judge model id · [SETUP](docs/SETUP.md) |
@@ -388,11 +388,11 @@ Repeat the same command to **resume**. Use a fresh output root when changing mod
 | `core/library` | Per-domain experience store · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Scores and Δ · [EVAL](docs/EVAL.md) |
 | `demo` | Deterministic adapter / proposer · [Proof](#proof) |
-| `runs/` | Local output roots (gitignored — never commit) |
+| `runs/` | Local output roots (gitignored — never commit) · [API contract](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) |
-| `benchmarks/*` | jb · lab · wb · discovery |
-| `substrate` | OpenCode / Codex surfaces |
-| `cmd/sculpt*` | CLIs |
+| `benchmarks/*` | jb · lab · wb · discovery · [Benchmarks](#benchmarks) |
+| `substrate` | OpenCode / Codex surfaces · [SETUP](docs/SETUP.md) |
+| `cmd/sculpt*` | CLIs · [SETUP](docs/SETUP.md) |
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
