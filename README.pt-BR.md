@@ -46,7 +46,7 @@
   &nbsp;·&nbsp;
   <code>go test ./demo -run TestSelfEvolution</code>
   &nbsp;·&nbsp;
-  <code>go run ./cmd/sculpt-demo --k 2</code>
+  <a href="#prova"><code>go run ./cmd/sculpt-demo --k 2</code></a>
   &nbsp;·&nbsp;
   <a href="#prova"><b>loop offline · zero API keys</b></a>
 </p>

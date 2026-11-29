@@ -46,7 +46,7 @@
   &nbsp;·&nbsp;
   <code>go test ./demo -run TestSelfEvolution</code>
   &nbsp;·&nbsp;
-  <code>go run ./cmd/sculpt-demo --k 2</code>
+  <a href="#실증"><code>go run ./cmd/sculpt-demo --k 2</code></a>
   &nbsp;·&nbsp;
   <a href="#실증"><b>오프라인 루프 · API 키 불필요</b></a>
 </p>
