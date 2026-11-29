@@ -384,7 +384,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | `scripts/` | Local CI helpers — [scripts/README.md](scripts/README.md) |
 | Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) |
-| `CITATION.cff` | GitHub「Cite this repository」 |
+| [`CITATION.cff`](CITATION.cff) | GitHub「Cite this repository」 |
 | `.github/` | Issue / PR templates · CODEOWNERS · Dependabot |
 | `docs/` | Setup · eval · FAQ · roadmap · releasing · i18n · 論文ノート |
 
