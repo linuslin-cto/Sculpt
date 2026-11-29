@@ -105,7 +105,7 @@ Columna harnessing, offline: [Prueba](#prueba) · **+100 pt** sin tocar pesos.
 |-----------|-----------------|
 | **Pesos congelados** | Todas las ganancias vienen del sistema *alrededor* del modelo |
 | **Selección ciega** | El improver no ve al juez — sin fuga de GT · `core/selection` · [Layout](#layout) |
-| **Nativo en Go** | Seams `BenchmarkAdapter`, CLIs mono-binario, tests en segundos |
+| **Nativo en Go** | Seams `BenchmarkAdapter`, CLIs mono-binario, tests en segundos · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) |
 | **Dos modos de recursión** | Paralelo (`agg`) explora · secuencial (`seq`) profundiza |
 | **Presupuestos explícitos** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [API](docs/API_CONTRACT.md) |
 | **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · demo offline |

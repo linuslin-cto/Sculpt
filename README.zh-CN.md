@@ -102,7 +102,7 @@
 |------|------------|
 | **权重冻结** | 增益全部来自模型*外围*系统 |
 | **盲选** | 改进器不见阅卷器 —— 无真值泄漏 · `core/selection` · [布局](#布局) |
-| **Go 原生** | `BenchmarkAdapter` 缝合面、单二进制 CLI、秒级测试 |
+| **Go 原生** | `BenchmarkAdapter` 缝合面、单二进制 CLI、秒级测试 · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) |
 | **双递归模式** | 并行（`agg`）更宽探索 · 串行（`seq`）更深精炼 |
 | **显式预算** | `R=4k` rollout · `P=3k` 改进会话 · [FAQ](docs/FAQ.zh-CN.md) · [API](docs/API_CONTRACT.md) |
 | **基准就绪** | JobBench · LAB · WorkBuddy-Bench · 离线 demo |
