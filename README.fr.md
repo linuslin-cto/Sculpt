@@ -241,7 +241,7 @@ make self-evolution
 |-------|-----------------|
 | Harness de base | **0%** |
 | Après un pas PPC | **100%** |
-| Δ | **+100 pt** |
+| Δ | **+100 pt** · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
 
 Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — voir [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first).
 

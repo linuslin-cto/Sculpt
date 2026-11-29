@@ -240,7 +240,7 @@ make self-evolution
 |------|----------------|
 | 베이스 하네스 | **0%** |
 | PPC 1회 후 | **100%** |
-| Δ | **+100 pt** |
+| Δ | **+100 pt** · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
 
 라이브 벤치 논문 피크(정성 목표, CI 게이트 아님): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first).
 

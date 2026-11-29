@@ -238,7 +238,7 @@ make self-evolution
 |------|----------|
 | 基线装具 | **0%** |
 | 一次 PPC 之后 | **100%** |
-| Δ | **+100 pt** |
+| Δ | **+100 pt** · [EVAL](docs/EVAL.zh-CN.md) · [Adoption](docs/API_CONTRACT.zh-CN.md#adoption) |
 
 方法论文 live 峰值（定性目标，非 CI 门禁）：WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** — [EVAL](docs/EVAL.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md) · `make self-evolution` · [SUPPORT · 离线优先](SUPPORT.md#offline-first)。
 
