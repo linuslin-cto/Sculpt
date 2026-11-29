@@ -42,6 +42,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - FAQ / i18n note `make self-evolution` · `make demo` beside offline one-liners
 - Install blocks hint `make help` · `make self-evolution` · `make ci-local`
 - Contributing sections remind `ci-local` before opening a PR
+- Layout tables list `.github/` (templates · CODEOWNERS · Dependabot)
 
 ## [0.1.0] - 2026-11-29
 
