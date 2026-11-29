@@ -211,6 +211,7 @@ flowchart LR
 
 ```bash
 go test ./demo -run TestSelfEvolution -count=1
+# or: make self-evolution
 ```
 
 | 段階 | オフライン契約 |

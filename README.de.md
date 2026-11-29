@@ -212,6 +212,7 @@ Gleiche Evaluationsform wie Demo / Experiment-Guide der Forschung:
 
 ```bash
 go test ./demo -run TestSelfEvolution -count=1
+# or: make self-evolution
 ```
 
 | Stufe | Offline-Vertrag |

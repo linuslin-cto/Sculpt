@@ -209,6 +209,7 @@ Same evaluation shape as the research demo:
 
 ```bash
 go test ./demo -run TestSelfEvolution -count=1
+# or: make self-evolution
 ```
 
 | Stage | Offline contract |

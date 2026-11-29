@@ -212,6 +212,7 @@ Même forme d'évaluation que le demo / guide d'expériences de la recherche :
 
 ```bash
 go test ./demo -run TestSelfEvolution -count=1
+# or: make self-evolution
 ```
 
 | Étape | Contrat offline |
