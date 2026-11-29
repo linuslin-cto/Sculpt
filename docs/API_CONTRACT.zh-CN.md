@@ -10,3 +10,8 @@ Go 框架的关键不变量（与递归 harnessing 方法对齐）：
 4. **Library** — 成功经验按 domain/mode 存储，并前缀注入同领域后续任务。
 5. **Resume** — 已完成 summary 视为缓存命中，除非采纳产物损坏或重新请求了 modes。
 6. **Env** — 部署旋钮使用 `SCULPT_*`（例如 `SCULPT_PHASE_WIDTH`、`SCULPT_IMPROVER_MODEL`、`SCULPT_RUNS_DIR`）。
+
+## 相关文档
+
+- [SETUP.zh-CN.md](SETUP.zh-CN.md) · [EVAL.zh-CN.md](EVAL.zh-CN.md) · [FAQ.zh-CN.md](FAQ.zh-CN.md)
+- 多语言指南：[i18n/README.md](i18n/README.md)

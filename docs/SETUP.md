@@ -105,6 +105,7 @@ Expected offline Δ: **base 0% → refined 100% (+100 pt)**. See [EVAL.md](EVAL.
 
 ## Related
 
+- [FAQ.md](FAQ.md) — first-hour questions
 - [API_CONTRACT.md](API_CONTRACT.md) — runtime invariants
 - [EVAL.md](EVAL.md) — judge / report pipeline
 - [i18n/README.md](i18n/README.md) — documentation locales

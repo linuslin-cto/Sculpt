@@ -16,3 +16,8 @@ Critical invariants for the Go framework (aligned with the recursive harnessing 
    corrupted or modes are re-requested.
 6. **Env** — deployment knobs use `SCULPT_*` (for example `SCULPT_PHASE_WIDTH`,
    `SCULPT_IMPROVER_MODEL`, `SCULPT_RUNS_DIR`).
+
+## Related
+
+- [SETUP.md](SETUP.md) · [EVAL.md](EVAL.md) · [FAQ.md](FAQ.md)
+- Locale guide: [i18n/README.md](i18n/README.md)
