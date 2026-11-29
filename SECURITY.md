@@ -1,5 +1,7 @@
 # Security Policy
 
+Private advisories only — never public issues. Support routes: [SUPPORT.md](SUPPORT.md) · Offline: `make self-evolution`.
+
 ## Supported versions
 
 Security fixes are applied on the `main` branch of
