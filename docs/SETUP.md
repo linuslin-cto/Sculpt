@@ -3,7 +3,7 @@
 [English](SETUP.md) · [简体中文](SETUP.zh-CN.md)
 
 How to get Sculpt running locally — offline first, then optional live benches.
-Common questions: [FAQ.md](FAQ.md).
+Docs index: [README.md](README.md) · common questions: [FAQ.md](FAQ.md).
 
 ## Requirements
 

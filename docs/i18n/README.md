@@ -20,6 +20,7 @@ locale-specific entry points that stay in sync for user-facing pages.
 
 | Topic | English | 简体中文 |
 |-------|---------|----------|
+| Docs index | [README.md](../README.md) | — |
 | Setup | [SETUP.md](../SETUP.md) | [SETUP.zh-CN.md](../SETUP.zh-CN.md) |
 | Evaluation | [EVAL.md](../EVAL.md) | [EVAL.zh-CN.md](../EVAL.zh-CN.md) |
 | API contract | [API_CONTRACT.md](../API_CONTRACT.md) | [API_CONTRACT.zh-CN.md](../API_CONTRACT.zh-CN.md) |

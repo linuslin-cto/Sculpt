@@ -1,0 +1,32 @@
+# Sculpt documentation
+
+Suggested reading order for newcomers.
+
+## Start here
+
+| Doc | Why |
+|-----|-----|
+| [../README.md](../README.md) | Product overview, Mermaid architecture, quick start |
+| [SETUP.md](SETUP.md) · [SETUP.zh-CN.md](SETUP.zh-CN.md) | Install, env, substrates |
+| [FAQ.md](FAQ.md) · [FAQ.zh-CN.md](FAQ.zh-CN.md) | First-hour questions (keys, `summarize.py`, CI) |
+| [EVAL.md](EVAL.md) · [EVAL.zh-CN.md](EVAL.zh-CN.md) | Judge / report / +100 pt contract |
+
+## Deepen
+
+| Doc | Why |
+|-----|-----|
+| [API_CONTRACT.md](API_CONTRACT.md) · [API_CONTRACT.zh-CN.md](API_CONTRACT.zh-CN.md) | Runtime invariants (`R=4k`, resume, library) |
+| [i18n/README.md](i18n/README.md) | Locale guide + [glossary](i18n/glossary.md) |
+| [papers/2610.14224_en.md](papers/2610.14224_en.md) · [papers/Harness2_zh-CN.md](papers/Harness2_zh-CN.md) | Method paper notes |
+
+## Project ops
+
+| Doc | Why |
+|-----|-----|
+| [ROADMAP.md](ROADMAP.md) | Near-term priorities |
+| [RELEASING.md](RELEASING.md) | Cut a SemVer tag |
+| [../CHANGELOG.md](../CHANGELOG.md) | What shipped |
+| [../SUPPORT.md](../SUPPORT.md) | Issues vs Discussions |
+| [../CONTRIBUTING.md](../CONTRIBUTING.md) · [../MAINTAINERS.md](../MAINTAINERS.md) | Contribute / maintain |
+
+Local CI: [`scripts/ci-local.sh`](../scripts/ci-local.sh) / [`.ps1`](../scripts/ci-local.ps1) · `make ci-local`.

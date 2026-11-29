@@ -15,6 +15,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - [docs/RELEASING.md](docs/RELEASING.md) checklist for cutting the next SemVer tag; Layout / SUPPORT / CONTRIBUTING link it
 - GitHub Discussions enabled; Community / FAQ / SUPPORT route questions there
 - Discussions badge + issue-template contact link for Q&A
+- [docs/README.md](docs/README.md) documentation index / reading order
 
 ## [0.1.0] - 2026-11-29
 

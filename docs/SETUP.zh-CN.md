@@ -3,7 +3,7 @@
 [English](SETUP.md) · [简体中文](SETUP.zh-CN.md)
 
 如何在本地跑通 Sculpt：先离线，再按需接线上基准。
-常见问题见 [FAQ.zh-CN.md](FAQ.zh-CN.md)。
+文档索引：[README.md](README.md) · 常见问题：[FAQ.zh-CN.md](FAQ.zh-CN.md)。
 
 ## 环境要求
 
