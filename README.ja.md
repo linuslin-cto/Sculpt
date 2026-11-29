@@ -253,7 +253,7 @@ make self-evolution
 | Resume / selection failure / rejudge-merge | ✅ Tested |
 | 自己進化評価（`make self-evolution` · `TestSelfEvolution*`） | ✅ オフライン **+100 pt** · [実証](#実証) |
 | Live DeepSeek 修復スモーク | ✅ **100/100** |
-| CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready |
+| CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready · [クイックスタート](#クイックスタート) |
 | JobBench / LAB / WorkBuddy アダプタ | ✅ Wired |
 | OpenCode / Codex による Live Execute | ⏳ checkout + 資格情報が必要 |
 | Local CI（`make ci-local` · `scripts/ci-local.*`） | ✅ Ready · [scripts](scripts/README.md) |

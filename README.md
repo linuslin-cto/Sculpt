@@ -251,7 +251,7 @@ Method-paper peaks on live benches (qualitative targets, not CI gates): WorkBudd
 | Resume / selection failure / rejudge-merge | ✅ Tested |
 | Self-evolution eval (`make self-evolution` · `TestSelfEvolution*`) | ✅ **+100 pt** offline · [Proof](#proof) |
 | Live DeepSeek repair smoke | ✅ **100/100** |
-| CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready |
+| CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready · [Quick start](#quick-start) |
 | JobBench / LAB / WorkBuddy adapters | ✅ Wired |
 | Live Execute via OpenCode / Codex | ⏳ Needs checkouts + credentials |
 | Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |

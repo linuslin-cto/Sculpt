@@ -254,7 +254,7 @@ Picos del paper en benches live (objetivos cualitativos, no gates de CI): WorkBu
 | Resume / selection failure / rejudge-merge | ✅ Tested |
 | Eval de autoevolución (`make self-evolution` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Prueba](#prueba) |
 | Smoke Live DeepSeek | ✅ **100/100** |
-| CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready |
+| CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready · [Inicio rápido](#inicio-rápido) |
 | Adapters JobBench / LAB / WorkBuddy | ✅ Wired |
 | Live Execute vía OpenCode / Codex | ⏳ Necesita checkouts + credenciales |
 | CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |
