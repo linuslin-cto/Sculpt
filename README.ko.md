@@ -315,9 +315,13 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | 환경 변수 | 역할 |
 |-----------|------|
 | `SCULPT_PHASE_WIDTH` | Propose/rollout 동시성 (기본 `2`) |
+| `SCULPT_TRANSPORT_ATTEMPTS` | 전송 재시도 (기본 `2`) |
 | `SCULPT_IMPROVER_MODEL` | 개선기 모델 id (OpenCode는 provider 접두사) |
 | `SCULPT_SOLVER_MODEL` | 라이브 실행 솔버 모델 |
+| `SCULPT_JUDGE_MODEL` | Live judge 모델 id |
 | `SCULPT_RUNS_DIR` | runs 루트 재정의 |
+
+전체 목록과 provider keys: [docs/SETUP.md](docs/SETUP.md) · 템플릿 [`.env.example`](.env.example).
 
 같은 명령을 반복하면 **재개**됩니다. 모델이나 과제 선택을 바꿀 때는 새 출력 루트를 쓰세요.
 

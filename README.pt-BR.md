@@ -316,9 +316,13 @@ Judge e report devem reutilizar o mesmo bench, substrate, `--k`, modes e seed.
 | Env | Papel |
 |-----|-------|
 | `SCULPT_PHASE_WIDTH` | Concorrência Propose/rollout (padrão `2`) |
+| `SCULPT_TRANSPORT_ATTEMPTS` | Retentativas de transporte (padrão `2`) |
 | `SCULPT_IMPROVER_MODEL` | Id do modelo improver (prefixo provider para OpenCode) |
 | `SCULPT_SOLVER_MODEL` | Modelo solver para execute live |
+| `SCULPT_JUDGE_MODEL` | Id do modelo judge live |
 | `SCULPT_RUNS_DIR` | Sobrescreve a raiz de runs |
+
+Lista completa e provider keys: [docs/SETUP.md](docs/SETUP.md) · modelo [`.env.example`](.env.example).
 
 Repita o mesmo comando para **retomar**. Use uma nova raiz de saída ao mudar modelos ou seleção de tarefas.
 

@@ -315,9 +315,13 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | 環境変数 | 役割 |
 |----------|------|
 | `SCULPT_PHASE_WIDTH` | Propose/rollout 並列度（既定 `2`） |
+| `SCULPT_TRANSPORT_ATTEMPTS` | 転送リトライ（既定 `2`） |
 | `SCULPT_IMPROVER_MODEL` | 改善器モデル id（OpenCode は provider 接頭辞） |
 | `SCULPT_SOLVER_MODEL` | ライブ実行のソルバモデル |
+| `SCULPT_JUDGE_MODEL` | Live judge モデル id |
 | `SCULPT_RUNS_DIR` | runs ルートの上書き |
+
+一覧と provider keys：[docs/SETUP.md](docs/SETUP.md) · 雛形 [`.env.example`](.env.example)。
 
 同じコマンドを繰り返すと **再開** します。モデルやタスク選択を変えるときは新しい出力ルートを使ってください。
 

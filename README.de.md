@@ -316,9 +316,13 @@ Judge und Report müssen denselben Bench, Substrate, `--k`, Modes und Seed wiede
 | Env | Rolle |
 |-----|-------|
 | `SCULPT_PHASE_WIDTH` | Propose/Rollout-Concurrency (Default `2`) |
+| `SCULPT_TRANSPORT_ATTEMPTS` | Transport-Retries (Default `2`) |
 | `SCULPT_IMPROVER_MODEL` | Improver-Modell-ID (Provider-Präfix für OpenCode) |
 | `SCULPT_SOLVER_MODEL` | Solver-Modell für Live-Execute |
+| `SCULPT_JUDGE_MODEL` | Live-Judge-Modell-ID |
 | `SCULPT_RUNS_DIR` | Überschreibt Runs-Root |
+
+Volle Liste + Provider-Keys: [docs/SETUP.md](docs/SETUP.md) · Vorlage [`.env.example`](.env.example).
 
 Denselben Befehl wiederholen zum **Fortsetzen**. Bei Modell- oder Task-Änderungen neue Ausgabe-Root nutzen.
 

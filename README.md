@@ -309,9 +309,13 @@ Judge and report must reuse the same bench, substrate, `--k`, modes, and seed.
 | Env | Role |
 |-----|------|
 | `SCULPT_PHASE_WIDTH` | Propose/rollout concurrency (default `2`) |
+| `SCULPT_TRANSPORT_ATTEMPTS` | Transport retries (default `2`) |
 | `SCULPT_IMPROVER_MODEL` | Improver model id (provider-prefixed for OpenCode) |
 | `SCULPT_SOLVER_MODEL` | Solver model for live execute |
+| `SCULPT_JUDGE_MODEL` | Live judge model id |
 | `SCULPT_RUNS_DIR` | Override runs root |
+
+Full list + provider keys: [docs/SETUP.md](docs/SETUP.md) · starter [`.env.example`](.env.example).
 
 Repeat the same command to **resume**. Use a fresh output root when changing models or task selection.
 
