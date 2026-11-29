@@ -53,6 +53,7 @@ before live substrates. Do not commit `.env`, API keys, or run artifacts under
 - Localized READMEs: `README.<locale>.md` (e.g. `README.zh-CN.md`).
 - Keep section order aligned across languages.
 - Do **not** translate commands, paths, flag names, or `SCULPT_*` variables.
+- Architecture Mermaid ×4 (E2E · modes · packages · c1–c8) and their captions must stay in sync across locales — see [docs/i18n/README.md](docs/i18n/README.md).
 
 ## Issues & PRs
 

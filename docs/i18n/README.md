@@ -54,7 +54,9 @@ Supporting docs for other locales may fall back to English until translated.
    ```
 4. Add a row to the table above and link from [README.md](../../README.md).
 5. Prefer Mermaid diagrams over binary screenshots so locales share one source.
-   Hero **Docs** → [docs/README.md](../README.md); hero **i18n** → this page.
+   Keep all **four** diagrams plus captions (Proof / FAQ / Layout / `core/tree`).
+   Hero **Docs** → [docs/README.md](../README.md); hero **i18n** → this page;
+   hero **CI** → [scripts/README.md](../../scripts/README.md).
 
 ## Style
 

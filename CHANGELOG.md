@@ -24,6 +24,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - [MAINTAINERS.md](MAINTAINERS.md); Discussions; [CODEOWNERS](.github/CODEOWNERS); Dependabot security updates
 - Topics: `apache2` · `harnessing` · `offline-first` · `mermaid`; description mentions offline +100 pt and 8 locales
 - Issue/PR templates: Offline-first + Mermaid ×4 checklist hints; feature area `architecture / Mermaid`; SUPPORT Mermaid-drift tip; MAINTAINERS Offline-first; condensed Unreleased docs bullets
+- CONTRIBUTING / i18n how-to: Mermaid ×4 + caption sync; hero CI → scripts/README
 
 ## [0.1.0] - 2026-11-29
 
