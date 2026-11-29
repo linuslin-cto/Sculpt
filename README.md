@@ -103,7 +103,7 @@ Harnessing column, offline: [Proof](#proof) · **+100 pt** without touching weig
 | **Weights frozen** | All gains come from the system *around* the model · [fine-tune](#why-not-just-fine-tune) |
 | **Blind selection** | Improvers never see the grader — no GT leakage · `core/selection` · [Layout](#layout) · [Blind selection](docs/API_CONTRACT.md#blind-selection) |
 | **Go-native** | `BenchmarkAdapter` seams, single-binary CLIs, seconds-not-minutes tests · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Quick start](#quick-start) · [Layout](#layout) |
-| **Two recursion modes** | Parallel (`agg`) explores wider · sequential (`seq`) refines deeper · [Architecture](#parallel-explores--sequential-deepens) |
+| **Two recursion modes** | Parallel (`agg`) explores wider · sequential (`seq`) refines deeper · [Architecture](#parallel-explores--sequential-deepens) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **Explicit budgets** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
 | **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · offline demo · [Benchmarks](#benchmarks) · [EVAL](docs/EVAL.md) · [Proof](#proof) |
 | **Offline-first** | Prove **+100 pt** with zero API keys (`make self-evolution`) · [Proof](#proof) |

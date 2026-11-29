@@ -106,7 +106,7 @@ Colonne harnessing, offline : [Preuve](#preuve) · **+100 pt** sans toucher les 
 | **Poids gelés** | Tous les gains viennent du système *autour* du modèle · [fine-tuning](#pourquoi-pas-seulement-du-fine-tuning-) |
 | **Sélection aveugle** | L'improver ne voit pas le juge — pas de fuite GT · `core/selection` · [Layout](#layout) · [Blind selection](docs/API_CONTRACT.md#blind-selection) |
 | **Natif Go** | Seams `BenchmarkAdapter`, CLIs mono-binaire, tests en secondes · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Démarrage rapide](#démarrage-rapide) · [Layout](#layout) |
-| **Deux modes de récursion** | Parallèle (`agg`) explore · séquentiel (`seq`) approfondit · [Architecture](#le-parallèle-explore--le-séquentiel-approfondit) |
+| **Deux modes de récursion** | Parallèle (`agg`) explore · séquentiel (`seq`) approfondit · [Architecture](#le-parallèle-explore--le-séquentiel-approfondit) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **Budgets explicites** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
 | **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · demo offline · [Benchmarks](#benchmarks) · [EVAL](docs/EVAL.md) · [Preuve](#preuve) |
 | **Offline-first** | Prouve **+100 pt** sans clé API (`make self-evolution`) · [Preuve](#preuve) |

@@ -106,7 +106,7 @@ Harnessing-Spalte offline: [Nachweis](#nachweis) · **+100 pt** ohne Gewichtsanp
 | **Gewichte eingefroren** | Alle Gewinne kommen vom System *um* das Modell · [Fine-Tuning](#warum-nicht-nur-fine-tuning) |
 | **Blinde Auswahl** | Improver sieht den Judge nicht — kein GT-Leak · `core/selection` · [Layout](#layout) · [Blind selection](docs/API_CONTRACT.md#blind-selection) |
 | **Go-nativ** | `BenchmarkAdapter`-Seams, Single-Binary-CLIs, Tests in Sekunden · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Schnellstart](#schnellstart) · [Layout](#layout) |
-| **Zwei Rekursionsmodi** | Parallel (`agg`) exploriert · sequenziell (`seq`) vertieft · [Architektur](#parallel-exploriert--sequenziell-vertieft) |
+| **Zwei Rekursionsmodi** | Parallel (`agg`) exploriert · sequenziell (`seq`) vertieft · [Architektur](#parallel-exploriert--sequenziell-vertieft) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **Explizite Budgets** | `R=4k` Rollouts · `P=3k` Improver-Sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
 | **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · Offline-Demo · [Benchmarks](#benchmarks) · [EVAL](docs/EVAL.md) · [Nachweis](#nachweis) |
 | **Offline-first** | Beweist **+100 pt** ohne API-Keys (`make self-evolution`) · [Nachweis](#nachweis) |
