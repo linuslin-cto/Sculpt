@@ -254,6 +254,7 @@ Picos del paper en benches live (objetivos cualitativos, no gates de CI): WorkBu
 git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt
 go test ./...
+# optional: make help · make self-evolution · make ci-local
 
 # opcional: instalar CLIs en GOPATH/bin
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest

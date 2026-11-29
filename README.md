@@ -251,6 +251,7 @@ Details: [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md).
 git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt
 go test ./...
+# optional: make help · make self-evolution · make ci-local
 
 # optional: install CLIs onto GOPATH/bin (@latest or @v0.1.0)
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest

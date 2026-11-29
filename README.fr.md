@@ -254,6 +254,7 @@ Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBud
 git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt
 go test ./...
+# optional: make help · make self-evolution · make ci-local
 
 # optionnel : installer les CLIs dans GOPATH/bin
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest

@@ -251,6 +251,7 @@ go test ./demo -run TestSelfEvolution -count=1
 git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt
 go test ./...
+# optional: make help · make self-evolution · make ci-local
 
 # 可选：安装 CLI 到 GOPATH/bin（@latest 或 @v0.1.0）
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
