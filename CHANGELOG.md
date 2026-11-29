@@ -49,6 +49,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Status tables list multilingual READMEs (8 locales); i18n style guide notes Offline-first + hero badges
 - Layout tables link `go.mod` · `Makefile` · `.editorconfig` · `.gitattributes` · `.env.example` · `CITATION.cff` · `docs/` · `.github/` (CODEOWNERS); Community meta includes LICENSE; list `runs/`; i18n guide lists linked Layout paths
 - Hero jump links include Layout across locales
+- SUPPORT translations row lists the eight README locales
 
 ## [0.1.0] - 2026-11-29
 
