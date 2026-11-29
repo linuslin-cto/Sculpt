@@ -46,6 +46,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Quick-start zero-key path (×8) + CITATION keyword: `make self-evolution`
 - EVAL Make-first · CODEOWNERS / Dependabot tips for Offline-first gates
 - ROADMAP Offline/Local CI beats · MAINTAINERS first-hour: `make self-evolution`
+- Contributing (×8) + API_CONTRACT: first-hour / Related Offline `make self-evolution`
 - Status: Discussions · SECURITY · CITATION.cff · 8 locales · Mermaid ×4 · Dependabot · release · local CI
 - Why-teams Offline-first / +100 pt; SPDX `Apache-2.0`; Make targets (`self-evolution` · `demo` · `check` · `ci-local`)
 - Mermaid ×4 captions: PPC budgets → Proof · `--modes`/`agg`/`seq` ↔ FAQ · packages → Layout/`go.mod` · c1–c8 → `core/tree`

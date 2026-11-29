@@ -461,7 +461,7 @@ Si Sculpt ayuda a tu stack de agentes, [⭐ dale una estrella](https://github.co
 ## Contribuir
 
 Ver [CONTRIBUTING.md](CONTRIBUTING.md). Traducciones: [docs/i18n/README.md](docs/i18n/README.md).
-Primera hora: [Offline first](SUPPORT.md#offline-first). Antes del PR: `make ci-local` (o `scripts/ci-local.sh` / `.ps1`; ver `make help`).
+Primera hora: `make self-evolution` · [Offline first](SUPPORT.md#offline-first). Antes del PR: `make ci-local` (o `scripts/ci-local.sh` / `.ps1`; ver `make help`).
 
 ## Licencia
 

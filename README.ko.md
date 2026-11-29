@@ -460,7 +460,7 @@ Sculpt가 도움이 되었다면 [⭐ Star](https://github.com/linuslin-cto/Scul
 ## 기여
 
 [CONTRIBUTING.md](CONTRIBUTING.md) 참고. 번역은 [docs/i18n/README.md](docs/i18n/README.md).
-첫 시간: [Offline first](SUPPORT.md#offline-first). PR 전: `make ci-local` (또는 `scripts/ci-local.sh` / `.ps1`; `make help` 참고).
+첫 시간: `make self-evolution` · [Offline first](SUPPORT.md#offline-first). PR 전: `make ci-local` (또는 `scripts/ci-local.sh` / `.ps1`; `make help` 참고).
 
 ## 라이선스
 

@@ -455,7 +455,7 @@ If Sculpt helps your agent stack, [⭐ star the repo](https://github.com/linusli
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). For translations, follow [docs/i18n/README.md](docs/i18n/README.md).
-First hour: [Offline first](SUPPORT.md#offline-first). Before a PR: `make ci-local` (or `scripts/ci-local.sh` / `.ps1`; see `make help`).
+First hour: `make self-evolution` · [Offline first](SUPPORT.md#offline-first). Before a PR: `make ci-local` (or `scripts/ci-local.sh` / `.ps1`; see `make help`).
 
 ## License
 

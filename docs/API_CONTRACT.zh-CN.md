@@ -16,4 +16,5 @@ Go 框架的关键不变量（与递归 harnessing 方法对齐）：
 - [SETUP.zh-CN.md](SETUP.zh-CN.md) · [EVAL.zh-CN.md](EVAL.zh-CN.md) · [FAQ.zh-CN.md](FAQ.zh-CN.md) · [RELEASING.md](RELEASING.md)
 - 架构 Mermaid（PPC · modes · packages · c1–c8）：[README](../README.zh-CN.md#架构)
 - 多语言指南：[i18n/README.md](i18n/README.md) · 术语表：[i18n/glossary.zh-CN.md](i18n/glossary.zh-CN.md)
+- 离线优先：`make self-evolution` · [SUPPORT](../SUPPORT.md#offline-first)
 - 本地 CI：`make ci-local` · [`scripts/ci-local.*`](../scripts/README.md) · `make help`
