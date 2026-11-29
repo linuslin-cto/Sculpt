@@ -375,7 +375,7 @@ Repita o mesmo comando para **retomar**. Use uma nova raiz de saída ao mudar mo
 | `core/judge` · `eval` · `report` | Scores e Δ |
 | `demo` | Adapter / proposer determinístico |
 | `runs/` | Local output roots (gitignored — never commit) |
-| `.env.example` | Provider keys + `SCULPT_*` starter (copy → `.env`) |
+| [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) |
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | Superfícies OpenCode / Codex |
 | `cmd/sculpt*` | CLIs |

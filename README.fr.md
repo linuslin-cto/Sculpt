@@ -375,7 +375,7 @@ Répétez la même commande pour **reprendre**. Utilisez une nouvelle racine de 
 | `core/judge` · `eval` · `report` | Scores et Δ |
 | `demo` | Adapter / proposer déterministe |
 | `runs/` | Local output roots (gitignored — never commit) |
-| `.env.example` | Provider keys + `SCULPT_*` starter (copy → `.env`) |
+| [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) |
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | Surfaces OpenCode / Codex |
 | `cmd/sculpt*` | CLIs |

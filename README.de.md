@@ -375,7 +375,7 @@ Denselben Befehl wiederholen zum **Fortsetzen**. Bei Modell- oder Task-Änderung
 | `core/judge` · `eval` · `report` | Scores und Δ |
 | `demo` | Deterministischer Adapter / Proposer |
 | `runs/` | Local output roots (gitignored — never commit) |
-| `.env.example` | Provider keys + `SCULPT_*` starter (copy → `.env`) |
+| [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) |
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | OpenCode- / Codex-Oberflächen |
 | `cmd/sculpt*` | CLIs |
