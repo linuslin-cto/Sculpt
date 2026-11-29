@@ -222,6 +222,8 @@ Picos do paper em benches live (alvos qualitativos, não gates de CI): WorkBuddy
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready |
 | Adapters JobBench / LAB / WorkBuddy | ✅ Wired |
 | Live Execute via OpenCode / Codex | ⏳ Precisa de checkouts + credenciais |
+| CI local (`scripts/ci-local.*` · `make ci-local`) | ✅ Ready |
+| GitHub Actions workflow | ⏳ Aguarda escopo `workflow` do token |
 
 ## Instalação
 

@@ -33,7 +33,11 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
 
 # 可选：GNU Make 快捷命令（make help）
 make self-evolution
-# make test · make demo · make check · make fmt · make vet
+# make test · make demo · make check · make fmt · make vet · make ci-local
+
+# 一键本地 CI（与草稿 Actions workflow 同等门禁）
+# bash scripts/ci-local.sh
+# powershell -File scripts/ci-local.ps1
 ```
 
 模块路径：`github.com/linuslin-cto/Sculpt`。确定性 demo **不需要** 云登录。

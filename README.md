@@ -219,6 +219,8 @@ Details: [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md).
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready |
 | JobBench / LAB / WorkBuddy adapters | ✅ Wired |
 | Live Execute via OpenCode / Codex | ⏳ Needs checkouts + credentials |
+| Local CI (`scripts/ci-local.*` · `make ci-local`) | ✅ Ready |
+| GitHub Actions workflow | ⏳ Awaits token `workflow` scope |
 
 ## Install
 

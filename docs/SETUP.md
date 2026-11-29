@@ -33,7 +33,11 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
 
 # optional: GNU Make shortcuts (make help)
 make self-evolution
-# make test · make demo · make check · make fmt · make vet
+# make test · make demo · make check · make fmt · make vet · make ci-local
+
+# one-shot local CI (same gates as the draft Actions workflow)
+# bash scripts/ci-local.sh
+# powershell -File scripts/ci-local.ps1
 ```
 
 Module path: `github.com/linuslin-cto/Sculpt`. No cloud login is required for the deterministic demo.

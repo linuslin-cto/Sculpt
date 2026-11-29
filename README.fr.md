@@ -222,6 +222,8 @@ Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBud
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready |
 | Adapters JobBench / LAB / WorkBuddy | ✅ Wired |
 | Live Execute via OpenCode / Codex | ⏳ Checkouts + credentials requis |
+| CI local (`scripts/ci-local.*` · `make ci-local`) | ✅ Ready |
+| GitHub Actions workflow | ⏳ En attente du scope `workflow` du token |
 
 ## Installation
 

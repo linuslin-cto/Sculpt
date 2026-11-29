@@ -219,6 +219,8 @@ go test ./demo -run TestSelfEvolution -count=1
 | CLI：`sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 可用 |
 | JobBench / LAB / WorkBuddy 适配器 | ✅ 已接线 |
 | OpenCode / Codex 在线 Execute | ⏳ 需 checkout + 凭证 |
+| 本地 CI（`scripts/ci-local.*` · `make ci-local`） | ✅ 可用 |
+| GitHub Actions workflow | ⏳ 等待 token `workflow` 权限 |
 
 ## 安装
 
