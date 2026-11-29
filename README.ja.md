@@ -153,6 +153,22 @@ flowchart TB
 |------|--------------|----------------------|
 | system prompt · guardrails · memory · skills | tool guidance · scripts | subagents · plugins |
 
+`mermaid
+flowchart LR
+  subgraph C["コンテキスト"]
+    c1["system prompt"] --- c2["guardrails"]
+    c2 --- c3["memory"]
+    c3 --- c4["skills"]
+  end
+  subgraph T["ツールループ"]
+    c5["tool guidance"] --- c6["scripts"]
+  end
+  subgraph O["オーケストレーション"]
+    c7["subagents"] --- c8["plugins"]
+  end
+  C --- T --- O
+`
+
 ## 目次
 
 - [なぜ Sculpt か](#なぜ-sculpt-か)

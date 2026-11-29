@@ -154,6 +154,22 @@ Alinhados ao paper — a superfície que o Sculpt lê, escreve e valida:
 |----------|---------------------|--------------|
 | system prompt · guardrails · memory · skills | tool guidance · scripts | subagents · plugins |
 
+`mermaid
+flowchart LR
+  subgraph C["Contexto"]
+    c1["system prompt"] --- c2["guardrails"]
+    c2 --- c3["memory"]
+    c3 --- c4["skills"]
+  end
+  subgraph T["Loop de ferramentas"]
+    c5["tool guidance"] --- c6["scripts"]
+  end
+  subgraph O["Orquestração"]
+    c7["subagents"] --- c8["plugins"]
+  end
+  C --- T --- O
+`
+
 ## Conteúdo
 
 - [Por que Sculpt](#por-que-sculpt)

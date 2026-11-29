@@ -151,6 +151,22 @@ Sculpt 读写并校验的装具表面（与方法论文对齐）：
 |--------|--------|------|
 | system prompt · guardrails · memory · skills | tool guidance · scripts | subagents · plugins |
 
+```mermaid
+flowchart LR
+  subgraph C["上下文"]
+    c1["system prompt"] --- c2["guardrails"]
+    c2 --- c3["memory"]
+    c3 --- c4["skills"]
+  end
+  subgraph T["工具环"]
+    c5["tool guidance"] --- c6["scripts"]
+  end
+  subgraph O["编排"]
+    c7["subagents"] --- c8["plugins"]
+  end
+  C --- T --- O
+```
+
 ## 目录
 
 - [为什么选 Sculpt](#为什么选-sculpt)

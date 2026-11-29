@@ -151,6 +151,22 @@ The surface Sculpt reads, writes, and validates (aligned with the method paper):
 |---------|-----------|---------------|
 | system prompt · guardrails · memory · skills | tool guidance · scripts | subagents · plugins |
 
+```mermaid
+flowchart LR
+  subgraph C["Context"]
+    c1["system prompt"] --- c2["guardrails"]
+    c2 --- c3["memory"]
+    c3 --- c4["skills"]
+  end
+  subgraph T["Tool loop"]
+    c5["tool guidance"] --- c6["scripts"]
+  end
+  subgraph O["Orchestration"]
+    c7["subagents"] --- c8["plugins"]
+  end
+  C --- T --- O
+```
+
 ## Contents
 
 - [Why teams pick Sculpt](#why-teams-pick-sculpt)
