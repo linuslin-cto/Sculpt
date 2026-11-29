@@ -19,7 +19,7 @@ Latest release: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.
 
 ## Start here
 
-Pick a first doc by job — overview, install, FAQ, eval contract, or Offline-first.
+Pick a first doc by job — overview, install, FAQ, eval contract, Offline-first, or [papers](papers/README.md).
 
 | Doc | Why |
 |-----|-----|

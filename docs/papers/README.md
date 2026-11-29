@@ -1,6 +1,6 @@
 # Paper notes
 
-Method notes for **Harness²** (Sculpt’s inspiration). Product docs: [docs hub](../README.md) · Offline proof: `make self-evolution` · [SUPPORT · Offline first](../../SUPPORT.md#offline-first).
+Method notes for **Harness²** (Sculpt’s inspiration). Product docs: [docs hub](../README.md) · Offline proof: `make self-evolution` · [SUPPORT · Offline first](../../SUPPORT.md#offline-first) · contracts: [EVAL](../EVAL.md) · [API](../API_CONTRACT.md).
 
 | Resource | Description |
 |----------|-------------|
