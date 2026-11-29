@@ -40,6 +40,7 @@ artifacts under `runs/`.
 
 ## Code style
 
+- Follow [`.editorconfig`](.editorconfig) (UTF-8 · LF · Go tabs · Markdown/YAML spaces).
 - Keep public names and CLI flags stable; rename only with a clear migration note.
 - Prefer small helpers over deep abstraction.
 - Never log or persist secrets; scrub env in judge/score paths when dumping context.
