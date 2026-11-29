@@ -277,7 +277,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 Cada CLI admite `--help` para flags y semántica de reanudación.
 
-Targets de conveniencia (GNU Make): `make test` · `make self-evolution` · `make demo` · `make check`.
+Targets de conveniencia (GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check`.
 
 ## Benchmarks
 
