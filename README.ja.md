@@ -388,7 +388,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `core/tree` | c1–c8 ハーネス面 |
 | `core/spec` | BenchSpec + アダプタシーム |
 | `core/ledger` | `R=4k` / `P=3k` 恒等式 · [API contract](docs/API_CONTRACT.md#budget-identity) |
-| `core/recursion` | 並列 + 直列 PPC |
+| `core/recursion` | 並列 + 直列 PPC · [アーキテクチャ](#アーキテクチャ) |
 | `core/selection` | 盲目選択 + 反省 · [API contract](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | 名前空間 · ストリーム · ドメイン |
 | `core/library` | ドメイン別経験ストア · [API contract](docs/API_CONTRACT.md#library) |

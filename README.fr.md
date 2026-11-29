@@ -389,7 +389,7 @@ Répétez la même commande pour **reprendre**. Utilisez une nouvelle racine de 
 | `core/tree` | Surface harness c1–c8 |
 | `core/spec` | BenchSpec + seam adapter |
 | `core/ledger` | Identité `R=4k` / `P=3k` · [API contract](docs/API_CONTRACT.md#budget-identity) |
-| `core/recursion` | PPC parallèle + séquentielle |
+| `core/recursion` | PPC parallèle + séquentielle · [Architecture](#architecture) |
 | `core/selection` | Choix aveugle + réflexion · [API contract](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | Namespaces · streams · domaines |
 | `core/library` | Store d'expérience par domaine · [API contract](docs/API_CONTRACT.md#library) |

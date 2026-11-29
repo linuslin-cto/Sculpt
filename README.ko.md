@@ -388,7 +388,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | `core/tree` | c1–c8 하네스 표면 |
 | `core/spec` | BenchSpec + 어댑터 시임 |
 | `core/ledger` | `R=4k` / `P=3k` 항등식 · [API contract](docs/API_CONTRACT.md#budget-identity) |
-| `core/recursion` | 병렬 + 순차 PPC |
+| `core/recursion` | 병렬 + 순차 PPC · [아키텍처](#아키텍처) |
 | `core/selection` | 맹목 선택 + 성찰 · [API contract](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | 네임스페이스 · 스트림 · 도메인 |
 | `core/library` | 도메인별 경험 저장소 · [API contract](docs/API_CONTRACT.md#library) |
