@@ -104,7 +104,7 @@
 | **双递归模式** | 并行（`agg`）更宽探索 · 串行（`seq`）更深精炼 |
 | **显式预算** | `R=4k` rollout · `P=3k` 改进会话 |
 | **基准就绪** | JobBench · LAB · WorkBuddy-Bench · 离线 demo |
-| **离线优先** | 零 API Key 证明 **+100 pt**（`TestSelfEvolution`） |
+| **离线优先** | 零 API Key 证明 **+100 pt**（`make self-evolution`） |
 
 ## 架构
 

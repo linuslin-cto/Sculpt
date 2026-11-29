@@ -107,7 +107,7 @@ e melhora o harness com dois loops aninhados — o mesmo método de
 | **Dois modos de recursão** | Paralelo (`agg`) explora · sequencial (`seq`) aprofunda |
 | **Orçamentos explícitos** | `R=4k` rollouts · `P=3k` improver sessions |
 | **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · demo offline |
-| **Offline-first** | Prova **+100 pt** sem API keys (`TestSelfEvolution`) |
+| **Offline-first** | Prova **+100 pt** sem API keys (`make self-evolution`) |
 
 ## Arquitetura
 

@@ -107,7 +107,7 @@ fix; zwei verschachtelte Schleifen verbessern das Harness — dieselbe Methode w
 | **Zwei Rekursionsmodi** | Parallel (`agg`) exploriert · sequenziell (`seq`) vertieft |
 | **Explizite Budgets** | `R=4k` Rollouts · `P=3k` Improver-Sessions |
 | **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · Offline-Demo |
-| **Offline-first** | Beweist **+100 pt** ohne API-Keys (`TestSelfEvolution`) |
+| **Offline-first** | Beweist **+100 pt** ohne API-Keys (`make self-evolution`) |
 
 ## Architektur
 

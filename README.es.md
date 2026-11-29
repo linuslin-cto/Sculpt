@@ -107,7 +107,7 @@ y mejora el harness con dos bucles anidados — el mismo método que
 | **Dos modos de recursión** | Paralelo (`agg`) explora · secuencial (`seq`) profundiza |
 | **Presupuestos explícitos** | `R=4k` rollouts · `P=3k` improver sessions |
 | **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · demo offline |
-| **Offline-first** | Demuestra **+100 pt** sin API keys (`TestSelfEvolution`) |
+| **Offline-first** | Demuestra **+100 pt** sin API keys (`make self-evolution`) |
 
 ## Arquitectura
 
