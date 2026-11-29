@@ -259,7 +259,7 @@ Picos del paper en benches live (objetivos cualitativos, no gates de CI): WorkBu
 | Live Execute vía OpenCode / Codex | ⏳ Necesita checkouts + credenciales |
 | CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled |
-| Cite this repository (`CITATION.cff`) | ✅ Ready · [Citación](#citación) |
+| Cite this repository (`CITATION.cff`) | ✅ Ready · [Cita](#cita) |
 | READMEs multilingües | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
 | Mermaid de arquitectura (×4) | ✅ PPC · modes · packages · c1–c8 · [Arquitectura](#arquitectura) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
