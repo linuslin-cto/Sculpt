@@ -368,6 +368,7 @@ Repeat the same command to **resume**. Use a fresh output root when changing mod
 | `core/judge` · `eval` · `report` | Scores and Δ |
 | `demo` | Deterministic adapter / proposer |
 | `runs/` | Local output roots (gitignored — never commit) |
+| `.env.example` | Provider keys + `SCULPT_*` starter (copy → `.env`) |
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | OpenCode / Codex surfaces |
 | `cmd/sculpt*` | CLIs |

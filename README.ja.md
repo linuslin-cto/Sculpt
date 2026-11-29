@@ -374,6 +374,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `core/judge` · `eval` · `report` | スコアと Δ |
 | `demo` | 決定的アダプタ / proposer |
 | `runs/` | Local output roots (gitignored — never commit) |
+| `.env.example` | Provider keys + `SCULPT_*` starter (copy → `.env`) |
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | OpenCode / Codex 面 |
 | `cmd/sculpt*` | CLI |
