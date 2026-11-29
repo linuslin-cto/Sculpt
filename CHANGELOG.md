@@ -10,6 +10,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 - Install docs note `@v0.1.0` pin beside `@latest`; Status tables link the release
 - Document `go install` for all five `cmd/sculpt*` CLIs in README / SETUP
+- Related / SUPPORT link the [v0.1.0 release](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0); repo homepage → arXiv method paper
 
 ## [0.1.0] - 2026-11-29
 
