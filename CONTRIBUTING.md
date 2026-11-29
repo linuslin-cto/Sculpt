@@ -50,6 +50,9 @@ artifacts under `runs/`.
 ## Issues & PRs
 
 - See [SUPPORT.md](SUPPORT.md) for where to ask questions vs. report bugs.
+- Issues use the GitHub forms under `.github/ISSUE_TEMPLATE/`.
+- PRs use [`.github/pull_request_template.md`](.github/pull_request_template.md)
+  — fill Summary + Test plan checkboxes.
 - Describe the problem or goal, what you changed, and how you tested.
 - Link related issues when applicable.
 - For live-bench work, say which substrate (`oc` / `cx`) and whether credentials
