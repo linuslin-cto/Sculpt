@@ -107,7 +107,7 @@
 
 ```mermaid
 flowchart LR
-  subgraph Task["タスクレベル再帰"]
+  subgraph Task["タスクレベル · PPC · R=4k / P=3k"]
     H0["ベースハーネス H₀"] --> EXE["実行器 A"]
     EXE --> E0["参照実行 e⁰"]
     E0 --> PROP["Propose<br/>不変 + ドメイン編集"]
@@ -116,7 +116,7 @@ flowchart LR
     COMP --> Hstar["採用ハーネス H*"]
   end
 
-  subgraph Level["ハーネス化レベル再帰"]
+  subgraph Level["ハーネス化レベル · domain library"]
     Hstar --> REFL["Reflect + 経験"]
     REFL --> LIB["ドメインライブラリ R"]
     LIB -.->|"次の Propose を導く"| PROP

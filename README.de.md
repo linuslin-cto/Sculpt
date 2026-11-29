@@ -108,7 +108,7 @@ fix; zwei verschachtelte Schleifen verbessern das Harness — dieselbe Methode w
 
 ```mermaid
 flowchart LR
-  subgraph Task["Rekursion auf Task-Ebene"]
+  subgraph Task["Task-Ebene · PPC · R=4k / P=3k"]
     H0["Basis-Harness H₀"] --> EXE["Executor A"]
     EXE --> E0["Referenzausführung e⁰"]
     E0 --> PROP["Propose<br/>invariante + Domain-Edits"]
@@ -117,7 +117,7 @@ flowchart LR
     COMP --> Hstar["Adoptiertes Harness H*"]
   end
 
-  subgraph Level["Rekursion auf Harnessing-Ebene"]
+  subgraph Level["Harnessing-Ebene · domain library"]
     Hstar --> REFL["Reflect + Experience"]
     REFL --> LIB["Domain-Library R"]
     LIB -.->|"führt nächstes Propose"| PROP

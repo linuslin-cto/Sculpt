@@ -108,7 +108,7 @@ y mejora el harness con dos bucles anidados — el mismo método que
 
 ```mermaid
 flowchart LR
-  subgraph Task["Recursión a nivel de tarea"]
+  subgraph Task["Nivel tarea · PPC · R=4k / P=3k"]
     H0["Harness base H₀"] --> EXE["Ejecutor A"]
     EXE --> E0["Ejecución de referencia e⁰"]
     E0 --> PROP["Propose<br/>edits invariantes + de dominio"]
@@ -117,7 +117,7 @@ flowchart LR
     COMP --> Hstar["Harness adoptado H*"]
   end
 
-  subgraph Level["Recursión a nivel de harnessing"]
+  subgraph Level["Nivel harnessing · domain library"]
     Hstar --> REFL["Reflect + experiencia"]
     REFL --> LIB["Library de dominio R"]
     LIB -.->|"guía el siguiente Propose"| PROP

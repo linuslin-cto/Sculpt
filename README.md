@@ -105,7 +105,7 @@ typed seams, fast tests, resume-safe CLIs, and a measurable base → refined **�
 
 ```mermaid
 flowchart LR
-  subgraph Task["Task-level recursion"]
+  subgraph Task["Task-level · PPC · R=4k / P=3k"]
     H0["Base harness H₀"] --> EXE["Executor A"]
     EXE --> E0["Reference execution e⁰"]
     E0 --> PROP["Propose<br/>invariant + domain edits"]
@@ -114,7 +114,7 @@ flowchart LR
     COMP --> Hstar["Adopted harness H*"]
   end
 
-  subgraph Level["Harnessing-level recursion"]
+  subgraph Level["Harnessing-level · domain library"]
     Hstar --> REFL["Reflect + experience"]
     REFL --> LIB["Domain library R"]
     LIB -.->|"guides next Propose"| PROP

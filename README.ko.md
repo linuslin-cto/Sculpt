@@ -107,7 +107,7 @@
 
 ```mermaid
 flowchart LR
-  subgraph Task["과제 수준 재귀"]
+  subgraph Task["과제 수준 · PPC · R=4k / P=3k"]
     H0["베이스 하네스 H₀"] --> EXE["실행기 A"]
     EXE --> E0["참조 실행 e⁰"]
     E0 --> PROP["Propose<br/>불변 + 도메인 편집"]
@@ -116,7 +116,7 @@ flowchart LR
     COMP --> Hstar["채택 하네스 H*"]
   end
 
-  subgraph Level["하네싱 수준 재귀"]
+  subgraph Level["하네싱 수준 · domain library"]
     Hstar --> REFL["Reflect + 경험"]
     REFL --> LIB["도메인 라이브러리 R"]
     LIB -.->|"다음 Propose 안내"| PROP

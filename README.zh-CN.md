@@ -105,7 +105,7 @@
 
 ```mermaid
 flowchart LR
-  subgraph Task["任务级递归"]
+  subgraph Task["任务级 · PPC · R=4k / P=3k"]
     H0["基线装具 H₀"] --> EXE["执行器 A"]
     EXE --> E0["参考执行 e⁰"]
     E0 --> PROP["提出<br/>不变性 + 领域编辑"]
@@ -114,7 +114,7 @@ flowchart LR
     COMP --> Hstar["采纳装具 H*"]
   end
 
-  subgraph Level["装具化级递归"]
+  subgraph Level["装具化级 · domain library"]
     Hstar --> REFL["反思 + 经验"]
     REFL --> LIB["领域库 R"]
     LIB -.->|"指导下一轮 Propose"| PROP

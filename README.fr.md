@@ -108,7 +108,7 @@ fixes ; deux boucles imbriquées améliorent le harness — la même méthode qu
 
 ```mermaid
 flowchart LR
-  subgraph Task["Récursion niveau tâche"]
+  subgraph Task["Niveau tâche · PPC · R=4k / P=3k"]
     H0["Harness de base H₀"] --> EXE["Exécuteur A"]
     EXE --> E0["Exécution de référence e⁰"]
     E0 --> PROP["Propose<br/>édits invariants + domaine"]
@@ -117,7 +117,7 @@ flowchart LR
     COMP --> Hstar["Harness adopté H*"]
   end
 
-  subgraph Level["Récursion niveau harnessing"]
+  subgraph Level["Niveau harnessing · domain library"]
     Hstar --> REFL["Reflect + expérience"]
     REFL --> LIB["Library de domaine R"]
     LIB -.->|"guide le prochain Propose"| PROP
