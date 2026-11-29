@@ -501,14 +501,14 @@ Sculpt が役に立ったら [⭐ Star](https://github.com/linuslin-cto/Sculpt) 
 
 ## 貢献
 
-PR 前: `make ci-local` · ガイド: [CONTRIBUTING.md](CONTRIBUTING.md) · 脆弱性: [SECURITY.md](SECURITY.md)。
+PR 前: `make ci-local` · ガイド: [CONTRIBUTING.md](CONTRIBUTING.md) · 脆弱性: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md)。
 
 [CONTRIBUTING.md](CONTRIBUTING.md) を参照。翻訳は [docs/i18n/README.md](docs/i18n/README.md)。
 最初の 1 時間: `make self-evolution` · [Offline first](SUPPORT.md#offline-first)。PR 前: `make ci-local`（または `scripts/ci-local.sh` / `.ps1`；`make help` 参照）。
 
 ## ライセンス
 
-条件: [LICENSE](LICENSE) · サードパーティ: [NOTICE](NOTICE)。
+条件: [LICENSE](LICENSE) · サードパーティ: [NOTICE](NOTICE) · method notes: [papers](docs/papers/README.md)。
 
 Apache **2.0**（`Apache-2.0`）— [LICENSE](LICENSE) · [NOTICE](NOTICE)。
 

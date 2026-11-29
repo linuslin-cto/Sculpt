@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- Contributing / License / SUPPORT Offline · papers discoverability
 - Why-teams / Benchmarks / Experiments / Community / Quick start · Status papers row · SUPPORT / feature template
 - Status / Layout Community meta / CoC / SECURITY / i18n / make help · papers discoverability (×8 locales)
 - Issue contact + PR template · CHANGELOG / `.env.example` · EN paper extract header → papers index

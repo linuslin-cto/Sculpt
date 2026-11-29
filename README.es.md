@@ -502,14 +502,14 @@ Si Sculpt ayuda a tu stack de agentes, [⭐ dale una estrella](https://github.co
 
 ## Contribuir
 
-Antes de un PR: `make ci-local` · guía: [CONTRIBUTING.md](CONTRIBUTING.md) · vulns: [SECURITY.md](SECURITY.md).
+Antes de un PR: `make ci-local` · guía: [CONTRIBUTING.md](CONTRIBUTING.md) · vulns: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md).
 
 Ver [CONTRIBUTING.md](CONTRIBUTING.md). Traducciones: [docs/i18n/README.md](docs/i18n/README.md).
 Primera hora: `make self-evolution` · [Offline first](SUPPORT.md#offline-first). Antes del PR: `make ci-local` (o `scripts/ci-local.sh` / `.ps1`; ver `make help`).
 
 ## Licencia
 
-Términos: [LICENSE](LICENSE) · terceros: [NOTICE](NOTICE).
+Términos: [LICENSE](LICENSE) · terceros: [NOTICE](NOTICE) · method notes: [papers](docs/papers/README.md).
 
 Apache **2.0** (`Apache-2.0`) — ver [LICENSE](LICENSE) · [NOTICE](NOTICE).
 

@@ -41,4 +41,4 @@ make demo
 # also: make help · make ci-local
 ```
 
-See [README.md](README.md#proof) · [FAQ](docs/FAQ.md) · glossary term [Offline-first](docs/i18n/glossary.md).
+See [README.md](README.md#proof) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md) · glossary term [Offline-first](docs/i18n/glossary.md).
