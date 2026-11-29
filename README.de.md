@@ -425,7 +425,7 @@ Denselben Befehl wiederholen zum **Fortsetzen** ([API contract](docs/API_CONTRAC
 
 Guide: [docs/i18n/README.md](docs/i18n/README.md) · Glossar: [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 
-**Regel:** Befehle, Pfade, Flags und `SCULPT_*`-Namen nicht übersetzen.
+**Regel:** Befehle, Pfade, Flags und `SCULPT_*`-Namen nicht übersetzen · [i18n](docs/i18n/README.md).
 Status führt dies als **Mehrsprachige READMEs · 8 Locales** · **Architektur-Mermaid (×4)** · Offline-first (`make self-evolution`) · [Status](#status) · [Architektur](#architektur) · [Nachweis](#nachweis).
 
 ## Verwandtes

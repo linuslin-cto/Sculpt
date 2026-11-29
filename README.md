@@ -418,7 +418,7 @@ Repeat the same command to **resume** ([API contract](docs/API_CONTRACT.md#resum
 
 Contributor guide: [docs/i18n/README.md](docs/i18n/README.md) · glossary: [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 
-**Rule:** keep commands, paths, flags, and `SCULPT_*` names untranslated.
+**Rule:** keep commands, paths, flags, and `SCULPT_*` names untranslated · [i18n](docs/i18n/README.md).
 Status tracks this as **Multilingual READMEs · 8 locales** · **Architecture Mermaid (×4)** · Offline-first (`make self-evolution`) · [Status](#status) · [Architecture](#architecture) · [Proof](#proof).
 
 ## Related
