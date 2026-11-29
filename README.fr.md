@@ -374,8 +374,8 @@ Diagramme + FAQ : [Architecture · modes](#le-parallèle-explore--le-séquentiel
 | `SCULPT_PHASE_WIDTH` | Concurrence Propose/rollout (défaut `2`) · [API contract](docs/API_CONTRACT.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | Tentatives de transport (défaut `2`) |
 | `SCULPT_IMPROVER_MODEL` | Id modèle improver (préfixe provider pour OpenCode) · [SETUP](docs/SETUP.md) |
-| `SCULPT_SOLVER_MODEL` | Modèle solver pour l'execute live |
-| `SCULPT_JUDGE_MODEL` | Id modèle judge live |
+| `SCULPT_SOLVER_MODEL` | Modèle solver pour l'execute live · [SETUP](docs/SETUP.md) |
+| `SCULPT_JUDGE_MODEL` | Id modèle judge live · [SETUP](docs/SETUP.md) |
 | `SCULPT_RUNS_DIR` | Remplace la racine des runs · [API contract](docs/API_CONTRACT.md#env) |
 
 Liste complète et provider keys : [docs/SETUP.md](docs/SETUP.md) · modèle [`.env.example`](.env.example). Clés live seulement après `make self-evolution` · [Offline first](SUPPORT.md#offline-first).
