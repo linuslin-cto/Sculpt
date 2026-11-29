@@ -31,3 +31,6 @@ after a fix is available.
 Never commit `.env`, API keys, or tokens. Use the gitignored `.env` file and
 prefer environment variables in CI. Local run artifacts under `runs/` may contain
 task context — treat them as sensitive.
+
+Prove the offline **+100 pt** contract with zero keys before enabling live
+substrates — see [SUPPORT · Offline first](SUPPORT.md#offline-first).
