@@ -33,4 +33,5 @@ prefer environment variables in CI. Local run artifacts under `runs/` may contai
 task context — treat them as sensitive.
 
 Prove the offline **+100 pt** contract with zero keys before enabling live
-substrates — see [SUPPORT · Offline first](SUPPORT.md#offline-first).
+substrates — `make self-evolution` or `make ci-local` (see `make help`);
+[SUPPORT · Offline first](SUPPORT.md#offline-first).

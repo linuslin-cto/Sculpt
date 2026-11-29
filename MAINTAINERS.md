@@ -11,7 +11,7 @@
 - Conduct: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
 
 Pull requests are welcome. Prefer focused changes and the local CI gate
-(`scripts/ci-local.sh` / `scripts/ci-local.ps1` or `make ci-local`).
+(`make ci-local` / `scripts/ci-local.sh` / `scripts/ci-local.ps1`; see `make help`).
 First-hour path: [SUPPORT · Offline first](SUPPORT.md#offline-first).
 
 Cutting a release: follow [docs/RELEASING.md](docs/RELEASING.md).
