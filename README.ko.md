@@ -248,7 +248,7 @@ make self-evolution
 
 | 영역 | 상태 |
 |------|------|
-| 오프라인 demo + Propose–Probe–Compose | ✅ Ready |
+| 오프라인 demo + Propose–Probe–Compose | ✅ Ready · [실증](#실증) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready |
 | Resume / selection failure / rejudge-merge | ✅ Tested |
 | 자기 진화 평가(`make self-evolution` · `TestSelfEvolution*`) | ✅ 오프라인 **+100 pt** · [실증](#실증) |

@@ -246,7 +246,7 @@ Method-paper peaks on live benches (qualitative targets, not CI gates): WorkBudd
 
 | Area | State |
 |------|--------|
-| Offline demo + Propose–Probe–Compose | ✅ Ready |
+| Offline demo + Propose–Probe–Compose | ✅ Ready · [Proof](#proof) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready |
 | Resume / selection failure / rejudge-merge | ✅ Tested |
 | Self-evolution eval (`make self-evolution` · `TestSelfEvolution*`) | ✅ **+100 pt** offline · [Proof](#proof) |

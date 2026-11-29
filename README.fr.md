@@ -249,7 +249,7 @@ Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBud
 
 | Domaine | État |
 |---------|------|
-| Demo offline + Propose–Probe–Compose | ✅ Ready |
+| Demo offline + Propose–Probe–Compose | ✅ Ready · [Preuve](#preuve) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready |
 | Resume / selection failure / rejudge-merge | ✅ Tested |
 | Eval d'auto-évolution (`make self-evolution` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Preuve](#preuve) |

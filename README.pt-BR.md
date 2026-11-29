@@ -249,7 +249,7 @@ Picos do paper em benches live (alvos qualitativos, não gates de CI): WorkBuddy
 
 | Área | Estado |
 |------|--------|
-| Demo offline + Propose–Probe–Compose | ✅ Ready |
+| Demo offline + Propose–Probe–Compose | ✅ Ready · [Prova](#prova) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready |
 | Resume / selection failure / rejudge-merge | ✅ Tested |
 | Eval de autoevolução (`make self-evolution` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Prova](#prova) |
