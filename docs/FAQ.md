@@ -49,3 +49,4 @@ Use GitHub **Cite this repository** ([CITATION.cff](../CITATION.cff)) and the Bi
 ## Where should I ask for help?
 
 See [SUPPORT.md](../SUPPORT.md). Security issues go to [SECURITY.md](../SECURITY.md), not public issues.
+Maintainers are listed in [MAINTAINERS.md](../MAINTAINERS.md).

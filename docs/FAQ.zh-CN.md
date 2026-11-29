@@ -49,3 +49,4 @@ bash scripts/ci-local.sh
 ## 去哪里求助？
 
 见 [SUPPORT.md](../SUPPORT.md)。安全问题走 [SECURITY.md](../SECURITY.md)，不要开公开 Issue。
+维护者名单见 [MAINTAINERS.md](../MAINTAINERS.md)。

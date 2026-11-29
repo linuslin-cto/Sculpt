@@ -72,6 +72,10 @@ Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 See [SECURITY.md](SECURITY.md) for private vulnerability reporting. Never paste
 secrets into issues or PRs.
 
+## Maintainers
+
+See [MAINTAINERS.md](MAINTAINERS.md).
+
 ## License
 
 By contributing, you agree that your contributions are licensed under the
