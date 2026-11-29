@@ -40,7 +40,7 @@ make demo
 
 ## 为什么我 fork 上的 Actions CI 不跑？
 
-`.github/workflows/` 在发布 token 具备 `workflow` 权限前可能仅留在本地。请本地跑同等检查：
+`.github/workflows/` 在发布 token 具备 `workflow` 权限前可能仅留在本地（[ROADMAP](ROADMAP.md)）。请本地跑同等检查（[scripts/README.md](../scripts/README.md)）：
 
 ```bash
 make ci-local
