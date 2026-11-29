@@ -25,11 +25,13 @@
 
 ## Offline first
 
-Most demos and unit tests need **no API keys**:
+Most demos and unit tests need **no API keys** (prove the **+100 pt** contract before live benches):
 
 ```bash
 go test ./demo -run TestSelfEvolution -count=1
-go run ./cmd/sculpt-demo --k 2
+# or: make self-evolution
+go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
+# or: make demo
 ```
 
-See [README.md](README.md) for the full CLI map.
+See [README.md](README.md#proof) · [FAQ](docs/FAQ.md) · glossary term [Offline-first](docs/i18n/glossary.md).

@@ -229,7 +229,7 @@ go test ./demo -run TestSelfEvolution -count=1
 | PPC 1회 후 | **100%** |
 | Δ | **+100 pt** |
 
-라이브 벤치 논문 피크(정성 목표, CI 게이트 아님): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md).
+라이브 벤치 논문 피크(정성 목표, CI 게이트 아님): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · [SUPPORT · Offline first](SUPPORT.md#offline-first).
 
 ## 상태
 
@@ -402,7 +402,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | Deutsch | [README.de.md](README.de.md) |
 | Português (BR) | [README.pt-BR.md](README.pt-BR.md) |
 
-가이드: [docs/i18n/README.md](docs/i18n/README.md) · 용어집: [glossary.md](docs/i18n/glossary.md).
+가이드: [docs/i18n/README.md](docs/i18n/README.md) · 용어집: [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 
 **규칙:** 명령, 경로, 플래그, `SCULPT_*` 이름은 번역하지 마세요.
 Status는 **다국어 README · 8 locales**로 추적합니다.

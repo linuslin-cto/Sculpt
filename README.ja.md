@@ -229,7 +229,7 @@ go test ./demo -run TestSelfEvolution -count=1
 | 1 回の PPC 後 | **100%** |
 | Δ | **+100 pt** |
 
-ライブベンチの論文ピーク（定性目標、CI ゲートではない）：WorkBuddy **+11.5**、JobBench **+4.5**、LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md)。
+ライブベンチの論文ピーク（定性目標、CI ゲートではない）：WorkBuddy **+11.5**、JobBench **+4.5**、LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · [SUPPORT · Offline first](SUPPORT.md#offline-first)。
 
 ## ステータス
 
@@ -402,7 +402,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | Deutsch | [README.de.md](README.de.md) |
 | Português (BR) | [README.pt-BR.md](README.pt-BR.md) |
 
-ガイド：[docs/i18n/README.md](docs/i18n/README.md) · 用語集：[glossary.md](docs/i18n/glossary.md)。
+ガイド：[docs/i18n/README.md](docs/i18n/README.md) · 用語集：[glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md)。
 
 **規則：** コマンド、パス、フラグ、`SCULPT_*` 名は翻訳しない。
 ステータスは **多言語 README · 8 locales** として追跡。

@@ -230,7 +230,7 @@ go test ./demo -run TestSelfEvolution -count=1
 | Après un pas PPC | **100%** |
 | Δ | **+100 pt** |
 
-Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — voir [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md).
+Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — voir [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · [SUPPORT · Offline first](SUPPORT.md#offline-first).
 
 ## État
 
@@ -403,7 +403,7 @@ Répétez la même commande pour **reprendre**. Utilisez une nouvelle racine de 
 | Deutsch | [README.de.md](README.de.md) |
 | Português (BR) | [README.pt-BR.md](README.pt-BR.md) |
 
-Guide : [docs/i18n/README.md](docs/i18n/README.md) · glossaire : [glossary.md](docs/i18n/glossary.md).
+Guide : [docs/i18n/README.md](docs/i18n/README.md) · glossaire : [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 
 **Règle :** ne traduisez pas commandes, chemins, flags ni noms `SCULPT_*`.
 L'état le suit comme **READMEs multilingues · 8 locales**.

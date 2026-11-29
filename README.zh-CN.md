@@ -227,7 +227,7 @@ go test ./demo -run TestSelfEvolution -count=1
 | 一次 PPC 之后 | **100%** |
 | Δ | **+100 pt** |
 
-详见 [docs/EVAL.zh-CN.md](docs/EVAL.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md)。
+方法论文 live 峰值（定性目标，非 CI 门禁）：WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** — [EVAL](docs/EVAL.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md) · [SUPPORT · 离线优先](SUPPORT.md#offline-first)。
 
 ## 状态
 

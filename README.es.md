@@ -230,7 +230,7 @@ go test ./demo -run TestSelfEvolution -count=1
 | Tras un paso PPC | **100%** |
 | Δ | **+100 pt** |
 
-Picos del paper en benches live (objetivos cualitativos, no gates de CI): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — ver [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md).
+Picos del paper en benches live (objetivos cualitativos, no gates de CI): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — ver [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · [SUPPORT · Offline first](SUPPORT.md#offline-first).
 
 ## Estado
 
@@ -403,7 +403,7 @@ Repite el mismo comando para **reanudar**. Usa una raíz de salida nueva al camb
 | Deutsch | [README.de.md](README.de.md) |
 | Português (BR) | [README.pt-BR.md](README.pt-BR.md) |
 
-Guía: [docs/i18n/README.md](docs/i18n/README.md) · glosario: [glossary.md](docs/i18n/glossary.md).
+Guía: [docs/i18n/README.md](docs/i18n/README.md) · glosario: [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 
 **Regla:** no traduzcas comandos, rutas, flags ni nombres `SCULPT_*`.
 Status lo registra como **READMEs multilingües · 8 locales**.
