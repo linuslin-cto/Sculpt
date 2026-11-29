@@ -128,6 +128,9 @@ flowchart LR
 
 ```mermaid
 flowchart TB
+  MODE["--modes parallel | sequential"]
+  MODE --> Par
+  MODE --> Seq
   subgraph Par["并行 · agg"]
     P1["K 通用 + K 领域候选"] --> P2["同一任务上探测"]
     P2 --> P3["从对比中组合"]
@@ -136,7 +139,6 @@ flowchart TB
     S1["PPC 第 1 步"] --> S2["PPC 第 2 步"]
     S2 --> S3["… 直到 K"]
   end
-  Par --- Seq
 ```
 
 ### 包结构

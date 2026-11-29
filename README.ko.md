@@ -130,6 +130,9 @@ flowchart LR
 
 ```mermaid
 flowchart TB
+  MODE["--modes parallel | sequential"]
+  MODE --> Par
+  MODE --> Seq
   subgraph Par["병렬 · agg"]
     P1["K 일반 + K 도메인 후보"] --> P2["동일 과제에서 탐침"]
     P2 --> P3["대비에서 Compose"]
@@ -138,7 +141,6 @@ flowchart TB
     S1["PPC 1단계"] --> S2["PPC 2단계"]
     S2 --> S3["… K까지"]
   end
-  Par --- Seq
 ```
 
 ### 패키지 맵

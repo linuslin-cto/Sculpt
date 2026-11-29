@@ -131,6 +131,9 @@ flowchart LR
 
 ```mermaid
 flowchart TB
+  MODE["--modes parallel | sequential"]
+  MODE --> Par
+  MODE --> Seq
   subgraph Par["Parallel · agg"]
     P1["K allgemein + K Domain"] --> P2["Gleiche Task proben"]
     P2 --> P3["Aus Kontrasten composen"]
@@ -139,7 +142,6 @@ flowchart TB
     S1["PPC Schritt 1"] --> S2["PPC Schritt 2"]
     S2 --> S3["… bis K"]
   end
-  Par --- Seq
 ```
 
 ### Package-Map
