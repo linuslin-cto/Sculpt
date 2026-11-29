@@ -258,7 +258,7 @@ Picos do paper em benches live (alvos qualitativos, não gates de CI): WorkBuddy
 | Adapters JobBench / LAB / WorkBuddy | ✅ Wired |
 | Live Execute via OpenCode / Codex | ⏳ Precisa de checkouts + credenciais |
 | CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |
-| Dependabot (gomod / Actions / security updates) | ✅ Enabled |
+| Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Ready · [Citação](#citação) |
 | READMEs multilíngues | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
 | Mermaid de arquitetura (×4) | ✅ PPC · modes · packages · c1–c8 · [Arquitetura](#arquitetura) |

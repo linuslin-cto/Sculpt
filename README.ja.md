@@ -257,7 +257,7 @@ make self-evolution
 | JobBench / LAB / WorkBuddy アダプタ | ✅ Wired |
 | OpenCode / Codex による Live Execute | ⏳ checkout + 資格情報が必要 |
 | Local CI（`make ci-local` · `scripts/ci-local.*`） | ✅ Ready · [scripts](scripts/README.md) |
-| Dependabot（gomod / Actions / security updates） | ✅ Enabled |
+| Dependabot（gomod / Actions / security updates） | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository（`CITATION.cff`） | ✅ Ready · [引用](#引用) |
 | 多言語 README | ✅ 8 locales（[i18n](docs/i18n/README.md)） |
 | アーキテクチャ Mermaid（×4） | ✅ PPC · modes · packages · c1–c8 · [アーキテクチャ](#アーキテクチャ) |

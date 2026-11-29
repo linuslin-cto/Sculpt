@@ -255,7 +255,7 @@ Method-paper peaks on live benches (qualitative targets, not CI gates): WorkBudd
 | JobBench / LAB / WorkBuddy adapters | ✅ Wired |
 | Live Execute via OpenCode / Codex | ⏳ Needs checkouts + credentials |
 | Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |
-| Dependabot (gomod / Actions / security updates) | ✅ Enabled |
+| Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Ready · [Citation](#citation) |
 | Multilingual READMEs | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
 | Architecture Mermaid (×4) | ✅ PPC · modes · packages · c1–c8 · [Architecture](#architecture) |
