@@ -352,9 +352,9 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `--k K` | Orçamento de recursão (`R=4k` rollouts, `P=3k` sessões improver) · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--modes parallel,sequential` | Namespaces `agg` / `seq` · [Arquitetura](#arquitetura) |
 | `--substrate oc \| cx` | OpenCode ou Codex · [SETUP](docs/SETUP.md) |
-| `--only-domains …` | Restringir domínios |
-| `--max-tasks N` | Teto por domínio |
-| `--dry-run` | Só prévia do stream |
+| `--only-domains …` | Restringir domínios · [Arquitetura](#arquitetura) |
+| `--max-tasks N` | Teto por domínio · [Arquitetura](#arquitetura) |
+| `--dry-run` | Só prévia do stream · [SETUP](docs/SETUP.md) |
 
 Judge e report devem reutilizar o mesmo bench, substrate, `--k`, modes e seed.
 
@@ -362,7 +362,7 @@ Judge e report devem reutilizar o mesmo bench, substrate, `--k`, modes e seed.
 
 | Opção | Comportamento |
 |-------|---------------|
-| `--k 1` | Um passo Propose–Probe–Compose |
+| `--k 1` | Um passo Propose–Probe–Compose · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--k K --modes parallel` | Explora pools mais largos, depois compõe · [Arquitetura](#arquitetura) |
 | `--k K --modes sequential` | Refina mais fundo em `K` passos sucessivos · [Arquitetura](#arquitetura) |
 | `--substrate cx` | Codex em vez de OpenCode · [SETUP](docs/SETUP.md) |

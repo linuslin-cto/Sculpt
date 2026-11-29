@@ -351,9 +351,9 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `--k K` | 再帰予算（`R=4k` rollouts、`P=3k` improver sessions） · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--modes parallel,sequential` | `agg` / `seq` 名前空間 · [アーキテクチャ](#アーキテクチャ) |
 | `--substrate oc \| cx` | OpenCode または Codex · [SETUP](docs/SETUP.md) |
-| `--only-domains …` | ドメイン制限 |
-| `--max-tasks N` | ドメインあたり上限 |
-| `--dry-run` | ストリームプレビューのみ |
+| `--only-domains …` | ドメイン制限 · [アーキテクチャ](#アーキテクチャ) |
+| `--max-tasks N` | ドメインあたり上限 · [アーキテクチャ](#アーキテクチャ) |
+| `--dry-run` | ストリームプレビューのみ · [SETUP](docs/SETUP.md) |
 
 judge / report は同じ bench、substrate、`--k`、modes、seed を再利用してください。
 
@@ -361,7 +361,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 | オプション | 挙動 |
 |------------|------|
-| `--k 1` | 1 回の Propose–Probe–Compose |
+| `--k 1` | 1 回の Propose–Probe–Compose · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--k K --modes parallel` | より広い候補を探り、合成 · [アーキテクチャ](#アーキテクチャ) |
 | `--k K --modes sequential` | `K` 連続ステップでより深く精錬 · [アーキテクチャ](#アーキテクチャ) |
 | `--substrate cx` | Codex を使用 · [SETUP](docs/SETUP.md) |
