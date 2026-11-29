@@ -350,7 +350,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | Flag | Significado |
 |------|-------------|
 | `--k K` | Orçamento de recursão (`R=4k` rollouts, `P=3k` sessões improver) · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
-| `--modes parallel,sequential` | Namespaces `agg` / `seq` |
+| `--modes parallel,sequential` | Namespaces `agg` / `seq` · [Arquitetura](#arquitetura) |
 | `--substrate oc \| cx` | OpenCode ou Codex |
 | `--only-domains …` | Restringir domínios |
 | `--max-tasks N` | Teto por domínio |
