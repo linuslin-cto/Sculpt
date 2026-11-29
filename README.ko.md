@@ -109,12 +109,12 @@ flowchart LR
 ```mermaid
 flowchart TB
   subgraph Par["병렬 · agg"]
-    P1["K general + K domain candidates"] --> P2["Probe on same task"]
-    P2 --> P3["Compose from contrasts"]
+    P1["K 일반 + K 도메인 후보"] --> P2["동일 과제에서 탐침"]
+    P2 --> P3["대비에서 Compose"]
   end
   subgraph Seq["순차 · seq"]
-    S1["PPC step 1"] --> S2["PPC step 2"]
-    S2 --> S3["… through K"]
+    S1["PPC 1단계"] --> S2["PPC 2단계"]
+    S2 --> S3["… K까지"]
   end
   Par --- Seq
 ```
