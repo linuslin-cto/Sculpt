@@ -353,7 +353,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `scripts/` | Local CI helpers — [scripts/README.md](scripts/README.md) |
 | Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` · `MAINTAINERS` |
 | `CITATION.cff` | GitHub「Cite this repository」 |
-| `docs/` | Setup · eval · FAQ · roadmap · i18n · 論文ノート |
+| `docs/` | Setup · eval · FAQ · roadmap · releasing · i18n · 論文ノート |
 
 ## 国際化
 

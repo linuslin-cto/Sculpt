@@ -354,7 +354,7 @@ Répétez la même commande pour **reprendre**. Utilisez une nouvelle racine de 
 | `scripts/` | Helpers CI local — [scripts/README.md](scripts/README.md) |
 | Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` · `MAINTAINERS` |
 | `CITATION.cff` | GitHub « Cite this repository » |
-| `docs/` | Setup · eval · FAQ · roadmap · i18n · notes paper |
+| `docs/` | Setup · eval · FAQ · roadmap · releasing · i18n · notes paper |
 
 ## Internationalisation
 

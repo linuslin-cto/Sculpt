@@ -354,7 +354,7 @@ Denselben Befehl wiederholen zum **Fortsetzen**. Bei Modell- oder Task-Änderung
 | `scripts/` | Local-CI-Helfer — [scripts/README.md](scripts/README.md) |
 | Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` · `MAINTAINERS` |
 | `CITATION.cff` | GitHub „Cite this repository“ |
-| `docs/` | Setup · Eval · FAQ · Roadmap · i18n · Paper-Notes |
+| `docs/` | Setup · Eval · FAQ · Roadmap · Releasing · i18n · Paper-Notes |
 
 ## Internationalisierung
 

@@ -347,7 +347,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `scripts/` | 本地 CI 助手 — 见 [scripts/README.md](scripts/README.md) |
 | 社区元文件 | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` · `MAINTAINERS` |
 | `CITATION.cff` | GitHub「Cite this repository」 |
-| `docs/` | 安装 · 评测 · FAQ · 路线图 · i18n · 论文笔记 |
+| `docs/` | 安装 · 评测 · FAQ · 路线图 · 发版 · i18n · 论文笔记 |
 
 ## 国际化
 

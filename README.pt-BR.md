@@ -354,7 +354,7 @@ Repita o mesmo comando para **retomar**. Use uma nova raiz de saída ao mudar mo
 | `scripts/` | Helpers de CI local — [scripts/README.md](scripts/README.md) |
 | Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` · `MAINTAINERS` |
 | `CITATION.cff` | GitHub “Cite this repository” |
-| `docs/` | Setup · eval · FAQ · roadmap · i18n · notas do paper |
+| `docs/` | Setup · eval · FAQ · roadmap · releasing · i18n · notas do paper |
 
 ## Internacionalização
 

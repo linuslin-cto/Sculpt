@@ -12,7 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Document `go install` for all five `cmd/sculpt*` CLIs in README / SETUP
 - Related / SUPPORT link the [v0.1.0 release](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0); repo homepage → arXiv method paper
 - [MAINTAINERS.md](MAINTAINERS.md); Related links to pkg.go.dev; Community / FAQ / CONTRIBUTING point at maintainers
-- [docs/RELEASING.md](docs/RELEASING.md) checklist for cutting the next SemVer tag
+- [docs/RELEASING.md](docs/RELEASING.md) checklist for cutting the next SemVer tag; Layout / SUPPORT / CONTRIBUTING link it
 
 ## [0.1.0] - 2026-11-29
 
