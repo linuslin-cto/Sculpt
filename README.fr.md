@@ -264,7 +264,7 @@ Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBud
 | Mermaid d'architecture (×4) | ✅ PPC · modes · packages · c1–c8 · [Architecture](#architecture) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · politique de sécurité | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
-| GitHub Actions workflow | ⏳ En attente du scope `workflow` du token |
+| GitHub Actions workflow | ⏳ En attente du scope `workflow` du token · [FAQ](docs/FAQ.md#why-wont-ci-run-on-my-forks-actions) · Local : `make ci-local` |
 
 ## Installation
 

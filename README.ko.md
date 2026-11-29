@@ -263,7 +263,7 @@ make self-evolution
 | 아키텍처 Mermaid (×4) | ✅ PPC · modes · packages · c1–c8 · [아키텍처](#아키텍처) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · 보안 정책 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
-| GitHub Actions workflow | ⏳ token `workflow` scope 대기 |
+| GitHub Actions workflow | ⏳ token `workflow` scope 대기 · [FAQ](docs/FAQ.md#why-wont-ci-run-on-my-forks-actions) · 로컬: `make ci-local` |
 
 ## 설치
 

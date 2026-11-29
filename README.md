@@ -261,7 +261,7 @@ Method-paper peaks on live benches (qualitative targets, not CI gates): WorkBudd
 | Architecture Mermaid (×4) | ✅ PPC · modes · packages · c1–c8 · [Architecture](#architecture) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · security policy | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
-| GitHub Actions workflow | ⏳ Awaits token `workflow` scope |
+| GitHub Actions workflow | ⏳ Awaits token `workflow` scope · [FAQ](docs/FAQ.md#why-wont-ci-run-on-my-forks-actions) · Local: `make ci-local` |
 
 ## Install
 

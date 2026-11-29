@@ -264,7 +264,7 @@ Picos do paper em benches live (alvos qualitativos, não gates de CI): WorkBuddy
 | Mermaid de arquitetura (×4) | ✅ PPC · modes · packages · c1–c8 · [Arquitetura](#arquitetura) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · política de segurança | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
-| GitHub Actions workflow | ⏳ Aguarda escopo `workflow` do token |
+| GitHub Actions workflow | ⏳ Aguarda escopo `workflow` do token · [FAQ](docs/FAQ.md#why-wont-ci-run-on-my-forks-actions) · Local: `make ci-local` |
 
 ## Instalação
 
