@@ -108,7 +108,7 @@
 | **2 つの再帰モード** | 並列（`agg`）は広く · 直列（`seq`）は深く · [アーキテクチャ](#並列は広く--直列は深く) |
 | **明示的予算** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [API](docs/API_CONTRACT.md) |
 | **ベンチ対応** | JobBench · LAB · WorkBuddy-Bench · オフライン demo · [ベンチマーク](#ベンチマーク) |
-| **オフライン優先** | API キーなしで **+100 pt** を実証（`make self-evolution`） |
+| **オフライン優先** | API キーなしで **+100 pt** を実証（`make self-evolution`） · [実証](#実証) |
 
 ## アーキテクチャ
 
@@ -252,7 +252,7 @@ make self-evolution
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready · [レイアウト](#レイアウト) |
 | Resume / selection failure / rejudge-merge | ✅ Tested · [API contract](docs/API_CONTRACT.md#resume) |
 | 自己進化評価（`make self-evolution` · `TestSelfEvolution*`） | ✅ オフライン **+100 pt** · [実証](#実証) |
-| Live DeepSeek 修復スモーク | ✅ **100/100** |
+| Live DeepSeek 修復スモーク | ✅ **100/100** · [実証](#実証) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready · [クイックスタート](#クイックスタート) |
 | JobBench / LAB / WorkBuddy アダプタ | ✅ Wired · [ベンチマーク](#ベンチマーク) |
 | OpenCode / Codex による Live Execute | ⏳ checkout + 資格情報が必要 · [SETUP](docs/SETUP.md) |

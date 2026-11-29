@@ -108,7 +108,7 @@
 | **두 가지 재귀 모드** | 병렬(`agg`)은 더 넓게 · 순차(`seq`)는 더 깊게 · [아키텍처](#병렬은-넓게--순차는-깊게) |
 | **명시적 예산** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [API](docs/API_CONTRACT.md) |
 | **벤치 준비** | JobBench · LAB · WorkBuddy-Bench · 오프라인 demo · [벤치마크](#벤치마크) |
-| **오프라인 우선** | API 키 없이 **+100 pt** 입증 (`make self-evolution`) |
+| **오프라인 우선** | API 키 없이 **+100 pt** 입증 (`make self-evolution`) · [실증](#실증) |
 
 ## 아키텍처
 
@@ -252,7 +252,7 @@ make self-evolution
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready · [레이아웃](#레이아웃) |
 | Resume / selection failure / rejudge-merge | ✅ Tested · [API contract](docs/API_CONTRACT.md#resume) |
 | 자기 진화 평가(`make self-evolution` · `TestSelfEvolution*`) | ✅ 오프라인 **+100 pt** · [실증](#실증) |
-| Live DeepSeek 수리 스모크 | ✅ **100/100** |
+| Live DeepSeek 수리 스모크 | ✅ **100/100** · [실증](#실증) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready · [빠른 시작](#빠른-시작) |
 | JobBench / LAB / WorkBuddy 어댑터 | ✅ Wired · [벤치마크](#벤치마크) |
 | OpenCode / Codex Live Execute | ⏳ checkout + 자격 증명 필요 · [SETUP](docs/SETUP.md) |

@@ -106,7 +106,7 @@ Harnessing column, offline: [Proof](#proof) · **+100 pt** without touching weig
 | **Two recursion modes** | Parallel (`agg`) explores wider · sequential (`seq`) refines deeper · [Architecture](#parallel-explores--sequential-deepens) |
 | **Explicit budgets** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [API](docs/API_CONTRACT.md) |
 | **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · offline demo · [Benchmarks](#benchmarks) |
-| **Offline-first** | Prove **+100 pt** with zero API keys (`make self-evolution`) |
+| **Offline-first** | Prove **+100 pt** with zero API keys (`make self-evolution`) · [Proof](#proof) |
 
 ## Architecture
 
@@ -250,7 +250,7 @@ Method-paper peaks on live benches (qualitative targets, not CI gates): WorkBudd
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready · [Layout](#layout) |
 | Resume / selection failure / rejudge-merge | ✅ Tested · [API contract](docs/API_CONTRACT.md#resume) |
 | Self-evolution eval (`make self-evolution` · `TestSelfEvolution*`) | ✅ **+100 pt** offline · [Proof](#proof) |
-| Live DeepSeek repair smoke | ✅ **100/100** |
+| Live DeepSeek repair smoke | ✅ **100/100** · [Proof](#proof) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready · [Quick start](#quick-start) |
 | JobBench / LAB / WorkBuddy adapters | ✅ Wired · [Benchmarks](#benchmarks) |
 | Live Execute via OpenCode / Codex | ⏳ Needs checkouts + credentials · [SETUP](docs/SETUP.md) |

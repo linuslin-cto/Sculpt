@@ -106,7 +106,7 @@
 | **双递归模式** | 并行（`agg`）更宽探索 · 串行（`seq`）更深精炼 · [架构](#并行更宽--串行更深) |
 | **显式预算** | `R=4k` rollout · `P=3k` 改进会话 · [FAQ](docs/FAQ.zh-CN.md) · [API](docs/API_CONTRACT.md) |
 | **基准就绪** | JobBench · LAB · WorkBuddy-Bench · 离线 demo · [基准](#基准) |
-| **离线优先** | 零 API Key 证明 **+100 pt**（`make self-evolution`） |
+| **离线优先** | 零 API Key 证明 **+100 pt**（`make self-evolution`） · [实证](#实证) |
 
 ## 架构
 
@@ -250,7 +250,7 @@ make self-evolution
 | tree · ledger · recursion · selection · schedule · library · judge | ✅ 可用 · [布局](#布局) |
 | 断点续跑 / 选择失败 / rejudge-merge | ✅ 有测试 · [API 契约](docs/API_CONTRACT.zh-CN.md#resume断点续跑) |
 | 自进化评测（`make self-evolution` · `TestSelfEvolution*`） | ✅ 离线 **+100 pt** · [实证](#实证) |
-| Live DeepSeek 修复冒烟 | ✅ **100/100** |
+| Live DeepSeek 修复冒烟 | ✅ **100/100** · [实证](#实证) |
 | CLI：`sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 可用 · [快速开始](#快速开始) |
 | JobBench / LAB / WorkBuddy 适配器 | ✅ 已接线 · [基准](#基准) |
 | OpenCode / Codex 在线 Execute | ⏳ 需 checkout + 凭证 · [SETUP](docs/SETUP.zh-CN.md) |
