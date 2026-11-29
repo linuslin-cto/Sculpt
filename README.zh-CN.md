@@ -483,6 +483,8 @@ GitHub「Cite this repository」见 [CITATION.cff](CITATION.cff)。
 
 ## 贡献
 
+提 PR 前：`make ci-local` · 指南：[CONTRIBUTING.md](CONTRIBUTING.md)。
+
 见 [CONTRIBUTING.md](CONTRIBUTING.md)。文档翻译请遵循 [docs/i18n/README.md](docs/i18n/README.md)。
 第一小时：`make self-evolution` · [离线优先](SUPPORT.md#offline-first)。提 PR 前：`make ci-local`（或 `scripts/ci-local.sh` / `.ps1`；见 `make help`）。
 

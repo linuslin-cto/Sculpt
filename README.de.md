@@ -489,6 +489,8 @@ Wenn Sculpt deinem Agent-Stack hilft, [⭐ gib dem Repo einen Stern](https://git
 
 ## Mitwirken
 
+Vor einem PR: `make ci-local` · Leitfaden: [CONTRIBUTING.md](CONTRIBUTING.md).
+
 Siehe [CONTRIBUTING.md](CONTRIBUTING.md). Übersetzungen: [docs/i18n/README.md](docs/i18n/README.md).
 Erste Stunde: `make self-evolution` · [Offline first](SUPPORT.md#offline-first). Vor dem PR: `make ci-local` (oder `scripts/ci-local.sh` / `.ps1`; siehe `make help`).
 
