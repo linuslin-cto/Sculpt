@@ -372,7 +372,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `benchmarks/*` | jb · lab · wb · 发现 |
 | `substrate` | OpenCode / Codex 表面 |
 | `cmd/sculpt*` | CLI |
-| `go.mod` | 模块 `github.com/linuslin-cto/Sculpt` · Go **1.22** |
+| [`go.mod`](go.mod) | 模块 `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | `.editorconfig` | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | `.gitattributes` | Linguist：优先统计 Go，而非 Markdown 文档 |
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |

@@ -378,7 +378,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | OpenCode / Codex 표면 |
 | `cmd/sculpt*` | CLI |
-| `go.mod` | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
+| [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | `.editorconfig` | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | `.gitattributes` | Linguist: prefer Go over Markdown docs |
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |

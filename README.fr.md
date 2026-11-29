@@ -379,7 +379,7 @@ Répétez la même commande pour **reprendre**. Utilisez une nouvelle racine de 
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | Surfaces OpenCode / Codex |
 | `cmd/sculpt*` | CLIs |
-| `go.mod` | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
+| [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | `.editorconfig` | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | `.gitattributes` | Linguist: prefer Go over Markdown docs |
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
