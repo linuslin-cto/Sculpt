@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Local CI equivalent (same gates as the draft GitHub Actions workflow):
-# gofmt check · go vet · go test ./... · TestSelfEvolution
-# Docs: scripts/README.md · CONTRIBUTING.md · docs/FAQ.md
+# gofmt check · go vet · go test ./... · TestSelfEvolution (+100 pt offline)
+# Docs: scripts/README.md · SUPPORT.md#offline-first · CONTRIBUTING.md · docs/FAQ.md
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
