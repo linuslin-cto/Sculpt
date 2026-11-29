@@ -360,7 +360,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 ## 相关链接
 
 - 方法研究：[Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
-- 项目文档：[SETUP](docs/SETUP.zh-CN.md) · [EVAL](docs/EVAL.zh-CN.md) · [API 约定](docs/API_CONTRACT.zh-CN.md) · [i18n](docs/i18n/README.md) · [变更日志](CHANGELOG.md) · [支持](SUPPORT.md) · [安全](SECURITY.md) · [行为准则](CODE_OF_CONDUCT.md)
+- 项目文档：[SETUP](docs/SETUP.zh-CN.md) · [EVAL](docs/EVAL.zh-CN.md) · [API 约定](docs/API_CONTRACT.zh-CN.md) · [FAQ](docs/FAQ.md) · [i18n](docs/i18n/README.md) · [变更日志](CHANGELOG.md) · [支持](SUPPORT.md) · [安全](SECURITY.md) · [行为准则](CODE_OF_CONDUCT.md)
 
 ## 引用
 

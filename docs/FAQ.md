@@ -1,0 +1,41 @@
+# FAQ
+
+[English](FAQ.md) · short answers for first-hour setup. Deeper detail: [SETUP](SETUP.md) · [EVAL](EVAL.md) · [SUPPORT](../SUPPORT.md).
+
+## Do I need API keys?
+
+**No** for the offline demo and most unit tests:
+
+```bash
+go test ./demo -run TestSelfEvolution -count=1
+go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
+```
+
+Live benches (`--substrate oc|cx`, paid models) need provider keys in `.env` — start from [`.env.example`](../.env.example).
+
+## Where is `scripts/summarize.py`?
+
+It is **not** at the repo root. The offline demo materializes it under each run’s harness tree (e.g. `runs/demo/.../harness/scripts/summarize.py`). The base harness uses a positive-only sum; PPC rewrites it so credits are included — that is the +100 pt contract.
+
+## What does `R=4k` / `P=3k` mean?
+
+Budgets scale with `--k`: roughly **4k** rollouts and **3k** improver sessions for recursion depth `k`. Use `--k 1` for a single Propose–Probe–Compose step.
+
+## Parallel vs sequential?
+
+| Mode | Flag | Behavior |
+|------|------|----------|
+| Parallel (`agg`) | `--modes parallel` | Wider candidate pools, then compose |
+| Sequential (`seq`) | `--modes sequential` | Deeper refine across `K` steps |
+
+## Why won’t CI run on my fork’s Actions?
+
+Workflows under `.github/workflows/` may be local-only until the publishing token has the `workflow` scope. You can still run the same checks locally (`go test ./...` and `make self-evolution`).
+
+## How do I cite Sculpt / Harness²?
+
+Use GitHub **Cite this repository** ([CITATION.cff](../CITATION.cff)) and the BibTeX block in the README Citation section for the method paper ([arXiv:2610.14224](https://arxiv.org/abs/2610.14224)).
+
+## Where should I ask for help?
+
+See [SUPPORT.md](../SUPPORT.md). Security issues go to [SECURITY.md](../SECURITY.md), not public issues.
