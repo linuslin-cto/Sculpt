@@ -32,7 +32,12 @@ go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
 
 ## 为什么我 fork 上的 Actions CI 不跑？
 
-`.github/workflows/` 在发布 token 具备 `workflow` 权限前可能仅留在本地。仍可本地跑同等检查（`go test ./...` 与 `make self-evolution`）。
+`.github/workflows/` 在发布 token 具备 `workflow` 权限前可能仅留在本地。请本地跑同等检查：
+
+```bash
+go fmt ./... && go vet ./... && go test ./... && go test ./demo -run TestSelfEvolution -count=1
+# 或: make fmt && make vet && make test && make self-evolution
+```
 
 ## 如何引用 Sculpt / Harness²？
 

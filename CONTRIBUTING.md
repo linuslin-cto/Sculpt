@@ -23,12 +23,15 @@ artifacts under `runs/`.
 1. Prefer a focused change (one concern per PR).
 2. Match existing package layout and error/resume semantics in `docs/API_CONTRACT.md`.
 3. Add or update tests next to the code you touch.
-4. Run at least:
+4. Run the local CI equivalent (GitHub Actions workflow is pending `workflow`
+   token scope — see [docs/ROADMAP.md](docs/ROADMAP.md)):
 
    ```bash
+   go fmt ./...
+   go vet ./...
    go test ./...
    go test ./demo -run TestSelfEvolution -count=1
-   # optional: make fmt && make vet
+   # or: make fmt && make vet && make test && make self-evolution
    ```
 
 5. Update docs when behavior or flags change — English first, then locales

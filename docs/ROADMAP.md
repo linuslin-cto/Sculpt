@@ -13,8 +13,10 @@ Near-term priorities for Sculpt (not a commitment schedule).
 ## CI & packaging
 
 - [ ] Publish `.github/workflows/ci.yml` once the remote token has `workflow` scope
+      (local draft already includes `gofmt` check · `go vet` · `go test` · self-evolution)
 - [x] Dependabot for Go modules / Actions
 - [x] `make fmt` / `make vet` contributor shortcuts
+- [x] Document local CI equivalent in CONTRIBUTING / FAQ
 - [ ] Optional GoReleaser / release binaries
 
 ## Product surface

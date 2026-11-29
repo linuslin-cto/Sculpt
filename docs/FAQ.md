@@ -32,7 +32,12 @@ Budgets scale with `--k`: roughly **4k** rollouts and **3k** improver sessions f
 
 ## Why won’t CI run on my fork’s Actions?
 
-Workflows under `.github/workflows/` may be local-only until the publishing token has the `workflow` scope. You can still run the same checks locally (`go test ./...` and `make self-evolution`).
+Workflows under `.github/workflows/` may be local-only until the publishing token has the `workflow` scope. Run the same gates locally:
+
+```bash
+go fmt ./... && go vet ./... && go test ./... && go test ./demo -run TestSelfEvolution -count=1
+# or: make fmt && make vet && make test && make self-evolution
+```
 
 ## How do I cite Sculpt / Harness²?
 
