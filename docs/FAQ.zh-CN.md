@@ -15,7 +15,7 @@ go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
 
 线上基准（`--substrate oc|cx`、付费模型）需要在 `.env` 配置提供商密钥——从 [`.env.example`](../.env.example) 复制。
 
-安装已打 tag 的 CLI：`go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0`（或 `@latest`）。
+安装 CLI：`go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0`（以及同方式的 `sculpt`、`sculpt-judge`、`sculpt-report`、`sculpt-check`；也可用 `@latest`）。
 
 ## `scripts/summarize.py` 在哪里？
 

@@ -15,7 +15,7 @@ go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
 
 Live benches (`--substrate oc|cx`, paid models) need provider keys in `.env` — start from [`.env.example`](../.env.example).
 
-Install a tagged CLI with `go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0` (or `@latest`).
+Install CLIs with `go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0` (and `sculpt`, `sculpt-judge`, `sculpt-report`, `sculpt-check` the same way — or use `@latest`).
 
 ## Where is `scripts/summarize.py`?
 

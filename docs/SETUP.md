@@ -28,9 +28,12 @@ go test ./...
 go run ./cmd/sculpt-check --bench demo --output runs/check-demo
 go run ./cmd/sculpt-demo --output runs/demo --k 1
 
-# optional: install CLIs onto GOPATH/bin
+# optional: install CLIs onto GOPATH/bin (@latest or pin @v0.1.0)
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
-# pin: go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt@latest
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt-judge@latest
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt-report@latest
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
 # optional: GNU Make shortcuts (make help)
 make self-evolution

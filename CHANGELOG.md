@@ -9,6 +9,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 - Install docs note `@v0.1.0` pin beside `@latest`; Status tables link the release
+- Document `go install` for all five `cmd/sculpt*` CLIs in README / SETUP
 
 ## [0.1.0] - 2026-11-29
 

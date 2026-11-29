@@ -231,9 +231,12 @@ git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt
 go test ./...
 
-# optional: install CLIs onto GOPATH/bin
+# optional: install CLIs onto GOPATH/bin (@latest or @v0.1.0)
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
-# pin a release: go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt@latest
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt-judge@latest
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt-report@latest
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 ```
 
 **Requirements:** Go **1.22+** · Python **3.x** on `PATH` (demo materializes `scripts/summarize.py` **inside each run harness**, not at repo root) · optional live path: OpenCode / Codex + `SCULPT_*` / provider keys.

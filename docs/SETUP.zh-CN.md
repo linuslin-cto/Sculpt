@@ -28,9 +28,12 @@ go test ./...
 go run ./cmd/sculpt-check --bench demo --output runs/check-demo
 go run ./cmd/sculpt-demo --output runs/demo --k 1
 
-# 可选：安装 CLI 到 GOPATH/bin
+# 可选：安装 CLI 到 GOPATH/bin（@latest 或锁定 @v0.1.0）
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
-# 锁定: go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt@latest
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt-judge@latest
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt-report@latest
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
 # 可选：GNU Make 快捷命令（make help）
 make self-evolution

@@ -231,9 +231,12 @@ git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt
 go test ./...
 
-# 可选：安装 CLI 到 GOPATH/bin
+# 可选：安装 CLI 到 GOPATH/bin（@latest 或 @v0.1.0）
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
-# 锁定版本: go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt@latest
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt-judge@latest
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt-report@latest
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 ```
 
 **依赖：** Go **1.22+** · `PATH` 上的 Python **3.x**（demo 会在**每次 run 的 harness 内**生成 `scripts/summarize.py`，不在仓库根目录） · 可选在线路径：OpenCode / Codex + `SCULPT_*` / 供应商密钥。

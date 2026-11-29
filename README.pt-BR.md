@@ -236,7 +236,10 @@ go test ./...
 
 # opcional: instalar CLIs em GOPATH/bin
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
-# pin: go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt@latest
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt-judge@latest
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt-report@latest
+go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 ```
 
 **Requisitos**
