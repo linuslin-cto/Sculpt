@@ -329,7 +329,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 | ベンチマーク | 別名 | 焦点 |
 |--------------|------|------|
-| オフライン demo | `demo` | 決定的 ledger / PPC |
+| オフライン demo | `demo` | 決定的 ledger / PPC · [実証](#実証) · [Offline first](SUPPORT.md#offline-first) |
 | JobBench | `jb` | 専門業務 |
 | LAB | `lab` | 法律業務 |
 | WorkBuddy-Bench | `wb` | Office · web · code |

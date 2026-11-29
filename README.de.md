@@ -330,7 +330,7 @@ Null-Key-Pfad: [Nachweis](#nachweis) · [SUPPORT · Offline first](SUPPORT.md#of
 
 | Benchmark | Alias | Fokus |
 |-----------|-------|-------|
-| Offline-Demo | `demo` | Deterministisches Ledger / PPC |
+| Offline-Demo | `demo` | Deterministisches Ledger / PPC · [Nachweis](#nachweis) · [Offline first](SUPPORT.md#offline-first) |
 | JobBench | `jb` | Professionelle Arbeit |
 | LAB | `lab` | Juristische Arbeit |
 | WorkBuddy-Bench | `wb` | Office · web · code |

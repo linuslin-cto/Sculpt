@@ -330,7 +330,7 @@ Caminho sem chaves: [Prova](#prova) · [SUPPORT · Offline first](SUPPORT.md#off
 
 | Benchmark | Alias | Foco |
 |-----------|-------|------|
-| Demo offline | `demo` | Ledger / PPC determinístico |
+| Demo offline | `demo` | Ledger / PPC determinístico · [Prova](#prova) · [Offline first](SUPPORT.md#offline-first) |
 | JobBench | `jb` | Trabalho profissional |
 | LAB | `lab` | Trabalho jurídico |
 | WorkBuddy-Bench | `wb` | Office · web · code |

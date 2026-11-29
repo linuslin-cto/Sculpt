@@ -330,7 +330,7 @@ Chemin sans clé : [Preuve](#preuve) · [SUPPORT · Offline first](SUPPORT.md#of
 
 | Benchmark | Alias | Focus |
 |-----------|-------|-------|
-| Demo offline | `demo` | Ledger / PPC déterministe |
+| Demo offline | `demo` | Ledger / PPC déterministe · [Preuve](#preuve) · [Offline first](SUPPORT.md#offline-first) |
 | JobBench | `jb` | Travail professionnel |
 | LAB | `lab` | Travail juridique |
 | WorkBuddy-Bench | `wb` | Office · web · code |

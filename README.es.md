@@ -330,7 +330,7 @@ Ruta sin claves: [Prueba](#prueba) · [SUPPORT · Offline first](SUPPORT.md#offl
 
 | Benchmark | Alias | Enfoque |
 |-----------|-------|---------|
-| Demo offline | `demo` | Ledger / PPC determinista |
+| Demo offline | `demo` | Ledger / PPC determinista · [Prueba](#prueba) · [Offline first](SUPPORT.md#offline-first) |
 | JobBench | `jb` | Trabajo profesional |
 | LAB | `lab` | Trabajo legal |
 | WorkBuddy-Bench | `wb` | Office · web · code |

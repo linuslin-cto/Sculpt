@@ -323,7 +323,7 @@ Zero-key path: [Proof](#proof) · [SUPPORT · Offline first](SUPPORT.md#offline-
 
 | Benchmark | Alias | Focus |
 |-----------|-------|--------|
-| Offline demo | `demo` | Deterministic ledger / PPC |
+| Offline demo | `demo` | Deterministic ledger / PPC · [Proof](#proof) · [Offline first](SUPPORT.md#offline-first) |
 | JobBench | `jb` | Professional work |
 | LAB | `lab` | Legal work |
 | WorkBuddy-Bench | `wb` | Office · web · code |
