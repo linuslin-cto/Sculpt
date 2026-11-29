@@ -220,7 +220,7 @@ Implementado en `core/tree` — ver [Layout](#layout) · superficie del método 
 
 ## Contenidos
 
-Índice de docs: [docs/README.md](docs/README.md).
+Índice de docs: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [Offline first](SUPPORT.md#offline-first).
 
 - [¿Por qué no solo fine-tuning?](#por-qué-no-solo-fine-tuning)
 - [Por qué Sculpt](#por-qué-sculpt)

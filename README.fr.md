@@ -220,7 +220,7 @@ Implémenté sous `core/tree` — voir [Layout](#layout) · surface méthode c1�
 
 ## Sommaire
 
-Hub docs : [docs/README.md](docs/README.md).
+Hub docs : [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [Offline first](SUPPORT.md#offline-first).
 
 - [Pourquoi pas seulement du fine-tuning ?](#pourquoi-pas-seulement-du-fine-tuning-)
 - [Pourquoi Sculpt](#pourquoi-sculpt)
