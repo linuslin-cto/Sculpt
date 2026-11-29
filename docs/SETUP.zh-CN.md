@@ -24,9 +24,15 @@
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt
-go test ./...
-go run ./cmd/sculpt-check --bench demo --output runs/check-demo
-go run ./cmd/sculpt-demo --output runs/demo --k 1
+make help
+make self-evolution   # 离线 +100 pt · 无需 API Key
+make demo             # sculpt-demo --k 1 --seed 7
+make check            # sculpt-check demo bench
+# 另有：make test · make fmt · make vet · make ci-local
+# 无 Make 时：
+#   go test ./...
+#   go run ./cmd/sculpt-check --bench demo --output runs/check-demo
+#   go run ./cmd/sculpt-demo --output runs/demo --k 1
 
 # 可选：安装 CLI 到 GOPATH/bin（@latest 或锁定 @v0.1.0）
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
@@ -35,14 +41,8 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-judge@latest
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-report@latest
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
-# 可选：GNU Make 快捷命令
-make help
-make self-evolution   # 离线 +100 pt · 无需 API Key
-make demo             # sculpt-demo --k 1 --seed 7
-make check            # sculpt-check demo bench
-# 另有：make test · make fmt · make vet · make ci-local
-
 # 一键本地 CI（与草稿 Actions workflow 同等门禁）
+# make ci-local
 # bash scripts/ci-local.sh
 # powershell -File scripts/ci-local.ps1
 ```

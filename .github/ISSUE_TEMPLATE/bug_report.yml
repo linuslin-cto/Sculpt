@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Thanks for filing a bug. Scrub secrets from logs and `.env` values.
-        Prefer offline repros when possible (`go test ./demo -run TestSelfEvolution`) —
+        Prefer offline repros when possible (`make self-evolution` or `go test ./demo -run TestSelfEvolution`) —
         see [SUPPORT · Offline first](https://github.com/linuslin-cto/Sculpt/blob/main/SUPPORT.md#offline-first).
   - type: textarea
     id: summary
@@ -66,9 +66,9 @@ body:
     attributes:
       label: Local checks tried
       options:
-        - label: `go test ./...`
-        - label: `go test ./demo -run TestSelfEvolution -count=1`
+        - label: `make self-evolution` (or `go test ./demo -run TestSelfEvolution -count=1`)
         - label: `make ci-local` (or `scripts/ci-local.sh` / `.ps1`; see `make help`)
+        - label: `go test ./...`
   - type: textarea
     id: extras
     attributes:

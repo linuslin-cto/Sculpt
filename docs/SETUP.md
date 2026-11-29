@@ -24,9 +24,15 @@ Never commit `.env` or API keys.
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt
-go test ./...
-go run ./cmd/sculpt-check --bench demo --output runs/check-demo
-go run ./cmd/sculpt-demo --output runs/demo --k 1
+make help
+make self-evolution   # offline +100 pt · no API keys
+make demo             # sculpt-demo --k 1 --seed 7
+make check            # sculpt-check demo bench
+# also: make test · make fmt · make vet · make ci-local
+# or without Make:
+#   go test ./...
+#   go run ./cmd/sculpt-check --bench demo --output runs/check-demo
+#   go run ./cmd/sculpt-demo --output runs/demo --k 1
 
 # optional: install CLIs onto GOPATH/bin (@latest or pin @v0.1.0)
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
@@ -35,14 +41,8 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-judge@latest
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-report@latest
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
-# optional: GNU Make shortcuts
-make help
-make self-evolution   # offline +100 pt · no API keys
-make demo             # sculpt-demo --k 1 --seed 7
-make check            # sculpt-check demo bench
-# also: make test · make fmt · make vet · make ci-local
-
 # one-shot local CI (same gates as the draft Actions workflow)
+# make ci-local
 # bash scripts/ci-local.sh
 # powershell -File scripts/ci-local.ps1
 ```
