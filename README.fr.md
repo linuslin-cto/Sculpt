@@ -57,10 +57,10 @@ fixes ; deux boucles imbriquées améliorent le harness — la même méthode qu
 [Harness²](https://github.com/google-research/harness2)
 ([paper](https://arxiv.org/abs/2610.14224)).
 
-| | |
-|---|---|
-| **Niveau tâche** | **Propose → Probe → Compose** contrastif : édite, sonde sur la *même* tâche, compose depuis des contrastes comportementaux — **sans feedback de vérité terrain** dans l'improver. |
-| **Niveau harnessing** | Persiste le harness adopté + leçons étayées dans une **library** par domaine qui guide la tâche suivante. |
+| Niveau | Ce qui se passe |
+|--------|-----------------|
+| **Tâche** | **Propose → Probe → Compose** contrastif sur la *même* tâche — **sans feedback de vérité terrain** dans l'improver |
+| **Harnessing** | Persiste le harness adopté + leçons étayées dans une **library** par domaine |
 
 ### Résultats phares
 
@@ -323,6 +323,8 @@ Guide : [docs/i18n/README.md](docs/i18n/README.md).
 **Règle :** ne traduisez pas commandes, chemins, flags ni noms `SCULPT_*`.
 
 ## Citation
+
+Notes du paper : [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
 
 Si vous utilisez la méthode de harnessing récursif, citez l'œuvre originale :
 

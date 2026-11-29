@@ -57,10 +57,10 @@ e melhora o harness com dois loops aninhados — o mesmo método de
 [Harness²](https://github.com/google-research/harness2)
 ([paper](https://arxiv.org/abs/2610.14224)).
 
-| | |
-|---|---|
-| **Nível de tarefa** | **Propose → Probe → Compose** contrastivo: edita, sonda na *mesma* tarefa, compõe a partir de contrastes comportamentais — **sem feedback de ground truth** no improver. |
-| **Nível de harnessing** | Persiste o harness adotado + lições com evidência numa **library** por domínio que guia a próxima tarefa. |
+| Nível | O que acontece |
+|-------|----------------|
+| **Tarefa** | **Propose → Probe → Compose** contrastivo na *mesma* tarefa — **sem feedback de ground truth** no improver |
+| **Harnessing** | Persiste o harness adotado + lições com evidência numa **library** por domínio |
 
 ### Resultados em destaque
 
@@ -323,6 +323,8 @@ Guia: [docs/i18n/README.md](docs/i18n/README.md).
 **Regra:** não traduza comandos, caminhos, flags nem nomes `SCULPT_*`.
 
 ## Citação
+
+Notas do paper: [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
 
 Se você usa o método de harnessing recursivo, cite o trabalho original:
 

@@ -57,10 +57,10 @@ y mejora el harness con dos bucles anidados — el mismo método que
 [Harness²](https://github.com/google-research/harness2)
 ([paper](https://arxiv.org/abs/2610.14224)).
 
-| | |
-|---|---|
-| **Nivel de tarea** | **Propose → Probe → Compose** contrastivo: edita, sonda en la *misma* tarea, compone desde contrastes de comportamiento — **sin feedback de ground truth** en el improver. |
-| **Nivel de harnessing** | Persiste el harness adoptado + lecciones con evidencia en una **library** por dominio que guía la siguiente tarea. |
+| Nivel | Qué ocurre |
+|-------|------------|
+| **Tarea** | **Propose → Probe → Compose** contrastivo en la *misma* tarea — **sin feedback de ground truth** en el improver |
+| **Harnessing** | Persiste el harness adoptado + lecciones con evidencia en una **library** por dominio |
 
 ### Resultados destacados
 
@@ -323,6 +323,8 @@ Guía: [docs/i18n/README.md](docs/i18n/README.md).
 **Regla:** no traduzcas comandos, rutas, flags ni nombres `SCULPT_*`.
 
 ## Cita
+
+Notas del paper: [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
 
 Si usas el método de harnessing recursivo, cita el trabajo original:
 

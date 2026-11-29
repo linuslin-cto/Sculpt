@@ -317,6 +317,8 @@ Contributor guide: [docs/i18n/README.md](docs/i18n/README.md).
 
 ## Citation
 
+Paper notes in-repo: [English markdown](docs/papers/2610.14224_en.md) · [中文整理](docs/papers/Harness2_zh-CN.md).
+
 If you use the recursive harnessing method, please cite the original work:
 
 ```bibtex

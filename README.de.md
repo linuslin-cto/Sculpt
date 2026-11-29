@@ -57,10 +57,10 @@ fix; zwei verschachtelte Schleifen verbessern das Harness — dieselbe Methode w
 [Harness²](https://github.com/google-research/harness2)
 ([Paper](https://arxiv.org/abs/2610.14224)).
 
-| | |
-|---|---|
-| **Task-Ebene** | Kontrastives **Propose → Probe → Compose**: editieren, auf derselben Aufgabe probe, aus Verhaltenskontrasten compose — **kein Ground-Truth-Feedback** im Improver. |
-| **Harnessing-Ebene** | Speichert adoptiertes Harness + evidenzgestützte Lessons in einer domainweisen **library**, die die nächste Aufgabe führt. |
+| Ebene | Was passiert |
+|-------|--------------|
+| **Task** | Kontrastives **Propose → Probe → Compose** auf derselben Aufgabe — **kein Ground-Truth-Feedback** im Improver |
+| **Harnessing** | Speichert adoptiertes Harness + evidenzgestützte Lessons in einer domainweisen **library** |
 
 ### Headline-Ergebnisse
 
@@ -323,6 +323,8 @@ Guide: [docs/i18n/README.md](docs/i18n/README.md).
 **Regel:** Befehle, Pfade, Flags und `SCULPT_*`-Namen nicht übersetzen.
 
 ## Zitation
+
+Paper-Notes: [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
 
 Wenn du die rekursive Harnessing-Methode nutzt, zitiere bitte die Originalarbeit:
 
