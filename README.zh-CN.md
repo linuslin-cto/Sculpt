@@ -91,7 +91,7 @@
 | 路径 | 动权重？ | 适配新领域的成本 |
 |------|----------|------------------|
 | 微调 / RL | 是 | 高 — 数据、算力、重新部署 |
-| 只改 Prompt | 否 | 低 — 但脆弱、无记忆 |
+| 只改 Prompt | 否 | 低 — 但脆弱、无记忆 · [Library](docs/API_CONTRACT.zh-CN.md#library) |
 | **Sculpt 装具化** | **否** | **把证据折进领域 library 复用** · [实证](#实证) · [Library](docs/API_CONTRACT.zh-CN.md#library) |
 
 装具化一列可离线验证：[实证](#实证) · 不动权重即可 **+100 pt**。

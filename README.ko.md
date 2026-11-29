@@ -93,7 +93,7 @@
 | 접근 | 가중치 변경? | 새 도메인 적응 비용 |
 |------|--------------|---------------------|
 | Fine-tuning / RL | 예 | 높음 — 데이터·GPU·재배포 |
-| Prompt만 | 아니오 | 낮음 — 취약, 기억 없음 |
+| Prompt만 | 아니오 | 낮음 — 취약, 기억 없음 · [Library](docs/API_CONTRACT.md#library) |
 | **Sculpt 하네싱** | **아니오** | **증거를 도메인 library에 재사용** · [실증](#실증) · [Library](docs/API_CONTRACT.md#library) |
 
 하네싱 열은 오프라인으로 검증: [실증](#실증) · 가중치 없이 **+100 pt**.
