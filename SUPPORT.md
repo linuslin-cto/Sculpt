@@ -1,5 +1,7 @@
 # Support
 
+Issues vs Discussions · Offline first · private security. Docs hub: [docs/README.md](docs/README.md).
+
 ## Where to get help
 
 | Need | Where |
@@ -7,7 +9,7 @@
 | Bugs, feature ideas | [GitHub Issues](https://github.com/linuslin-cto/Sculpt/issues) (bug / feature templates) |
 | Questions / show-and-tell | [GitHub Discussions](https://github.com/linuslin-cto/Sculpt/discussions) |
 | Docs / setup | [docs index](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [FAQ 中文](docs/FAQ.zh-CN.md) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) |
-| Releases | [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all](https://github.com/linuslin-cto/Sculpt/releases) |
+| Releases | [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all](https://github.com/linuslin-cto/Sculpt/releases) · [CHANGELOG](CHANGELOG.md) |
 | Translations | [docs/i18n/README.md](docs/i18n/README.md) — 8 README locales (en · zh-CN · ja · ko · es · fr · de · pt-BR) |
 | Contributing | [CONTRIBUTING.md](CONTRIBUTING.md) |
 | Maintainers | [MAINTAINERS.md](MAINTAINERS.md) |

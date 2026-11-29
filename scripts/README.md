@@ -1,9 +1,13 @@
 # Scripts
 
+Prefer `make ci-local` before a PR · [CONTRIBUTING](../CONTRIBUTING.md) · Offline: `make self-evolution`.
+
 Helper scripts that are **not** part of the demo harness tree
 (`scripts/summarize.py` is materialized per-run under `runs/.../harness/`).
 
 ## Local CI
+
+Run the same gates offline that the draft Actions workflow intends.
 
 Same gates as the draft GitHub Actions workflow (fmt check · vet · test · self-evolution).
 
