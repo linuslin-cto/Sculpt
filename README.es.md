@@ -378,6 +378,7 @@ Repite el mismo comando para **reanudar**. Usa una raíz de salida nueva al camb
 | `substrate` | Superficies OpenCode / Codex |
 | `cmd/sculpt*` | CLIs |
 | `go.mod` | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
+| `.editorconfig` | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | `scripts/` | Helpers CI local — [scripts/README.md](scripts/README.md) |
 | Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) |

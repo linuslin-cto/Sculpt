@@ -371,6 +371,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `substrate` | OpenCode / Codex 表面 |
 | `cmd/sculpt*` | CLI |
 | `go.mod` | 模块 `github.com/linuslin-cto/Sculpt` · Go **1.22** |
+| `.editorconfig` | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | `scripts/` | 本地 CI 助手 — 见 [scripts/README.md](scripts/README.md) |
 | 社区元文件 | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) |
