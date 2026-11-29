@@ -220,7 +220,7 @@ Implementado em `core/tree` — veja [Layout](#layout) · superfície do método
 
 ## Conteúdo
 
-Hub de docs: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [Offline first](SUPPORT.md#offline-first).
+Hub de docs: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md) · [Offline first](SUPPORT.md#offline-first).
 
 - [Por que não só fine-tuning?](#por-que-não-só-fine-tuning)
 - [Por que Sculpt](#por-que-sculpt)
