@@ -5,6 +5,8 @@ Language switchers on the root READMEs link here as **Docs**.
 
 ## 60-second start
 
+Clone → Offline proof (`make self-evolution`) → then [SETUP](SETUP.md) / [FAQ](FAQ.md).
+
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git && cd Sculpt
 make self-evolution
@@ -17,6 +19,8 @@ Latest release: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.
 
 ## Start here
 
+Pick a first doc by job — overview, install, FAQ, eval contract, or Offline-first.
+
 | Doc | Why |
 |-----|-----|
 | [../README.md](../README.md) | Product overview, Mermaid ×4 architecture, quick start, Offline-first (`make self-evolution`) |
@@ -26,6 +30,8 @@ Latest release: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.
 | [../SUPPORT.md#offline-first](../SUPPORT.md#offline-first) | Zero-key path before live benches · `make self-evolution` |
 
 ## Deepen
+
+Contracts, locales, paper notes — after the Offline path works.
 
 | Doc | Why |
 |-----|-----|
