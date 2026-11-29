@@ -356,7 +356,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 | パス | 役割 |
 |------|------|
-| `core/tree` | c1..c8 ハーネス面 |
+| `core/tree` | c1–c8 ハーネス面 |
 | `core/spec` | BenchSpec + アダプタシーム |
 | `core/ledger` | `R=4k` / `P=3k` 恒等式 |
 | `core/recursion` | 並列 + 直列 PPC |

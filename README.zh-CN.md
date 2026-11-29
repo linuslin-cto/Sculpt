@@ -350,7 +350,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 | 路径 | 职责 |
 |------|------|
-| `core/tree` | c1..c8 装具表面 |
+| `core/tree` | c1–c8 装具表面 |
 | `core/spec` | BenchSpec + 适配器缝合面 |
 | `core/ledger` | `R=4k` / `P=3k` 预算恒等式 |
 | `core/recursion` | 并行 + 串行 PPC |

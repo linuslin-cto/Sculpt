@@ -357,7 +357,7 @@ Repite el mismo comando para **reanudar**. Usa una raíz de salida nueva al camb
 
 | Ruta | Rol |
 |------|-----|
-| `core/tree` | Superficie de harness c1..c8 |
+| `core/tree` | Superficie de harness c1–c8 |
 | `core/spec` | BenchSpec + seam del adapter |
 | `core/ledger` | Identidad `R=4k` / `P=3k` |
 | `core/recursion` | PPC paralelo + secuencial |

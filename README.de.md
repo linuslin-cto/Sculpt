@@ -357,7 +357,7 @@ Denselben Befehl wiederholen zum **Fortsetzen**. Bei Modell- oder Task-Änderung
 
 | Pfad | Rolle |
 |------|-------|
-| `core/tree` | c1..c8 Harness-Oberfläche |
+| `core/tree` | c1–c8 Harness-Oberfläche |
 | `core/spec` | BenchSpec + Adapter-Seam |
 | `core/ledger` | `R=4k` / `P=3k`-Identität |
 | `core/recursion` | Paralleles + sequenzielles PPC |

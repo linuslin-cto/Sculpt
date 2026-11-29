@@ -357,7 +357,7 @@ Repita o mesmo comando para **retomar**. Use uma nova raiz de saída ao mudar mo
 
 | Caminho | Papel |
 |---------|-------|
-| `core/tree` | Superfície de harness c1..c8 |
+| `core/tree` | Superfície de harness c1–c8 |
 | `core/spec` | BenchSpec + seam do adapter |
 | `core/ledger` | Identidade `R=4k` / `P=3k` |
 | `core/recursion` | PPC paralelo + sequencial |

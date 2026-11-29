@@ -350,7 +350,7 @@ Repeat the same command to **resume**. Use a fresh output root when changing mod
 
 | Path | Role |
 |------|------|
-| `core/tree` | c1..c8 harness surface |
+| `core/tree` | c1–c8 harness surface |
 | `core/spec` | BenchSpec + adapter seam |
 | `core/ledger` | `R=4k` / `P=3k` identity |
 | `core/recursion` | parallel + sequential PPC |

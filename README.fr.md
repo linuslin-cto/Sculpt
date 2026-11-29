@@ -357,7 +357,7 @@ Répétez la même commande pour **reprendre**. Utilisez une nouvelle racine de 
 
 | Chemin | Rôle |
 |--------|------|
-| `core/tree` | Surface harness c1..c8 |
+| `core/tree` | Surface harness c1–c8 |
 | `core/spec` | BenchSpec + seam adapter |
 | `core/ledger` | Identité `R=4k` / `P=3k` |
 | `core/recursion` | PPC parallèle + séquentielle |
