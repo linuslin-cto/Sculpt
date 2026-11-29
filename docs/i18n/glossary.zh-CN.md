@@ -32,5 +32,6 @@
 | transport attempts | 传输重试 | `SCULPT_TRANSPORT_ATTEMPTS` |
 | dependencies | 依赖目录 | `SCULPT_DEPENDENCIES` |
 | private advisory | 私密安全报告（GitHub Advisories） | 优先于公开 Issue；见 [SECURITY.md](../../SECURITY.md) |
-| ci-local | 本地 CI（对齐草稿 Actions 门禁） | `scripts/ci-local.*` · `make ci-local` |
+| ci-local | 本地 CI（对齐草稿 Actions 门禁） | `scripts/ci-local.*` · `make ci-local` · 徽章 → [scripts/README.md](../../scripts/README.md) |
 | Offline-first | 离线优先：零 API Key 先证明 +100 pt | Why-teams / Status / Proof 节拍 |
+| Architecture Mermaid (×4) | 共用图：E2E PPC · `--modes` · 包图 · c1–c8 | Status / Internationalization 节拍；各语言保持 Mermaid 源同步 |

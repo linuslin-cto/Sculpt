@@ -32,6 +32,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Internationalization: Status note also tracks Mermaid ×4
 - Hero: `ci-local` badge → scripts/README.md
 - Related: Local CI → scripts/README.md; GitHub topic `mermaid`
+- Glossary: Architecture Mermaid (×4); ci-local notes hero badge; RELEASING Status/badge checklist
 
 #### Community & security
 
