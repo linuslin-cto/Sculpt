@@ -180,7 +180,7 @@ Voir [Layout](#layout) · module [`go.mod`](go.mod) · `demo` offline → SCH ·
 
 ### Huit composants éditables
 
-Alignés sur le paper — la surface que Sculpt lit, écrit et valide :
+Alignés sur le paper — la surface que Sculpt lit, écrit et valide · [Architecture](#architecture) · [paper notes](docs/papers/2610.14224_en.md) :
 
 | Contexte (c1–c4) | Boucle d'outils (c5–c6) | Orchestration (c7–c8) |
 |----------|-----------------|---------------|

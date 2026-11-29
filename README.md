@@ -177,7 +177,7 @@ See [Layout](#layout) · module [`go.mod`](go.mod) · offline `demo` → SCH · 
 
 ### Eight editable components
 
-The surface Sculpt reads, writes, and validates (aligned with the method paper):
+The surface Sculpt reads, writes, and validates (aligned with the method paper) · [Architecture](#architecture) · [paper notes](docs/papers/2610.14224_en.md):
 
 | Context (c1–c4) | Tool loop (c5–c6) | Orchestration (c7–c8) |
 |---------|-----------|---------------|

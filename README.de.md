@@ -180,7 +180,7 @@ Siehe [Layout](#layout) · Modul [`go.mod`](go.mod) · Offline-`demo` → SCH ·
 
 ### Acht editierbare Komponenten
 
-Am Methodenpaper ausgerichtet — die Oberfläche, die Sculpt liest, schreibt und validiert:
+Am Methodenpaper ausgerichtet — die Oberfläche, die Sculpt liest, schreibt und validiert · [Architektur](#architektur) · [paper notes](docs/papers/2610.14224_en.md):
 
 | Kontext (c1–c4) | Tool-Loop (c5–c6) | Orchestrierung (c7–c8) |
 |---------|-----------|----------------|

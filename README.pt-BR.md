@@ -180,7 +180,7 @@ Veja [Layout](#layout) · módulo [`go.mod`](go.mod) · `demo` offline → SCH �
 
 ### Oito componentes editáveis
 
-Alinhados ao paper — a superfície que o Sculpt lê, escreve e valida:
+Alinhados ao paper — a superfície que o Sculpt lê, escreve e valida · [Arquitetura](#arquitetura) · [paper notes](docs/papers/2610.14224_en.md):
 
 | Contexto (c1–c4) | Loop de ferramentas (c5–c6) | Orquestração (c7–c8) |
 |----------|---------------------|--------------|
