@@ -398,6 +398,8 @@ Repita o mesmo comando para **retomar** ([API contract](docs/API_CONTRACT.md#res
 
 ## Layout
 
+Raiz do módulo: [`go.mod`](go.mod) · contratos: [API](docs/API_CONTRACT.md).
+
 | Caminho · [Arquitetura](#arquitetura) | Papel |
 |---------|-------|
 | `core/tree` | Superfície de harness c1–c8 · [Arquitetura](#arquitetura) |

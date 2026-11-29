@@ -398,6 +398,8 @@ Denselben Befehl wiederholen zum **Fortsetzen** ([API contract](docs/API_CONTRAC
 
 ## Layout
 
+Modulwurzel: [`go.mod`](go.mod) · Verträge: [API](docs/API_CONTRACT.md).
+
 | Pfad · [Architektur](#architektur) | Rolle |
 |------|-------|
 | `core/tree` | c1–c8 Harness-Oberfläche · [Architektur](#architektur) |

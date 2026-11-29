@@ -398,6 +398,8 @@ Répétez la même commande pour **reprendre** ([API contract](docs/API_CONTRACT
 
 ## Layout
 
+Racine du module : [`go.mod`](go.mod) · contrats : [API](docs/API_CONTRACT.md).
+
 | Chemin · [Architecture](#architecture) | Rôle |
 |--------|------|
 | `core/tree` | Surface harness c1–c8 · [Architecture](#architecture) |

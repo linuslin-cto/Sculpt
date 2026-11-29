@@ -391,6 +391,8 @@ Repeat the same command to **resume** ([API contract](docs/API_CONTRACT.md#resum
 
 ## Layout
 
+Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md).
+
 | Path · [Architecture](#architecture) | Role |
 |------|------|
 | `core/tree` | c1–c8 harness surface · [Architecture](#architecture) |

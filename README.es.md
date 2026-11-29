@@ -398,6 +398,8 @@ Repite el mismo comando para **reanudar** ([API contract](docs/API_CONTRACT.md#r
 
 ## Layout
 
+Raíz del módulo: [`go.mod`](go.mod) · contratos: [API](docs/API_CONTRACT.md).
+
 | Ruta · [Arquitectura](#arquitectura) | Rol |
 |------|-----|
 | `core/tree` | Superficie de harness c1–c8 · [Arquitectura](#arquitectura) |

@@ -397,6 +397,8 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 레이아웃
 
+모듈 루트: [`go.mod`](go.mod) · 계약: [API](docs/API_CONTRACT.md).
+
 | 경로 · [아키텍처](#아키텍처) | 역할 |
 |------|------|
 | `core/tree` | c1–c8 하네스 표면 · [아키텍처](#아키텍처) |
