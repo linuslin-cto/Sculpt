@@ -1,3 +1,4 @@
 # Default owners for Sculpt. See MAINTAINERS.md.
 # Docs / Mermaid / i18n changes should keep README locales in sync (×4 diagrams).
+# Offline-first discoverability: make self-evolution · make ci-local · make help.
 * @linuslin-cto

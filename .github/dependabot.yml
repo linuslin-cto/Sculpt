@@ -1,3 +1,4 @@
+# Review Dependabot PRs with: make ci-local (or make help).
 version: 2
 updates:
   - package-ecosystem: gomod

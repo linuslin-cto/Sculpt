@@ -21,7 +21,7 @@ Sculpt 对齐上游实验管线：
 | 一轮 PPC 之后 | 100% |
 | Δ | **+100 pt** |
 
-`go test ./demo -run TestSelfEvolution`（或 `make self-evolution`）覆盖采纳与 library；
+`make self-evolution`（或 `go test ./demo -run TestSelfEvolution`）覆盖采纳与 library；
 `TestSelfEvolutionScored` 覆盖 judge → bases → report 计分。
 完整本地门禁：`make ci-local`（见 `make help`）。
 

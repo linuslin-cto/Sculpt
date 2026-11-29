@@ -24,7 +24,7 @@ The deterministic ledger demo is exact-match graded (`n_passed` / `n_criteria`):
 | After one PPC step | 100% |
 | Δ | **+100 pt** |
 
-`go test ./demo -run TestSelfEvolution` (or `make self-evolution`) covers
+`make self-evolution` (or `go test ./demo -run TestSelfEvolution`) covers
 adoption/library; `TestSelfEvolutionScored` covers judge → bases → report scoring.
 Full local gates: `make ci-local` (see `make help`).
 
