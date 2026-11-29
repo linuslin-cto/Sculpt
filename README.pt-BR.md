@@ -240,7 +240,7 @@ make self-evolution
 | Após um passo PPC | **100%** |
 | Δ | **+100 pt** |
 
-Picos do paper em benches live (alvos qualitativos, não gates de CI): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — veja [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · [SUPPORT · Offline first](SUPPORT.md#offline-first).
+Picos do paper em benches live (alvos qualitativos, não gates de CI): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — veja [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first).
 
 ## Status
 
@@ -423,7 +423,7 @@ Repita o mesmo comando para **retomar**. Use uma nova raiz de saída ao mudar mo
 Guia: [docs/i18n/README.md](docs/i18n/README.md) · glossário: [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 
 **Regra:** não traduza comandos, caminhos, flags nem nomes `SCULPT_*`.
-Status registra isso como **READMEs multilíngues · 8 locales** · **Mermaid de arquitetura (×4)**.
+Status registra isso como **READMEs multilíngues · 8 locales** · **Mermaid de arquitetura (×4)** · Offline-first (`make self-evolution`).
 
 ## Relacionado
 

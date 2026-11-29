@@ -237,7 +237,7 @@ make self-evolution
 | 一次 PPC 之后 | **100%** |
 | Δ | **+100 pt** |
 
-方法论文 live 峰值（定性目标，非 CI 门禁）：WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** — [EVAL](docs/EVAL.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md) · [SUPPORT · 离线优先](SUPPORT.md#offline-first)。
+方法论文 live 峰值（定性目标，非 CI 门禁）：WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** — [EVAL](docs/EVAL.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md) · `make self-evolution` · [SUPPORT · 离线优先](SUPPORT.md#offline-first)。
 
 ## 状态
 
@@ -416,7 +416,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 贡献指南：[docs/i18n/README.md](docs/i18n/README.md) · 术语表：[glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md)。
 
 **约定：** 命令、路径、flags 与 `SCULPT_*` 名称保持英文，不要翻译。
-状态表以 **多语言 README · 8 种语言** · **架构 Mermaid（×4）** 跟踪覆盖。
+状态表以 **多语言 README · 8 种语言** · **架构 Mermaid（×4）** · Offline-first（`make self-evolution`）跟踪覆盖。
 
 ## 相关链接
 

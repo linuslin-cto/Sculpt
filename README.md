@@ -237,7 +237,7 @@ make self-evolution
 | After one PPC step | **100%** |
 | Δ | **+100 pt** |
 
-Method-paper peaks on live benches (qualitative targets, not CI gates): WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · [SUPPORT · Offline first](SUPPORT.md#offline-first).
+Method-paper peaks on live benches (qualitative targets, not CI gates): WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first).
 
 ## Status
 
@@ -416,7 +416,7 @@ Repeat the same command to **resume**. Use a fresh output root when changing mod
 Contributor guide: [docs/i18n/README.md](docs/i18n/README.md) · glossary: [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 
 **Rule:** keep commands, paths, flags, and `SCULPT_*` names untranslated.
-Status tracks this as **Multilingual READMEs · 8 locales** · **Architecture Mermaid (×4)**.
+Status tracks this as **Multilingual READMEs · 8 locales** · **Architecture Mermaid (×4)** · Offline-first (`make self-evolution`).
 
 ## Related
 
