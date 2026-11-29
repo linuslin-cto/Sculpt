@@ -259,7 +259,7 @@ make self-evolution
 | Local CI（`make ci-local` · `scripts/ci-local.*`） | ✅ Ready · [scripts](scripts/README.md) |
 | Dependabot（gomod / Actions / security updates） | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository（`CITATION.cff`） | ✅ Ready · [引用](#引用) |
-| 多言語 README | ✅ 8 locales（[i18n](docs/i18n/README.md)） |
+| 多言語 README | ✅ 8 locales（[i18n](docs/i18n/README.md)） | · [ステータス](#ステータス) · [アーキテクチャ](#アーキテクチャ) · [実証](#実証)
 | アーキテクチャ Mermaid（×4） | ✅ PPC · modes · packages · c1–c8 · [アーキテクチャ](#アーキテクチャ) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · セキュリティ方針 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |

@@ -257,7 +257,7 @@ Method-paper peaks on live benches (qualitative targets, not CI gates): WorkBudd
 | Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Ready · [Citation](#citation) |
-| Multilingual READMEs | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
+| Multilingual READMEs | ✅ 8 locales ([i18n](docs/i18n/README.md)) | · [Status](#status) · [Architecture](#architecture) · [Proof](#proof)
 | Architecture Mermaid (×4) | ✅ PPC · modes · packages · c1–c8 · [Architecture](#architecture) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · security policy | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |

@@ -260,7 +260,7 @@ Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBud
 | CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Ready · [Citation](#citation) |
-| READMEs multilingues | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
+| READMEs multilingues | ✅ 8 locales ([i18n](docs/i18n/README.md)) | · [État](#état) · [Architecture](#architecture) · [Preuve](#preuve)
 | Mermaid d'architecture (×4) | ✅ PPC · modes · packages · c1–c8 · [Architecture](#architecture) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · politique de sécurité | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
