@@ -1,5 +1,6 @@
 ﻿# Local CI equivalent (same gates as the draft GitHub Actions workflow):
 # gofmt check · go vet · go test ./... · TestSelfEvolution (+100 pt offline)
+# Prefer: make ci-local · make help · make self-evolution
 # Docs: scripts/README.md · SUPPORT.md#offline-first · CONTRIBUTING.md · docs/FAQ.md
 $ErrorActionPreference = "Stop"
 Set-Location (Split-Path $PSScriptRoot -Parent)

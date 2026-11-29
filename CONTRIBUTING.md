@@ -9,9 +9,10 @@ recursive agent harnessing ideas; keep the surface small, tested, and named
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt
-go test ./...
-go test ./demo -run TestSelfEvolution -count=1
-# or: make help && make test && make self-evolution
+make help
+make test
+make self-evolution
+# or: go test ./... && go test ./demo -run TestSelfEvolution -count=1
 # also: make ci-local
 ```
 

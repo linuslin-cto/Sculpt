@@ -41,6 +41,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Hero strip (×8) + docs index 60s start: `make self-evolution` first
 - Status + Install (×8): `make self-evolution` / `make help` before raw go test
 - SETUP Offline install + bug template: Make-first clone path · `make self-evolution`
+- CONTRIBUTING setup · Layout `scripts/` · ci-local headers: Make-first
 - Status: Discussions · SECURITY · CITATION.cff · 8 locales · Mermaid ×4 · Dependabot · release · local CI
 - Why-teams Offline-first / +100 pt; SPDX `Apache-2.0`; Make targets (`self-evolution` · `demo` · `check` · `ci-local`)
 - Mermaid ×4 captions: PPC budgets → Proof · `--modes`/`agg`/`seq` ↔ FAQ · packages → Layout/`go.mod` · c1–c8 → `core/tree`
