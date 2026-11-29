@@ -181,6 +181,7 @@ flowchart LR
 - [실험](#실험)
 - [레이아웃](#레이아웃)
 - [국제화](#국제화)
+- [관련](#관련)
 - [인용](#인용)
 - [커뮤니티](#커뮤니티)
 - [기여](#기여)
@@ -346,6 +347,11 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 가이드: [docs/i18n/README.md](docs/i18n/README.md).
 
 **규칙:** 명령, 경로, 플래그, `SCULPT_*` 이름은 번역하지 마세요.
+
+## 관련
+
+- 방법 연구: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
+- 문서: [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API contract](docs/API_CONTRACT.md) · [i18n](docs/i18n/README.md)
 
 ## 인용
 

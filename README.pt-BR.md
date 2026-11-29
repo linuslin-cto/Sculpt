@@ -182,6 +182,7 @@ flowchart LR
 - [Experimentos](#experimentos)
 - [Layout](#layout)
 - [Internacionalização](#internacionalização)
+- [Relacionado](#relacionado)
 - [Citação](#citação)
 - [Comunidade](#comunidade)
 - [Contribuir](#contribuir)
@@ -347,6 +348,11 @@ Repita o mesmo comando para **retomar**. Use uma nova raiz de saída ao mudar mo
 Guia: [docs/i18n/README.md](docs/i18n/README.md).
 
 **Regra:** não traduza comandos, caminhos, flags nem nomes `SCULPT_*`.
+
+## Relacionado
+
+- Pesquisa do método: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
+- Docs: [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API contract](docs/API_CONTRACT.md) · [i18n](docs/i18n/README.md)
 
 ## Citação
 

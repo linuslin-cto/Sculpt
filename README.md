@@ -179,6 +179,7 @@ flowchart LR
 - [Experiments](#experiments)
 - [Layout](#layout)
 - [Internationalization](#internationalization)
+- [Related](#related)
 - [Citation](#citation)
 - [Community](#community)
 - [Contributing](#contributing)
@@ -340,6 +341,11 @@ Repeat the same command to **resume**. Use a fresh output root when changing mod
 Contributor guide: [docs/i18n/README.md](docs/i18n/README.md).
 
 **Rule:** keep commands, paths, flags, and `SCULPT_*` names untranslated.
+
+## Related
+
+- Method research: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
+- Project docs: [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API contract](docs/API_CONTRACT.md) · [i18n](docs/i18n/README.md)
 
 ## Citation
 

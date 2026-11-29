@@ -182,6 +182,7 @@ flowchart LR
 - [Experimente](#experimente)
 - [Layout](#layout)
 - [Internationalisierung](#internationalisierung)
+- [Verwandtes](#verwandtes)
 - [Zitation](#zitation)
 - [Community](#community)
 - [Mitwirken](#mitwirken)
@@ -347,6 +348,11 @@ Denselben Befehl wiederholen zum **Fortsetzen**. Bei Modell- oder Task-Änderung
 Guide: [docs/i18n/README.md](docs/i18n/README.md).
 
 **Regel:** Befehle, Pfade, Flags und `SCULPT_*`-Namen nicht übersetzen.
+
+## Verwandtes
+
+- Methoden-Forschung: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
+- Docs: [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API contract](docs/API_CONTRACT.md) · [i18n](docs/i18n/README.md)
 
 ## Zitation
 

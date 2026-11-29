@@ -182,6 +182,7 @@ flowchart LR
 - [Expériences](#expériences)
 - [Layout](#layout)
 - [Internationalisation](#internationalisation)
+- [Liens](#liens)
 - [Citation](#citation)
 - [Communauté](#communauté)
 - [Contribuer](#contribuer)
@@ -347,6 +348,11 @@ Répétez la même commande pour **reprendre**. Utilisez une nouvelle racine de 
 Guide : [docs/i18n/README.md](docs/i18n/README.md).
 
 **Règle :** ne traduisez pas commandes, chemins, flags ni noms `SCULPT_*`.
+
+## Liens
+
+- Recherche méthode : [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
+- Docs : [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API contract](docs/API_CONTRACT.md) · [i18n](docs/i18n/README.md)
 
 ## Citation
 

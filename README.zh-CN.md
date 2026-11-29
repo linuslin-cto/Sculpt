@@ -179,8 +179,8 @@ flowchart LR
 - [实验](#实验)
 - [布局](#布局)
 - [国际化](#国际化)
-- [引用](#引用)
-- [社区](#社区)
+- [相关链接](#相关链接)
+- [引用](#引用)- [社区](#社区)
 - [贡献](#贡献)
 - [许可证](#许可证)
 - [免责声明](#免责声明)
@@ -340,6 +340,11 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 贡献指南：[docs/i18n/README.md](docs/i18n/README.md)。
 
 **约定：** 命令、路径、flags 与 `SCULPT_*` 名称保持英文，不要翻译。
+
+## 相关链接
+
+- 方法研究：[Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
+- 项目文档：[SETUP](docs/SETUP.zh-CN.md) · [EVAL](docs/EVAL.zh-CN.md) · [API 约定](docs/API_CONTRACT.zh-CN.md) · [i18n](docs/i18n/README.md)
 
 ## 引用
 

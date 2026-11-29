@@ -182,6 +182,7 @@ flowchart LR
 - [Experimentos](#experimentos)
 - [Layout](#layout)
 - [Internacionalización](#internacionalización)
+- [Relacionado](#relacionado)
 - [Cita](#cita)
 - [Comunidad](#comunidad)
 - [Contribuir](#contribuir)
@@ -347,6 +348,11 @@ Repite el mismo comando para **reanudar**. Usa una raíz de salida nueva al camb
 Guía: [docs/i18n/README.md](docs/i18n/README.md).
 
 **Regla:** no traduzcas comandos, rutas, flags ni nombres `SCULPT_*`.
+
+## Relacionado
+
+- Investigación del método: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
+- Docs: [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API contract](docs/API_CONTRACT.md) · [i18n](docs/i18n/README.md)
 
 ## Cita
 
