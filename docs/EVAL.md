@@ -24,8 +24,8 @@ The deterministic ledger demo is exact-match graded (`n_passed` / `n_criteria`):
 | After one PPC step | 100% |
 | Δ | **+100 pt** |
 
-`go test ./demo -run TestSelfEvolution` covers adoption/library;
-`TestSelfEvolutionScored` covers judge → bases → report scoring.
+`go test ./demo -run TestSelfEvolution` (or `make self-evolution`) covers
+adoption/library; `TestSelfEvolutionScored` covers judge → bases → report scoring.
 
 The base harness’s positive-only `scripts/summarize.py` lives under the run
 harness tree (not the repo root). See [FAQ.md](FAQ.md).

@@ -27,7 +27,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Hero jump links (Proof / Status / Install / Quick start / Architecture / Citation) on all README locales
 - i18n style guide covers jump links + linked community-meta; Makefile help notes Windows `ci-local.ps1`; CONTRIBUTING links CODEOWNERS
 - SUPPORT pre-issue checklist: Python version + try `ci-local`
-- Proof blocks show `make self-evolution` beside the `go test` one-liner
+- Proof blocks show `make self-evolution` beside the `go test` one-liner; EVAL docs match
 
 ## [0.1.0] - 2026-11-29
 

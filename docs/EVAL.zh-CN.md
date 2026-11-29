@@ -21,7 +21,7 @@ Sculpt 对齐上游实验管线：
 | 一轮 PPC 之后 | 100% |
 | Δ | **+100 pt** |
 
-`go test ./demo -run TestSelfEvolution` 覆盖采纳与 library；
+`go test ./demo -run TestSelfEvolution`（或 `make self-evolution`）覆盖采纳与 library；
 `TestSelfEvolutionScored` 覆盖 judge → bases → report 计分。
 
 基线 harness 的正数-only `scripts/summarize.py` 位于 run 的 harness 树下（不在仓库根目录）。见 [FAQ.zh-CN.md](FAQ.zh-CN.md)。
