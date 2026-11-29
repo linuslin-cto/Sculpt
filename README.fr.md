@@ -345,7 +345,7 @@ Répétez la même commande pour **reprendre**. Utilisez une nouvelle racine de 
 | `substrate` | Surfaces OpenCode / Codex |
 | `cmd/sculpt*` | CLIs |
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
-| `scripts/ci-local.*` | CI local en une commande (bash / PowerShell) |
+| `scripts/` | Helpers CI local — [scripts/README.md](scripts/README.md) |
 | Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` |
 | `CITATION.cff` | GitHub « Cite this repository » |
 | `docs/` | Setup · eval · FAQ · roadmap · i18n · notes paper |

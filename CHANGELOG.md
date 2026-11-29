@@ -23,6 +23,7 @@ and this project follows [Semantic Versioning](https://semver.org/) once tagged 
 - Document local CI equivalent (`go fmt` · `go vet` · tests) in CONTRIBUTING / FAQ while Actions publish awaits `workflow` scope
 - `scripts/ci-local.sh` / `scripts/ci-local.ps1` and `make ci-local` for one-shot local gates
 - Status tables note local CI ready vs Actions awaiting `workflow` scope
+- [scripts/README.md](scripts/README.md) clarifying repo `scripts/` vs harness-local `summarize.py`
 - Go module path `github.com/linuslin-cto/Sculpt` with `go install …@latest` docs
 - Offline self-evolution demo and dual-track eval notes (deterministic + live DeepSeek smoke)
 

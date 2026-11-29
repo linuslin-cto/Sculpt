@@ -344,7 +344,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | `substrate` | OpenCode / Codex 표면 |
 | `cmd/sculpt*` | CLI |
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
-| `scripts/ci-local.*` | 원샷 local CI (bash / PowerShell) |
+| `scripts/` | Local CI helpers — [scripts/README.md](scripts/README.md) |
 | Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` |
 | `CITATION.cff` | GitHub 「Cite this repository」 |
 | `docs/` | Setup · eval · FAQ · roadmap · i18n · 논문 노트 |

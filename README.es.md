@@ -345,7 +345,7 @@ Repite el mismo comando para **reanudar**. Usa una raíz de salida nueva al camb
 | `substrate` | Superficies OpenCode / Codex |
 | `cmd/sculpt*` | CLIs |
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
-| `scripts/ci-local.*` | CI local de un disparo (bash / PowerShell) |
+| `scripts/` | Helpers CI local — [scripts/README.md](scripts/README.md) |
 | Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` |
 | `CITATION.cff` | GitHub “Cite this repository” |
 | `docs/` | Setup · eval · FAQ · roadmap · i18n · notas del paper |

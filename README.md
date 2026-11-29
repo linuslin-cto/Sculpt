@@ -338,7 +338,7 @@ Repeat the same command to **resume**. Use a fresh output root when changing mod
 | `substrate` | OpenCode / Codex surfaces |
 | `cmd/sculpt*` | CLIs |
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
-| `scripts/ci-local.*` | One-shot local CI (bash / PowerShell) |
+| `scripts/` | Local CI helpers — see [scripts/README.md](scripts/README.md) |
 | Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` |
 | `CITATION.cff` | GitHub “Cite this repository” |
 | `docs/` | Setup · eval · FAQ · roadmap · i18n · paper notes |
