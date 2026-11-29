@@ -174,7 +174,7 @@ flowchart TB
   DEMO --> LED
 ```
 
-Ver [Layout](#layout) · módulo [`go.mod`](go.mod).
+Ver [Layout](#layout) · módulo [`go.mod`](go.mod) · `demo` offline → SCH · PROP · LED.
 
 ### Ocho componentes editables
 

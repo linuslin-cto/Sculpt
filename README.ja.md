@@ -173,7 +173,7 @@ flowchart TB
   DEMO --> LED
 ```
 
-[レイアウト](#レイアウト) · モジュール [`go.mod`](go.mod) を参照。
+[レイアウト](#レイアウト) · モジュール [`go.mod`](go.mod) · オフライン `demo` → SCH · PROP · LED。
 
 ### 8 つの編集可能コンポーネント
 

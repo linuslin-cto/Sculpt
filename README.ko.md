@@ -173,7 +173,7 @@ flowchart TB
   DEMO --> LED
 ```
 
-[레이아웃](#레이아웃) · 모듈 [`go.mod`](go.mod) 참고.
+[레이아웃](#레이아웃) · 모듈 [`go.mod`](go.mod) · 오프라인 `demo` → SCH · PROP · LED.
 
 ### 여덟 가지 편집 가능 구성 요소
 
