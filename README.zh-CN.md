@@ -314,7 +314,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 | 命令 | 作用 |
 |------|------|
-| `sculpt-demo` | 离线 Propose–Probe–Compose |
+| `sculpt-demo` | 离线 Propose–Probe–Compose · [实证](#实证) |
 | `sculpt` | 基准 / 在线 runner |
 | `sculpt-judge` | 精炼 + 基线打分 · [EVAL](docs/EVAL.zh-CN.md) |
 | `sculpt-report` | 输出 Δ 报告 · [EVAL](docs/EVAL.zh-CN.md) |

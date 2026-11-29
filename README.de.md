@@ -321,7 +321,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 | Befehl | Rolle |
 |--------|-------|
-| `sculpt-demo` | Offline Propose–Probe–Compose |
+| `sculpt-demo` | Offline Propose–Probe–Compose · [Nachweis](#nachweis) |
 | `sculpt` | Bench- / Live-Runner |
 | `sculpt-judge` | Refined + Bases bewerten · [EVAL](docs/EVAL.md) |
 | `sculpt-report` | Δ-Report ausgeben · [EVAL](docs/EVAL.md) |

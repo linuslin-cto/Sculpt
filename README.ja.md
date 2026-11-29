@@ -320,7 +320,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 | コマンド | 役割 |
 |----------|------|
-| `sculpt-demo` | オフライン Propose–Probe–Compose |
+| `sculpt-demo` | オフライン Propose–Probe–Compose · [実証](#実証) |
 | `sculpt` | Bench / live runner |
 | `sculpt-judge` | refined + bases の採点 · [EVAL](docs/EVAL.md) |
 | `sculpt-report` | Δ レポート出力 · [EVAL](docs/EVAL.md) |
