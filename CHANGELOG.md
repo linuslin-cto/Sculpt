@@ -50,6 +50,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Install footer (×8) + CoC help: `make self-evolution` · Offline first
 - Architecture budget + Benchmarks Offline (×8): `make self-evolution`
 - Experiments env footer (×8) + SETUP env: live keys after `make self-evolution`
+- Community CTA (×8): `make self-evolution` beside Offline first
 - Status: Discussions · SECURITY · CITATION.cff · 8 locales · Mermaid ×4 · Dependabot · release · local CI
 - Why-teams Offline-first / +100 pt; SPDX `Apache-2.0`; Make targets (`self-evolution` · `demo` · `check` · `ci-local`)
 - Mermaid ×4 captions: PPC budgets → Proof · `--modes`/`agg`/`seq` ↔ FAQ · packages → Layout/`go.mod` · c1–c8 → `core/tree`

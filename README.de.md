@@ -456,7 +456,7 @@ Wenn du die rekursive Harnessing-Methode nutzt, zitiere bitte die Originalarbeit
 
 ## Community
 
-Wenn Sculpt deinem Agent-Stack hilft, [⭐ gib dem Repo einen Stern](https://github.com/linuslin-cto/Sculpt) öffne ein [Issue](https://github.com/linuslin-cto/Sculpt/issues) für Bugs/Ideen oder eine [Discussion](https://github.com/linuslin-cto/Sculpt/discussions) für Fragen ([SUPPORT.md](SUPPORT.md) · [Offline first](SUPPORT.md#offline-first)). Übersetzungen: [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md). Sicherheit: [SECURITY.md](SECURITY.md) (private Advisories — keine öffentlichen Issues).
+Wenn Sculpt deinem Agent-Stack hilft, [⭐ gib dem Repo einen Stern](https://github.com/linuslin-cto/Sculpt) öffne ein [Issue](https://github.com/linuslin-cto/Sculpt/issues) für Bugs/Ideen oder eine [Discussion](https://github.com/linuslin-cto/Sculpt/discussions) für Fragen ([SUPPORT.md](SUPPORT.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first)). Übersetzungen: [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md). Sicherheit: [SECURITY.md](SECURITY.md) (private Advisories — keine öffentlichen Issues).
 
 ## Mitwirken
 
