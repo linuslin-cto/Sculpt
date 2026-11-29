@@ -276,7 +276,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 모든 CLI는 `--help`로 플래그와 재개 의미를 확인할 수 있습니다.
 
-편의 타깃(GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet`.
+편의 타깃(GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local`.
 
 ## 벤치마크
 
@@ -341,7 +341,8 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | OpenCode / Codex 표면 |
 | `cmd/sculpt*` | CLI |
-| `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` |
+| `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
+| `scripts/ci-local.*` | 원샷 local CI (bash / PowerShell) |
 | Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` |
 | `CITATION.cff` | GitHub 「Cite this repository」 |
 | `docs/` | Setup · eval · FAQ · roadmap · i18n · 논문 노트 |

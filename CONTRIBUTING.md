@@ -27,11 +27,11 @@ artifacts under `runs/`.
    token scope — see [docs/ROADMAP.md](docs/ROADMAP.md)):
 
    ```bash
-   go fmt ./...
-   go vet ./...
-   go test ./...
-   go test ./demo -run TestSelfEvolution -count=1
-   # or: make fmt && make vet && make test && make self-evolution
+   # one shot (Unix / Git Bash):
+   bash scripts/ci-local.sh
+   # Windows PowerShell:
+   #   powershell -File scripts/ci-local.ps1
+   # or: make ci-local
    ```
 
 5. Update docs when behavior or flags change — English first, then locales

@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# Local CI equivalent (same gates as the draft GitHub Actions workflow).
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+echo "==> go fmt"
+test -z "$(gofmt -l $(go list -f '{{.Dir}}' ./...))"
+
+echo "==> go vet"
+go vet ./...
+
+echo "==> go test ./..."
+go test ./...
+
+echo "==> self-evolution"
+go test ./demo -run TestSelfEvolution -count=1
+
+echo "OK — local CI passed."

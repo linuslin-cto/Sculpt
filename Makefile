@@ -1,4 +1,4 @@
-.PHONY: help test demo check self-evolution fmt vet
+.PHONY: help test demo check self-evolution fmt vet ci-local
 
 help:
 	@echo "Sculpt make targets:"
@@ -6,8 +6,9 @@ help:
 	@echo "  make self-evolution  - offline +100 pt contract"
 	@echo "  make demo            - sculpt-demo --k 1 --seed 7"
 	@echo "  make check           - sculpt-check for demo bench"
-	@echo "  make fmt             - gofmt -w on module packages"
+	@echo "  make fmt             - go fmt ./..."
 	@echo "  make vet             - go vet ./..."
+	@echo "  make ci-local        - fmt check · vet · test · self-evolution"
 
 test:
 	go test ./...
@@ -26,3 +27,6 @@ fmt:
 
 vet:
 	go vet ./...
+
+ci-local:
+	bash scripts/ci-local.sh

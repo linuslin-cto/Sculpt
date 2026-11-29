@@ -35,8 +35,9 @@ Budgets scale with `--k`: roughly **4k** rollouts and **3k** improver sessions f
 Workflows under `.github/workflows/` may be local-only until the publishing token has the `workflow` scope. Run the same gates locally:
 
 ```bash
-go fmt ./... && go vet ./... && go test ./... && go test ./demo -run TestSelfEvolution -count=1
-# or: make fmt && make vet && make test && make self-evolution
+bash scripts/ci-local.sh
+# Windows: powershell -File scripts/ci-local.ps1
+# or: make ci-local
 ```
 
 ## How do I cite Sculpt / Harness²?

@@ -276,7 +276,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 各 CLI は `--help` でフラグと再開セマンティクスを確認できます。
 
-便利ターゲット（GNU Make）: `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet`。
+便利ターゲット（GNU Make）: `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local`。
 
 ## ベンチマーク
 
@@ -341,7 +341,8 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | OpenCode / Codex 面 |
 | `cmd/sculpt*` | CLI |
-| `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` |
+| `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
+| `scripts/ci-local.*` | ワンショット local CI（bash / PowerShell） |
 | Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` |
 | `CITATION.cff` | GitHub「Cite this repository」 |
 | `docs/` | Setup · eval · FAQ · roadmap · i18n · 論文ノート |

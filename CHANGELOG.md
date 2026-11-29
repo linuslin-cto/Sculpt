@@ -21,6 +21,7 @@ and this project follows [Semantic Versioning](https://semver.org/) once tagged 
 - `Makefile` shortcuts (`test`, `self-evolution`, `demo`, `check`, `help`, `fmt` via `go fmt`, `vet`) and `.editorconfig`
 - [docs/ROADMAP.md](docs/ROADMAP.md) for near-term docs / CI / product priorities
 - Document local CI equivalent (`go fmt` · `go vet` · tests) in CONTRIBUTING / FAQ while Actions publish awaits `workflow` scope
+- `scripts/ci-local.sh` / `scripts/ci-local.ps1` and `make ci-local` for one-shot local gates
 - Go module path `github.com/linuslin-cto/Sculpt` with `go install …@latest` docs
 - Offline self-evolution demo and dual-track eval notes (deterministic + live DeepSeek smoke)
 

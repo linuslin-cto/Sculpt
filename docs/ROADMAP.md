@@ -17,6 +17,7 @@ Near-term priorities for Sculpt (not a commitment schedule).
 - [x] Dependabot for Go modules / Actions
 - [x] `make fmt` / `make vet` contributor shortcuts
 - [x] Document local CI equivalent in CONTRIBUTING / FAQ
+- [x] `scripts/ci-local.sh` + `scripts/ci-local.ps1` (+ `make ci-local`)
 - [ ] Optional GoReleaser / release binaries
 
 ## Product surface
