@@ -343,7 +343,7 @@ Repita o mesmo comando para **retomar**. Use uma nova raiz de saída ao mudar mo
 | `substrate` | Superfícies OpenCode / Codex |
 | `cmd/sculpt*` | CLIs |
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` |
-| Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` |
+| Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` |
 | `CITATION.cff` | GitHub “Cite this repository” |
 | `docs/` | Setup · eval · FAQ · i18n · notas do paper |
 

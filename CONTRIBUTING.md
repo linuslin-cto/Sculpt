@@ -71,4 +71,4 @@ secrets into issues or PRs.
 ## License
 
 By contributing, you agree that your contributions are licensed under the
-Apache License 2.0.
+Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).

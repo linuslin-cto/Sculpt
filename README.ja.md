@@ -342,7 +342,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `substrate` | OpenCode / Codex 面 |
 | `cmd/sculpt*` | CLI |
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` |
-| Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` |
+| Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` |
 | `CITATION.cff` | GitHub「Cite this repository」 |
 | `docs/` | Setup · eval · FAQ · i18n · 論文ノート |
 

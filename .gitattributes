@@ -1,0 +1,12 @@
+# Prefer Go as the primary language on GitHub.
+*.go linguist-detectable=true
+go.mod linguist-detectable=true
+go.sum linguist-detectable=true
+
+# Docs and paper notes are documentation, not the product surface.
+*.md linguist-documentation
+docs/papers/** linguist-documentation
+
+# Generated / local-ish surfaces
+*.yml linguist-detectable=false
+*.yaml linguist-detectable=false

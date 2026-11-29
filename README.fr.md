@@ -343,7 +343,7 @@ Répétez la même commande pour **reprendre**. Utilisez une nouvelle racine de 
 | `substrate` | Surfaces OpenCode / Codex |
 | `cmd/sculpt*` | CLIs |
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` |
-| Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` |
+| Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` |
 | `CITATION.cff` | GitHub « Cite this repository » |
 | `docs/` | Setup · eval · FAQ · i18n · notes paper |
 
