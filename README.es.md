@@ -274,7 +274,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 - Python **3.x** en `PATH` (el demo materializa `scripts/summarize.py` **dentro del harness de cada run**, no en la raíz del repo)
 - Ruta live opcional: OpenCode o Codex, datasets, `SCULPT_*` / keys de proveedor
 
-Ver [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md). Copia [`.env.example`](.env.example) → `.env` — nunca commits de secretos.
+Ver [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · [Offline first](SUPPORT.md#offline-first). Copia [`.env.example`](.env.example) → `.env` — nunca commits de secretos.
 
 ## Inicio rápido
 

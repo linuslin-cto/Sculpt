@@ -28,7 +28,8 @@ The deterministic ledger demo is exact-match graded (`n_passed` / `n_criteria`):
 adoption/library; `TestSelfEvolutionScored` covers judge → bases → report scoring.
 
 The base harness’s positive-only `scripts/summarize.py` lives under the run
-harness tree (not the repo root). See [FAQ.md](FAQ.md).
+harness tree (not the repo root). See [FAQ.md](FAQ.md) ·
+[SUPPORT · Offline first](../SUPPORT.md#offline-first).
 
 ## Live paper reference peaks
 

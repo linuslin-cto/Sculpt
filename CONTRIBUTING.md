@@ -15,8 +15,9 @@ go test ./demo -run TestSelfEvolution -count=1
 ```
 
 Go module path: `github.com/linuslin-cto/Sculpt`. Offline demo and most unit
-tests need Go + Python 3 on `PATH`. Do not commit `.env`, API keys, or run
-artifacts under `runs/`.
+tests need Go + Python 3 on `PATH` — start [Offline first](SUPPORT.md#offline-first)
+before live substrates. Do not commit `.env`, API keys, or run artifacts under
+`runs/`.
 
 ## Workflow
 
