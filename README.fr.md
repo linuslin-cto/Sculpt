@@ -371,7 +371,7 @@ Diagramme + FAQ : [Architecture · modes](#le-parallèle-explore--le-séquentiel
 | `SCULPT_JUDGE_MODEL` | Id modèle judge live |
 | `SCULPT_RUNS_DIR` | Remplace la racine des runs |
 
-Liste complète et provider keys : [docs/SETUP.md](docs/SETUP.md) · modèle [`.env.example`](.env.example).
+Liste complète et provider keys : [docs/SETUP.md](docs/SETUP.md) · modèle [`.env.example`](.env.example). Clés live seulement après [Offline first](SUPPORT.md#offline-first).
 
 Répétez la même commande pour **reprendre**. Utilisez une nouvelle racine de sortie si vous changez modèles ou sélection de tâches.
 

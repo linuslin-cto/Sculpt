@@ -371,7 +371,7 @@ Diagrama + FAQ: [Arquitectura · modes](#paralelo-explora--secuencial-profundiza
 | `SCULPT_JUDGE_MODEL` | Id del modelo judge live |
 | `SCULPT_RUNS_DIR` | Sobrescribe la raíz de runs |
 
-Lista completa y provider keys: [docs/SETUP.md](docs/SETUP.md) · plantilla [`.env.example`](.env.example).
+Lista completa y provider keys: [docs/SETUP.md](docs/SETUP.md) · plantilla [`.env.example`](.env.example). Claves live solo tras [Offline first](SUPPORT.md#offline-first).
 
 Repite el mismo comando para **reanudar**. Usa una raíz de salida nueva al cambiar modelos o selección de tareas.
 

@@ -364,7 +364,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `SCULPT_JUDGE_MODEL` | Live judge 模型 id |
 | `SCULPT_RUNS_DIR` | 覆盖 runs 根目录 |
 
-完整列表与 provider keys：[docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · 模板 [`.env.example`](.env.example)。
+完整列表与 provider keys：[docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · 模板 [`.env.example`](.env.example)。线上密钥请先走 [离线优先](SUPPORT.md#offline-first)。
 
 重复同一命令即可 **续跑**。更换模型或任务选择时请换新的输出目录。
 
