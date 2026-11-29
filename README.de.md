@@ -119,7 +119,7 @@ Vergleich: [Fine-Tuning](#warum-nicht-nur-fine-tuning) · Nachweis: [Nachweis](#
 
 ## Architektur
 
-Verträge: [API](docs/API_CONTRACT.md) · Paketbaum: [Layout](#layout) · Ablauf: [End-to-end-Pipeline](#end-to-end-pipeline).
+Verträge: [API](docs/API_CONTRACT.md) · Paketbaum: [Layout](#layout) · Ablauf: [End-to-end-Pipeline](#end-to-end-pipeline) · method: [papers](docs/papers/README.md).
 
 ### End-to-end-Pipeline
 
@@ -288,7 +288,7 @@ Lokales Gate: `make ci-local` · [scripts/README](scripts/README.md) · [Offline
 
 ## Installation
 
-Vollständige Anleitung: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · Ziele: `make help` · [Makefile](Makefile).
+Vollständige Anleitung: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md) · Ziele: `make help` · [Makefile](Makefile).
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
@@ -412,7 +412,7 @@ Denselben Befehl wiederholen zum **Fortsetzen** ([API contract](docs/API_CONTRAC
 
 ## Layout
 
-Modulwurzel: [`go.mod`](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum: [Package-Map](#package-map).
+Modulwurzel: [`go.mod`](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum: [Package-Map](#package-map) · [papers](docs/papers/README.md).
 
 | Pfad · [Architektur](#architektur) | Rolle |
 |------|-------|

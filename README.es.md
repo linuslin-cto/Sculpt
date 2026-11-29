@@ -119,7 +119,7 @@ Comparar: [fine-tuning](#por-qué-no-solo-fine-tuning) · prueba: [Prueba](#prue
 
 ## Arquitectura
 
-Contratos: [API](docs/API_CONTRACT.md) · árbol: [Layout](#layout) · flujo: [Pipeline de extremo a extremo](#pipeline-de-extremo-a-extremo).
+Contratos: [API](docs/API_CONTRACT.md) · árbol: [Layout](#layout) · flujo: [Pipeline de extremo a extremo](#pipeline-de-extremo-a-extremo) · method: [papers](docs/papers/README.md).
 
 ### Pipeline de extremo a extremo
 
@@ -288,7 +288,7 @@ Gate local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline f
 
 ## Instalación
 
-Guía completa: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · targets: `make help` · [Makefile](Makefile).
+Guía completa: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md) · targets: `make help` · [Makefile](Makefile).
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
@@ -412,7 +412,7 @@ Repite el mismo comando para **reanudar** ([API contract](docs/API_CONTRACT.md#r
 
 ## Layout
 
-Raíz del módulo: [`go.mod`](go.mod) · contratos: [API](docs/API_CONTRACT.md) · árbol: [Mapa de paquetes](#mapa-de-paquetes).
+Raíz del módulo: [`go.mod`](go.mod) · contratos: [API](docs/API_CONTRACT.md) · árbol: [Mapa de paquetes](#mapa-de-paquetes) · [papers](docs/papers/README.md).
 
 | Ruta · [Arquitectura](#arquitectura) | Rol |
 |------|-----|

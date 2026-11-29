@@ -118,7 +118,7 @@
 
 ## 아키텍처
 
-계약: [API](docs/API_CONTRACT.md) · 패키지 트리: [레이아웃](#레이아웃) · 흐름: [엔드투엔드 파이프라인](#엔드투엔드-파이프라인).
+계약: [API](docs/API_CONTRACT.md) · 패키지 트리: [레이아웃](#레이아웃) · 흐름: [엔드투엔드 파이프라인](#엔드투엔드-파이프라인) · method: [papers](docs/papers/README.md).
 
 ### 엔드투엔드 파이프라인
 
@@ -287,7 +287,7 @@ make self-evolution
 
 ## 설치
 
-전체 가이드: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · 타깃: `make help` · [Makefile](Makefile).
+전체 가이드: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md) · 타깃: `make help` · [Makefile](Makefile).
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
@@ -411,7 +411,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 레이아웃
 
-모듈 루트: [`go.mod`](go.mod) · 계약: [API](docs/API_CONTRACT.md) · 트리: [패키지 맵](#패키지-맵).
+모듈 루트: [`go.mod`](go.mod) · 계약: [API](docs/API_CONTRACT.md) · 트리: [패키지 맵](#패키지-맵) · [papers](docs/papers/README.md).
 
 | 경로 · [아키텍처](#아키텍처) | 역할 |
 |------|------|

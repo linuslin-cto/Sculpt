@@ -90,7 +90,7 @@
 
 ### 为什么不只微调？
 
-权重保持冻结——改装具而非模型 · [实证](#实证) · [Library](docs/API_CONTRACT.md#library)。
+权重保持冻结——改装具而非模型 · [实证](#实证) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md)。
 
 | 路径 · [实证](#实证) | 动权重？ | 适配新领域的成本 |
 |------|----------|------------------|
@@ -116,7 +116,7 @@
 
 ## 架构
 
-约定：[API](docs/API_CONTRACT.zh-CN.md) · 包树：[布局](#布局) · 流程：[端到端流水线](#端到端流水线)。
+约定：[API](docs/API_CONTRACT.zh-CN.md) · 包树：[布局](#布局) · 流程：[端到端流水线](#端到端流水线) · method: [papers](docs/papers/README.md)。
 
 ### 端到端流水线
 
@@ -285,7 +285,7 @@ make self-evolution
 
 ## 安装
 
-完整指南：[docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md) · 目标：`make help` · [Makefile](Makefile)。
+完整指南：[docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md) · [papers](docs/papers/README.md) · 目标：`make help` · [Makefile](Makefile)。
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
@@ -405,7 +405,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 布局
 
-模块根：[`go.mod`](go.mod) · 约定：[API](docs/API_CONTRACT.zh-CN.md) · 树：[包结构](#包结构)。
+模块根：[`go.mod`](go.mod) · 约定：[API](docs/API_CONTRACT.zh-CN.md) · 树：[包结构](#包结构) · [papers](docs/papers/README.md)。
 
 | 路径 · [架构](#架构) | 职责 |
 |------|------|

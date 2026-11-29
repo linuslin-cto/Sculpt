@@ -1,4 +1,4 @@
-# Sculpt editor defaults · Offline: make self-evolution · Local CI: make ci-local
+# Sculpt editor defaults · Offline: make self-evolution · Local CI: make ci-local · docs/papers/README.md
 root = true
 
 [*]

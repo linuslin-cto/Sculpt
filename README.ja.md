@@ -92,7 +92,7 @@
 
 ### なぜファインチューンだけではないのか？
 
-重みは凍結のまま——ハーネスを適応 · [実証](#実証) · [Library](docs/API_CONTRACT.md#library)。
+重みは凍結のまま——ハーネスを適応 · [実証](#実証) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md)。
 
 | 手法 · [実証](#実証) | 重みを触る？ | 新ドメイン適応コスト |
 |------|--------------|----------------------|
@@ -118,7 +118,7 @@
 
 ## アーキテクチャ
 
-契約: [API](docs/API_CONTRACT.md) · パッケージ: [レイアウト](#レイアウト) · 流れ: [エンドツーエンド・パイプライン](#エンドツーエンドパイプライン)。
+契約: [API](docs/API_CONTRACT.md) · パッケージ: [レイアウト](#レイアウト) · 流れ: [エンドツーエンド・パイプライン](#エンドツーエンドパイプライン) · method: [papers](docs/papers/README.md)。
 
 ### エンドツーエンド・パイプライン
 
@@ -287,7 +287,7 @@ make self-evolution
 
 ## インストール
 
-詳細: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · ターゲット: `make help` · [Makefile](Makefile)。
+詳細: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md) · ターゲット: `make help` · [Makefile](Makefile)。
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
@@ -411,7 +411,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## レイアウト
 
-モジュール根: [`go.mod`](go.mod) · 契約: [API](docs/API_CONTRACT.md) · ツリー: [パッケージマップ](#パッケージマップ)。
+モジュール根: [`go.mod`](go.mod) · 契約: [API](docs/API_CONTRACT.md) · ツリー: [パッケージマップ](#パッケージマップ) · [papers](docs/papers/README.md)。
 
 | パス · [アーキテクチャ](#アーキテクチャ) | 役割 |
 |------|------|

@@ -116,7 +116,7 @@ Compare approaches: [fine-tune](#why-not-just-fine-tune) · prove offline: [Proo
 
 ## Architecture
 
-Contracts: [API](docs/API_CONTRACT.md) · package tree: [Layout](#layout) · flow: [End-to-end pipeline](#end-to-end-pipeline).
+Contracts: [API](docs/API_CONTRACT.md) · package tree: [Layout](#layout) · flow: [End-to-end pipeline](#end-to-end-pipeline) · method: [papers](docs/papers/README.md).
 
 ### End-to-end pipeline
 
@@ -285,7 +285,7 @@ Local gate: `make ci-local` · [scripts/README](scripts/README.md) · [Offline f
 
 ## Install
 
-Full guide: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · targets: `make help` · [Makefile](Makefile).
+Full guide: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md) · targets: `make help` · [Makefile](Makefile).
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
@@ -405,7 +405,7 @@ Repeat the same command to **resume** ([API contract](docs/API_CONTRACT.md#resum
 
 ## Layout
 
-Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tree: [Package map](#package-map).
+Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tree: [Package map](#package-map) · [papers](docs/papers/README.md).
 
 | Path · [Architecture](#architecture) | Role |
 |------|------|
