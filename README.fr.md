@@ -68,7 +68,7 @@
 Un **harness** est tout ce qui entoure un modèle pour qu'il agisse comme agent —
 prompts, outils, mémoire, skills, scripts, orchestration.
 
-Le **harnessing** optimise cette enveloppe **sans toucher aux poids du modèle**.
+Le **harnessing** optimise cette enveloppe **sans toucher aux poids du modèle** · [fine-tuning](#pourquoi-pas-seulement-du-fine-tuning-) · [Preuve](#preuve).
 
 **Sculpt** est un framework Go de **harnessing récursif d'agents** en monde ouvert :
 les agents rencontrent des tâches jamais vues à la conception du harness. Les poids restent

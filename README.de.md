@@ -68,7 +68,7 @@
 Ein **Harness** ist alles um ein Modell herum, damit es als Agent handelt —
 Prompts, Tools, Memory, Skills, Scripts, Orchestrierung.
 
-**Harnessing** optimiert diese Hülle **ohne Modellgewichte anzufassen**.
+**Harnessing** optimiert diese Hülle **ohne Modellgewichte anzufassen** · [Fine-Tuning](#warum-nicht-nur-fine-tuning) · [Nachweis](#nachweis).
 
 **Sculpt** ist ein Go-Framework für **rekursives Agenten-Harnessing** in einer offenen Welt:
 Agenten treffen Aufgaben, die beim Harness-Design nie gesehen wurden. Gewichte bleiben

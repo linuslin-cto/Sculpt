@@ -67,11 +67,11 @@
 A **harness** is everything wrapped around a model so it can act as an agent —
 prompts, tools, memory, skills, scripts, orchestration.
 
-**Harnessing** is optimizing that wrapper **without touching model weights**.
+**Harnessing** is optimizing that wrapper **without touching model weights** · [fine-tune](#why-not-just-fine-tune) · [Proof](#proof).
 
 **Sculpt** brings [Harness²](https://github.com/google-research/harness2)-style
 **recursive agent harnessing** ([paper](https://arxiv.org/abs/2610.14224)) to Go:
-typed seams, fast tests, resume-safe CLIs, and a measurable base → refined **Δ**.
+typed seams, fast tests, resume-safe CLIs, and a measurable base → refined **Δ** · [Proof](#proof) · [EVAL](docs/EVAL.md) · [Quick start](#quick-start).
 
 | Level | What happens |
 |-------|----------------|
