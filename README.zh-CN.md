@@ -227,8 +227,8 @@ flowchart LR
 3. **装具化级** —— 采纳装具与经验写入 `library/`，供后续任务使用。
 
 ```bash
-go test ./demo -run TestSelfEvolution -count=1
-# or: make self-evolution
+make self-evolution
+# or: go test ./demo -run TestSelfEvolution -count=1
 ```
 
 | 阶段 | 离线约定 |

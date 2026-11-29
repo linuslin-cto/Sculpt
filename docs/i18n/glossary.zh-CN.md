@@ -21,7 +21,7 @@
 | dry-run | dry-run（空跑预览） | 标志名不译 |
 | judge | judge（评分） | CLI 名 `sculpt-judge` 不译 |
 | report | report（汇总报告） | CLI 名 `sculpt-report` 不译 |
-| self-evolution | 自进化 | |
+| self-evolution | 自进化 | `make self-evolution` · 测试 `TestSelfEvolution` |
 | base / refined | base / refined（基线 / 精炼） | 报告中的 Δ 用「增益」 |
 | ledger | ledger | demo 任务数据形态 |
 | guardrails | guardrails（护栏） | 文件名不译 |
@@ -33,5 +33,5 @@
 | dependencies | 依赖目录 | `SCULPT_DEPENDENCIES` |
 | private advisory | 私密安全报告（GitHub Advisories） | 优先于公开 Issue；见 [SECURITY.md](../../SECURITY.md) |
 | ci-local | 本地 CI（对齐草稿 Actions 门禁） | `make ci-local` · `scripts/ci-local.*` · `make help` · 徽章 → [scripts/README.md](../../scripts/README.md) |
-| Offline-first | 离线优先：零 API Key 先证明 +100 pt | Why-teams / Status / Proof 节拍 |
+| Offline-first | 离线优先：零 API Key 先证明 +100 pt | `make self-evolution` · Why-teams / Status / Proof 节拍 |
 | Architecture Mermaid (×4) | 共用图：E2E PPC · `--modes` · 包图 · c1–c8 | Status / Internationalization 节拍；各语言保持 Mermaid 源同步 |

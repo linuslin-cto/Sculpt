@@ -229,8 +229,8 @@ flowchart LR
 3. **하네싱 수준** — 채택 하네스와 경험이 `library/`에 들어가 다음 과제를 안내.
 
 ```bash
-go test ./demo -run TestSelfEvolution -count=1
-# or: make self-evolution
+make self-evolution
+# or: go test ./demo -run TestSelfEvolution -count=1
 ```
 
 | 단계 | 오프라인 계약 |

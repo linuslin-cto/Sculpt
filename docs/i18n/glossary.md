@@ -21,7 +21,7 @@ Do **not** translate commands, paths, flags, or `SCULPT_*` names in localized do
 | dry-run | Stream preview only | Flag `--dry-run` untranslated |
 | judge | Scoring refined + bases | CLI `sculpt-judge` |
 | report | Emit Δ / summary report | CLI `sculpt-report` |
-| self-evolution | Offline demo proving base → refined Δ | Test `TestSelfEvolution` |
+| self-evolution | Offline demo proving base → refined Δ | `make self-evolution` · test `TestSelfEvolution` |
 | base / refined | Baseline harness vs post-PPC harness | Report Δ as points or pp |
 | ledger | Demo task data shape under `core/ledger` | |
 | guardrails | Constraint files in the harness tree | Filename untranslated |
@@ -33,7 +33,7 @@ Do **not** translate commands, paths, flags, or `SCULPT_*` names in localized do
 | dependencies | Third-party / dataset checkout root | `SCULPT_DEPENDENCIES` |
 | private advisory | GitHub Security Advisories form for vulnerability reports | Prefer over public issues; see [SECURITY.md](../../SECURITY.md) |
 | ci-local | Local CI matching draft Actions gates (fmt · vet · test · self-evolution) | `make ci-local` · `scripts/ci-local.*` · `make help` · hero badge → [scripts/README.md](../../scripts/README.md) |
-| Offline-first | Prove the +100 pt contract without API keys before live benches | Why-teams / Status / Proof beat |
+| Offline-first | Prove the +100 pt contract without API keys before live benches | `make self-evolution` · Why-teams / Status / Proof beat |
 | Architecture Mermaid (×4) | Shared diagrams: E2E PPC · `--modes` · package map · c1–c8 | Status / Internationalization beat; keep Mermaid source in sync across locales |
 
 Locale glossaries (e.g. [glossary.zh-CN.md](glossary.zh-CN.md)) should mirror this table, not invent APIs.

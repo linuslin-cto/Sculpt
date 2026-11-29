@@ -230,8 +230,8 @@ Misma forma de evaluación que el demo / guía de experimentos de la investigaci
 3. **Nivel de harnessing** — harness adoptado + experiencia aterrizan en `library/` para la siguiente tarea.
 
 ```bash
-go test ./demo -run TestSelfEvolution -count=1
-# or: make self-evolution
+make self-evolution
+# or: go test ./demo -run TestSelfEvolution -count=1
 ```
 
 | Etapa | Contrato offline |
