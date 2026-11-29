@@ -37,7 +37,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Parallel/sequential Mermaid roots from `--modes` choice node across locales
 - Eight-component Mermaid + table use paper ids `c1`…`c8`; Layout `core/tree` uses en-dash `c1–c8`
 - Architecture notes `R=4k` / `P=3k` under the end-to-end Mermaid (+ API contract link)
-- Quick start shows `make demo` / `make check` shortcuts beside CLI one-liners
+- Quick start shows `make demo` / `make check` shortcuts beside CLI one-liners; SETUP mirrors them
 
 ## [0.1.0] - 2026-11-29
 

@@ -37,7 +37,9 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
 # optional: GNU Make shortcuts (make help)
 make self-evolution
-# make test · make demo · make check · make fmt · make vet · make ci-local
+make demo      # sculpt-demo --k 1 --seed 7
+make check     # sculpt-check demo bench
+# also: make test · make fmt · make vet · make ci-local
 
 # one-shot local CI (same gates as the draft Actions workflow)
 # bash scripts/ci-local.sh
