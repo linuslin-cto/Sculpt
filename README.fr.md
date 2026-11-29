@@ -319,7 +319,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 ### Carte CLI
 
-| Commande | Rôle |
+| Commande · [SETUP](docs/SETUP.md) | Rôle |
 |----------|------|
 | `sculpt-demo` | Propose–Probe–Compose offline · [Preuve](#preuve) |
 | `sculpt` | Runner bench / live · [SETUP](docs/SETUP.md) |

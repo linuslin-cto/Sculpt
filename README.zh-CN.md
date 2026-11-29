@@ -312,7 +312,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 ### CLI 一览
 
-| 命令 | 作用 |
+| 命令 · [SETUP](docs/SETUP.zh-CN.md) | 作用 |
 |------|------|
 | `sculpt-demo` | 离线 Propose–Probe–Compose · [实证](#实证) |
 | `sculpt` | 基准 / 在线 runner · [SETUP](docs/SETUP.zh-CN.md) |

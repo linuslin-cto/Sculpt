@@ -312,7 +312,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 ### CLI map
 
-| Command | Role |
+| Command · [SETUP](docs/SETUP.md) | Role |
 |---------|------|
 | `sculpt-demo` | Offline Propose–Probe–Compose · [Proof](#proof) |
 | `sculpt` | Bench / live runner · [SETUP](docs/SETUP.md) |

@@ -318,7 +318,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 ### CLI マップ
 
-| コマンド | 役割 |
+| コマンド · [SETUP](docs/SETUP.md) | 役割 |
 |----------|------|
 | `sculpt-demo` | オフライン Propose–Probe–Compose · [実証](#実証) |
 | `sculpt` | Bench / live runner · [SETUP](docs/SETUP.md) |
