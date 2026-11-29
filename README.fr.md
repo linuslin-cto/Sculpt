@@ -255,7 +255,7 @@ Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBud
 | Eval d'auto-évolution (`make self-evolution` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Preuve](#preuve) |
 | Smoke Live DeepSeek | ✅ **100/100** |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready · [Démarrage rapide](#démarrage-rapide) |
-| Adapters JobBench / LAB / WorkBuddy | ✅ Wired |
+| Adapters JobBench / LAB / WorkBuddy | ✅ Wired · [Benchmarks](#benchmarks) |
 | Live Execute via OpenCode / Codex | ⏳ Checkouts + credentials requis |
 | CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |

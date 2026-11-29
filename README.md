@@ -252,7 +252,7 @@ Method-paper peaks on live benches (qualitative targets, not CI gates): WorkBudd
 | Self-evolution eval (`make self-evolution` · `TestSelfEvolution*`) | ✅ **+100 pt** offline · [Proof](#proof) |
 | Live DeepSeek repair smoke | ✅ **100/100** |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready · [Quick start](#quick-start) |
-| JobBench / LAB / WorkBuddy adapters | ✅ Wired |
+| JobBench / LAB / WorkBuddy adapters | ✅ Wired · [Benchmarks](#benchmarks) |
 | Live Execute via OpenCode / Codex | ⏳ Needs checkouts + credentials |
 | Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
