@@ -1,5 +1,7 @@
 # Sculpt API 契约
 
+运行时不变量（`R=4k`/`P=3k`、resume、library）。离线验证：`make self-evolution` · [EVAL](EVAL.zh-CN.md) · [FAQ](FAQ.zh-CN.md)。
+
 [English](API_CONTRACT.md) · [简体中文](API_CONTRACT.zh-CN.md)
 
 Go 框架的关键不变量（与递归 harnessing 方法对齐）：

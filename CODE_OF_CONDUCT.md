@@ -1,5 +1,7 @@
 # Contributor Covenant Code of Conduct
 
+Reports and support routes: [SUPPORT.md](SUPPORT.md) · security: [SECURITY.md](SECURITY.md).
+
 ## Our pledge
 
 We as members, contributors, and leaders pledge to make participation in our
