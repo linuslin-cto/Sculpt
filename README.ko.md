@@ -245,6 +245,7 @@ go test ./demo -run TestSelfEvolution -count=1
 | Local CI (`scripts/ci-local.*` · `make ci-local`) | ✅ Ready |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled |
 | Cite this repository (`CITATION.cff`) | ✅ Ready |
+| 다국어 README | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · 보안 정책 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
 | GitHub Actions workflow | ⏳ token `workflow` scope 대기 |

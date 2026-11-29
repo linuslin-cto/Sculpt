@@ -246,6 +246,7 @@ Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBud
 | CI local (`scripts/ci-local.*` · `make ci-local`) | ✅ Ready |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled |
 | Cite this repository (`CITATION.cff`) | ✅ Ready |
+| READMEs multilingues | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · politique de sécurité | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
 | GitHub Actions workflow | ⏳ En attente du scope `workflow` du token |
