@@ -263,6 +263,8 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 | `sculpt-report` | 输出 Δ 报告 |
 | `sculpt-check` | 就绪检查 |
 
+所有 CLI 均支持 `--help`，可查看参数与续跑语义。
+
 ## 基准
 
 | 基准 | 别名 | 侧重 |

@@ -270,6 +270,8 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 | `sculpt-report` | Δ レポート出力 |
 | `sculpt-check` | 事前チェック |
 
+各 CLI は `--help` でフラグと再開セマンティクスを確認できます。
+
 ## ベンチマーク
 
 | ベンチマーク | 別名 | 焦点 |

@@ -271,6 +271,8 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 | `sculpt-report` | Δ-Report ausgeben |
 | `sculpt-check` | Preflight |
 
+Jeder CLI unterstützt `--help` für Flags und Resume-Semantik.
+
 ## Benchmarks
 
 | Benchmark | Alias | Fokus |

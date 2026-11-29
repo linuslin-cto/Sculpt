@@ -264,6 +264,8 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 | `sculpt-report` | Emit Δ report |
 | `sculpt-check` | Preflight |
 
+Every CLI supports `--help` for flags and resume semantics.
+
 ## Benchmarks
 
 | Benchmark | Alias | Focus |
