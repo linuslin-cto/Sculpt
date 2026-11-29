@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Forme das Harness. Friere die Gewichte.</b><br/>
-  Ein Go-Framework für <i>rekursives Agenten-Harnessing</i> — verbessere das System um das Modell und merke, was funktioniert hat.
+  Ein Go-Framework für <i>rekursives Agenten-Harnessing</i> — verbessere das System um das Modell und merke, was funktioniert hat. Offline <b>+100 pt</b> ohne API-Keys.
 </p>
 
 <p align="center">
