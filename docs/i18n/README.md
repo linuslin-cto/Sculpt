@@ -61,7 +61,7 @@ Supporting docs for other locales may fall back to English until translated.
 - Lead with what the reader can **run in 60 seconds**.
 - Put badges and language links above the fold.
 - Hero **jump links** (localized labels, matching TOC anchors): Proof · Status · Install · Quick start · Architecture · Citation.
-- **Four Mermaid diagrams**: end-to-end pipeline · parallel vs sequential · package map · eight components.
+- **Four Mermaid diagrams**: end-to-end pipeline · parallel vs sequential · package map (incl. `core/ledger`) · eight components.
 - Keep these beats in every locale: one-liner · headline results · fine-tune comparison · Proof before Status · CLI map · env table (+ SETUP / `.env.example` pointer) · Related (method · releases · pkg.go.dev · docs) · Community CTA (incl. SECURITY) · Citation / `CITATION.cff` · License with SPDX `Apache-2.0`.
 - Percent-encode non-ASCII in shields.io badge URLs.
 - Mirror section order across locales so anchors stay predictable.
