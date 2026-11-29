@@ -249,7 +249,7 @@ Method-paper peaks on live benches (qualitative targets, not CI gates): WorkBudd
 | Offline demo + Propose–Probe–Compose | ✅ Ready |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready |
 | Resume / selection failure / rejudge-merge | ✅ Tested |
-| Self-evolution eval (`make self-evolution` · `TestSelfEvolution*`) | ✅ **+100 pt** offline |
+| Self-evolution eval (`make self-evolution` · `TestSelfEvolution*`) | ✅ **+100 pt** offline · [Proof](#proof) |
 | Live DeepSeek repair smoke | ✅ **100/100** |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready |
 | JobBench / LAB / WorkBuddy adapters | ✅ Wired |

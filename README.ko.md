@@ -251,7 +251,7 @@ make self-evolution
 | 오프라인 demo + Propose–Probe–Compose | ✅ Ready |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready |
 | Resume / selection failure / rejudge-merge | ✅ Tested |
-| 자기 진화 평가(`make self-evolution` · `TestSelfEvolution*`) | ✅ 오프라인 **+100 pt** |
+| 자기 진화 평가(`make self-evolution` · `TestSelfEvolution*`) | ✅ 오프라인 **+100 pt** · [실증](#실증) |
 | Live DeepSeek 수리 스모크 | ✅ **100/100** |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready |
 | JobBench / LAB / WorkBuddy 어댑터 | ✅ Wired |

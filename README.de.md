@@ -252,7 +252,7 @@ Paper-Peaks auf Live-Benches (qualitative Ziele, keine CI-Gates): WorkBuddy **+1
 | Offline-Demo + Propose–Probe–Compose | ✅ Ready |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready |
 | Resume / selection failure / rejudge-merge | ✅ Tested |
-| Selbst-Evolution-Eval (`make self-evolution` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** |
+| Selbst-Evolution-Eval (`make self-evolution` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Nachweis](#nachweis) |
 | Live-DeepSeek-Repair-Smoke | ✅ **100/100** |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready |
 | JobBench- / LAB- / WorkBuddy-Adapter | ✅ Wired |
