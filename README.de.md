@@ -470,7 +470,7 @@ Erste Stunde: `make self-evolution` · [Offline first](SUPPORT.md#offline-first)
 
 Apache **2.0** (`Apache-2.0`) — siehe [LICENSE](LICENSE) · [NOTICE](NOTICE).
 
-Upstream-Methode, Benches und Third-Party-Runner behalten eigene Lizenzen.
+Upstream-Methode, Benches und Third-Party-Runner behalten eigene Lizenzen · [NOTICE](NOTICE) · [Verwandtes](#verwandtes).
 Der [harness2](https://github.com/google-research/harness2)-Forschungsbaum wird **nicht** als Sculpt-Produktfläche redistribuiert · [Verwandtes](#verwandtes) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224).
 
 ## Haftungsausschluss

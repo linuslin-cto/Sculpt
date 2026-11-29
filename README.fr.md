@@ -470,7 +470,7 @@ Première heure : `make self-evolution` · [Offline first](SUPPORT.md#offline-fi
 
 Apache **2.0** (`Apache-2.0`) — voir [LICENSE](LICENSE) · [NOTICE](NOTICE).
 
-Méthode upstream, benches et runners tiers conservent leurs licences.
+Méthode upstream, benches et runners tiers conservent leurs licences · [NOTICE](NOTICE) · [Liens](#liens).
 L'arbre de recherche [harness2](https://github.com/google-research/harness2) n'est **pas** redistribué comme surface produit de Sculpt · [Liens](#liens) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224).
 
 ## Avertissement

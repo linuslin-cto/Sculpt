@@ -469,7 +469,7 @@ Sculpt が役に立ったら [⭐ Star](https://github.com/linuslin-cto/Sculpt) 
 
 Apache **2.0**（`Apache-2.0`）— [LICENSE](LICENSE) · [NOTICE](NOTICE)。
 
-上流の手法・ベンチ・サードパーティ runner は各自のライセンスを保持します。
+上流の手法・ベンチ・サードパーティ runner は各自のライセンスを保持します · [NOTICE](NOTICE) · [関連](#関連)。
 [harness2](https://github.com/google-research/harness2) 研究ツリーは Sculpt の製品面として再配布しません · [関連](#関連) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)。
 
 ## 免責
