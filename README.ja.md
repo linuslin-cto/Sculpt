@@ -101,6 +101,7 @@
 | **2 つの再帰モード** | 並列（`agg`）は広く · 直列（`seq`）は深く |
 | **明示的予算** | `R=4k` rollouts · `P=3k` improver sessions |
 | **ベンチ対応** | JobBench · LAB · WorkBuddy-Bench · オフライン demo |
+| **オフライン優先** | API キーなしで **+100 pt** を実証（`TestSelfEvolution`） |
 
 ## アーキテクチャ
 

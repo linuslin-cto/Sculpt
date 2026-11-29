@@ -101,6 +101,7 @@
 | **두 가지 재귀 모드** | 병렬(`agg`)은 더 넓게 · 순차(`seq`)는 더 깊게 |
 | **명시적 예산** | `R=4k` rollouts · `P=3k` improver sessions |
 | **벤치 준비** | JobBench · LAB · WorkBuddy-Bench · 오프라인 demo |
+| **오프라인 우선** | API 키 없이 **+100 pt** 입증 (`TestSelfEvolution`) |
 
 ## 아키텍처
 

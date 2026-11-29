@@ -102,6 +102,7 @@ fixes ; deux boucles imbriquées améliorent le harness — la même méthode qu
 | **Deux modes de récursion** | Parallèle (`agg`) explore · séquentiel (`seq`) approfondit |
 | **Budgets explicites** | `R=4k` rollouts · `P=3k` improver sessions |
 | **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · demo offline |
+| **Offline-first** | Prouve **+100 pt** sans clé API (`TestSelfEvolution`) |
 
 ## Architecture
 

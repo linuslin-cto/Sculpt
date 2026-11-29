@@ -99,6 +99,7 @@ typed seams, fast tests, resume-safe CLIs, and a measurable base → refined **�
 | **Two recursion modes** | Parallel (`agg`) explores wider · sequential (`seq`) refines deeper |
 | **Explicit budgets** | `R=4k` rollouts · `P=3k` improver sessions |
 | **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · offline demo |
+| **Offline-first** | Prove **+100 pt** with zero API keys (`TestSelfEvolution`) |
 
 ## Architecture
 
