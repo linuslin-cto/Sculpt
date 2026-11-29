@@ -340,7 +340,7 @@ go run ./cmd/sculpt --bench demo --k 1 --seed 7 --dry-run
 go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 ```
 
-| 参数 | 含义 |
+| 参数 · [SETUP](docs/SETUP.zh-CN.md) | 含义 |
 |------|------|
 | `--k K` | 递归预算（`R=4k` 次 rollout，`P=3k` 次改进会话） · [FAQ](docs/FAQ.zh-CN.md#r4k--p3k-是什么意思) |
 | `--modes parallel,sequential` | `agg` / `seq` 命名空间 · [架构](#架构) |

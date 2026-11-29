@@ -347,7 +347,7 @@ go run ./cmd/sculpt --bench demo --k 1 --seed 7 --dry-run
 go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 ```
 
-| Flag | Significado |
+| Flag · [SETUP](docs/SETUP.md) | Significado |
 |------|-------------|
 | `--k K` | Presupuesto de recursión (`R=4k` rollouts, `P=3k` sesiones improver) · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--modes parallel,sequential` | Namespaces `agg` / `seq` · [Arquitectura](#arquitectura) |

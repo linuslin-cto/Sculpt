@@ -346,7 +346,7 @@ go run ./cmd/sculpt --bench demo --k 1 --seed 7 --dry-run
 go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 ```
 
-| フラグ | 意味 |
+| フラグ · [SETUP](docs/SETUP.md) | 意味 |
 |--------|------|
 | `--k K` | 再帰予算（`R=4k` rollouts、`P=3k` improver sessions） · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--modes parallel,sequential` | `agg` / `seq` 名前空間 · [アーキテクチャ](#アーキテクチャ) |
