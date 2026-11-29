@@ -18,8 +18,10 @@
 
 1. Search existing issues for duplicates.
 2. Include Go version (`go version`), OS, and the exact command you ran.
-3. Prefer a minimal repro; attach `summary.json` paths when relevant (scrub secrets).
-4. For live / paid substrate runs, say which provider (`oc` / `cx` / etc.) without pasting keys.
+3. For offline demo / `summarize.py` failures, include `python --version` (or `python3` / `py`).
+4. Prefer a minimal repro; attach `summary.json` paths when relevant (scrub secrets).
+5. Try local CI when practical: `bash scripts/ci-local.sh` or `powershell -File scripts/ci-local.ps1`.
+6. For live / paid substrate runs, say which provider (`oc` / `cx` / etc.) without pasting keys.
 
 ## Offline first
 

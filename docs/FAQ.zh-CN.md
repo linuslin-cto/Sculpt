@@ -48,7 +48,7 @@ bash scripts/ci-local.sh
 
 ## 去哪里求助？
 
-见 [SUPPORT.md](../SUPPORT.md)。开放提问优先 [Discussions](https://github.com/linuslin-cto/Sculpt/discussions)，缺陷/功能用 [Issues](https://github.com/linuslin-cto/Sculpt/issues)。
+见 [SUPPORT.md](../SUPPORT.md)（含提 Issue 前清单：Go / OS / Python / `ci-local`）。开放提问优先 [Discussions](https://github.com/linuslin-cto/Sculpt/discussions)，缺陷/功能用 [Issues](https://github.com/linuslin-cto/Sculpt/issues)。
 安全问题走 [SECURITY.md](../SECURITY.md) 或
 [私密 advisory](https://github.com/linuslin-cto/Sculpt/security/advisories/new)，不要开公开 Issue。
 维护者名单见 [MAINTAINERS.md](../MAINTAINERS.md)。
