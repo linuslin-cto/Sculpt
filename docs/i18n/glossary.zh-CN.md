@@ -33,3 +33,4 @@
 | dependencies | 依赖目录 | `SCULPT_DEPENDENCIES` |
 | private advisory | 私密安全报告（GitHub Advisories） | 优先于公开 Issue；见 [SECURITY.md](../../SECURITY.md) |
 | ci-local | 本地 CI（对齐草稿 Actions 门禁） | `scripts/ci-local.*` · `make ci-local` |
+| Offline-first | 离线优先：零 API Key 先证明 +100 pt | Why-teams / Status / Proof 节拍 |

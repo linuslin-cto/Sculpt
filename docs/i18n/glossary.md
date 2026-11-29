@@ -33,5 +33,6 @@ Do **not** translate commands, paths, flags, or `SCULPT_*` names in localized do
 | dependencies | Third-party / dataset checkout root | `SCULPT_DEPENDENCIES` |
 | private advisory | GitHub Security Advisories form for vulnerability reports | Prefer over public issues; see [SECURITY.md](../../SECURITY.md) |
 | ci-local | Local CI matching draft Actions gates (fmt · vet · test · self-evolution) | `scripts/ci-local.*` · `make ci-local` |
+| Offline-first | Prove the +100 pt contract without API keys before live benches | Why-teams / Status / Proof beat |
 
 Locale glossaries (e.g. [glossary.zh-CN.md](glossary.zh-CN.md)) should mirror this table, not invent APIs.
