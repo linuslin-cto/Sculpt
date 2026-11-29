@@ -37,3 +37,9 @@ Sculpt 对齐上游实验管线：
 | LAB (`lab`) | +11.8 pp 部分通过率 |
 
 常量位于 `eval.PaperGains`；当 bench 名匹配时会出现在 report 的 delta 区块。
+
+## 相关文档
+
+- [FAQ.zh-CN.md](FAQ.zh-CN.md) — 密钥、harness 内 `summarize.py`、预算
+- [SETUP.zh-CN.md](SETUP.zh-CN.md) — 安装与环境变量
+- [API_CONTRACT.zh-CN.md](API_CONTRACT.zh-CN.md) — 预算 / resume 不变量

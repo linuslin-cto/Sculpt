@@ -8,7 +8,7 @@ and this project follows [Semantic Versioning](https://semver.org/) once tagged 
 
 ### Added
 
-- Community health docs: `SUPPORT.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `CHANGELOG.md`
+- Community health docs: `SUPPORT.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `CHANGELOG.md`, `NOTICE`
 - GitHub issue templates (bug / feature) under `.github/ISSUE_TEMPLATE/`
 - Pull request template under `.github/pull_request_template.md`
 - Multilingual READMEs (`en`, `zh-CN`, `ja`, `ko`, `es`, `fr`, `de`, `pt-BR`) with shared Mermaid architecture diagrams

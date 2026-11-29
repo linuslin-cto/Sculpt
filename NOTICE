@@ -1,0 +1,15 @@
+Sculpt
+Copyright 2025–2026 the Sculpt contributors
+
+This product includes software developed for the Sculpt project
+(https://github.com/linuslin-cto/Sculpt).
+
+Licensed under the Apache License, Version 2.0.
+See the LICENSE file for the full license text.
+
+The recursive agent harnessing method is described in:
+  Xu et al., "Harness²: Recursive Agent Harnessing for an Open World",
+  arXiv:2610.14224 (2026). https://arxiv.org/abs/2610.14224
+
+Upstream method code, benchmarks, and third-party runners retain their
+own licenses and are not redistributed as Sculpt's product surface.

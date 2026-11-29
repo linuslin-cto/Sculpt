@@ -394,7 +394,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). For translations, follow [docs/i18n/READ
 
 ## License
 
-Apache **2.0** — see [LICENSE](LICENSE).
+Apache **2.0** — see [LICENSE](LICENSE) · [NOTICE](NOTICE).
 
 Upstream method, benchmarks, and third-party runners keep their own licenses.
 The [harness2](https://github.com/google-research/harness2) research tree is **not** redistributed as Sculpt’s product surface.

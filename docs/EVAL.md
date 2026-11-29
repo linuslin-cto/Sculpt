@@ -42,3 +42,9 @@ Qualitative targets from the method paper’s reported peaks (not CI gates):
 
 These live in `eval.PaperGains` and appear in the report delta block when the
 bench name matches.
+
+## Related
+
+- [FAQ.md](FAQ.md) — offline keys, harness-local `summarize.py`, budgets
+- [SETUP.md](SETUP.md) — install and env
+- [API_CONTRACT.md](API_CONTRACT.md) — budget / resume invariants
