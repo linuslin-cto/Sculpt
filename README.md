@@ -102,7 +102,7 @@ Harnessing column, offline: [Proof](#proof) · **+100 pt** without touching weig
 
 ## Why teams pick Sculpt
 
-Compare approaches: [fine-tune](#why-not-just-fine-tune) · prove offline: [Proof](#proof).
+Compare approaches: [fine-tune](#why-not-just-fine-tune) · prove offline: [Proof](#proof) · scoring: [EVAL](docs/EVAL.md).
 
 | Capability · [Architecture](#architecture) | Why it matters |
 |------------|----------------|
