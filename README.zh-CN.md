@@ -367,6 +367,8 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 实验
 
+模式 FAQ：[并行和串行](docs/FAQ.zh-CN.md#并行和串行有何区别) · [架构](#架构)。
+
 | 选项 · [架构](#架构) | 行为 |
 |------|------|
 | `--k 1` | 一次 Propose–Probe–Compose · [FAQ](docs/FAQ.zh-CN.md#r4k--p3k-是什么意思) |

@@ -373,6 +373,8 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## 実験
 
+モード FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [アーキテクチャ](#アーキテクチャ)。
+
 | オプション · [アーキテクチャ](#アーキテクチャ) | 挙動 |
 |------------|------|
 | `--k 1` | 1 回の Propose–Probe–Compose · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |

@@ -374,6 +374,8 @@ Judge und Report müssen denselben Bench, Substrate, `--k`, Modes und Seed wiede
 
 ## Experimente
 
+Modi-FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [Architektur](#architektur).
+
 | Option · [Architektur](#architektur) | Verhalten |
 |--------|-----------|
 | `--k 1` | Ein Propose–Probe–Compose-Schritt · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |

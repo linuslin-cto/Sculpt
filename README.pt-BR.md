@@ -374,6 +374,8 @@ Judge e report devem reutilizar o mesmo bench, substrate, `--k`, modes e seed ·
 
 ## Experimentos
 
+FAQ de modos: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [Arquitetura](#arquitetura).
+
 | Opção · [Arquitetura](#arquitetura) | Comportamento |
 |-------|---------------|
 | `--k 1` | Um passo Propose–Probe–Compose · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
