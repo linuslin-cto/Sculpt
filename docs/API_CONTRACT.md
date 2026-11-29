@@ -17,6 +17,9 @@ Critical invariants for the Go framework (aligned with the recursive harnessing 
 6. **Env** — deployment knobs use `SCULPT_*` (for example `SCULPT_PHASE_WIDTH`,
    `SCULPT_IMPROVER_MODEL`, `SCULPT_RUNS_DIR`).
 
+## Resume
+
+Completed summaries are **cache hits** unless adopted artifacts are corrupted or modes are re-requested (invariant 5). Selection-failure and rejudge-merge paths are covered by in-tree regression tests — see [EVAL](EVAL.md).
 ## Related
 
 - [SETUP.md](SETUP.md) · [EVAL.md](EVAL.md) · [FAQ.md](FAQ.md) · [RELEASING.md](RELEASING.md)

@@ -251,7 +251,7 @@ Picos del paper en benches live (objetivos cualitativos, no gates de CI): WorkBu
 |------|--------|
 | Demo offline + Propose–Probe–Compose | ✅ Ready · [Prueba](#prueba) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready · [Layout](#layout) |
-| Resume / selection failure / rejudge-merge | ✅ Tested |
+| Resume / selection failure / rejudge-merge | ✅ Tested · [API contract](docs/API_CONTRACT.md#resume) |
 | Eval de autoevolución (`make self-evolution` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Prueba](#prueba) |
 | Smoke Live DeepSeek | ✅ **100/100** |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready · [Inicio rápido](#inicio-rápido) |
