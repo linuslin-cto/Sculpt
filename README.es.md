@@ -167,9 +167,9 @@ flowchart TB
 
 Alineados con el paper — la superficie que Sculpt lee, escribe y valida:
 
-| Contexto | Bucle de herramientas | Orquestación |
+| Contexto (c1–c4) | Bucle de herramientas (c5–c6) | Orquestación (c7–c8) |
 |----------|------------------------|--------------|
-| system prompt · guardrails · memory · skills | tool guidance · scripts | subagents · plugins |
+| c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins |
 
 ```mermaid
 flowchart LR

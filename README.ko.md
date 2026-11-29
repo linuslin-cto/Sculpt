@@ -166,9 +166,9 @@ flowchart TB
 
 방법 논문과 정렬 — Sculpt가 읽고 쓰고 검증하는 표면:
 
-| 컨텍스트 | 도구 루프 | 오케스트레이션 |
+| 컨텍스트 (c1–c4) | 도구 루프 (c5–c6) | 오케스트레이션 (c7–c8) |
 |----------|-----------|----------------|
-| system prompt · guardrails · memory · skills | tool guidance · scripts | subagents · plugins |
+| c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins |
 
 ```mermaid
 flowchart LR

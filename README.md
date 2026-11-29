@@ -164,9 +164,9 @@ flowchart TB
 
 The surface Sculpt reads, writes, and validates (aligned with the method paper):
 
-| Context | Tool loop | Orchestration |
+| Context (c1–c4) | Tool loop (c5–c6) | Orchestration (c7–c8) |
 |---------|-----------|---------------|
-| system prompt · guardrails · memory · skills | tool guidance · scripts | subagents · plugins |
+| c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins |
 
 ```mermaid
 flowchart LR

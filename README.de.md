@@ -167,9 +167,9 @@ flowchart TB
 
 Am Methodenpaper ausgerichtet — die Oberfläche, die Sculpt liest, schreibt und validiert:
 
-| Kontext | Tool-Loop | Orchestrierung |
+| Kontext (c1–c4) | Tool-Loop (c5–c6) | Orchestrierung (c7–c8) |
 |---------|-----------|----------------|
-| system prompt · guardrails · memory · skills | tool guidance · scripts | subagents · plugins |
+| c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins |
 
 ```mermaid
 flowchart LR
