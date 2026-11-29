@@ -397,7 +397,7 @@ GitHub「Cite this repository」见 [CITATION.cff](CITATION.cff)。
 
 ## 社区
 
-若 Sculpt 对你的智能体栈有帮助，欢迎 [⭐ Star](https://github.com/linuslin-cto/Sculpt)，并在 [Issues](https://github.com/linuslin-cto/Sculpt/issues) 提想法或缺陷（模板 + [SUPPORT.md](SUPPORT.md)）。翻译贡献见 [docs/i18n](docs/i18n/README.md)。维护者：[MAINTAINERS.md](MAINTAINERS.md)。
+若 Sculpt 对你的智能体栈有帮助，欢迎 [⭐ Star](https://github.com/linuslin-cto/Sculpt)；缺陷/想法用 [Issues](https://github.com/linuslin-cto/Sculpt/issues)，提问用 [Discussions](https://github.com/linuslin-cto/Sculpt/discussions)（见 [SUPPORT.md](SUPPORT.md)）。翻译贡献见 [docs/i18n](docs/i18n/README.md)。维护者：[MAINTAINERS.md](MAINTAINERS.md)。
 
 ## 贡献
 

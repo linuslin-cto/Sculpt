@@ -4,7 +4,8 @@
 
 | Need | Where |
 |------|--------|
-| Bugs, feature ideas, questions | [GitHub Issues](https://github.com/linuslin-cto/Sculpt/issues) (bug / feature templates) |
+| Bugs, feature ideas | [GitHub Issues](https://github.com/linuslin-cto/Sculpt/issues) (bug / feature templates) |
+| Questions / show-and-tell | [GitHub Discussions](https://github.com/linuslin-cto/Sculpt/discussions) |
 | Docs / setup | [docs/SETUP.md](docs/SETUP.md) · [docs/EVAL.md](docs/EVAL.md) · [docs/API_CONTRACT.md](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [FAQ 中文](docs/FAQ.zh-CN.md) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) |
 | Releases | [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all](https://github.com/linuslin-cto/Sculpt/releases) |
 | Translations | [docs/i18n/README.md](docs/i18n/README.md) |

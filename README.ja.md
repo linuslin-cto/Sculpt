@@ -402,7 +402,7 @@ GitHub「Cite this repository」は [CITATION.cff](CITATION.cff)。
 
 ## コミュニティ
 
-Sculpt が役に立ったら [⭐ Star](https://github.com/linuslin-cto/Sculpt) を、アイデアや不具合は [Issues](https://github.com/linuslin-cto/Sculpt/issues) へ（テンプレート + [SUPPORT.md](SUPPORT.md)）。翻訳は [docs/i18n](docs/i18n/README.md)。Maintainers: [MAINTAINERS.md](MAINTAINERS.md)。
+Sculpt が役に立ったら [⭐ Star](https://github.com/linuslin-cto/Sculpt) を、不具合・提案は [Issues](https://github.com/linuslin-cto/Sculpt/issues)、質問は [Discussions](https://github.com/linuslin-cto/Sculpt/discussions)（[SUPPORT.md](SUPPORT.md)）。翻訳は [docs/i18n](docs/i18n/README.md)。Maintainers: [MAINTAINERS.md](MAINTAINERS.md)。
 
 ## 貢献
 

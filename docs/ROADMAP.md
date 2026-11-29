@@ -6,6 +6,7 @@ Near-term priorities for Sculpt (not a commitment schedule).
 
 - [x] Multilingual READMEs + Mermaid architecture
 - [x] Community health files (`SUPPORT`, `SECURITY`, `CODE_OF_CONDUCT`, `CHANGELOG`, `NOTICE`)
+- [x] GitHub Discussions enabled (wiki off)
 - [x] FAQ (EN / zh-CN)
 - [ ] Additional FAQ locales as translators land
 - [x] First tagged release + Changelog `[0.1.0]` section

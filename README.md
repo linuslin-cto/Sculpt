@@ -397,7 +397,7 @@ If you use the recursive harnessing method, please cite the original work:
 
 ## Community
 
-If Sculpt helps your agent stack, [⭐ star the repo](https://github.com/linuslin-cto/Sculpt) and open an [issue](https://github.com/linuslin-cto/Sculpt/issues) with ideas or bugs (templates + [SUPPORT.md](SUPPORT.md)). Translations welcome via [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md).
+If Sculpt helps your agent stack, [⭐ star the repo](https://github.com/linuslin-cto/Sculpt), open an [issue](https://github.com/linuslin-cto/Sculpt/issues) for bugs/ideas, or start a [Discussion](https://github.com/linuslin-cto/Sculpt/discussions) for questions (see [SUPPORT.md](SUPPORT.md)). Translations welcome via [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md).
 
 ## Contributing
 
