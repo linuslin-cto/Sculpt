@@ -1,6 +1,6 @@
 # Contributor Covenant Code of Conduct
 
-Reports and support routes: [SUPPORT.md](SUPPORT.md) · security: [SECURITY.md](SECURITY.md).
+Reports and support routes: [SUPPORT.md](SUPPORT.md) · security: [SECURITY.md](SECURITY.md) · docs: [docs/README.md](docs/README.md).
 
 ## Our pledge
 
