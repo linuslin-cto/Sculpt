@@ -3,12 +3,13 @@
 help:
 	@echo "Sculpt make targets:"
 	@echo "  make test            - go test ./..."
-	@echo "  make self-evolution  - offline +100 pt contract"
+	@echo "  make self-evolution  - offline +100 pt contract (no API keys)"
 	@echo "  make demo            - sculpt-demo --k 1 --seed 7"
 	@echo "  make check           - sculpt-check for demo bench"
 	@echo "  make fmt             - go fmt ./..."
 	@echo "  make vet             - go vet ./..."
 	@echo "  make ci-local        - fmt check · vet · test · self-evolution (bash; on Windows use scripts/ci-local.ps1)"
+	@echo "Offline first: SUPPORT.md#offline-first · docs/FAQ.md"
 
 test:
 	go test ./...
