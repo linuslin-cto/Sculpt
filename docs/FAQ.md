@@ -55,7 +55,8 @@ Use GitHub **Cite this repository** ([CITATION.cff](../CITATION.cff)) and the Bi
 
 ## Where should I ask for help?
 
-See [SUPPORT.md](../SUPPORT.md) (includes a pre-issue checklist: Go / OS / Python / `ci-local`). Prefer [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) for open questions and [Issues](https://github.com/linuslin-cto/Sculpt/issues) for bugs/features.
+See [SUPPORT.md](../SUPPORT.md) (includes a pre-issue checklist: Go / OS / Python /
+`make self-evolution` · `make ci-local`). Prefer [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) for open questions and [Issues](https://github.com/linuslin-cto/Sculpt/issues) for bugs/features.
 Security issues go to [SECURITY.md](../SECURITY.md) or a
 [private advisory](https://github.com/linuslin-cto/Sculpt/security/advisories/new),
 not public issues.
