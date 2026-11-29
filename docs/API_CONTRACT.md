@@ -21,6 +21,10 @@ Critical invariants for the Go framework (aligned with the recursive harnessing 
 
 Each mode runs with `R = 4k` rollouts and `P = 3k` improver sessions per task (invariant 1). Implemented in `core/ledger`. See also [FAQ](FAQ.md#what-does-r4k--p3k-mean).
 
+## Adoption
+
+Chosen harnesses are materialised under `harnesses/<label>/` and recorded in `reflection/*/adoption.json` (invariant 3). Offline adoption is exercised by `make self-evolution` — see [EVAL](EVAL.md#offline-demo-contract).
+
 ## Blind selection
 
 Candidates are probed on the same task; selection is blind to ground truth, with leak globs filtered from context (invariant 2). Implemented in `core/selection`.

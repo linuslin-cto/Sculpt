@@ -15,6 +15,10 @@ Go 框架的关键不变量（与递归 harnessing 方法对齐）：
 
 每种 mode 每任务运行 `R = 4k` 次 rollout 与 `P = 3k` 次 improver session（不变量 1）。实现于 `core/ledger`。另见 [FAQ](FAQ.zh-CN.md#r4k--p3k-是什么意思)。
 
+## Adoption
+
+选中的 harness 物化到 `harnesses/<label>/`，并记入 `reflection/*/adoption.json`（不变量 3）。离线采纳由 `make self-evolution` 覆盖 — 见 [EVAL](EVAL.zh-CN.md#离线-demo-契约)。
+
 ## 盲选择
 
 候选在同一任务上探测；选择对标准答案盲视，context 过滤 leak glob（不变量 2）。实现于 `core/selection`。

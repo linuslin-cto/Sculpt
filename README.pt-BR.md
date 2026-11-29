@@ -252,7 +252,7 @@ Picos do paper em benches live (alvos qualitativos, não gates de CI): WorkBuddy
 | Demo offline + Propose–Probe–Compose | ✅ Ready · [Prova](#prova) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready · [Layout](#layout) |
 | Resume / selection failure / rejudge-merge | ✅ Tested · [API contract](docs/API_CONTRACT.md#resume) |
-| Eval de autoevolução (`make self-evolution` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Prova](#prova) |
+| Eval de autoevolução (make self-evolution · TestSelfEvolution*) | ✅ Offline **+100 pt** · [Prova](#prova) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Smoke Live DeepSeek | ✅ **100/100** · [Prova](#prova) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready · [Início rápido](#início-rápido) |
 | Adapters JobBench / LAB / WorkBuddy | ✅ Wired · [Benchmarks](#benchmarks) |
