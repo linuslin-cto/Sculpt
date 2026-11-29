@@ -119,7 +119,7 @@ Comparar: [fine-tuning](#por-que-não-só-fine-tuning) · prova: [Prova](#prova)
 
 ## Arquitetura
 
-Contratos: [API](docs/API_CONTRACT.md) · árvore: [Layout](#layout).
+Contratos: [API](docs/API_CONTRACT.md) · árvore: [Layout](#layout) · fluxo: [Pipeline ponta a ponta](#pipeline-ponta-a-ponta).
 
 ### Pipeline ponta a ponta
 

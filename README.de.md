@@ -119,7 +119,7 @@ Vergleich: [Fine-Tuning](#warum-nicht-nur-fine-tuning) · Nachweis: [Nachweis](#
 
 ## Architektur
 
-Verträge: [API](docs/API_CONTRACT.md) · Paketbaum: [Layout](#layout).
+Verträge: [API](docs/API_CONTRACT.md) · Paketbaum: [Layout](#layout) · Ablauf: [End-to-end-Pipeline](#end-to-end-pipeline).
 
 ### End-to-end-Pipeline
 

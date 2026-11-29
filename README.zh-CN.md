@@ -116,7 +116,7 @@
 
 ## 架构
 
-约定：[API](docs/API_CONTRACT.zh-CN.md) · 包树：[布局](#布局)。
+约定：[API](docs/API_CONTRACT.zh-CN.md) · 包树：[布局](#布局) · 流程：[端到端流水线](#端到端流水线)。
 
 ### 端到端流水线
 

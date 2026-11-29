@@ -116,7 +116,7 @@ Compare approaches: [fine-tune](#why-not-just-fine-tune) · prove offline: [Proo
 
 ## Architecture
 
-Contracts: [API](docs/API_CONTRACT.md) · package tree: [Layout](#layout).
+Contracts: [API](docs/API_CONTRACT.md) · package tree: [Layout](#layout) · flow: [End-to-end pipeline](#end-to-end-pipeline).
 
 ### End-to-end pipeline
 
