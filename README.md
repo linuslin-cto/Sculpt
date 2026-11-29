@@ -256,7 +256,7 @@ Method-paper peaks on live benches (qualitative targets, not CI gates): WorkBudd
 | Live Execute via OpenCode / Codex | ⏳ Needs checkouts + credentials |
 | Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled |
-| Cite this repository (`CITATION.cff`) | ✅ Ready |
+| Cite this repository (`CITATION.cff`) | ✅ Ready · [Citation](#citation) |
 | Multilingual READMEs | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
 | Architecture Mermaid (×4) | ✅ PPC · modes · packages · c1–c8 · [Architecture](#architecture) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |

@@ -256,7 +256,7 @@ make self-evolution
 | OpenCode / Codex 在线 Execute | ⏳ 需 checkout + 凭证 |
 | 本地 CI（`make ci-local` · `scripts/ci-local.*`） | ✅ 可用 |
 | Dependabot（gomod / Actions / security updates） | ✅ 已启用 |
-| Cite this repository（`CITATION.cff`） | ✅ 可用 |
+| Cite this repository（`CITATION.cff`） | ✅ 可用 · [引用](#引用) |
 | 多语言 README | ✅ 8 种语言（[i18n](docs/i18n/README.md)） |
 | 架构 Mermaid（×4） | ✅ PPC · modes · packages · c1–c8 · [架构](#架构) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |

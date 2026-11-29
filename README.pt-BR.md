@@ -259,7 +259,7 @@ Picos do paper em benches live (alvos qualitativos, não gates de CI): WorkBuddy
 | Live Execute via OpenCode / Codex | ⏳ Precisa de checkouts + credenciais |
 | CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled |
-| Cite this repository (`CITATION.cff`) | ✅ Ready |
+| Cite this repository (`CITATION.cff`) | ✅ Ready · [Citação](#citação) |
 | READMEs multilíngues | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
 | Mermaid de arquitetura (×4) | ✅ PPC · modes · packages · c1–c8 · [Arquitetura](#arquitetura) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |

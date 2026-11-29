@@ -258,7 +258,7 @@ make self-evolution
 | OpenCode / Codex Live Execute | ⏳ checkout + 자격 증명 필요 |
 | Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled |
-| Cite this repository (`CITATION.cff`) | ✅ Ready |
+| Cite this repository (`CITATION.cff`) | ✅ Ready · [인용](#인용) |
 | 다국어 README | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
 | 아키텍처 Mermaid (×4) | ✅ PPC · modes · packages · c1–c8 · [아키텍처](#아키텍처) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
