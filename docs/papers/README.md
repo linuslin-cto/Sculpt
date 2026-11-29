@@ -10,5 +10,18 @@ Method notes for **Harness²** (Sculpt’s inspiration). Product docs: [docs hub
 | [CITATION.cff](../../CITATION.cff) | Cite this repository |
 | [Related](../../README.md#related) | Upstream · releases · Local CI |
 
+## Sculpt ↔ Harness²
+
+How the Go product surfaces the method (weights stay frozen):
+
+| Method idea | Sculpt surface |
+|-------------|----------------|
+| Propose–Probe–Compose (task-level) | `core/recursion` · offline [Proof](../../README.md#proof) · `make self-evolution` |
+| Parallel / sequential recursion | `--modes` · FAQ [Parallel vs sequential](../FAQ.md#parallel-vs-sequential) · Mermaid ×4 |
+| Budgets `R` / `P` | `R=4k` · `P=3k` · [API · Budget identity](../API_CONTRACT.md#budget-identity) |
+| Harness components c1–c8 | `core/tree` · [Architecture](../../README.md#architecture) · [EVAL](../EVAL.md) |
+| Experience / library | `core/library` · [API · Library](../API_CONTRACT.md#library) |
+| Live benches (qualitative peaks) | JobBench · LAB · WorkBuddy · [EVAL](../EVAL.md) · not CI gates |
+
 PDFs under this folder are convenience copies; prefer arXiv for the authoritative text.
 Upstream method code is **not** redistributed as Sculpt’s product surface · [NOTICE](../../NOTICE).

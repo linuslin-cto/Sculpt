@@ -122,7 +122,7 @@
 
 ### 엔드투엔드 파이프라인
 
-Propose→Probe→Compose 흐름: [아키텍처](#아키텍처) · 계약: [API](docs/API_CONTRACT.md).
+Propose→Probe→Compose 흐름: [아키텍처](#아키텍처) · 계약: [API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²).
 
 ```mermaid
 flowchart LR
@@ -215,7 +215,7 @@ flowchart LR
   C --- T --- O
 ```
 
-구현은 `core/tree` — [레이아웃](#레이아웃) · 방법 표면 c1–c8 · [EVAL](docs/EVAL.md).
+구현은 `core/tree` — [레이아웃](#레이아웃) · 방법 표면 c1–c8 · [EVAL](docs/EVAL.md) · map: [papers](docs/papers/README.md#sculpt--harness²).
 
 ## 목차
 

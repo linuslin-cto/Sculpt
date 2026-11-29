@@ -120,7 +120,7 @@
 
 ### 端到端流水线
 
-Propose→Probe→Compose 流程：[架构](#架构) · 契约：[API](docs/API_CONTRACT.md)。
+Propose→Probe→Compose 流程：[架构](#架构) · 契约：[API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²)。
 
 ```mermaid
 flowchart LR
@@ -213,7 +213,7 @@ flowchart LR
   C --- T --- O
 ```
 
-实现位于 `core/tree` — 见 [布局](#布局) · 方法面 c1–c8 · [EVAL](docs/EVAL.md)。
+实现位于 `core/tree` — 见 [布局](#布局) · 方法面 c1–c8 · [EVAL](docs/EVAL.md) · map: [papers](docs/papers/README.md#sculpt--harness²)。
 
 ## 目录
 

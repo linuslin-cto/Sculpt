@@ -122,7 +122,7 @@
 
 ### エンドツーエンド・パイプライン
 
-Propose→Probe→Compose の流れ: [アーキテクチャ](#アーキテクチャ) · 契約: [API](docs/API_CONTRACT.md)。
+Propose→Probe→Compose の流れ: [アーキテクチャ](#アーキテクチャ) · 契約: [API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²)。
 
 ```mermaid
 flowchart LR
@@ -215,7 +215,7 @@ flowchart LR
   C --- T --- O
 ```
 
-実装は `core/tree` — [レイアウト](#レイアウト) · 手法面 c1–c8 · [EVAL](docs/EVAL.md)。
+実装は `core/tree` — [レイアウト](#レイアウト) · 手法面 c1–c8 · [EVAL](docs/EVAL.md) · map: [papers](docs/papers/README.md#sculpt--harness²)。
 
 ## 目次
 

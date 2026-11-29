@@ -120,7 +120,7 @@ Contracts: [API](docs/API_CONTRACT.md) · package tree: [Layout](#layout) · flo
 
 ### End-to-end pipeline
 
-Propose→Probe→Compose flow: [Architecture](#architecture) · contracts: [API](docs/API_CONTRACT.md).
+Propose→Probe→Compose flow: [Architecture](#architecture) · contracts: [API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²).
 
 ```mermaid
 flowchart LR
@@ -213,7 +213,7 @@ flowchart LR
   C --- T --- O
 ```
 
-Implemented under `core/tree` — see [Layout](#layout) · method surface c1–c8 · [EVAL](docs/EVAL.md).
+Implemented under `core/tree` — see [Layout](#layout) · method surface c1–c8 · [EVAL](docs/EVAL.md) · map: [papers](docs/papers/README.md#sculpt--harness²).
 
 ## Contents
 

@@ -1,4 +1,4 @@
-# 术语表（简体中文）
+﻿# 术语表（简体中文）
 
 离线优先路径：`make self-evolution` · [SUPPORT](../../SUPPORT.md#offline-first) · [i18n](README.md) · [论文笔记](../papers/README.md)。
 
@@ -36,4 +36,5 @@
 | private advisory | 私密安全报告（GitHub Advisories） | 优先于公开 Issue；见 [SECURITY.md](../../SECURITY.md) |
 | ci-local | 本地 CI（对齐草稿 Actions 门禁） | `make ci-local` · `scripts/ci-local.*` · `make help` · 徽章 → [scripts/README.md](../../scripts/README.md) |
 | Offline-first | 离线优先：零 API Key 先证明 +100 pt | `make self-evolution` · Why-teams / Status / Proof 节拍 |
-| Architecture Mermaid (×4) | 共用图：E2E PPC · `--modes` · 包图 · c1–c8 | Status / Internationalization 节拍；各语言保持 Mermaid 源同步 |
+| Architecture Mermaid (×4) | 共用图：E2E PPC · --modes · 包图 · c1–c8 | Status / Internationalization 节拍；各语言保持 Mermaid 源同步 |
+| paper notes / Harness² | 仓库内方法笔记 + Sculpt↔论文对照 | [docs/papers/README.md](../papers/README.md) · arXiv:2610.14224 · 不重新分发上游代码 |

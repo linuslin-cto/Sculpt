@@ -123,7 +123,7 @@ Contratos: [API](docs/API_CONTRACT.md) · árbol: [Layout](#layout) · flujo: [P
 
 ### Pipeline de extremo a extremo
 
-Flujo Propose→Probe→Compose: [Arquitectura](#arquitectura) · contratos: [API](docs/API_CONTRACT.md).
+Flujo Propose→Probe→Compose: [Arquitectura](#arquitectura) · contratos: [API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²).
 
 ```mermaid
 flowchart LR
@@ -216,7 +216,7 @@ flowchart LR
   C --- T --- O
 ```
 
-Implementado en `core/tree` — ver [Layout](#layout) · superficie del método c1–c8 · [EVAL](docs/EVAL.md).
+Implementado en `core/tree` — ver [Layout](#layout) · superficie del método c1–c8 · [EVAL](docs/EVAL.md) · map: [papers](docs/papers/README.md#sculpt--harness²).
 
 ## Contenidos
 

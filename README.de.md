@@ -123,7 +123,7 @@ Verträge: [API](docs/API_CONTRACT.md) · Paketbaum: [Layout](#layout) · Ablauf
 
 ### End-to-end-Pipeline
 
-Propose→Probe→Compose-Ablauf: [Architektur](#architektur) · Verträge: [API](docs/API_CONTRACT.md).
+Propose→Probe→Compose-Ablauf: [Architektur](#architektur) · Verträge: [API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²).
 
 ```mermaid
 flowchart LR
@@ -216,7 +216,7 @@ flowchart LR
   C --- T --- O
 ```
 
-Umgesetzt unter `core/tree` — siehe [Layout](#layout) · Methodenfläche c1–c8 · [EVAL](docs/EVAL.md).
+Umgesetzt unter `core/tree` — siehe [Layout](#layout) · Methodenfläche c1–c8 · [EVAL](docs/EVAL.md) · map: [papers](docs/papers/README.md#sculpt--harness²).
 
 ## Inhalt
 
