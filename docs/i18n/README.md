@@ -66,8 +66,8 @@ Supporting docs for other locales may fall back to English until translated.
 - Hero badges include security + i18n-8-locales linking [this page](README.md).
 - Percent-encode non-ASCII in shields.io badge URLs.
 - Mirror section order across locales so anchors stay predictable.
-- Layout “Community meta” cells should be markdown links (not backticks-only).
-- Prefer linked Layout paths for `go.mod`, `.editorconfig`, `.gitattributes`, `.env.example`, `CITATION.cff`, `docs/`, `.github/` (→ CODEOWNERS).
+- Layout “Community meta” cells should be markdown links (not backticks-only): SUPPORT · SECURITY · CoC · CHANGELOG · CONTRIBUTING · NOTICE · MAINTAINERS · LICENSE.
+- Prefer linked Layout paths for `go.mod`, `Makefile`, `.editorconfig`, `.gitattributes`, `.env.example`, `CITATION.cff`, `docs/`, `.github/` (→ CODEOWNERS).
 
 ## Ownership
 
