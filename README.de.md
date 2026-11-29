@@ -406,6 +406,7 @@ Denselben Befehl wiederholen zum **Fortsetzen**. Bei Modell- oder Task-Änderung
 Guide: [docs/i18n/README.md](docs/i18n/README.md) · Glossar: [glossary.md](docs/i18n/glossary.md).
 
 **Regel:** Befehle, Pfade, Flags und `SCULPT_*`-Namen nicht übersetzen.
+Status führt dies als **Mehrsprachige READMEs · 8 Locales**.
 
 ## Verwandtes
 

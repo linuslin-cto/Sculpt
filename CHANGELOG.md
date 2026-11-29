@@ -18,6 +18,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Docs index / SETUP / EVAL / FAQ / API_CONTRACT / RELEASING / i18n style / SUPPORT translations (8 locales) / CONTRIBUTING (`ci-local`, CODEOWNERS, `.editorconfig`)
 - `go install` for five `cmd/sculpt*` CLIs; `@v0.1.0` pin; Related → release · pkg.go.dev · arXiv homepage
 - Disclaimer sections point at NOTICE · LICENSE (`Apache-2.0`); i18n style lists that beat
+- Internationalization sections note Status “8 locales” tracking
 
 #### Community & security
 

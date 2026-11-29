@@ -399,6 +399,7 @@ Repeat the same command to **resume**. Use a fresh output root when changing mod
 Contributor guide: [docs/i18n/README.md](docs/i18n/README.md) · glossary: [glossary.md](docs/i18n/glossary.md).
 
 **Rule:** keep commands, paths, flags, and `SCULPT_*` names untranslated.
+Status tracks this as **Multilingual READMEs · 8 locales**.
 
 ## Related
 
