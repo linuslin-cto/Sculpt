@@ -85,7 +85,7 @@ fixes ; deux boucles imbriquées améliorent le harness — la même méthode qu
 
 | Signal | Valeur |
 |--------|--------|
-| Auto-évolution offline (déterministe) | **base 0% → refined 100% (+100 pt)** · 100/100 |
+| Auto-évolution offline (déterministe) | **base 0% → refined 100% (+100 pt)** · 100/100 · [Preuve](#preuve) |
 | Smoke Live DeepSeek | **100/100** sur le même contrat Δ |
 | Pics du paper (qualitatifs) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** |
 

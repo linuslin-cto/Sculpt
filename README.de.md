@@ -85,7 +85,7 @@ fix; zwei verschachtelte Schleifen verbessern das Harness — dieselbe Methode w
 
 | Signal | Wert |
 |--------|------|
-| Offline-Selbst-Evolution (deterministisch) | **base 0% → refined 100% (+100 pt)** · 100/100 |
+| Offline-Selbst-Evolution (deterministisch) | **base 0% → refined 100% (+100 pt)** · 100/100 · [Nachweis](#nachweis) |
 | Live-DeepSeek-Repair-Smoke | **100/100** unter demselben Δ-Vertrag |
 | Paper-Peaks (qualitativ) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** |
 

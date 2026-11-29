@@ -85,7 +85,7 @@ e melhora o harness com dois loops aninhados — o mesmo método de
 
 | Sinal | Valor |
 |-------|-------|
-| Autoevolução offline (determinística) | **base 0% → refined 100% (+100 pt)** · 100/100 |
+| Autoevolução offline (determinística) | **base 0% → refined 100% (+100 pt)** · 100/100 · [Prova](#prova) |
 | Smoke Live DeepSeek | **100/100** no mesmo contrato Δ |
 | Picos do paper (qualitativos) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** |
 
