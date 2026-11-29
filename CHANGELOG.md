@@ -14,7 +14,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Status: Discussions · SECURITY · CITATION.cff · 8-locale READMEs · Dependabot · release tag
 - Why-teams: Offline-first / +100 pt; License: SPDX `Apache-2.0`; Proof / Quick start / Install: `make self-evolution` · `make demo` · `make check` · `make help` · `ci-local`
 - Mermaid: `--modes` root · `core/ledger` · `c1`…`c8` · PPC budgets / domain library subgraph titles · `R=4k`/`P=3k` note
-- Layout: linked `go.mod` · `Makefile` · `.editorconfig` · `.gitattributes` · `.env.example` · `CITATION.cff` · `docs/` · `.github/` (CODEOWNERS); Community meta + LICENSE; `runs/`
+- Layout: linked `go.mod` · `Makefile` · `scripts/` · `.editorconfig` · `.gitattributes` · `.env.example` · `CITATION.cff` · `docs/` · `.github/` (CODEOWNERS); Community meta + LICENSE; `runs/`
 - Docs index / SETUP / EVAL / FAQ / API_CONTRACT / RELEASING / i18n style / SUPPORT translations (8 locales) / CONTRIBUTING (`ci-local`, CODEOWNERS, `.editorconfig`)
 - `go install` for five `cmd/sculpt*` CLIs; `@v0.1.0` pin; Related → release · pkg.go.dev · arXiv homepage
 - Disclaimer sections point at NOTICE · LICENSE (`Apache-2.0`); i18n style lists that beat
