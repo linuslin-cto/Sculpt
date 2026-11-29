@@ -298,6 +298,8 @@ Ver [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution
 
 ## Inicio rápido
 
+Ruta sin keys: [Prueba](#prueba) · [Offline first](SUPPORT.md#offline-first).
+
 ```bash
 # Propose–Probe–Compose determinista (sin credenciales)
 go run ./cmd/sculpt-demo --output runs/demo --k 2

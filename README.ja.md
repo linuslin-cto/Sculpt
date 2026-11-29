@@ -297,6 +297,8 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
 ## クイックスタート
 
+ゼロキー経路: [実証](#実証) · [Offline first](SUPPORT.md#offline-first)。
+
 ```bash
 # 決定的 Propose–Probe–Compose（資格情報不要）
 go run ./cmd/sculpt-demo --output runs/demo --k 2

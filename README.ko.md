@@ -297,6 +297,8 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
 ## 빠른 시작
 
+제로 키 경로: [실증](#실증) · [Offline first](SUPPORT.md#offline-first).
+
 ```bash
 # 결정적 Propose–Probe–Compose (자격 증명 불필요)
 go run ./cmd/sculpt-demo --output runs/demo --k 2

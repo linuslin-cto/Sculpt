@@ -291,6 +291,8 @@ See [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution
 
 ## Quick start
 
+Zero-key path: [Proof](#proof) · [Offline first](SUPPORT.md#offline-first).
+
 ```bash
 # Deterministic Propose–Probe–Compose (no credentials)
 go run ./cmd/sculpt-demo --output runs/demo --k 2

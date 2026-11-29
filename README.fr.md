@@ -298,6 +298,8 @@ Voir [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolutio
 
 ## Démarrage rapide
 
+Chemin zéro clé : [Preuve](#preuve) · [Offline first](SUPPORT.md#offline-first).
+
 ```bash
 # Propose–Probe–Compose déterministe (sans credentials)
 go run ./cmd/sculpt-demo --output runs/demo --k 2

@@ -298,6 +298,8 @@ Siehe [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evoluti
 
 ## Schnellstart
 
+Null-Key-Pfad: [Nachweis](#nachweis) · [Offline first](SUPPORT.md#offline-first).
+
 ```bash
 # Deterministisches Propose–Probe–Compose (keine Credentials)
 go run ./cmd/sculpt-demo --output runs/demo --k 2
