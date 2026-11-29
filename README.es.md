@@ -347,6 +347,8 @@ Ruta sin claves: `make self-evolution` · [Prueba](#prueba) · [SUPPORT · Offli
 
 ## Benchmarks
 
+Scoring + Δ: [EVAL](docs/EVAL.md) · setup live: [SETUP](docs/SETUP.md).
+
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Enfoque |
 |-----------|-------|---------|
 | Demo offline | `demo` | Ledger / PPC determinista · `make self-evolution` · [Prueba](#prueba) · [Offline first](SUPPORT.md#offline-first) |

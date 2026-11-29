@@ -347,6 +347,8 @@ Null-Key-Pfad: `make self-evolution` · [Nachweis](#nachweis) · [SUPPORT · Off
 
 ## Benchmarks
 
+Scoring + Δ: [EVAL](docs/EVAL.md) · Live-Setup: [SETUP](docs/SETUP.md).
+
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Fokus |
 |-----------|-------|-------|
 | Offline-Demo | `demo` | Deterministisches Ledger / PPC · `make self-evolution` · [Nachweis](#nachweis) · [Offline first](SUPPORT.md#offline-first) |

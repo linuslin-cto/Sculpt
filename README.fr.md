@@ -347,6 +347,8 @@ Chemin sans clé : `make self-evolution` · [Preuve](#preuve) · [SUPPORT · Off
 
 ## Benchmarks
 
+Scoring + Δ : [EVAL](docs/EVAL.md) · setup live : [SETUP](docs/SETUP.md).
+
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Focus |
 |-----------|-------|-------|
 | Demo offline | `demo` | Ledger / PPC déterministe · `make self-evolution` · [Preuve](#preuve) · [Offline first](SUPPORT.md#offline-first) |

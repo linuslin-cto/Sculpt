@@ -340,6 +340,8 @@ Zero-key path: `make self-evolution` · [Proof](#proof) · [SUPPORT · Offline f
 
 ## Benchmarks
 
+Scoring + Δ: [EVAL](docs/EVAL.md) · live setup: [SETUP](docs/SETUP.md).
+
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Focus |
 |-----------|-------|--------|
 | Offline demo | `demo` | Deterministic ledger / PPC · `make self-evolution` · [Proof](#proof) · [Offline first](SUPPORT.md#offline-first) |

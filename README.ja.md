@@ -346,6 +346,8 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 ## ベンチマーク
 
+採点と Δ: [EVAL](docs/EVAL.md) · ライブ設定: [SETUP](docs/SETUP.md)。
+
 | ベンチマーク · [EVAL](docs/EVAL.md) | 別名 | 焦点 |
 |--------------|------|------|
 | オフライン demo | `demo` | 決定的 ledger / PPC · `make self-evolution` · [実証](#実証) · [Offline first](SUPPORT.md#offline-first) |
