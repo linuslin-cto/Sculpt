@@ -32,7 +32,7 @@ Do **not** translate commands, paths, flags, or `SCULPT_*` names in localized do
 | transport attempts | Retry budget for substrate calls | `SCULPT_TRANSPORT_ATTEMPTS` |
 | dependencies | Third-party / dataset checkout root | `SCULPT_DEPENDENCIES` |
 | private advisory | GitHub Security Advisories form for vulnerability reports | Prefer over public issues; see [SECURITY.md](../../SECURITY.md) |
-| ci-local | Local CI matching draft Actions gates (fmt · vet · test · self-evolution) | `scripts/ci-local.*` · `make ci-local` · hero badge → [scripts/README.md](../../scripts/README.md) |
+| ci-local | Local CI matching draft Actions gates (fmt · vet · test · self-evolution) | `make ci-local` · `scripts/ci-local.*` · `make help` · hero badge → [scripts/README.md](../../scripts/README.md) |
 | Offline-first | Prove the +100 pt contract without API keys before live benches | Why-teams / Status / Proof beat |
 | Architecture Mermaid (×4) | Shared diagrams: E2E PPC · `--modes` · package map · c1–c8 | Status / Internationalization beat; keep Mermaid source in sync across locales |
 

@@ -253,7 +253,7 @@ go test ./demo -run TestSelfEvolution -count=1
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready |
 | JobBench / LAB / WorkBuddy 어댑터 | ✅ Wired |
 | OpenCode / Codex Live Execute | ⏳ checkout + 자격 증명 필요 |
-| Local CI (`scripts/ci-local.*` · `make ci-local`) | ✅ Ready |
+| Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled |
 | Cite this repository (`CITATION.cff`) | ✅ Ready |
 | 다국어 README | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
@@ -397,7 +397,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
-| [`Makefile`](Makefile) | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
+| [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | Local CI helpers (`ci-local.sh` / `.ps1`) |
 | Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub 「Cite this repository」 |
@@ -457,7 +457,7 @@ Sculpt가 도움이 되었다면 [⭐ Star](https://github.com/linuslin-cto/Scul
 ## 기여
 
 [CONTRIBUTING.md](CONTRIBUTING.md) 참고. 번역은 [docs/i18n/README.md](docs/i18n/README.md).
-첫 시간: [Offline first](SUPPORT.md#offline-first). PR 전: `bash scripts/ci-local.sh` 또는 `powershell -File scripts/ci-local.ps1` (또는 `make ci-local`).
+첫 시간: [Offline first](SUPPORT.md#offline-first). PR 전: `make ci-local` (또는 `scripts/ci-local.sh` / `.ps1`; `make help` 참고).
 
 ## 라이선스
 

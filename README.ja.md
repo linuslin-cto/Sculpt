@@ -253,7 +253,7 @@ go test ./demo -run TestSelfEvolution -count=1
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready |
 | JobBench / LAB / WorkBuddy アダプタ | ✅ Wired |
 | OpenCode / Codex による Live Execute | ⏳ checkout + 資格情報が必要 |
-| Local CI（`scripts/ci-local.*` · `make ci-local`） | ✅ Ready |
+| Local CI（`make ci-local` · `scripts/ci-local.*`） | ✅ Ready |
 | Dependabot（gomod / Actions / security updates） | ✅ Enabled |
 | Cite this repository（`CITATION.cff`） | ✅ Ready |
 | 多言語 README | ✅ 8 locales（[i18n](docs/i18n/README.md)） |
@@ -397,7 +397,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
-| [`Makefile`](Makefile) | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
+| [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | Local CI helpers (`ci-local.sh` / `.ps1`) |
 | Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub「Cite this repository」 |
@@ -457,7 +457,7 @@ Sculpt が役に立ったら [⭐ Star](https://github.com/linuslin-cto/Sculpt) 
 ## 貢献
 
 [CONTRIBUTING.md](CONTRIBUTING.md) を参照。翻訳は [docs/i18n/README.md](docs/i18n/README.md)。
-最初の 1 時間: [Offline first](SUPPORT.md#offline-first)。PR 前: `bash scripts/ci-local.sh` または `powershell -File scripts/ci-local.ps1`（もしくは `make ci-local`）。
+最初の 1 時間: [Offline first](SUPPORT.md#offline-first)。PR 前: `make ci-local`（または `scripts/ci-local.sh` / `.ps1`；`make help` 参照）。
 
 ## ライセンス
 

@@ -254,7 +254,7 @@ Paper-Peaks auf Live-Benches (qualitative Ziele, keine CI-Gates): WorkBuddy **+1
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready |
 | JobBench- / LAB- / WorkBuddy-Adapter | ✅ Wired |
 | Live Execute via OpenCode / Codex | ⏳ Braucht Checkouts + Credentials |
-| Local CI (`scripts/ci-local.*` · `make ci-local`) | ✅ Ready |
+| Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled |
 | Cite this repository (`CITATION.cff`) | ✅ Ready |
 | Mehrsprachige READMEs | ✅ 8 Locales ([i18n](docs/i18n/README.md)) |
@@ -398,7 +398,7 @@ Denselben Befehl wiederholen zum **Fortsetzen**. Bei Modell- oder Task-Änderung
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
-| [`Makefile`](Makefile) | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
+| [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | Local-CI-Helfer (`ci-local.sh` / `.ps1`) |
 | Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub „Cite this repository“ |
@@ -458,7 +458,7 @@ Wenn Sculpt deinem Agent-Stack hilft, [⭐ gib dem Repo einen Stern](https://git
 ## Mitwirken
 
 Siehe [CONTRIBUTING.md](CONTRIBUTING.md). Übersetzungen: [docs/i18n/README.md](docs/i18n/README.md).
-Erste Stunde: [Offline first](SUPPORT.md#offline-first). Vor dem PR: `bash scripts/ci-local.sh` oder `powershell -File scripts/ci-local.ps1` (oder `make ci-local`).
+Erste Stunde: [Offline first](SUPPORT.md#offline-first). Vor dem PR: `make ci-local` (oder `scripts/ci-local.sh` / `.ps1`; siehe `make help`).
 
 ## Lizenz
 

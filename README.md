@@ -251,7 +251,7 @@ Method-paper peaks on live benches (qualitative targets, not CI gates): WorkBudd
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready |
 | JobBench / LAB / WorkBuddy adapters | ✅ Wired |
 | Live Execute via OpenCode / Codex | ⏳ Needs checkouts + credentials |
-| Local CI (`scripts/ci-local.*` · `make ci-local`) | ✅ Ready |
+| Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled |
 | Cite this repository (`CITATION.cff`) | ✅ Ready |
 | Multilingual READMEs | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
@@ -391,7 +391,7 @@ Repeat the same command to **resume**. Use a fresh output root when changing mod
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
-| [`Makefile`](Makefile) | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
+| [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | Local CI helpers (`ci-local.sh` / `.ps1`) |
 | Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub “Cite this repository” |
@@ -452,7 +452,7 @@ If Sculpt helps your agent stack, [⭐ star the repo](https://github.com/linusli
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). For translations, follow [docs/i18n/README.md](docs/i18n/README.md).
-First hour: [Offline first](SUPPORT.md#offline-first). Before a PR: `bash scripts/ci-local.sh` or `powershell -File scripts/ci-local.ps1` (or `make ci-local`).
+First hour: [Offline first](SUPPORT.md#offline-first). Before a PR: `make ci-local` (or `scripts/ci-local.sh` / `.ps1`; see `make help`).
 
 ## License
 

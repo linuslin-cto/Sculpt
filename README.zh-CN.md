@@ -251,7 +251,7 @@ go test ./demo -run TestSelfEvolution -count=1
 | CLI：`sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 可用 |
 | JobBench / LAB / WorkBuddy 适配器 | ✅ 已接线 |
 | OpenCode / Codex 在线 Execute | ⏳ 需 checkout + 凭证 |
-| 本地 CI（`scripts/ci-local.*` · `make ci-local`） | ✅ 可用 |
+| 本地 CI（`make ci-local` · `scripts/ci-local.*`） | ✅ 可用 |
 | Dependabot（gomod / Actions / security updates） | ✅ 已启用 |
 | Cite this repository（`CITATION.cff`） | ✅ 可用 |
 | 多语言 README | ✅ 8 种语言（[i18n](docs/i18n/README.md)） |
@@ -391,7 +391,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | [`go.mod`](go.mod) | 模块 `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist：优先统计 Go，而非 Markdown 文档 |
-| [`Makefile`](Makefile) | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
+| [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | 本地 CI 助手（`ci-local.sh` / `.ps1`） |
 | 社区元文件 | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub「Cite this repository」 |
@@ -452,7 +452,7 @@ GitHub「Cite this repository」见 [CITATION.cff](CITATION.cff)。
 ## 贡献
 
 见 [CONTRIBUTING.md](CONTRIBUTING.md)。文档翻译请遵循 [docs/i18n/README.md](docs/i18n/README.md)。
-第一小时：[离线优先](SUPPORT.md#offline-first)。提 PR 前：`bash scripts/ci-local.sh` 或 `powershell -File scripts/ci-local.ps1`（或 `make ci-local`）。
+第一小时：[离线优先](SUPPORT.md#offline-first)。提 PR 前：`make ci-local`（或 `scripts/ci-local.sh` / `.ps1`；见 `make help`）。
 
 ## 许可证
 
