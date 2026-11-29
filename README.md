@@ -25,6 +25,7 @@
   <a href="https://github.com/linuslin-cto/Sculpt/stargazers"><img src="https://img.shields.io/github/stars/linuslin-cto/Sculpt?style=social" alt="Stars" /></a>
   <a href="https://github.com/linuslin-cto/Sculpt/network/members"><img src="https://img.shields.io/github/forks/linuslin-cto/Sculpt?style=social" alt="Forks" /></a>
   <a href="https://github.com/linuslin-cto/Sculpt/issues"><img src="https://img.shields.io/github/issues/linuslin-cto/Sculpt" alt="Issues" /></a>
+  <a href="https://github.com/linuslin-cto/Sculpt/commits/main"><img src="https://img.shields.io/github/last-commit/linuslin-cto/Sculpt" alt="Last commit" /></a>
   &nbsp;
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-34A853?logo=apache&logoColor=white" alt="License" /></a>
   <a href="https://go.dev/"><img src="https://img.shields.io/badge/go-1.22+-00ADD8?logo=go&logoColor=white" alt="Go" /></a>
@@ -318,6 +319,10 @@ If you use the recursive harnessing method, please cite the original work:
   url     = {https://arxiv.org/abs/2610.14224}
 }
 ```
+
+## Community
+
+If Sculpt helps your agent stack, [⭐ star the repo](https://github.com/linuslin-cto/Sculpt) and open an [issue](https://github.com/linuslin-cto/Sculpt/issues) with ideas or bugs. Translations welcome via [docs/i18n](docs/i18n/README.md).
 
 ## Contributing
 
