@@ -44,3 +44,5 @@ Sculpt 对齐上游实验管线：
 - [FAQ.zh-CN.md](FAQ.zh-CN.md) — 密钥、harness 内 `summarize.py`、预算
 - [SETUP.zh-CN.md](SETUP.zh-CN.md) — 安装与环境变量
 - [API_CONTRACT.zh-CN.md](API_CONTRACT.zh-CN.md) — 预算 / resume 不变量
+- [SUPPORT · 离线优先](../SUPPORT.md#offline-first) — 零 Key +100 pt 路径
+- 架构 Mermaid：[README](../README.zh-CN.md#架构)

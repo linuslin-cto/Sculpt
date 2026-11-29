@@ -49,3 +49,5 @@ bench name matches.
 - [FAQ.md](FAQ.md) — offline keys, harness-local `summarize.py`, budgets
 - [SETUP.md](SETUP.md) — install and env
 - [API_CONTRACT.md](API_CONTRACT.md) — budget / resume invariants
+- [SUPPORT · Offline first](../SUPPORT.md#offline-first) — zero-key +100 pt path
+- Architecture Mermaid: [README](../README.md#architecture)
