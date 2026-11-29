@@ -19,5 +19,7 @@ bash scripts/ci-local.sh
 powershell -File scripts/ci-local.ps1
 ```
 
+Exit `0` only when all gates pass; non-zero on gofmt drift, vet/test failures, or a broken self-evolution contract.
+
 See [CONTRIBUTING.md](../CONTRIBUTING.md) and [docs/FAQ.md](../docs/FAQ.md).
 Actions publish still needs a token with `workflow` scope ([docs/ROADMAP.md](../docs/ROADMAP.md)).

@@ -233,6 +233,7 @@ go test ./demo -run TestSelfEvolution -count=1
 | JobBench / LAB / WorkBuddy 适配器 | ✅ 已接线 |
 | OpenCode / Codex 在线 Execute | ⏳ 需 checkout + 凭证 |
 | 本地 CI（`scripts/ci-local.*` · `make ci-local`） | ✅ 可用 |
+| Dependabot（gomod / Actions / security updates） | ✅ 已启用 |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · 安全策略 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
 | GitHub Actions workflow | ⏳ 等待 token `workflow` 权限 |

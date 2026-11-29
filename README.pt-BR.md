@@ -236,6 +236,7 @@ Picos do paper em benches live (alvos qualitativos, não gates de CI): WorkBuddy
 | Adapters JobBench / LAB / WorkBuddy | ✅ Wired |
 | Live Execute via OpenCode / Codex | ⏳ Precisa de checkouts + credenciais |
 | CI local (`scripts/ci-local.*` · `make ci-local`) | ✅ Ready |
+| Dependabot (gomod / Actions / security updates) | ✅ Enabled |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · política de segurança | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
 | GitHub Actions workflow | ⏳ Aguarda escopo `workflow` do token |

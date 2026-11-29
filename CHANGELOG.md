@@ -29,6 +29,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - SUPPORT pre-issue checklist: Python version + try `ci-local`
 - Proof blocks show `make self-evolution` beside the `go test` one-liner; EVAL docs match
 - Community CTAs point at SECURITY private advisories across locales
+- Enable Dependabot vulnerability alerts / automated security updates; clarify `ci-local` gate list + exit semantics
 
 ## [0.1.0] - 2026-11-29
 
