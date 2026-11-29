@@ -369,7 +369,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `SCULPT_IMPROVER_MODEL` | 改进器模型 id（OpenCode 需带 provider 前缀） |
 | `SCULPT_SOLVER_MODEL` | 在线执行求解模型 |
 | `SCULPT_JUDGE_MODEL` | Live judge 模型 id |
-| `SCULPT_RUNS_DIR` | 覆盖 runs 根目录 |
+| `SCULPT_RUNS_DIR` | 覆盖 runs 根目录 · [API 契约](docs/API_CONTRACT.zh-CN.md#env) |
 
 完整列表与 provider keys：[docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · 模板 [`.env.example`](.env.example)。线上密钥请先走 `make self-evolution` · [离线优先](SUPPORT.md#offline-first)。
 

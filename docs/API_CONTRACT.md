@@ -29,6 +29,10 @@ Candidates are probed on the same task; selection is blind to ground truth, with
 
 Successful experience is stored per domain/mode and prefixed into later tasks in the stream (invariant 4). Implemented in `core/library`.
 
+## Env
+
+Deployment knobs use the `SCULPT_*` prefix (invariant 6), including `SCULPT_PHASE_WIDTH`, `SCULPT_IMPROVER_MODEL`, and `SCULPT_RUNS_DIR`. See [SETUP](SETUP.md).
+
 ## Resume
 
 Completed summaries are **cache hits** unless adopted artifacts are corrupted or modes are re-requested (invariant 5). Selection-failure and rejudge-merge paths are covered by in-tree regression tests — see [EVAL](EVAL.md).

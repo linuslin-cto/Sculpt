@@ -375,7 +375,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | `SCULPT_IMPROVER_MODEL` | 개선기 모델 id (OpenCode는 provider 접두사) |
 | `SCULPT_SOLVER_MODEL` | 라이브 실행 솔버 모델 |
 | `SCULPT_JUDGE_MODEL` | Live judge 모델 id |
-| `SCULPT_RUNS_DIR` | runs 루트 재정의 |
+| `SCULPT_RUNS_DIR` | runs 루트 재정의 · [API contract](docs/API_CONTRACT.md#env) |
 
 전체 목록과 provider keys: [docs/SETUP.md](docs/SETUP.md) · 템플릿 [`.env.example`](.env.example). 라이브 키는 `make self-evolution` · [Offline first](SUPPORT.md#offline-first) 이후.
 

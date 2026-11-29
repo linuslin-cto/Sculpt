@@ -376,7 +376,7 @@ Diagrama + FAQ: [Arquitetura · modes](#paralelo-explora--sequencial-aprofunda) 
 | `SCULPT_IMPROVER_MODEL` | Id do modelo improver (prefixo provider para OpenCode) |
 | `SCULPT_SOLVER_MODEL` | Modelo solver para execute live |
 | `SCULPT_JUDGE_MODEL` | Id do modelo judge live |
-| `SCULPT_RUNS_DIR` | Sobrescreve a raiz de runs |
+| `SCULPT_RUNS_DIR` | Sobrescreve a raiz de runs · [API contract](docs/API_CONTRACT.md#env) |
 
 Lista completa e provider keys: [docs/SETUP.md](docs/SETUP.md) · modelo [`.env.example`](.env.example). Chaves live só após `make self-evolution` · [Offline first](SUPPORT.md#offline-first).
 

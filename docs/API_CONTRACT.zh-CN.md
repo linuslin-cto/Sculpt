@@ -23,6 +23,10 @@ Go 框架的关键不变量（与递归 harnessing 方法对齐）：
 
 成功经验按 domain/mode 存储，并前缀注入同领域后续任务（不变量 4）。实现于 `core/library`。
 
+## Env
+
+部署旋钮使用 `SCULPT_*` 前缀（不变量 6），包括 `SCULPT_PHASE_WIDTH`、`SCULPT_IMPROVER_MODEL`、`SCULPT_RUNS_DIR`。见 [SETUP](SETUP.zh-CN.md)。
+
 ## Resume（断点续跑）
 
 已完成 summary 视为**缓存命中**，除非采纳产物损坏或重新请求了 modes（不变量 5）。选择失败与 rejudge-merge 路径有树内回归测试覆盖 — 见 [EVAL](EVAL.zh-CN.md)。

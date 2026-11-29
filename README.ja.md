@@ -375,7 +375,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `SCULPT_IMPROVER_MODEL` | 改善器モデル id（OpenCode は provider 接頭辞） |
 | `SCULPT_SOLVER_MODEL` | ライブ実行のソルバモデル |
 | `SCULPT_JUDGE_MODEL` | Live judge モデル id |
-| `SCULPT_RUNS_DIR` | runs ルートの上書き |
+| `SCULPT_RUNS_DIR` | runs ルートの上書き · [API contract](docs/API_CONTRACT.md#env) |
 
 一覧と provider keys：[docs/SETUP.md](docs/SETUP.md) · 雛形 [`.env.example`](.env.example)。ライブキーは `make self-evolution` · [Offline first](SUPPORT.md#offline-first) の後で。
 
