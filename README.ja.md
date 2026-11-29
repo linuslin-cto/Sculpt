@@ -470,7 +470,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## 引用
 
-機械可読: [CITATION.cff](CITATION.cff) · ノート: [docs/papers](docs/papers/)。
+機械可読: [CITATION.cff](CITATION.cff) · ノート: [docs/papers](docs/papers/) · タグ: [RELEASING](docs/RELEASING.md)。
 
 論文ノート：[English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md)。
 GitHub「Cite this repository」は [CITATION.cff](CITATION.cff)。

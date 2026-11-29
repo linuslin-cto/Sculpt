@@ -470,7 +470,7 @@ Status는 **다국어 README · 8 locales** · **아키텍처 Mermaid (×4)** ·
 
 ## 인용
 
-기계 가독: [CITATION.cff](CITATION.cff) · 노트: [docs/papers](docs/papers/).
+기계 가독: [CITATION.cff](CITATION.cff) · 노트: [docs/papers](docs/papers/) · 태그: [RELEASING](docs/RELEASING.md).
 
 논문 노트: [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
 GitHub 「Cite this repository」는 [CITATION.cff](CITATION.cff).

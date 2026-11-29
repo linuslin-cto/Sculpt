@@ -465,7 +465,7 @@ Method: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · docs hub: [docs/
 
 ## Citation
 
-Machine-readable: [CITATION.cff](CITATION.cff) · notes: [docs/papers](docs/papers/).
+Machine-readable: [CITATION.cff](CITATION.cff) · notes: [docs/papers](docs/papers/) · tags: [RELEASING](docs/RELEASING.md).
 
 Paper notes in-repo: [English markdown](docs/papers/2610.14224_en.md) · [中文整理](docs/papers/Harness2_zh-CN.md).
 GitHub “Cite this repository” uses [CITATION.cff](CITATION.cff).
