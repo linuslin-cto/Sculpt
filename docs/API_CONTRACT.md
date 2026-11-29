@@ -22,4 +22,4 @@ Critical invariants for the Go framework (aligned with the recursive harnessing 
 - [SETUP.md](SETUP.md) · [EVAL.md](EVAL.md) · [FAQ.md](FAQ.md) · [RELEASING.md](RELEASING.md)
 - Architecture Mermaid (PPC · modes · packages · c1–c8): [README](../README.md#architecture)
 - Locale guide: [i18n/README.md](i18n/README.md) · glossary: [i18n/glossary.md](i18n/glossary.md)
-- Local CI: [`scripts/ci-local.*`](../scripts/README.md) · `make ci-local`
+- Local CI: `make ci-local` · [`scripts/ci-local.*`](../scripts/README.md) · `make help`

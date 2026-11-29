@@ -68,7 +68,7 @@ body:
       options:
         - label: `go test ./...`
         - label: `go test ./demo -run TestSelfEvolution -count=1`
-        - label: `scripts/ci-local.sh` / `ci-local.ps1` / `make ci-local`
+        - label: `make ci-local` (or `scripts/ci-local.sh` / `.ps1`; see `make help`)
   - type: textarea
     id: extras
     attributes:

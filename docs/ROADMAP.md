@@ -11,8 +11,8 @@ Near-term priorities for Sculpt (not a commitment schedule).
 - [x] GitHub Discussions enabled (wiki off)
 - [x] FAQ (EN / zh-CN)
 - [ ] Additional FAQ locales as translators land
-- [x] Offline-first discoverability (SUPPORT · FAQ · EVAL · SETUP · Install · Proof · Quick start · Community · Benchmarks · SECURITY · glossary)
-- [x] Local CI discoverability (`ci-local` hero badge · Related · scripts/README)
+- [x] Offline-first discoverability (SUPPORT · FAQ · EVAL · SETUP · Install · Proof · Quick start · Community · Benchmarks · SECURITY · MAINTAINERS · RELEASING · glossary)
+- [x] Local CI discoverability (`ci-local` hero badge · Related · scripts/README · `make help` · PR / issue templates)
 - [x] First tagged release + Changelog `[0.1.0]` section
 - [x] [RELEASING.md](RELEASING.md) checklist for the next tag
 
