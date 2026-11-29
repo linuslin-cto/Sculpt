@@ -46,7 +46,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - GitHub repo description mentions offline +100 pt and 8 locales
 - Hero i18n badge (8 locales → docs/i18n) on all README locales
 - “Why teams pick Sculpt” adds Offline-first / +100 pt row across locales
-- Status tables list multilingual READMEs (8 locales)
+- Status tables list multilingual READMEs (8 locales); i18n style guide notes Offline-first + hero badges
 
 ## [0.1.0] - 2026-11-29
 
