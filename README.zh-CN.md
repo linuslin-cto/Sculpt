@@ -332,6 +332,8 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `substrate` | OpenCode / Codex 表面 |
 | `cmd/sculpt*` | CLI |
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` |
+| 社区元文件 | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` |
+| `CITATION.cff` | GitHub「Cite this repository」 |
 | `docs/` | 安装 · 评测 · i18n · 论文笔记 |
 
 ## 国际化

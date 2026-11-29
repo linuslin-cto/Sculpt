@@ -339,6 +339,8 @@ Repite el mismo comando para **reanudar**. Usa una raíz de salida nueva al camb
 | `substrate` | Superficies OpenCode / Codex |
 | `cmd/sculpt*` | CLIs |
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` |
+| Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` |
+| `CITATION.cff` | GitHub “Cite this repository” |
 | `docs/` | Setup · eval · i18n · notas del paper |
 
 ## Internacionalización

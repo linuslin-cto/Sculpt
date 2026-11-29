@@ -332,6 +332,8 @@ Repeat the same command to **resume**. Use a fresh output root when changing mod
 | `substrate` | OpenCode / Codex surfaces |
 | `cmd/sculpt*` | CLIs |
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` |
+| Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` |
+| `CITATION.cff` | GitHub “Cite this repository” |
 | `docs/` | Setup · eval · i18n · paper notes |
 
 ## Internationalization

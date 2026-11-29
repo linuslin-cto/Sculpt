@@ -339,6 +339,8 @@ Denselben Befehl wiederholen zum **Fortsetzen**. Bei Modell- oder Task-Änderung
 | `substrate` | OpenCode- / Codex-Oberflächen |
 | `cmd/sculpt*` | CLIs |
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` |
+| Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` |
+| `CITATION.cff` | GitHub „Cite this repository“ |
 | `docs/` | Setup · Eval · i18n · Paper-Notes |
 
 ## Internationalisierung
