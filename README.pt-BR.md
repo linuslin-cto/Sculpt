@@ -270,6 +270,8 @@ Picos do paper em benches live (alvos qualitativos, não gates de CI): WorkBuddy
 
 ## Instalação
 
+Guia completo: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md).
+
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt

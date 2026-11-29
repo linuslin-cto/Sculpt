@@ -270,6 +270,8 @@ Picos del paper en benches live (objetivos cualitativos, no gates de CI): WorkBu
 
 ## Instalación
 
+Guía completa: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md).
+
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt

@@ -267,6 +267,8 @@ Method-paper peaks on live benches (qualitative targets, not CI gates): WorkBudd
 
 ## Install
 
+Full guide: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md).
+
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt

@@ -270,6 +270,8 @@ Paper-Peaks auf Live-Benches (qualitative Ziele, keine CI-Gates): WorkBuddy **+1
 
 ## Installation
 
+Vollständige Anleitung: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md).
+
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt

@@ -270,6 +270,8 @@ Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBud
 
 ## Installation
 
+Guide complet : [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md).
+
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt

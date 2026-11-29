@@ -269,6 +269,8 @@ make self-evolution
 
 ## 설치
 
+전체 가이드: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md).
+
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt
