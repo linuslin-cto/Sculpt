@@ -3,6 +3,7 @@
 [English](SETUP.md) · [简体中文](SETUP.zh-CN.md)
 
 How to get Sculpt running locally — offline first, then optional live benches.
+Common questions: [FAQ.md](FAQ.md).
 
 ## Requirements
 
@@ -13,6 +14,8 @@ How to get Sculpt running locally — offline first, then optional live benches.
 | OpenCode (`oc`) or Codex (`cx`) | — | Required for `--live` / Execute |
 | Dataset / runner checkouts | — | Per bench |
 | API credentials in `.env` | — | Required for model calls |
+
+Python is required because the offline demo **materializes** `scripts/summarize.py` inside each run’s harness directory and executes it there — the file is **not** at the repository root. See [FAQ.md](FAQ.md).
 
 Never commit `.env` or API keys.
 

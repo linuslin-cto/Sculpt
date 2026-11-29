@@ -24,6 +24,8 @@ Sculpt 对齐上游实验管线：
 `go test ./demo -run TestSelfEvolution` 覆盖采纳与 library；
 `TestSelfEvolutionScored` 覆盖 judge → bases → report 计分。
 
+基线 harness 的正数-only `scripts/summarize.py` 位于 run 的 harness 树下（不在仓库根目录）。见 [FAQ.md](FAQ.md)。
+
 ## 论文线上峰值（参考）
 
 方法论文报告的峰值（定性目标，不是 CI 门槛）：
