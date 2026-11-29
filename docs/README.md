@@ -19,11 +19,11 @@ Latest release: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.
 
 | Doc | Why |
 |-----|-----|
-| [../README.md](../README.md) | Product overview, Mermaid ×4 architecture, quick start, Offline-first |
+| [../README.md](../README.md) | Product overview, Mermaid ×4 architecture, quick start, Offline-first (`make self-evolution`) |
 | [SETUP.md](SETUP.md) · [SETUP.zh-CN.md](SETUP.zh-CN.md) | Install, env, substrates |
 | [FAQ.md](FAQ.md) · [FAQ.zh-CN.md](FAQ.zh-CN.md) | First-hour questions (keys, `summarize.py`, CI) · Offline-first |
 | [EVAL.md](EVAL.md) · [EVAL.zh-CN.md](EVAL.zh-CN.md) | Judge / report / +100 pt contract |
-| [../SUPPORT.md#offline-first](../SUPPORT.md#offline-first) | Zero-key path before live benches |
+| [../SUPPORT.md#offline-first](../SUPPORT.md#offline-first) | Zero-key path before live benches · `make self-evolution` |
 
 ## Deepen
 
@@ -44,4 +44,4 @@ Latest release: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.
 | [../SECURITY.md](../SECURITY.md) | Private vulnerability reports ([advisory form](https://github.com/linuslin-cto/Sculpt/security/advisories/new)) |
 | [../CONTRIBUTING.md](../CONTRIBUTING.md) · [../MAINTAINERS.md](../MAINTAINERS.md) · [CODEOWNERS](../.github/CODEOWNERS) | Contribute / maintain |
 
-Local CI: `make ci-local` · [`scripts/ci-local.sh`](../scripts/ci-local.sh) / [`.ps1`](../scripts/ci-local.ps1) · `make help`.
+Offline first: `make self-evolution`. Local CI: `make ci-local` · [`scripts/ci-local.sh`](../scripts/ci-local.sh) / [`.ps1`](../scripts/ci-local.ps1) · `make help`.
