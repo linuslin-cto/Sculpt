@@ -44,7 +44,7 @@
 <p align="center">
   <a href="#実証"><code>make self-evolution</code></a>
   &nbsp;·&nbsp;
-  <code>go test ./demo -run TestSelfEvolution</code>
+  <a href="#実証"><code>go test ./demo -run TestSelfEvolution</code></a>
   &nbsp;·&nbsp;
   <a href="#実証"><code>go run ./cmd/sculpt-demo --k 2</code></a>
   &nbsp;·&nbsp;
