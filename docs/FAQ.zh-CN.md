@@ -1,0 +1,43 @@
+# 常见问题（FAQ）
+
+[English](FAQ.md) · [简体中文](FAQ.zh-CN.md)
+
+上手一小时内的短答。更细说明见 [SETUP](SETUP.zh-CN.md) · [EVAL](EVAL.zh-CN.md) · [SUPPORT](../SUPPORT.md)。
+
+## 需要 API Key 吗？
+
+离线 demo 与多数单测 **不需要**：
+
+```bash
+go test ./demo -run TestSelfEvolution -count=1
+go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
+```
+
+线上基准（`--substrate oc|cx`、付费模型）需要在 `.env` 配置提供商密钥——从 [`.env.example`](../.env.example) 复制。
+
+## `scripts/summarize.py` 在哪里？
+
+**不在**仓库根目录。离线 demo 会在每次 run 的 harness 树下生成它（例如 `runs/demo/.../harness/scripts/summarize.py`）。基线 harness 使用正数-only 求和；PPC 会改写脚本以计入贷方——这就是 +100 pt 约定。
+
+## `R=4k` / `P=3k` 是什么意思？
+
+预算随 `--k` 缩放：递归深度为 `k` 时大约 **4k** 次 rollout、**3k** 次 improver session。单步 Propose–Probe–Compose 用 `--k 1`。
+
+## 并行和串行有何区别？
+
+| 模式 | Flag | 行为 |
+|------|------|------|
+| 并行（`agg`） | `--modes parallel` | 候选池更宽，再合成 |
+| 串行（`seq`） | `--modes sequential` | 跨 `K` 步更深精炼 |
+
+## 为什么我 fork 上的 Actions CI 不跑？
+
+`.github/workflows/` 在发布 token 具备 `workflow` 权限前可能仅留在本地。仍可本地跑同等检查（`go test ./...` 与 `make self-evolution`）。
+
+## 如何引用 Sculpt / Harness²？
+
+用 GitHub **Cite this repository**（[CITATION.cff](../CITATION.cff)），方法论文 BibTeX 见 README 引用区（[arXiv:2610.14224](https://arxiv.org/abs/2610.14224)）。
+
+## 去哪里求助？
+
+见 [SUPPORT.md](../SUPPORT.md)。安全问题走 [SECURITY.md](../SECURITY.md)，不要开公开 Issue。

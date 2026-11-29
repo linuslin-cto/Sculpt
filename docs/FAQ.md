@@ -1,6 +1,8 @@
 # FAQ
 
-[English](FAQ.md) · short answers for first-hour setup. Deeper detail: [SETUP](SETUP.md) · [EVAL](EVAL.md) · [SUPPORT](../SUPPORT.md).
+[English](FAQ.md) · [简体中文](FAQ.zh-CN.md)
+
+Short answers for first-hour setup. Deeper detail: [SETUP](SETUP.md) · [EVAL](EVAL.md) · [SUPPORT](../SUPPORT.md).
 
 ## Do I need API keys?
 

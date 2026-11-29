@@ -205,7 +205,7 @@ go test ./demo -run TestSelfEvolution -count=1
 | 一次 PPC 之后 | **100%** |
 | Δ | **+100 pt** |
 
-详见 [docs/EVAL.zh-CN.md](docs/EVAL.zh-CN.md) · [FAQ](docs/FAQ.md)。
+详见 [docs/EVAL.zh-CN.md](docs/EVAL.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md)。
 
 ## 状态
 
@@ -233,7 +233,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
 
 **依赖：** Go **1.22+** · `PATH` 上的 Python **3.x**（demo 会在**每次 run 的 harness 内**生成 `scripts/summarize.py`，不在仓库根目录） · 可选在线路径：OpenCode / Codex + `SCULPT_*` / 供应商密钥。
 
-详见 [docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · [FAQ](docs/FAQ.md)。复制 [`.env.example`](.env.example) → `.env` —— 切勿提交密钥。
+详见 [docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md)。复制 [`.env.example`](.env.example) → `.env` —— 切勿提交密钥。
 
 ## 快速开始
 
@@ -360,7 +360,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 ## 相关链接
 
 - 方法研究：[Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
-- 项目文档：[SETUP](docs/SETUP.zh-CN.md) · [EVAL](docs/EVAL.zh-CN.md) · [API 约定](docs/API_CONTRACT.zh-CN.md) · [FAQ](docs/FAQ.md) · [i18n](docs/i18n/README.md) · [变更日志](CHANGELOG.md) · [支持](SUPPORT.md) · [安全](SECURITY.md) · [行为准则](CODE_OF_CONDUCT.md)
+- 项目文档：[SETUP](docs/SETUP.zh-CN.md) · [EVAL](docs/EVAL.zh-CN.md) · [API 约定](docs/API_CONTRACT.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md) · [i18n](docs/i18n/README.md) · [变更日志](CHANGELOG.md) · [支持](SUPPORT.md) · [安全](SECURITY.md) · [行为准则](CODE_OF_CONDUCT.md)
 
 ## 引用
 

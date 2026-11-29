@@ -3,7 +3,7 @@
 [English](SETUP.md) · [简体中文](SETUP.zh-CN.md)
 
 如何在本地跑通 Sculpt：先离线，再按需接线上基准。
-常见问题见 [FAQ.md](FAQ.md)。
+常见问题见 [FAQ.zh-CN.md](FAQ.zh-CN.md)。
 
 ## 环境要求
 
@@ -15,7 +15,7 @@
 | 数据集 / runner checkout | — | 按 bench |
 | `.env` 中的 API 凭证 | — | 模型调用需要 |
 
-需要 Python，是因为离线 demo 会在**每次 run 的 harness 目录内**生成并执行 `scripts/summarize.py`——该文件**不在**仓库根目录。见 [FAQ.md](FAQ.md)。
+需要 Python，是因为离线 demo 会在**每次 run 的 harness 目录内**生成并执行 `scripts/summarize.py`——该文件**不在**仓库根目录。见 [FAQ.zh-CN.md](FAQ.zh-CN.md)。
 
 切勿提交 `.env` 或 API Key。
 
