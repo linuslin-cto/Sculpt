@@ -442,7 +442,7 @@ Modulwurzel: [`go.mod`](go.mod) · Verträge: [API](docs/API_CONTRACT.md).
 
 ## Internationalisierung
 
-Locales und Übersetzungsregeln: [docs/i18n](docs/i18n/README.md) · Abdeckung: [Status](#status).
+Locales und Übersetzungsregeln: [docs/i18n](docs/i18n/README.md) · [Glossar](docs/i18n/glossary.md) · Abdeckung: [Status](#status).
 
 | Locale · [i18n](docs/i18n/README.md) | Einstieg |
 |--------|----------|
