@@ -31,3 +31,5 @@
 | preflight | 预检 | CLI `sculpt-check` |
 | transport attempts | 传输重试 | `SCULPT_TRANSPORT_ATTEMPTS` |
 | dependencies | 依赖目录 | `SCULPT_DEPENDENCIES` |
+| private advisory | 私密安全报告（GitHub Advisories） | 优先于公开 Issue；见 [SECURITY.md](../../SECURITY.md) |
+| ci-local | 本地 CI（对齐草稿 Actions 门禁） | `scripts/ci-local.*` · `make ci-local` |

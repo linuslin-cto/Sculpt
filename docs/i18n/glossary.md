@@ -31,5 +31,7 @@ Do **not** translate commands, paths, flags, or `SCULPT_*` names in localized do
 | preflight | Environment / dependency check | CLI `sculpt-check` |
 | transport attempts | Retry budget for substrate calls | `SCULPT_TRANSPORT_ATTEMPTS` |
 | dependencies | Third-party / dataset checkout root | `SCULPT_DEPENDENCIES` |
+| private advisory | GitHub Security Advisories form for vulnerability reports | Prefer over public issues; see [SECURITY.md](../../SECURITY.md) |
+| ci-local | Local CI matching draft Actions gates (fmt · vet · test · self-evolution) | `scripts/ci-local.*` · `make ci-local` |
 
 Locale glossaries (e.g. [glossary.zh-CN.md](glossary.zh-CN.md)) should mirror this table, not invent APIs.

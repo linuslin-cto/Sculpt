@@ -21,6 +21,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Layout “Community meta” rows link SUPPORT / SECURITY / CoC / CHANGELOG / CONTRIBUTING / NOTICE / MAINTAINERS across all README locales
 - Status tables note Discussions + SECURITY policy; PR template includes `ci-local` checkbox
 - Hero security badge (private advisories) on all README locales; ROADMAP notes advisory links
+- `.github/CODEOWNERS`; glossary terms for private advisory + ci-local (EN / zh-CN)
 
 ## [0.1.0] - 2026-11-29
 
