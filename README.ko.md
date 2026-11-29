@@ -243,6 +243,16 @@ go run ./cmd/sculpt-check --bench demo --output runs/check-demo
 go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 ```
 
+### CLI 맵
+
+| 명령 | 역할 |
+|------|------|
+| `sculpt-demo` | 오프라인 Propose–Probe–Compose |
+| `sculpt` | Bench / live runner |
+| `sculpt-judge` | refined + bases 채점 |
+| `sculpt-report` | Δ 리포트 출력 |
+| `sculpt-check` | 사전 점검 |
+
 ## 벤치마크
 
 | 벤치마크 | 별칭 | 초점 |

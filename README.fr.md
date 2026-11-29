@@ -244,6 +244,16 @@ go run ./cmd/sculpt-check --bench demo --output runs/check-demo
 go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 ```
 
+### Carte CLI
+
+| Commande | Rôle |
+|----------|------|
+| `sculpt-demo` | Propose–Probe–Compose offline |
+| `sculpt` | Runner bench / live |
+| `sculpt-judge` | Scorer refined + bases |
+| `sculpt-report` | Émettre le rapport Δ |
+| `sculpt-check` | Préflight |
+
 ## Benchmarks
 
 | Benchmark | Alias | Focus |

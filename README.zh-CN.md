@@ -237,6 +237,16 @@ go run ./cmd/sculpt-check --bench demo --output runs/check-demo
 go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 ```
 
+### CLI 一览
+
+| 命令 | 作用 |
+|------|------|
+| `sculpt-demo` | 离线 Propose–Probe–Compose |
+| `sculpt` | 基准 / 在线 runner |
+| `sculpt-judge` | 精炼 + 基线打分 |
+| `sculpt-report` | 输出 Δ 报告 |
+| `sculpt-check` | 就绪检查 |
+
 ## 基准
 
 | 基准 | 别名 | 侧重 |
