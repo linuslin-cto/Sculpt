@@ -338,6 +338,7 @@ Repita o mesmo comando para **retomar**. Use uma nova raiz de saída ao mudar mo
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | Superfícies OpenCode / Codex |
 | `cmd/sculpt*` | CLIs |
+| `Makefile` | `test` · `self-evolution` · `demo` · `check` |
 | `docs/` | Setup · eval · i18n · notas do paper |
 
 ## Internacionalização

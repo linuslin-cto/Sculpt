@@ -338,6 +338,7 @@ Répétez la même commande pour **reprendre**. Utilisez une nouvelle racine de 
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | Surfaces OpenCode / Codex |
 | `cmd/sculpt*` | CLIs |
+| `Makefile` | `test` · `self-evolution` · `demo` · `check` |
 | `docs/` | Setup · eval · i18n · notes paper |
 
 ## Internationalisation

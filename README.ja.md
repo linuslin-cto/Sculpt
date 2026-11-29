@@ -337,6 +337,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | OpenCode / Codex 面 |
 | `cmd/sculpt*` | CLI |
+| `Makefile` | `test` · `self-evolution` · `demo` · `check` |
 | `docs/` | Setup · eval · i18n · 論文ノート |
 
 ## 国際化

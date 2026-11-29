@@ -338,6 +338,7 @@ Denselben Befehl wiederholen zum **Fortsetzen**. Bei Modell- oder Task-Änderung
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | OpenCode- / Codex-Oberflächen |
 | `cmd/sculpt*` | CLIs |
+| `Makefile` | `test` · `self-evolution` · `demo` · `check` |
 | `docs/` | Setup · Eval · i18n · Paper-Notes |
 
 ## Internationalisierung

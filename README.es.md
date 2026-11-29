@@ -338,6 +338,7 @@ Repite el mismo comando para **reanudar**. Usa una raíz de salida nueva al camb
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | Superficies OpenCode / Codex |
 | `cmd/sculpt*` | CLIs |
+| `Makefile` | `test` · `self-evolution` · `demo` · `check` |
 | `docs/` | Setup · eval · i18n · notas del paper |
 
 ## Internacionalización
