@@ -1,6 +1,6 @@
 # Security Policy
 
-Private advisories only — never public issues. Support routes: [SUPPORT.md](SUPPORT.md) · Offline: `make self-evolution`.
+Private advisories only — never public issues. Support routes: [SUPPORT.md](SUPPORT.md) · Offline: `make self-evolution` · docs: [docs/README.md](docs/README.md).
 
 ## Supported versions
 

@@ -1,6 +1,6 @@
 # Releasing
 
-SemVer tag after `make ci-local` · update [CHANGELOG](../CHANGELOG.md) + [CITATION.cff](../CITATION.cff) · [ROADMAP](ROADMAP.md).
+SemVer tag after `make ci-local` · update [CHANGELOG](../CHANGELOG.md) + [CITATION.cff](../CITATION.cff) · [ROADMAP](ROADMAP.md) · [papers](papers/README.md).
 
 How to cut a Sculpt release after `v0.1.0`.
 

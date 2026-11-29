@@ -1,6 +1,6 @@
 # Roadmap
 
-Ship Offline-first + local CI first; Actions publish waits on `workflow`-scoped auth · [RELEASING](RELEASING.md) · [CHANGELOG](../CHANGELOG.md).
+Ship Offline-first + local CI first; Actions publish waits on `workflow`-scoped auth · [RELEASING](RELEASING.md) · [CHANGELOG](../CHANGELOG.md) · [papers](papers/README.md).
 
 Near-term priorities for Sculpt (not a commitment schedule).
 
