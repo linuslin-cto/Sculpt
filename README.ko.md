@@ -44,6 +44,8 @@
 <p align="center">
   <code>go test ./demo -run TestSelfEvolution</code>
   &nbsp;·&nbsp;
+  <code>make self-evolution</code>
+  &nbsp;·&nbsp;
   <code>go run ./cmd/sculpt-demo --k 2</code>
   &nbsp;·&nbsp;
   <b>오프라인 루프 · API 키 불필요</b>
