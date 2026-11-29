@@ -359,7 +359,7 @@ Caminho sem chaves: `make self-evolution` · [Prova](#prova) · [SUPPORT · Offl
 
 ## Benchmarks
 
-Scoring + Δ: [EVAL](docs/EVAL.md) · setup live: [SETUP](docs/SETUP.md).
+Scoring + Δ: [EVAL](docs/EVAL.md) · setup live: [SETUP](docs/SETUP.md) · picos: [Prova](#prova).
 
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Foco |
 |-----------|-------|------|

@@ -352,7 +352,7 @@ Zero-key path: `make self-evolution` · [Proof](#proof) · [SUPPORT · Offline f
 
 ## Benchmarks
 
-Scoring + Δ: [EVAL](docs/EVAL.md) · live setup: [SETUP](docs/SETUP.md).
+Scoring + Δ: [EVAL](docs/EVAL.md) · live setup: [SETUP](docs/SETUP.md) · peaks: [Proof](#proof).
 
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Focus |
 |-----------|-------|--------|

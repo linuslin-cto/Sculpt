@@ -359,7 +359,7 @@ Null-Key-Pfad: `make self-evolution` · [Nachweis](#nachweis) · [SUPPORT · Off
 
 ## Benchmarks
 
-Scoring + Δ: [EVAL](docs/EVAL.md) · Live-Setup: [SETUP](docs/SETUP.md).
+Scoring + Δ: [EVAL](docs/EVAL.md) · Live-Setup: [SETUP](docs/SETUP.md) · Peaks: [Nachweis](#nachweis).
 
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Fokus |
 |-----------|-------|-------|
