@@ -476,5 +476,5 @@ L'arbre de recherche [harness2](https://github.com/google-research/harness2) n'e
 ## Avertissement
 
 Sculpt est un projet open-source indépendant inspiré par de la recherche publiée.
-Ce n'est **pas** un produit officiel Google et il n'est pas affilié à Google Research.
+Ce n'est **pas** un produit officiel Google et il n'est pas affilié à Google Research · [Citation](#citation).
 Voir [NOTICE](NOTICE) et [LICENSE](LICENSE) (`Apache-2.0`).
