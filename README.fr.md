@@ -48,7 +48,7 @@
   &nbsp;·&nbsp;
   <code>go run ./cmd/sculpt-demo --k 2</code>
   &nbsp;·&nbsp;
-  <b>boucle offline · zéro clé API</b>
+  <a href="#preuve"><b>boucle offline · zéro clé API</b></a>
 </p>
 
 <p align="center">

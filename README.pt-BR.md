@@ -48,7 +48,7 @@
   &nbsp;·&nbsp;
   <code>go run ./cmd/sculpt-demo --k 2</code>
   &nbsp;·&nbsp;
-  <b>loop offline · zero API keys</b>
+  <a href="#prova"><b>loop offline · zero API keys</b></a>
 </p>
 
 <p align="center">

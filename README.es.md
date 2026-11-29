@@ -48,7 +48,7 @@
   &nbsp;·&nbsp;
   <code>go run ./cmd/sculpt-demo --k 2</code>
   &nbsp;·&nbsp;
-  <b>bucle offline · cero API keys</b>
+  <a href="#prueba"><b>bucle offline · cero API keys</b></a>
 </p>
 
 <p align="center">

@@ -48,7 +48,7 @@
   &nbsp;·&nbsp;
   <code>go run ./cmd/sculpt-demo --k 2</code>
   &nbsp;·&nbsp;
-  <b>Offline-Schleife · null API-Keys</b>
+  <a href="#nachweis"><b>Offline-Schleife · null API-Keys</b></a>
 </p>
 
 <p align="center">

@@ -47,7 +47,7 @@
   &nbsp;·&nbsp;
   <code>go run ./cmd/sculpt-demo --k 2</code>
   &nbsp;·&nbsp;
-  <b>离线闭环 · 无需 API Key</b>
+  <a href="#实证"><b>离线闭环 · 无需 API Key</b></a>
 </p>
 
 <p align="center">

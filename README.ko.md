@@ -48,7 +48,7 @@
   &nbsp;·&nbsp;
   <code>go run ./cmd/sculpt-demo --k 2</code>
   &nbsp;·&nbsp;
-  <b>오프라인 루프 · API 키 불필요</b>
+  <a href="#실증"><b>오프라인 루프 · API 키 불필요</b></a>
 </p>
 
 <p align="center">
