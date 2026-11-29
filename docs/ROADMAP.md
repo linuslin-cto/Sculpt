@@ -4,14 +4,15 @@ Near-term priorities for Sculpt (not a commitment schedule).
 
 ## Docs & community
 
-- [x] Multilingual READMEs + Mermaid architecture (8 locales; `c1`–`c8` / `--modes` / ledger annotated)
+- [x] Multilingual READMEs + Mermaid architecture (8 locales; `c1`–`c8` / `--modes` / ledger annotated; captions + Status/hero Mermaid ×4)
 - [x] Community health files (`SUPPORT`, `SECURITY`, `CODE_OF_CONDUCT`, `CHANGELOG`, `NOTICE`)
 - [x] Private vulnerability advisories preferred; linked from SUPPORT / CoC / FAQ / CONTRIBUTING / Status
 - [x] CODEOWNERS + enriched issue/PR templates + Dependabot security updates
 - [x] GitHub Discussions enabled (wiki off)
 - [x] FAQ (EN / zh-CN)
 - [ ] Additional FAQ locales as translators land
-- [x] Offline-first discoverability (SUPPORT · FAQ · EVAL · SETUP · Install · Proof footers · glossary)
+- [x] Offline-first discoverability (SUPPORT · FAQ · EVAL · SETUP · Install · Proof · Quick start · Community · Benchmarks · SECURITY · glossary)
+- [x] Local CI discoverability (`ci-local` hero badge · Related · scripts/README)
 - [x] First tagged release + Changelog `[0.1.0]` section
 - [x] [RELEASING.md](RELEASING.md) checklist for the next tag
 
