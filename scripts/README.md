@@ -9,14 +9,15 @@ Same gates as the draft GitHub Actions workflow (fmt check · vet · test · sel
 
 | Entry | When to use |
 |-------|-------------|
+| `make ci-local` | Preferred · GNU Make wrapper (see `make help`) |
 | [`ci-local.sh`](ci-local.sh) | Unix / macOS / Git Bash |
 | [`ci-local.ps1`](ci-local.ps1) | Windows PowerShell |
-| `make ci-local` | GNU Make wrapper around the bash script |
 
 ```bash
-bash scripts/ci-local.sh
-# Windows:
-powershell -File scripts/ci-local.ps1
+make ci-local
+# or: bash scripts/ci-local.sh
+# Windows: powershell -File scripts/ci-local.ps1
+# also: make help
 ```
 
 Exit `0` only when all gates pass; non-zero on gofmt drift, vet/test failures, or a broken self-evolution contract.

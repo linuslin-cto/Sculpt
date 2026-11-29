@@ -33,6 +33,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - FAQ / PR template / EVAL: lead with `make ci-local` · `make help`
 - API_CONTRACT / ROADMAP / bug template: `make ci-local` · `make help` first
 - README ×8 Status/Contributing/Layout + glossary: `make ci-local` / `help` first
+- CONTRIBUTING / scripts/README: prefer `make ci-local` · `make help`
 - Status: Discussions · SECURITY · CITATION.cff · 8 locales · Mermaid ×4 · Dependabot · release · local CI
 - Why-teams Offline-first / +100 pt; SPDX `Apache-2.0`; Make targets (`self-evolution` · `demo` · `check` · `ci-local`)
 - Mermaid ×4 captions: PPC budgets → Proof · `--modes`/`agg`/`seq` ↔ FAQ · packages → Layout/`go.mod` · c1–c8 → `core/tree`

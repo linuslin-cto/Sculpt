@@ -29,11 +29,10 @@ before live substrates. Do not commit `.env`, API keys, or run artifacts under
    token scope — see [docs/ROADMAP.md](docs/ROADMAP.md)):
 
    ```bash
-   # one shot (Unix / Git Bash):
-   bash scripts/ci-local.sh
-   # Windows PowerShell:
-   #   powershell -File scripts/ci-local.ps1
-   # or: make ci-local
+   make ci-local
+   # or: bash scripts/ci-local.sh
+   # Windows: powershell -File scripts/ci-local.ps1
+   # also: make help
    ```
 
 5. Update docs when behavior or flags change — English first, then locales
