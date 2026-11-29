@@ -39,6 +39,7 @@ artifacts under `runs/`.
 - Keep public names and CLI flags stable; rename only with a clear migration note.
 - Prefer small helpers over deep abstraction.
 - Never log or persist secrets; scrub env in judge/score paths when dumping context.
+- Dependency bumps may arrive via Dependabot (`.github/dependabot.yml`); keep PRs focused.
 
 ## Documentation & translations
 
