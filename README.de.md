@@ -66,7 +66,7 @@
 > **Kurz gesagt:** Gewichte bleiben fest. Pro Task **Propose → Probe → Compose** ein besseres Harness und falte Evidenz in eine Domain-**library**.
 
 Ein **Harness** ist alles um ein Modell herum, damit es als Agent handelt —
-Prompts, Tools, Memory, Skills, Scripts, Orchestrierung.
+Prompts, Tools, Memory, Skills, Scripts, Orchestrierung · [Architektur](#architektur).
 
 **Harnessing** optimiert diese Hülle **ohne Modellgewichte anzufassen** · [Fine-Tuning](#warum-nicht-nur-fine-tuning) · [Nachweis](#nachweis).
 

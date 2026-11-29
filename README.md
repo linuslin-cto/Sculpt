@@ -65,7 +65,7 @@
 > **One-liner:** keep model weights fixed. Let agents **Propose → Probe → Compose** a better harness on each task, then fold evidence into a domain **library** for the next one.
 
 A **harness** is everything wrapped around a model so it can act as an agent —
-prompts, tools, memory, skills, scripts, orchestration.
+prompts, tools, memory, skills, scripts, orchestration · [Architecture](#architecture).
 
 **Harnessing** is optimizing that wrapper **without touching model weights** · [fine-tune](#why-not-just-fine-tune) · [Proof](#proof).
 

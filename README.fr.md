@@ -66,7 +66,7 @@
 > **En une ligne :** poids fixes. À chaque tâche, **Propose → Probe → Compose** un meilleur harness, puis pliez l'évidence dans une **library** de domaine.
 
 Un **harness** est tout ce qui entoure un modèle pour qu'il agisse comme agent —
-prompts, outils, mémoire, skills, scripts, orchestration.
+prompts, outils, mémoire, skills, scripts, orchestration · [Architecture](#architecture).
 
 Le **harnessing** optimise cette enveloppe **sans toucher aux poids du modèle** · [fine-tuning](#pourquoi-pas-seulement-du-fine-tuning-) · [Preuve](#preuve).
 

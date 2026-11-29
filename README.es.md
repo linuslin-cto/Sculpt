@@ -66,7 +66,7 @@
 > **En una línea:** pesos fijos. En cada tarea, **Propose → Probe → Compose** un mejor harness y pliega la evidencia en una **library** de dominio.
 
 Un **harness** es todo lo que envuelve a un modelo para que actúe como agente —
-prompts, herramientas, memoria, skills, scripts, orquestación.
+prompts, herramientas, memoria, skills, scripts, orquestación · [Arquitectura](#arquitectura).
 
 **Harnessing** es optimizar ese envoltorio **sin tocar los pesos del modelo** · [fine-tuning](#por-qué-no-solo-fine-tuning) · [Prueba](#prueba).
 
