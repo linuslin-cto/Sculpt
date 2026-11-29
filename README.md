@@ -217,7 +217,7 @@ Implemented under `core/tree` — see [Layout](#layout) · method surface c1–c
 
 ## Contents
 
-Docs hub: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md) · [Offline first](SUPPORT.md#offline-first).
+Docs hub: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md) · [Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline first](SUPPORT.md#offline-first).
 
 - [Why not just fine-tune?](#why-not-just-fine-tune)
 - [Why teams pick Sculpt](#why-teams-pick-sculpt)
@@ -456,7 +456,7 @@ Status tracks this as **Multilingual READMEs · 8 locales** · **Architecture Me
 
 ## Related
 
-Method: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notes: [docs/papers](docs/papers/README.md) · docs hub: [docs/README.md](docs/README.md) · plan: [ROADMAP](docs/ROADMAP.md).
+Method: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notes: [docs/papers](docs/papers/README.md) · map: [Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · docs hub: [docs/README.md](docs/README.md) · plan: [ROADMAP](docs/ROADMAP.md).
 
 - Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local`
 - Method research: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
@@ -466,7 +466,7 @@ Method: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notes: [docs/pap
 
 ## Citation
 
-Machine-readable: [CITATION.cff](CITATION.cff) · notes: [docs/papers](docs/papers/README.md) · tags: [RELEASING](docs/RELEASING.md).
+Machine-readable: [CITATION.cff](CITATION.cff) · notes: [docs/papers](docs/papers/README.md) · map: [Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · tags: [RELEASING](docs/RELEASING.md).
 
 Paper notes in-repo: [English markdown](docs/papers/2610.14224_en.md) · [中文整理](docs/papers/Harness2_zh-CN.md).
 GitHub “Cite this repository” uses [CITATION.cff](CITATION.cff).

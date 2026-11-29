@@ -1,4 +1,4 @@
-# FAQ
+﻿# FAQ
 
 [English](FAQ.md) · [简体中文](FAQ.zh-CN.md)
 
@@ -51,7 +51,7 @@ make ci-local
 
 ## Where are the method paper notes?
 
-In-repo index: [docs/papers/README.md](papers/README.md) — English extract · 中文笔记 · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224). Product docs stay on the [docs hub](README.md); Offline proof remains `make self-evolution`.
+In-repo index: [docs/papers/README.md](papers/README.md) — English extract · 中文笔记 · [Sculpt ↔ Harness² map](papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224). Product docs stay on the [docs hub](README.md); Offline proof remains `make self-evolution`.
 
 ## How do I cite Sculpt / Harness²?
 
