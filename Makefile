@@ -1,4 +1,4 @@
-.PHONY: help test demo check self-evolution
+.PHONY: help test demo check self-evolution fmt vet
 
 help:
 	@echo "Sculpt make targets:"
@@ -6,6 +6,8 @@ help:
 	@echo "  make self-evolution  - offline +100 pt contract"
 	@echo "  make demo            - sculpt-demo --k 1 --seed 7"
 	@echo "  make check           - sculpt-check for demo bench"
+	@echo "  make fmt             - gofmt -w on module packages"
+	@echo "  make vet             - go vet ./..."
 
 test:
 	go test ./...
@@ -18,3 +20,9 @@ demo:
 
 check:
 	go run ./cmd/sculpt-check --bench demo --output runs/check-demo
+
+fmt:
+	gofmt -w $$(go list -f '{{.Dir}}' ./...)
+
+vet:
+	go vet ./...

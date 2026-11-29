@@ -277,7 +277,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 Jeder CLI unterstützt `--help` für Flags und Resume-Semantik.
 
-Komfort-Targets (GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check`.
+Komfort-Targets (GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet`.
 
 ## Benchmarks
 
@@ -342,7 +342,7 @@ Denselben Befehl wiederholen zum **Fortsetzen**. Bei Modell- oder Task-Änderung
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | OpenCode- / Codex-Oberflächen |
 | `cmd/sculpt*` | CLIs |
-| `Makefile` | `test` · `self-evolution` · `demo` · `check` |
+| `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` |
 | Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` |
 | `CITATION.cff` | GitHub „Cite this repository“ |
 | `docs/` | Setup · Eval · FAQ · i18n · Paper-Notes |

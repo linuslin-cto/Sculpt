@@ -28,10 +28,10 @@ var PaperGains = map[string]float64{
 
 // BaseRow is one reference-execution grade from base_judged.json.
 type BaseRow struct {
-	Task   string         `json:"task"`
-	Label  string         `json:"label"`
-	RunID  string         `json:"run_id"`
-	Score  map[string]any `json:"score"`
+	Task  string         `json:"task"`
+	Label string         `json:"label"`
+	RunID string         `json:"run_id"`
+	Score map[string]any `json:"score"`
 }
 
 // LoadBaseRows reads base_judged.json.

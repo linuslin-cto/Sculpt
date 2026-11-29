@@ -45,7 +45,7 @@ type outageProposer struct {
 	ch spec.ChannelSpec
 }
 
-func (o *outageProposer) Spec() spec.ChannelSpec { return o.ch }
+func (o *outageProposer) Spec() spec.ChannelSpec  { return o.ch }
 func (o *outageProposer) Calls() []proposer.Reply { return nil }
 func (o *outageProposer) Call(mission, contextDir, label string, harvest string, maxAttempts int) (proposer.Reply, error) {
 	return proposer.Reply{}, &proposer.Error{Message: "offline outage", Attempts: 2, CostUSD: 0.25}

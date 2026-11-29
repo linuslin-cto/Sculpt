@@ -27,9 +27,9 @@ type Entry struct {
 
 // Ledger records everything one mode spent on one task.
 type Ledger struct {
-	Mode   string  `json:"mode"`
-	TaskID string  `json:"task_id"`
-	K      int     `json:"k"`
+	Mode    string  `json:"mode"`
+	TaskID  string  `json:"task_id"`
+	K       int     `json:"k"`
 	Entries []Entry `json:"entries"`
 }
 
@@ -151,18 +151,18 @@ func (l *Ledger) ToDict() map[string]any {
 		}
 	}
 	return map[string]any{
-		"mode":            l.Mode,
-		"task_id":         l.TaskID,
-		"k":               l.K,
-		"R":               l.R(),
-		"expected_R":      ExpectedRollouts(l.K),
-		"P":               l.P(),
+		"mode":             l.Mode,
+		"task_id":          l.TaskID,
+		"k":                l.K,
+		"R":                l.R(),
+		"expected_R":       ExpectedRollouts(l.K),
+		"P":                l.P(),
 		"session_attempts": sessAttempts,
-		"expected_P":      ExpectedSessions(l.K),
-		"usd":             l.USD(),
-		"rollout_usd":     round6(rollUSD),
-		"session_usd":     round6(sessUSD),
-		"rollouts":        l.Labels("rollout"),
-		"sessions":        l.Labels("session"),
+		"expected_P":       ExpectedSessions(l.K),
+		"usd":              l.USD(),
+		"rollout_usd":      round6(rollUSD),
+		"session_usd":      round6(sessUSD),
+		"rollouts":         l.Labels("rollout"),
+		"sessions":         l.Labels("session"),
 	}
 }

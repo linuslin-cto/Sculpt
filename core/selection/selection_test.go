@@ -15,11 +15,11 @@ type stubAdapter struct{}
 func (stubAdapter) Spec() spec.BenchSpec {
 	return spec.BenchSpec{ObsTrunc: 50000}
 }
-func (stubAdapter) Substrate() spec.SubstrateLike                   { return nil }
-func (stubAdapter) Tasks(string) []string                           { return nil }
-func (stubAdapter) DomainOf(string) string                          { return "" }
-func (stubAdapter) TaskPrompt(string) string                        { return "" }
-func (stubAdapter) TaskFiles(string) string                         { return "" }
+func (stubAdapter) Substrate() spec.SubstrateLike { return nil }
+func (stubAdapter) Tasks(string) []string         { return nil }
+func (stubAdapter) DomainOf(string) string        { return "" }
+func (stubAdapter) TaskPrompt(string) string      { return "" }
+func (stubAdapter) TaskFiles(string) string       { return "" }
 func (stubAdapter) Execute(string, string, string, int) (string, error) {
 	return "", nil
 }

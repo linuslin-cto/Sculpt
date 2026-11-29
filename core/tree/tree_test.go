@@ -29,11 +29,11 @@ func TestWriteReadValidate(t *testing.T) {
 	s := substrate.OpenCodeSurface
 	dir := t.TempDir()
 	tr := tree.Tree{
-		"systemprompt.md":                     "hello",
-		"guardrails.md":                       "",
-		"LongTermMEMORY.md":                   "",
-		"tool_descriptions/tool_guidance.md":  "",
-		"scripts/summarize.py":                "print(1)\n",
+		"systemprompt.md":                    "hello",
+		"guardrails.md":                      "",
+		"LongTermMEMORY.md":                  "",
+		"tool_descriptions/tool_guidance.md": "",
+		"scripts/summarize.py":               "print(1)\n",
 	}
 	if _, err := tree.WriteTree(s, tr, dir, false); err != nil {
 		t.Fatal(err)

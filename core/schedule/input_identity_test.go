@@ -35,12 +35,12 @@ func (f fakeInputAdapter) TaskFiles(string) string       { return f.files }
 func (f fakeInputAdapter) Execute(string, string, string, int) (string, error) {
 	return "", nil
 }
-func (f fakeInputAdapter) Delivered(string) bool                   { return false }
-func (f fakeInputAdapter) Trajectory(string, int) string           { return "" }
+func (f fakeInputAdapter) Delivered(string) bool                     { return false }
+func (f fakeInputAdapter) Trajectory(string, int) string             { return "" }
 func (f fakeInputAdapter) DeliverableFiles(string) map[string]string { return nil }
-func (f fakeInputAdapter) DeliverableText(string) string           { return "" }
-func (f fakeInputAdapter) BaseHarness() string                     { return "" }
-func (f fakeInputAdapter) ValidateTree(tree.Tree) error            { return nil }
+func (f fakeInputAdapter) DeliverableText(string) string             { return "" }
+func (f fakeInputAdapter) BaseHarness() string                       { return "" }
+func (f fakeInputAdapter) ValidateTree(tree.Tree) error              { return nil }
 func (f fakeInputAdapter) Score(string, string) (map[string]any, error) {
 	return nil, nil
 }

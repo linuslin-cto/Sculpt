@@ -328,9 +328,9 @@ func DiffSummary(surface SurfaceSpec, before, after Tree) map[string]any {
 	sort.Strings(br)
 	sort.Strings(bm)
 	return map[string]any{
-		"added":               ba,
-		"removed":             br,
-		"modified":            bm,
+		"added":                ba,
+		"removed":              br,
+		"modified":             bm,
 		"always_on_char_delta": len(AlwaysOnText(surface, after)) - len(AlwaysOnText(surface, before)),
 	}
 }

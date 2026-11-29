@@ -12,7 +12,7 @@ import (
 
 type flakyScoreAdapter struct {
 	*demo.Adapter
-	fail bool
+	fail  bool
 	calls int
 }
 

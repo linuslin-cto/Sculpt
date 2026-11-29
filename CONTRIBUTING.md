@@ -28,6 +28,7 @@ artifacts under `runs/`.
    ```bash
    go test ./...
    go test ./demo -run TestSelfEvolution -count=1
+   # optional: make fmt && make vet
    ```
 
 5. Update docs when behavior or flags change — English first, then locales

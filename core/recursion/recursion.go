@@ -40,16 +40,16 @@ type Stage struct {
 
 // ModeResult is the outcome of one recursion mode on one task.
 type ModeResult struct {
-	Mode       string                    `json:"mode"`
-	TaskID     string                    `json:"task_id"`
-	K          int                       `json:"k"`
-	Stages     []Stage                   `json:"stages"`
-	Trees      map[string]tree.Tree      `json:"-"`
-	Rollouts   map[string]spec.RunView   `json:"-"`
-	Finals     []string                  `json:"finals"`
-	Ledger     *ledger.Ledger            `json:"-"`
-	Similarity map[string]any            `json:"similarity"`
-	Errors     []string                  `json:"errors"`
+	Mode       string                  `json:"mode"`
+	TaskID     string                  `json:"task_id"`
+	K          int                     `json:"k"`
+	Stages     []Stage                 `json:"stages"`
+	Trees      map[string]tree.Tree    `json:"-"`
+	Rollouts   map[string]spec.RunView `json:"-"`
+	Finals     []string                `json:"finals"`
+	Ledger     *ledger.Ledger          `json:"-"`
+	Similarity map[string]any          `json:"similarity"`
+	Errors     []string                `json:"errors"`
 }
 
 // OK reports whether finals exist without errors/execution failures.
@@ -360,7 +360,10 @@ func RunParallel(
 	bp := spec.ResolvePrompts(adapter, taskID)
 	baseDir, _ := tree.WriteTree(surface, baseTree, filepath.Join(workDir, "harnesses", "base"), true)
 
-	type specT struct{ Label, Dim string; Index int }
+	type specT struct {
+		Label, Dim string
+		Index      int
+	}
 	var specs []specT
 	for i := 1; i <= k; i++ {
 		specs = append(specs, specT{Label: fmt.Sprintf("inv%d", i), Dim: "INV", Index: i})

@@ -24,12 +24,12 @@ func (s stubAdapter) TaskFiles(string) string       { return "" }
 func (s stubAdapter) Execute(string, string, string, int) (string, error) {
 	return "", nil
 }
-func (s stubAdapter) Delivered(string) bool                   { return true }
-func (s stubAdapter) Trajectory(string, int) string            { return "" }
+func (s stubAdapter) Delivered(string) bool                     { return true }
+func (s stubAdapter) Trajectory(string, int) string             { return "" }
 func (s stubAdapter) DeliverableFiles(string) map[string]string { return nil }
-func (s stubAdapter) DeliverableText(string) string            { return "" }
-func (s stubAdapter) BaseHarness() string                     { return "" }
-func (s stubAdapter) ValidateTree(tree.Tree) error            { return nil }
+func (s stubAdapter) DeliverableText(string) string             { return "" }
+func (s stubAdapter) BaseHarness() string                       { return "" }
+func (s stubAdapter) ValidateTree(tree.Tree) error              { return nil }
 func (s stubAdapter) Score(string, string) (map[string]any, error) {
 	return s.score, s.err
 }

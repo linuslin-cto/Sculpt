@@ -203,9 +203,9 @@ func (a *Adapter) BaseHarness() string {
 		} else {
 			surface = substrate.Opencode{}.Surface()
 			t = tree.Tree{
-				"systemprompt.md":                     "",
-				"guardrails.md":                       "",
-				"LongTermMEMORY.md":                   "",
+				"systemprompt.md":                    "",
+				"guardrails.md":                      "",
+				"LongTermMEMORY.md":                  "",
 				"tool_descriptions/tool_guidance.md": "",
 			}
 		}

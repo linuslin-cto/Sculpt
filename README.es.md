@@ -277,7 +277,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 Cada CLI admite `--help` para flags y semántica de reanudación.
 
-Targets de conveniencia (GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check`.
+Targets de conveniencia (GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet`.
 
 ## Benchmarks
 
@@ -342,7 +342,7 @@ Repite el mismo comando para **reanudar**. Usa una raíz de salida nueva al camb
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | Superficies OpenCode / Codex |
 | `cmd/sculpt*` | CLIs |
-| `Makefile` | `test` · `self-evolution` · `demo` · `check` |
+| `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` |
 | Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` |
 | `CITATION.cff` | GitHub “Cite this repository” |
 | `docs/` | Setup · eval · FAQ · i18n · notas del paper |

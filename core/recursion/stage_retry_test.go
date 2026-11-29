@@ -14,12 +14,12 @@ import (
 )
 
 type retryProposer struct {
-	channel spec.ChannelSpec
-	defect  string
-	extra   string
-	seen    []string
+	channel  spec.ChannelSpec
+	defect   string
+	extra    string
+	seen     []string
 	missions []string
-	calls   []proposer.Reply
+	calls    []proposer.Reply
 }
 
 func (p *retryProposer) Spec() spec.ChannelSpec { return p.channel }

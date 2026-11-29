@@ -277,7 +277,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 Chaque CLI accepte `--help` pour les flags et la sémantique de reprise.
 
-Cibles pratiques (GNU Make) : `make help` · `make test` · `make self-evolution` · `make demo` · `make check`.
+Cibles pratiques (GNU Make) : `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet`.
 
 ## Benchmarks
 
@@ -342,7 +342,7 @@ Répétez la même commande pour **reprendre**. Utilisez une nouvelle racine de 
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | Surfaces OpenCode / Codex |
 | `cmd/sculpt*` | CLIs |
-| `Makefile` | `test` · `self-evolution` · `demo` · `check` |
+| `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` |
 | Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` |
 | `CITATION.cff` | GitHub « Cite this repository » |
 | `docs/` | Setup · eval · FAQ · i18n · notes paper |
