@@ -322,8 +322,8 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 |----------|------|
 | `sculpt-demo` | オフライン Propose–Probe–Compose |
 | `sculpt` | Bench / live runner |
-| `sculpt-judge` | refined + bases の採点 |
-| `sculpt-report` | Δ レポート出力 |
+| `sculpt-judge` | refined + bases の採点 · [EVAL](docs/EVAL.md) |
+| `sculpt-report` | Δ レポート出力 · [EVAL](docs/EVAL.md) |
 | `sculpt-check` | 事前チェック |
 
 各 CLI は `--help` でフラグと再開セマンティクスを確認できます。

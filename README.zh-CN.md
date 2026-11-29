@@ -316,8 +316,8 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 |------|------|
 | `sculpt-demo` | 离线 Propose–Probe–Compose |
 | `sculpt` | 基准 / 在线 runner |
-| `sculpt-judge` | 精炼 + 基线打分 |
-| `sculpt-report` | 输出 Δ 报告 |
+| `sculpt-judge` | 精炼 + 基线打分 · [EVAL](docs/EVAL.zh-CN.md) |
+| `sculpt-report` | 输出 Δ 报告 · [EVAL](docs/EVAL.zh-CN.md) |
 | `sculpt-check` | 就绪检查 |
 
 所有 CLI 均支持 `--help`，可查看参数与续跑语义。

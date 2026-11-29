@@ -316,8 +316,8 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 |---------|------|
 | `sculpt-demo` | Offline Propose–Probe–Compose |
 | `sculpt` | Bench / live runner |
-| `sculpt-judge` | Score refined + bases |
-| `sculpt-report` | Emit Δ report |
+| `sculpt-judge` | Score refined + bases · [EVAL](docs/EVAL.md) |
+| `sculpt-report` | Emit Δ report · [EVAL](docs/EVAL.md) |
 | `sculpt-check` | Preflight |
 
 Every CLI supports `--help` for flags and resume semantics.
