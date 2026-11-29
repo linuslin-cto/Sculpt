@@ -226,6 +226,7 @@ Paper-Peaks auf Live-Benches (qualitative Ziele, keine CI-Gates): WorkBuddy **+1
 | Live Execute via OpenCode / Codex | ⏳ Braucht Checkouts + Credentials |
 | Local CI (`scripts/ci-local.*` · `make ci-local`) | ✅ Ready |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
+| Discussions · Sicherheitsrichtlinie | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
 | GitHub Actions workflow | ⏳ Wartet auf Token-`workflow`-Scope |
 
 ## Installation

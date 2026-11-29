@@ -226,6 +226,7 @@ Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBud
 | Live Execute via OpenCode / Codex | ⏳ Checkouts + credentials requis |
 | CI local (`scripts/ci-local.*` · `make ci-local`) | ✅ Ready |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
+| Discussions · politique de sécurité | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
 | GitHub Actions workflow | ⏳ En attente du scope `workflow` du token |
 
 ## Installation

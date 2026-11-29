@@ -225,6 +225,7 @@ go test ./demo -run TestSelfEvolution -count=1
 | OpenCode / Codex Live Execute | ⏳ checkout + 자격 증명 필요 |
 | Local CI (`scripts/ci-local.*` · `make ci-local`) | ✅ Ready |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
+| Discussions · 보안 정책 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
 | GitHub Actions workflow | ⏳ token `workflow` scope 대기 |
 
 ## 설치
