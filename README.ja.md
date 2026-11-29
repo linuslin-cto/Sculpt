@@ -104,7 +104,7 @@
 
 ## なぜ Sculpt か
 
-比較: [ファインチューン](#なぜファインチューンだけではないのか) · 実証: [実証](#実証) · 採点: [EVAL](docs/EVAL.md)。
+比較: [ファインチューン](#なぜファインチューンだけではないのか) · 実証: [実証](#実証) · 採点: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md)。
 
 | 能力 · [アーキテクチャ](#アーキテクチャ) | なぜ重要か |
 |------|------------|
@@ -279,7 +279,8 @@ make self-evolution
 | Local CI（`make ci-local` · `scripts/ci-local.*`） | ✅ Ready · [scripts](scripts/README.md) |
 | Dependabot（gomod / Actions / security updates） | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository（`CITATION.cff`） | ✅ Ready · [引用](#引用) |
-| 多言語 README | ✅ 8 locales（[i18n](docs/i18n/README.md)） | · [ステータス](#ステータス) · [アーキテクチャ](#アーキテクチャ) · [実証](#実証)
+| 多言語 README | ✅ 8 locales（[i18n](docs/i18n/README.md)） |
+| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) | · [ステータス](#ステータス) · [アーキテクチャ](#アーキテクチャ) · [実証](#実証)
 | アーキテクチャ Mermaid（×4） | ✅ PPC · modes · packages · c1–c8 · [アーキテクチャ](#アーキテクチャ) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · セキュリティ方針 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
@@ -315,7 +316,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
 ## クイックスタート
 
-ゼロキー経路: [実証](#実証) · [Offline first](SUPPORT.md#offline-first) · ライブ: [SETUP](docs/SETUP.md)。
+ゼロキー経路: [実証](#実証) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · ライブ: [SETUP](docs/SETUP.md)。
 
 ```bash
 # 決定的 Propose–Probe–Compose（資格情報不要）
@@ -358,7 +359,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 ## ベンチマーク
 
-採点と Δ: [EVAL](docs/EVAL.md) · ライブ設定: [SETUP](docs/SETUP.md) · ピーク: [実証](#実証)。
+採点と Δ: [EVAL](docs/EVAL.md) · ライブ設定: [SETUP](docs/SETUP.md) · ピーク: [実証](#実証) · [papers](docs/papers/README.md)。
 
 | ベンチマーク · [EVAL](docs/EVAL.md) | 別名 | 焦点 |
 |--------------|------|------|
@@ -385,7 +386,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## 実験
 
-モード FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [アーキテクチャ](#アーキテクチャ) · 図: [並列は広く · 直列は深く](#並列は広く--直列は深く)。
+モード FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [アーキテクチャ](#アーキテクチャ) · 図: [並列は広く · 直列は深く](#並列は広く--直列は深く) · [papers](docs/papers/README.md)。
 
 | オプション · [アーキテクチャ](#アーキテクチャ) | 挙動 |
 |------------|------|
@@ -494,7 +495,7 @@ GitHub「Cite this repository」は [CITATION.cff](CITATION.cff)。
 
 ## コミュニティ
 
-サポート: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · メンテナ: [MAINTAINERS.md](MAINTAINERS.md)。
+サポート: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · メンテナ: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md)。
 
 Sculpt が役に立ったら [⭐ Star](https://github.com/linuslin-cto/Sculpt) を、不具合・提案は [Issues](https://github.com/linuslin-cto/Sculpt/issues)、質問は [Discussions](https://github.com/linuslin-cto/Sculpt/discussions)（[SUPPORT.md](SUPPORT.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first)）。翻訳は [docs/i18n](docs/i18n/README.md)。Maintainers: [MAINTAINERS.md](MAINTAINERS.md)。セキュリティ報告: [SECURITY.md](SECURITY.md)（private advisory、公開 Issue は不可）。
 

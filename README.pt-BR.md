@@ -105,7 +105,7 @@ Coluna harnessing, offline: [Prova](#prova) · **+100 pt** sem tocar nos pesos.
 
 ## Por que Sculpt
 
-Comparar: [fine-tuning](#por-que-não-só-fine-tuning) · prova: [Prova](#prova) · scoring: [EVAL](docs/EVAL.md).
+Comparar: [fine-tuning](#por-que-não-só-fine-tuning) · prova: [Prova](#prova) · scoring: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md).
 
 | Capacidade · [Arquitetura](#arquitetura) | Por que importa |
 |------------|-----------------|
@@ -280,7 +280,8 @@ Gate local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline f
 | CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Ready · [Citação](#citação) |
-| READMEs multilíngues | ✅ 8 locales ([i18n](docs/i18n/README.md)) | · [Status](#status) · [Arquitetura](#arquitetura) · [Prova](#prova)
+| READMEs multilíngues | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
+| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) | · [Status](#status) · [Arquitetura](#arquitetura) · [Prova](#prova)
 | Mermaid de arquitetura (×4) | ✅ PPC · modes · packages · c1–c8 · [Arquitetura](#arquitetura) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · política de segurança | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
@@ -316,7 +317,7 @@ Veja [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolutio
 
 ## Início rápido
 
-Caminho zero-key: [Prova](#prova) · [Offline first](SUPPORT.md#offline-first) · live: [SETUP](docs/SETUP.md).
+Caminho zero-key: [Prova](#prova) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · live: [SETUP](docs/SETUP.md).
 
 ```bash
 # Propose–Probe–Compose determinístico (sem credenciais)
@@ -359,7 +360,7 @@ Caminho sem chaves: `make self-evolution` · [Prova](#prova) · [SUPPORT · Offl
 
 ## Benchmarks
 
-Scoring + Δ: [EVAL](docs/EVAL.md) · setup live: [SETUP](docs/SETUP.md) · picos: [Prova](#prova).
+Scoring + Δ: [EVAL](docs/EVAL.md) · setup live: [SETUP](docs/SETUP.md) · picos: [Prova](#prova) · [papers](docs/papers/README.md).
 
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Foco |
 |-----------|-------|------|
@@ -386,7 +387,7 @@ Judge e report devem reutilizar o mesmo bench, substrate, `--k`, modes e seed ·
 
 ## Experimentos
 
-FAQ de modos: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [Arquitetura](#arquitetura) · diagrama: [Paralelo explora](#paralelo-explora--sequencial-aprofunda).
+FAQ de modos: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [Arquitetura](#arquitetura) · diagrama: [Paralelo explora](#paralelo-explora--sequencial-aprofunda) · [papers](docs/papers/README.md).
 
 | Opção · [Arquitetura](#arquitetura) | Comportamento |
 |-------|---------------|
@@ -495,7 +496,7 @@ Se você usa o método de harnessing recursivo, cite o trabalho original ([arXiv
 
 ## Comunidade
 
-Rotas de suporte: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · maintainers: [MAINTAINERS.md](MAINTAINERS.md).
+Rotas de suporte: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · maintainers: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md).
 
 Se o Sculpt ajuda seu stack de agentes, [⭐ dê uma estrela](https://github.com/linuslin-cto/Sculpt) abra uma [issue](https://github.com/linuslin-cto/Sculpt/issues) para bugs/ideias ou uma [Discussion](https://github.com/linuslin-cto/Sculpt/discussions) para perguntas ([SUPPORT.md](SUPPORT.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first)). Traduções: [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md). Segurança: [SECURITY.md](SECURITY.md) (advisories privados — sem issues públicas).
 

@@ -105,7 +105,7 @@ Columna harnessing, offline: [Prueba](#prueba) · **+100 pt** sin tocar pesos.
 
 ## Por qué Sculpt
 
-Comparar: [fine-tuning](#por-qué-no-solo-fine-tuning) · prueba: [Prueba](#prueba) · scoring: [EVAL](docs/EVAL.md).
+Comparar: [fine-tuning](#por-qué-no-solo-fine-tuning) · prueba: [Prueba](#prueba) · scoring: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md).
 
 | Capacidad · [Arquitectura](#arquitectura) | Por qué importa |
 |-----------|-----------------|
@@ -280,7 +280,8 @@ Gate local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline f
 | CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Ready · [Cita](#cita) |
-| READMEs multilingües | ✅ 8 locales ([i18n](docs/i18n/README.md)) | · [Estado](#estado) · [Arquitectura](#arquitectura) · [Prueba](#prueba)
+| READMEs multilingües | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
+| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) | · [Estado](#estado) · [Arquitectura](#arquitectura) · [Prueba](#prueba)
 | Mermaid de arquitectura (×4) | ✅ PPC · modes · packages · c1–c8 · [Arquitectura](#arquitectura) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · política de seguridad | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
@@ -316,7 +317,7 @@ Ver [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution
 
 ## Inicio rápido
 
-Ruta sin keys: [Prueba](#prueba) · [Offline first](SUPPORT.md#offline-first) · live: [SETUP](docs/SETUP.md).
+Ruta sin keys: [Prueba](#prueba) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · live: [SETUP](docs/SETUP.md).
 
 ```bash
 # Propose–Probe–Compose determinista (sin credenciales)
@@ -359,7 +360,7 @@ Ruta sin claves: `make self-evolution` · [Prueba](#prueba) · [SUPPORT · Offli
 
 ## Benchmarks
 
-Scoring + Δ: [EVAL](docs/EVAL.md) · setup live: [SETUP](docs/SETUP.md) · picos: [Prueba](#prueba).
+Scoring + Δ: [EVAL](docs/EVAL.md) · setup live: [SETUP](docs/SETUP.md) · picos: [Prueba](#prueba) · [papers](docs/papers/README.md).
 
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Enfoque |
 |-----------|-------|---------|
@@ -386,7 +387,7 @@ Judge y report deben reutilizar el mismo bench, substrate, `--k`, modes y seed �
 
 ## Experimentos
 
-FAQ de modos: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [Arquitectura](#arquitectura) · diagrama: [Paralelo explora](#paralelo-explora--secuencial-profundiza).
+FAQ de modos: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [Arquitectura](#arquitectura) · diagrama: [Paralelo explora](#paralelo-explora--secuencial-profundiza) · [papers](docs/papers/README.md).
 
 | Opción · [Arquitectura](#arquitectura) | Comportamiento |
 |--------|----------------|
@@ -495,7 +496,7 @@ Si usas el método de harnessing recursivo, cita el trabajo original ([arXiv:261
 
 ## Comunidad
 
-Rutas de soporte: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · maintainers: [MAINTAINERS.md](MAINTAINERS.md).
+Rutas de soporte: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · maintainers: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md).
 
 Si Sculpt ayuda a tu stack de agentes, [⭐ dale una estrella](https://github.com/linuslin-cto/Sculpt) abre un [issue](https://github.com/linuslin-cto/Sculpt/issues) para bugs/ideas o una [Discussion](https://github.com/linuslin-cto/Sculpt/discussions) para preguntas ([SUPPORT.md](SUPPORT.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first)). Traducciones: [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md). Seguridad: [SECURITY.md](SECURITY.md) (advisories privados — no issues públicos).
 

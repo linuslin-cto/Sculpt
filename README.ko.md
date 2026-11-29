@@ -104,7 +104,7 @@
 
 ## 왜 Sculpt인가
 
-비교: [파인튜닝](#왜-파인튜닝만-하지-않나) · 실증: [실증](#실증) · 채점: [EVAL](docs/EVAL.md).
+비교: [파인튜닝](#왜-파인튜닝만-하지-않나) · 실증: [실증](#실증) · 채점: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md).
 
 | 역량 · [아키텍처](#아키텍처) | 왜 중요한가 |
 |------|-------------|
@@ -279,7 +279,8 @@ make self-evolution
 | Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Ready · [인용](#인용) |
-| 다국어 README | ✅ 8 locales ([i18n](docs/i18n/README.md)) | · [상태](#상태) · [아키텍처](#아키텍처) · [실증](#실증)
+| 다국어 README | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
+| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) | · [상태](#상태) · [아키텍처](#아키텍처) · [실증](#실증)
 | 아키텍처 Mermaid (×4) | ✅ PPC · modes · packages · c1–c8 · [아키텍처](#아키텍처) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · 보안 정책 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
@@ -315,7 +316,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
 ## 빠른 시작
 
-제로 키 경로: [실증](#실증) · [Offline first](SUPPORT.md#offline-first) · 라이브: [SETUP](docs/SETUP.md).
+제로 키 경로: [실증](#실증) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · 라이브: [SETUP](docs/SETUP.md).
 
 ```bash
 # 결정적 Propose–Probe–Compose (자격 증명 불필요)
@@ -358,7 +359,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 ## 벤치마크
 
-채점과 Δ: [EVAL](docs/EVAL.md) · 라이브 설정: [SETUP](docs/SETUP.md) · 피크: [실증](#실증).
+채점과 Δ: [EVAL](docs/EVAL.md) · 라이브 설정: [SETUP](docs/SETUP.md) · 피크: [실증](#실증) · [papers](docs/papers/README.md).
 
 | 벤치마크 · [EVAL](docs/EVAL.md) | 별칭 | 초점 |
 |----------|------|------|
@@ -385,7 +386,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 실험
 
-모드 FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [아키텍처](#아키텍처) · 다이어그램: [병렬은 넓게 · 순차는 깊게](#병렬은-넓게--순차는-깊게).
+모드 FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [아키텍처](#아키텍처) · 다이어그램: [병렬은 넓게 · 순차는 깊게](#병렬은-넓게--순차는-깊게) · [papers](docs/papers/README.md).
 
 | 옵션 · [아키텍처](#아키텍처) | 동작 |
 |------|------|
@@ -494,7 +495,7 @@ GitHub 「Cite this repository」는 [CITATION.cff](CITATION.cff).
 
 ## 커뮤니티
 
-지원 경로: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · 유지보수: [MAINTAINERS.md](MAINTAINERS.md).
+지원 경로: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · 유지보수: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md).
 
 Sculpt가 도움이 되었다면 [⭐ Star](https://github.com/linuslin-cto/Sculpt) 해 주시고, 버그/아이디어는 [Issues](https://github.com/linuslin-cto/Sculpt/issues), 질문은 [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) ([SUPPORT.md](SUPPORT.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first)). 번역은 [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md). 보안 보고: [SECURITY.md](SECURITY.md) (private advisory — 공개 이슈 금지).
 

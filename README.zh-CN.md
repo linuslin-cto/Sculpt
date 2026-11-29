@@ -102,7 +102,7 @@
 
 ## 为什么选 Sculpt
 
-对比路径：[微调对比](#为什么不只微调) · 离线证明：[实证](#实证) · 评分：[EVAL](docs/EVAL.zh-CN.md)。
+对比路径：[微调对比](#为什么不只微调) · 离线证明：[实证](#实证) · 评分：[EVAL](docs/EVAL.zh-CN.md) · method: [papers](docs/papers/README.md)。
 
 | 能力 · [架构](#架构) | 为什么重要 |
 |------|------------|
@@ -277,7 +277,8 @@ make self-evolution
 | 本地 CI（`make ci-local` · `scripts/ci-local.*`） | ✅ 可用 · [scripts](scripts/README.md) |
 | Dependabot（gomod / Actions / security updates） | ✅ 已启用 · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository（`CITATION.cff`） | ✅ 可用 · [引用](#引用) |
-| 多语言 README | ✅ 8 种语言（[i18n](docs/i18n/README.md)） | · [状态](#状态) · [架构](#架构) · [实证](#实证)
+| 多语言 README | ✅ 8 种语言（[i18n](docs/i18n/README.md)） |
+| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) | · [状态](#状态) · [架构](#架构) · [实证](#实证)
 | 架构 Mermaid（×4） | ✅ PPC · modes · packages · c1–c8 · [架构](#架构) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · 安全策略 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
@@ -309,7 +310,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
 ## 快速开始
 
-零 Key 路径：[实证](#实证) · [离线优先](SUPPORT.md#offline-first) · 线上：[SETUP](docs/SETUP.zh-CN.md)。
+零 Key 路径：[实证](#实证) · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · 线上：[SETUP](docs/SETUP.zh-CN.md)。
 
 ```bash
 # 确定性 Propose–Probe–Compose（无需凭证）
@@ -352,7 +353,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 ## 基准
 
-评分与 Δ：[EVAL](docs/EVAL.zh-CN.md) · 线上配置：[SETUP](docs/SETUP.zh-CN.md) · 峰值：[实证](#实证)。
+评分与 Δ：[EVAL](docs/EVAL.zh-CN.md) · 线上配置：[SETUP](docs/SETUP.zh-CN.md) · 峰值：[实证](#实证) · [papers](docs/papers/README.md)。
 
 | 基准 · [EVAL](docs/EVAL.zh-CN.md) | 别名 | 侧重 |
 |------|------|------|
@@ -379,7 +380,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 实验
 
-模式 FAQ：[并行和串行](docs/FAQ.zh-CN.md#并行和串行有何区别) · [架构](#架构) · 图示：[并行更宽 · 串行更深](#并行更宽--串行更深)。
+模式 FAQ：[并行和串行](docs/FAQ.zh-CN.md#并行和串行有何区别) · [架构](#架构) · 图示：[并行更宽 · 串行更深](#并行更宽--串行更深) · [papers](docs/papers/README.md)。
 
 | 选项 · [架构](#架构) | 行为 |
 |------|------|
@@ -489,7 +490,7 @@ GitHub「Cite this repository」见 [CITATION.cff](CITATION.cff)。
 
 ## 社区
 
-支持入口：[SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · 维护者：[MAINTAINERS.md](MAINTAINERS.md)。
+支持入口：[SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · 维护者：[MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md)。
 
 若 Sculpt 对你的智能体栈有帮助，欢迎 [⭐ Star](https://github.com/linuslin-cto/Sculpt)；缺陷/想法用 [Issues](https://github.com/linuslin-cto/Sculpt/issues)，提问用 [Discussions](https://github.com/linuslin-cto/Sculpt/discussions)（见 [SUPPORT.md](SUPPORT.md) · `make self-evolution` · [离线优先](SUPPORT.md#offline-first)）。翻译贡献见 [docs/i18n](docs/i18n/README.md)。维护者：[MAINTAINERS.md](MAINTAINERS.md)。安全报告：[SECURITY.md](SECURITY.md)（私密 advisory，勿开公开 Issue）。
 

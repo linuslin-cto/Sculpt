@@ -1,6 +1,6 @@
-# Support
+﻿# Support
 
-Issues vs Discussions · Offline first · private security. Docs hub: [docs/README.md](docs/README.md).
+Issues vs Discussions · Offline first · private security. Docs hub: [docs/README.md](docs/README.md) · [papers](docs/papers/README.md).
 
 ## Where to get help
 

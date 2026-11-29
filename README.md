@@ -102,7 +102,7 @@ Harnessing column, offline: [Proof](#proof) · **+100 pt** without touching weig
 
 ## Why teams pick Sculpt
 
-Compare approaches: [fine-tune](#why-not-just-fine-tune) · prove offline: [Proof](#proof) · scoring: [EVAL](docs/EVAL.md).
+Compare approaches: [fine-tune](#why-not-just-fine-tune) · prove offline: [Proof](#proof) · scoring: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md).
 
 | Capability · [Architecture](#architecture) | Why it matters |
 |------------|----------------|
@@ -277,7 +277,8 @@ Local gate: `make ci-local` · [scripts/README](scripts/README.md) · [Offline f
 | Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Ready · [Citation](#citation) |
-| Multilingual READMEs | ✅ 8 locales ([i18n](docs/i18n/README.md)) | · [Status](#status) · [Architecture](#architecture) · [Proof](#proof)
+| Multilingual READMEs | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
+| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) | · [Status](#status) · [Architecture](#architecture) · [Proof](#proof)
 | Architecture Mermaid (×4) | ✅ PPC · modes · packages · c1–c8 · [Architecture](#architecture) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · security policy | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
@@ -309,7 +310,7 @@ See [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution
 
 ## Quick start
 
-Zero-key path: [Proof](#proof) · [Offline first](SUPPORT.md#offline-first) · live: [SETUP](docs/SETUP.md).
+Zero-key path: [Proof](#proof) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · live: [SETUP](docs/SETUP.md).
 
 ```bash
 # Deterministic Propose–Probe–Compose (no credentials)
@@ -352,7 +353,7 @@ Zero-key path: `make self-evolution` · [Proof](#proof) · [SUPPORT · Offline f
 
 ## Benchmarks
 
-Scoring + Δ: [EVAL](docs/EVAL.md) · live setup: [SETUP](docs/SETUP.md) · peaks: [Proof](#proof).
+Scoring + Δ: [EVAL](docs/EVAL.md) · live setup: [SETUP](docs/SETUP.md) · peaks: [Proof](#proof) · [papers](docs/papers/README.md).
 
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Focus |
 |-----------|-------|--------|
@@ -379,7 +380,7 @@ Judge and report must reuse the same bench, substrate, `--k`, modes, and seed ·
 
 ## Experiments
 
-Modes FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [Architecture](#architecture) · diagram: [Parallel explores](#parallel-explores--sequential-deepens).
+Modes FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [Architecture](#architecture) · diagram: [Parallel explores](#parallel-explores--sequential-deepens) · [papers](docs/papers/README.md).
 
 | Option · [Architecture](#architecture) | Behavior |
 |--------|----------|
@@ -489,7 +490,7 @@ If you use the recursive harnessing method, please cite the original work ([arXi
 
 ## Community
 
-Support routes: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · maintainers: [MAINTAINERS.md](MAINTAINERS.md).
+Support routes: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · maintainers: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md).
 
 If Sculpt helps your agent stack, [⭐ star the repo](https://github.com/linuslin-cto/Sculpt), open an [issue](https://github.com/linuslin-cto/Sculpt/issues) for bugs/ideas, or start a [Discussion](https://github.com/linuslin-cto/Sculpt/discussions) for questions (see [SUPPORT.md](SUPPORT.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first)). Translations welcome via [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md). Security reports: [SECURITY.md](SECURITY.md) (private advisories — not public issues).
 
