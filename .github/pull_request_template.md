@@ -1,3 +1,5 @@
+Before opening: Offline `make self-evolution` · gate `make ci-local` · guide [CONTRIBUTING.md](../CONTRIBUTING.md).
+
 ## Summary
 
 <!-- What changed and why (1–3 bullets). -->
