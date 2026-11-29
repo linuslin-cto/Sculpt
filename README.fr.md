@@ -349,7 +349,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 | Flag | Signification |
 |------|---------------|
-| `--k K` | Budget de récursion (`R=4k` rollouts, `P=3k` sessions improver) |
+| `--k K` | Budget de récursion (`R=4k` rollouts, `P=3k` sessions improver) · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--modes parallel,sequential` | Namespaces `agg` / `seq` |
 | `--substrate oc \| cx` | OpenCode ou Codex |
 | `--only-domains …` | Restreindre les domaines |

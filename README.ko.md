@@ -348,7 +348,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 | 플래그 | 의미 |
 |--------|------|
-| `--k K` | 재귀 예산 (`R=4k` rollouts, `P=3k` improver sessions) |
+| `--k K` | 재귀 예산 (`R=4k` rollouts, `P=3k` improver sessions) · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--modes parallel,sequential` | `agg` / `seq` 네임스페이스 |
 | `--substrate oc \| cx` | OpenCode 또는 Codex |
 | `--only-domains …` | 도메인 제한 |
