@@ -360,6 +360,8 @@ Judge et report doivent réutiliser le même bench, substrate, `--k`, modes et s
 | `--k K --modes sequential` | Affine plus profondément sur `K` pas successifs |
 | `--substrate cx` | Codex à la place d'OpenCode |
 
+Diagramme + FAQ : [Architecture · modes](#le-parallèle-explore--le-séquentiel-approfondit) · [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential).
+
 | Env | Rôle |
 |-----|------|
 | `SCULPT_PHASE_WIDTH` | Concurrence Propose/rollout (défaut `2`) |

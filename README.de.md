@@ -360,6 +360,8 @@ Judge und Report müssen denselben Bench, Substrate, `--k`, Modes und Seed wiede
 | `--k K --modes sequential` | Tiefer über `K` aufeinanderfolgende Schritte |
 | `--substrate cx` | Codex statt OpenCode |
 
+Diagramm + FAQ: [Architektur · modes](#parallel-exploriert--sequenziell-vertieft) · [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential).
+
 | Env | Rolle |
 |-----|-------|
 | `SCULPT_PHASE_WIDTH` | Propose/Rollout-Concurrency (Default `2`) |

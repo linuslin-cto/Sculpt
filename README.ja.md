@@ -359,6 +359,8 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `--k K --modes sequential` | `K` 連続ステップでより深く精錬 |
 | `--substrate cx` | Codex を使用 |
 
+図 + FAQ：[アーキテクチャ · modes](#並列は広く--直列は深く) · [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential)。
+
 | 環境変数 | 役割 |
 |----------|------|
 | `SCULPT_PHASE_WIDTH` | Propose/rollout 並列度（既定 `2`） |

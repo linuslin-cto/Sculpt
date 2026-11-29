@@ -353,6 +353,8 @@ Judge and report must reuse the same bench, substrate, `--k`, modes, and seed.
 | `--k K --modes sequential` | Refine deeper across `K` successive steps |
 | `--substrate cx` | Codex instead of OpenCode |
 
+Diagram + FAQ: [Architecture · modes](#parallel-explores--sequential-deepens) · [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential).
+
 | Env | Role |
 |-----|------|
 | `SCULPT_PHASE_WIDTH` | Propose/rollout concurrency (default `2`) |
