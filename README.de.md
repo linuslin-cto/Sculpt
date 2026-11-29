@@ -394,7 +394,7 @@ Denselben Befehl wiederholen zum **Fortsetzen**. Bei Modell- oder Task-Änderung
 | `core/schedule` | Namespaces · Streams · Domains · [Architektur](#architektur) |
 | `core/library` | Domainweise Experience-Store · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Scores und Δ · [EVAL](docs/EVAL.md) |
-| `demo` | Deterministischer Adapter / Proposer |
+| `demo` | Deterministischer Adapter / Proposer · [Nachweis](#nachweis) |
 | `runs/` | Local output roots (gitignored — never commit) |
 | [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) |
 | `benchmarks/*` | jb · lab · wb · discovery |

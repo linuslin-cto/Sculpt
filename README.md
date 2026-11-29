@@ -387,7 +387,7 @@ Repeat the same command to **resume**. Use a fresh output root when changing mod
 | `core/schedule` | Namespaces · streams · domains · [Architecture](#architecture) |
 | `core/library` | Per-domain experience store · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Scores and Δ · [EVAL](docs/EVAL.md) |
-| `demo` | Deterministic adapter / proposer |
+| `demo` | Deterministic adapter / proposer · [Proof](#proof) |
 | `runs/` | Local output roots (gitignored — never commit) |
 | [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) |
 | `benchmarks/*` | jb · lab · wb · discovery |

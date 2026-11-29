@@ -394,7 +394,7 @@ Repita o mesmo comando para **retomar**. Use uma nova raiz de saída ao mudar mo
 | `core/schedule` | Namespaces · streams · domínios · [Arquitetura](#arquitetura) |
 | `core/library` | Store de experiência por domínio · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Scores e Δ · [EVAL](docs/EVAL.md) |
-| `demo` | Adapter / proposer determinístico |
+| `demo` | Adapter / proposer determinístico · [Prova](#prova) |
 | `runs/` | Local output roots (gitignored — never commit) |
 | [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) |
 | `benchmarks/*` | jb · lab · wb · discovery |

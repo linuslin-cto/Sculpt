@@ -393,7 +393,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | `core/schedule` | 네임스페이스 · 스트림 · 도메인 · [아키텍처](#아키텍처) |
 | `core/library` | 도메인별 경험 저장소 · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | 점수와 Δ · [EVAL](docs/EVAL.md) |
-| `demo` | 결정적 어댑터 / proposer |
+| `demo` | 결정적 어댑터 / proposer · [실증](#실증) |
 | `runs/` | Local output roots (gitignored — never commit) |
 | [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) |
 | `benchmarks/*` | jb · lab · wb · discovery |

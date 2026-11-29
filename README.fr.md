@@ -394,7 +394,7 @@ Répétez la même commande pour **reprendre**. Utilisez une nouvelle racine de 
 | `core/schedule` | Namespaces · streams · domaines · [Architecture](#architecture) |
 | `core/library` | Store d'expérience par domaine · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Scores et Δ · [EVAL](docs/EVAL.md) |
-| `demo` | Adapter / proposer déterministe |
+| `demo` | Adapter / proposer déterministe · [Preuve](#preuve) |
 | `runs/` | Local output roots (gitignored — never commit) |
 | [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) |
 | `benchmarks/*` | jb · lab · wb · discovery |
