@@ -30,7 +30,7 @@
   <a href="https://go.dev/"><img src="https://img.shields.io/badge/go-1.22+-00ADD8?logo=go&logoColor=white" alt="Go" /></a>
   <a href="https://arxiv.org/abs/2610.14224"><img src="https://img.shields.io/badge/method-arXiv%3A2610.14224-EA4335?logo=arxiv&logoColor=white" alt="Paper" /></a>
   <a href="docs/EVAL.md"><img src="https://img.shields.io/badge/eval-base%20→%20refined%20Δ-FBBC04" alt="Eval" /></a>
-  <a href="#자기-진화"><img src="https://img.shields.io/badge/demo-+100%20pt%20offline-brightgreen" alt="Self-evolution" /></a>
+  <a href="#자기-진화"><img src="https://img.shields.io/badge/offline%20Δ-%2B100%20pt-brightgreen" alt="Offline delta" /></a>
 </p>
 
 <p align="center">
@@ -84,7 +84,7 @@
 
 ## 아키텍처
 
-### 파이프라인 (과제 → 라이브러리)
+### 엔드투엔드 파이프라인
 
 ```mermaid
 flowchart LR
