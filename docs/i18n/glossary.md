@@ -1,6 +1,6 @@
 # Glossary (English)
 
-Offline-first path: `make self-evolution` · [SUPPORT](../../SUPPORT.md#offline-first) · [i18n hub](README.md).
+Offline-first path: `make self-evolution` · [SUPPORT](../../SUPPORT.md#offline-first) · [i18n hub](README.md) · [papers](../papers/README.md).
 
 Canonical term list for translators and contributors.
 Do **not** translate commands, paths, flags, or `SCULPT_*` names in localized docs.

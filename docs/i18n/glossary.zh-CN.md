@@ -1,6 +1,6 @@
 # 术语表（简体中文）
 
-离线优先路径：`make self-evolution` · [SUPPORT](../../SUPPORT.md#offline-first) · [i18n](README.md)。
+离线优先路径：`make self-evolution` · [SUPPORT](../../SUPPORT.md#offline-first) · [i18n](README.md) · [论文笔记](../papers/README.md)。
 
 保持中英文文档用词一致。命令、路径、标志与环境变量一律保留英文原文。
 英文权威表：[glossary.md](glossary.md)。
