@@ -92,7 +92,7 @@
 
 ### 왜 파인튜닝만 하지 않나?
 
-가중치는 동결 — 하네스를 적응 · [실증](#실증) · [Library](docs/API_CONTRACT.md#library).
+가중치는 동결 — 하네스를 적응 · [실증](#실증) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md).
 
 | 접근 · [실증](#실증) | 가중치 변경? | 새 도메인 적응 비용 |
 |------|--------------|---------------------|
@@ -241,7 +241,7 @@ flowchart LR
 
 ## 실증
 
-오프라인 재현: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · 표: [벤치마크](#벤치마크).
+오프라인 재현: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · 표: [벤치마크](#벤치마크).
 
 연구 데모 / 실험 가이드와 같은 평가 형태 · [실증](#실증) · [EVAL](docs/EVAL.md):
 
@@ -441,7 +441,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 국제화
 
-로케일과 번역 규칙: [docs/i18n](docs/i18n/README.md) · [용어집](docs/i18n/glossary.md) · 범위: [상태](#상태).
+로케일과 번역 규칙: [docs/i18n](docs/i18n/README.md) · [용어집](docs/i18n/glossary.md) · [papers](docs/papers/README.md) · 범위: [상태](#상태).
 
 | 로케일 · [i18n](docs/i18n/README.md) | 진입점 |
 |--------|--------|

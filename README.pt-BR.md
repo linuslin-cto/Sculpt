@@ -93,7 +93,7 @@ Picos e Δ: [Prova](#prova) · contrato de scoring: [EVAL](docs/EVAL.md).
 
 ### Por que não só fine-tuning?
 
-Pesos congelados — adapte o harness · [Prova](#prova) · [Library](docs/API_CONTRACT.md#library).
+Pesos congelados — adapte o harness · [Prova](#prova) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md).
 
 | Abordagem · [Prova](#prova) | Mexe nos pesos? | Custo de adaptar um novo domínio |
 |-----------|-----------------|----------------------------------|
@@ -242,7 +242,7 @@ Hub de docs: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers](
 
 ## Prova
 
-Reproduzir offline: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · tabelas: [Benchmarks](#benchmarks).
+Reproduzir offline: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · tabelas: [Benchmarks](#benchmarks).
 
 Mesma forma de avaliação do demo / guia de experimentos da pesquisa · [Prova](#prova) · [EVAL](docs/EVAL.md):
 
@@ -442,7 +442,7 @@ Raiz do módulo: [`go.mod`](go.mod) · contratos: [API](docs/API_CONTRACT.md) ·
 
 ## Internacionalização
 
-Locales e regras de tradução: [docs/i18n](docs/i18n/README.md) · [glossário](docs/i18n/glossary.md) · cobertura: [Status](#status).
+Locales e regras de tradução: [docs/i18n](docs/i18n/README.md) · [glossário](docs/i18n/glossary.md) · [papers](docs/papers/README.md) · cobertura: [Status](#status).
 
 | Locale · [i18n](docs/i18n/README.md) | Entrada |
 |--------|---------|

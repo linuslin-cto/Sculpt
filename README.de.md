@@ -93,7 +93,7 @@ Peaks & Δ: [Nachweis](#nachweis) · Scoring-Vertrag: [EVAL](docs/EVAL.md).
 
 ### Warum nicht nur Fine-Tuning?
 
-Gewichte bleiben eingefroren — den Harness anpassen · [Nachweis](#nachweis) · [Library](docs/API_CONTRACT.md#library).
+Gewichte bleiben eingefroren — den Harness anpassen · [Nachweis](#nachweis) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md).
 
 | Ansatz · [Nachweis](#nachweis) | Gewichte anfassen? | Kosten für neue Domain |
 |--------|--------------------|------------------------|
@@ -242,7 +242,7 @@ Docs-Hub: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers](doc
 
 ## Nachweis
 
-Offline reproduzieren: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · Tabellen: [Benchmarks](#benchmarks).
+Offline reproduzieren: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · Tabellen: [Benchmarks](#benchmarks).
 
 Gleiche Evaluationsform wie Demo / Experiment-Guide der Forschung · [Nachweis](#nachweis) · [EVAL](docs/EVAL.md):
 
@@ -442,7 +442,7 @@ Modulwurzel: [`go.mod`](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Bau
 
 ## Internationalisierung
 
-Locales und Übersetzungsregeln: [docs/i18n](docs/i18n/README.md) · [Glossar](docs/i18n/glossary.md) · Abdeckung: [Status](#status).
+Locales und Übersetzungsregeln: [docs/i18n](docs/i18n/README.md) · [Glossar](docs/i18n/glossary.md) · [papers](docs/papers/README.md) · Abdeckung: [Status](#status).
 
 | Locale · [i18n](docs/i18n/README.md) | Einstieg |
 |--------|----------|

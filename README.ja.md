@@ -241,7 +241,7 @@ flowchart LR
 
 ## 実証
 
-オフライン再現: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · 表: [ベンチマーク](#ベンチマーク)。
+オフライン再現: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · 表: [ベンチマーク](#ベンチマーク)。
 
 研究デモ / 実験ガイドと同じ評価形 · [実証](#実証) · [EVAL](docs/EVAL.md)：
 
@@ -441,7 +441,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## 国際化
 
-ロケールと翻訳ルール: [docs/i18n](docs/i18n/README.md) · [用語集](docs/i18n/glossary.md) · カバレッジ: [ステータス](#ステータス)。
+ロケールと翻訳ルール: [docs/i18n](docs/i18n/README.md) · [用語集](docs/i18n/glossary.md) · [papers](docs/papers/README.md) · カバレッジ: [ステータス](#ステータス)。
 
 | ロケール · [i18n](docs/i18n/README.md) | 入口 |
 |----------|------|

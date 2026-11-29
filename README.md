@@ -90,7 +90,7 @@ Peaks & Δ: [Proof](#proof) · scoring contract: [EVAL](docs/EVAL.md).
 
 ### Why not just fine-tune?
 
-Weights stay frozen — adapt the harness instead · [Proof](#proof) · [Library](docs/API_CONTRACT.md#library).
+Weights stay frozen — adapt the harness instead · [Proof](#proof) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md).
 
 | Approach · [Proof](#proof) | Touches weights? | Cost to adapt to a new domain |
 |----------|------------------|-------------------------------|
@@ -239,7 +239,7 @@ Docs hub: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers](doc
 
 ## Proof
 
-Reproduce offline: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · tables: [Benchmarks](#benchmarks).
+Reproduce offline: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · tables: [Benchmarks](#benchmarks).
 
 Same evaluation shape as the research demo · [Proof](#proof) · [EVAL](docs/EVAL.md):
 
@@ -435,7 +435,7 @@ Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tre
 
 ## Internationalization
 
-Locales and translation rules: [docs/i18n](docs/i18n/README.md) · [glossary](docs/i18n/glossary.md) · coverage: [Status](#status).
+Locales and translation rules: [docs/i18n](docs/i18n/README.md) · [glossary](docs/i18n/glossary.md) · [papers](docs/papers/README.md) · coverage: [Status](#status).
 
 | Locale · [i18n](docs/i18n/README.md) | Entry |
 |--------|--------|

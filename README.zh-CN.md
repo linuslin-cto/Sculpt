@@ -239,7 +239,7 @@ flowchart LR
 
 ## 实证
 
-离线复现：`make self-evolution` · [EVAL](docs/EVAL.zh-CN.md) · [离线优先](SUPPORT.md#offline-first) · 表：[基准](#基准)。
+离线复现：`make self-evolution` · [EVAL](docs/EVAL.zh-CN.md) · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · 表：[基准](#基准)。
 
 评测形态对齐研究 demo · [实证](#实证) · [EVAL](docs/EVAL.zh-CN.md)：
 
@@ -435,7 +435,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 国际化
 
-语言与翻译规则：[docs/i18n](docs/i18n/README.md) · [术语表](docs/i18n/glossary.md) · 覆盖面：[状态](#状态)。
+语言与翻译规则：[docs/i18n](docs/i18n/README.md) · [术语表](docs/i18n/glossary.md) · [papers](docs/papers/README.md) · 覆盖面：[状态](#状态)。
 
 | 语言 · [i18n](docs/i18n/README.md) | 入口 |
 |------|------|

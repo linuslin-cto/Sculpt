@@ -49,6 +49,10 @@ make ci-local
 # 另有: make help
 ```
 
+## 方法论文笔记在哪里？
+
+仓库内索引：[docs/papers/README.md](papers/README.md) — 英文摘录 · 中文笔记 · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)。产品文档仍走 [文档入口](README.md)；离线验证继续用 `make self-evolution`。
+
 ## 如何引用 Sculpt / Harness²？
 
 用 GitHub **Cite this repository**（[CITATION.cff](../CITATION.cff) · [论文笔记](papers/README.md)），方法论文 BibTeX 见 README 引用区（[arXiv:2610.14224](https://arxiv.org/abs/2610.14224)）。

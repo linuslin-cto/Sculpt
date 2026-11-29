@@ -49,6 +49,10 @@ make ci-local
 # also: make help
 ```
 
+## Where are the method paper notes?
+
+In-repo index: [docs/papers/README.md](papers/README.md) — English extract · 中文笔记 · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224). Product docs stay on the [docs hub](README.md); Offline proof remains `make self-evolution`.
+
 ## How do I cite Sculpt / Harness²?
 
 Use GitHub **Cite this repository** ([CITATION.cff](../CITATION.cff) · [paper notes](papers/README.md)) and the BibTeX block in the README Citation section for the method paper ([arXiv:2610.14224](https://arxiv.org/abs/2610.14224)).

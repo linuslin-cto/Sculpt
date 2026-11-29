@@ -93,7 +93,7 @@ Pics et Δ : [Preuve](#preuve) · contrat de scoring : [EVAL](docs/EVAL.md).
 
 ### Pourquoi pas seulement du fine-tuning ?
 
-Poids figés — adapter le harness · [Preuve](#preuve) · [Library](docs/API_CONTRACT.md#library).
+Poids figés — adapter le harness · [Preuve](#preuve) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md).
 
 | Approche · [Preuve](#preuve) | Touche les poids ? | Coût d'adapter un nouveau domaine |
 |----------|--------------------|------------------------------------|
@@ -242,7 +242,7 @@ Hub docs : [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers](do
 
 ## Preuve
 
-Reproduire offline : `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · tableaux : [Benchmarks](#benchmarks).
+Reproduire offline : `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · tableaux : [Benchmarks](#benchmarks).
 
 Même forme d'évaluation que le demo / guide d'expériences de la recherche · [Preuve](#preuve) · [EVAL](docs/EVAL.md) :
 
@@ -442,7 +442,7 @@ Racine du module : [`go.mod`](go.mod) · contrats : [API](docs/API_CONTRACT.md) 
 
 ## Internationalisation
 
-Locales et règles de traduction : [docs/i18n](docs/i18n/README.md) · [glossaire](docs/i18n/glossary.md) · couverture : [État](#état).
+Locales et règles de traduction : [docs/i18n](docs/i18n/README.md) · [glossaire](docs/i18n/glossary.md) · [papers](docs/papers/README.md) · couverture : [État](#état).
 
 | Locale · [i18n](docs/i18n/README.md) | Entrée |
 |--------|--------|
