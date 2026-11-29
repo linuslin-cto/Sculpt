@@ -393,7 +393,7 @@ Repite el mismo comando para **reanudar**. Usa una raíz de salida nueva al camb
 | `core/selection` | Elección ciega + reflexión · [API contract](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | Namespaces · streams · dominios |
 | `core/library` | Store de experiencia por dominio · [API contract](docs/API_CONTRACT.md#library) |
-| `core/judge` · `eval` · `report` | Scores y Δ |
+| `core/judge` · `eval` · `report` | Scores y Δ · [EVAL](docs/EVAL.md) |
 | `demo` | Adapter / proposer determinista |
 | `runs/` | Local output roots (gitignored — never commit) |
 | [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) |

@@ -392,7 +392,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | `core/selection` | 맹목 선택 + 성찰 · [API contract](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | 네임스페이스 · 스트림 · 도메인 |
 | `core/library` | 도메인별 경험 저장소 · [API contract](docs/API_CONTRACT.md#library) |
-| `core/judge` · `eval` · `report` | 점수와 Δ |
+| `core/judge` · `eval` · `report` | 점수와 Δ · [EVAL](docs/EVAL.md) |
 | `demo` | 결정적 어댑터 / proposer |
 | `runs/` | Local output roots (gitignored — never commit) |
 | [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) |

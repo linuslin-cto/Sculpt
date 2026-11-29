@@ -392,7 +392,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `core/selection` | 盲目選択 + 反省 · [API contract](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | 名前空間 · ストリーム · ドメイン |
 | `core/library` | ドメイン別経験ストア · [API contract](docs/API_CONTRACT.md#library) |
-| `core/judge` · `eval` · `report` | スコアと Δ |
+| `core/judge` · `eval` · `report` | スコアと Δ · [EVAL](docs/EVAL.md) |
 | `demo` | 決定的アダプタ / proposer |
 | `runs/` | Local output roots (gitignored — never commit) |
 | [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) |

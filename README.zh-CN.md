@@ -386,7 +386,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `core/selection` | 盲选 + 反思 · [API 契约](docs/API_CONTRACT.zh-CN.md#盲选择) |
 | `core/schedule` | 命名空间 · 任务流 · 领域 |
 | `core/library` | 按领域的经验库 · [API 契约](docs/API_CONTRACT.zh-CN.md#library) |
-| `core/judge` · `eval` · `report` | 打分与 Δ |
+| `core/judge` · `eval` · `report` | 打分与 Δ · [EVAL](docs/EVAL.zh-CN.md) |
 | `demo` | 确定性适配器 / 提出器 |
 | `runs/` | 本地输出目录（已 gitignore — 勿提交） |
 | [`.env.example`](.env.example) | 提供商密钥 + `SCULPT_*` 模板（复制为 `.env`） |

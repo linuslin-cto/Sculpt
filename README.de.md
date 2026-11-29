@@ -393,7 +393,7 @@ Denselben Befehl wiederholen zum **Fortsetzen**. Bei Modell- oder Task-Änderung
 | `core/selection` | Blinde Wahl + Reflection · [API contract](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | Namespaces · Streams · Domains |
 | `core/library` | Domainweise Experience-Store · [API contract](docs/API_CONTRACT.md#library) |
-| `core/judge` · `eval` · `report` | Scores und Δ |
+| `core/judge` · `eval` · `report` | Scores und Δ · [EVAL](docs/EVAL.md) |
 | `demo` | Deterministischer Adapter / Proposer |
 | `runs/` | Local output roots (gitignored — never commit) |
 | [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) |
