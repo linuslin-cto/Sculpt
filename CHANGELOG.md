@@ -19,6 +19,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - ROADMAP: Mermaid ×4 / Offline-first / ci-local discoverability marked done
 - Issue contact link Offline first; SETUP env section warns before live keys
 - Hero command strip includes `make self-evolution`
+- `.env.example`: Offline-first pointer before provider keys
 - Status: Discussions · SECURITY · CITATION.cff · 8 locales · Mermaid ×4 · Dependabot · release · local CI
 - Why-teams Offline-first / +100 pt; SPDX `Apache-2.0`; Make targets (`self-evolution` · `demo` · `check` · `ci-local`)
 - Mermaid ×4 captions: PPC budgets → Proof · `--modes`/`agg`/`seq` ↔ FAQ · packages → Layout/`go.mod` · c1–c8 → `core/tree`
