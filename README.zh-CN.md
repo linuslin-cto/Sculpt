@@ -162,6 +162,8 @@ Flag `--modes` · 命名空间 `agg` / `seq` · [FAQ · 并行和串行](docs/FA
 
 ### 包结构
 
+树 ↔ 目录：[布局](#布局) · 模块：[`go.mod`](go.mod)。
+
 ```mermaid
 flowchart TB
   CLI["cmd/sculpt*"] --> SCH["core/schedule"]

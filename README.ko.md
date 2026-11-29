@@ -164,6 +164,8 @@ Flag `--modes` · 네임스페이스 `agg` / `seq` · [FAQ · Parallel vs sequen
 
 ### 패키지 맵
 
+트리 ↔ 디렉터리: [레이아웃](#레이아웃) · 모듈: [`go.mod`](go.mod).
+
 ```mermaid
 flowchart TB
   CLI["cmd/sculpt*"] --> SCH["core/schedule"]

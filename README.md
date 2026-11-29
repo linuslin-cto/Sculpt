@@ -162,6 +162,8 @@ Flag `--modes` · namespaces `agg` / `seq` · [FAQ · Parallel vs sequential](do
 
 ### Package map
 
+Tree ↔ dirs: [Layout](#layout) · module: [`go.mod`](go.mod).
+
 ```mermaid
 flowchart TB
   CLI["cmd/sculpt*"] --> SCH["core/schedule"]

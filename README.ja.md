@@ -164,6 +164,8 @@ Flag `--modes` · 名前空間 `agg` / `seq` · [FAQ · Parallel vs sequential](
 
 ### パッケージマップ
 
+ツリー ↔ ディレクトリ: [レイアウト](#レイアウト) · モジュール: [`go.mod`](go.mod)。
+
 ```mermaid
 flowchart TB
   CLI["cmd/sculpt*"] --> SCH["core/schedule"]
