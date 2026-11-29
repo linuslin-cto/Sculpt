@@ -353,7 +353,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 实验
 
-| 选项 | 行为 |
+| 选项 · [架构](#架构) | 行为 |
 |------|------|
 | `--k 1` | 一次 Propose–Probe–Compose · [FAQ](docs/FAQ.zh-CN.md#r4k--p3k-是什么意思) |
 | `--k K --modes parallel` | 更宽的候选探测，再组合 · [架构](#架构) |

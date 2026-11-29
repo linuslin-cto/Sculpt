@@ -360,7 +360,7 @@ Judge und Report müssen denselben Bench, Substrate, `--k`, Modes und Seed wiede
 
 ## Experimente
 
-| Option | Verhalten |
+| Option · [Architektur](#architektur) | Verhalten |
 |--------|-----------|
 | `--k 1` | Ein Propose–Probe–Compose-Schritt · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--k K --modes parallel` | Breitere Kandidatenpools, dann Compose · [Architektur](#architektur) |

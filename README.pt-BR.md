@@ -360,7 +360,7 @@ Judge e report devem reutilizar o mesmo bench, substrate, `--k`, modes e seed ·
 
 ## Experimentos
 
-| Opção | Comportamento |
+| Opção · [Arquitetura](#arquitetura) | Comportamento |
 |-------|---------------|
 | `--k 1` | Um passo Propose–Probe–Compose · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--k K --modes parallel` | Explora pools mais largos, depois compõe · [Arquitetura](#arquitetura) |

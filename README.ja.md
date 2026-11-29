@@ -359,7 +359,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## 実験
 
-| オプション | 挙動 |
+| オプション · [アーキテクチャ](#アーキテクチャ) | 挙動 |
 |------------|------|
 | `--k 1` | 1 回の Propose–Probe–Compose · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--k K --modes parallel` | より広い候補を探り、合成 · [アーキテクチャ](#アーキテクチャ) |
