@@ -30,6 +30,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Community / Contributing: Offline-first first-hour; scripts/README self-evolution → SUPPORT + Proof
 - Status: Architecture Mermaid (×4) row; GitHub topic `offline-first`
 - Internationalization: Status note also tracks Mermaid ×4
+- Hero: `ci-local` badge → scripts/README.md
 
 #### Community & security
 
