@@ -384,7 +384,7 @@ Denselben Befehl wiederholen zum **Fortsetzen** ([API contract](docs/API_CONTRAC
 
 ## Layout
 
-| Pfad | Rolle |
+| Pfad · [Architektur](#architektur) | Rolle |
 |------|-------|
 | `core/tree` | c1–c8 Harness-Oberfläche · [Architektur](#architektur) |
 | `core/spec` | BenchSpec + Adapter-Seam · [Benchmarks](#benchmarks) |

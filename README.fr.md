@@ -384,7 +384,7 @@ Répétez la même commande pour **reprendre** ([API contract](docs/API_CONTRACT
 
 ## Layout
 
-| Chemin | Rôle |
+| Chemin · [Architecture](#architecture) | Rôle |
 |--------|------|
 | `core/tree` | Surface harness c1–c8 · [Architecture](#architecture) |
 | `core/spec` | BenchSpec + seam adapter · [Benchmarks](#benchmarks) |

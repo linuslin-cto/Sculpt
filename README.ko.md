@@ -383,7 +383,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 레이아웃
 
-| 경로 | 역할 |
+| 경로 · [아키텍처](#아키텍처) | 역할 |
 |------|------|
 | `core/tree` | c1–c8 하네스 표면 · [아키텍처](#아키텍처) |
 | `core/spec` | BenchSpec + 어댑터 시임 · [벤치마크](#벤치마크) |

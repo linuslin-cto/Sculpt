@@ -384,7 +384,7 @@ Repite el mismo comando para **reanudar** ([API contract](docs/API_CONTRACT.md#r
 
 ## Layout
 
-| Ruta | Rol |
+| Ruta · [Arquitectura](#arquitectura) | Rol |
 |------|-----|
 | `core/tree` | Superficie de harness c1–c8 · [Arquitectura](#arquitectura) |
 | `core/spec` | BenchSpec + seam del adapter · [Benchmarks](#benchmarks) |

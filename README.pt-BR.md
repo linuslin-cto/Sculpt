@@ -384,7 +384,7 @@ Repita o mesmo comando para **retomar** ([API contract](docs/API_CONTRACT.md#res
 
 ## Layout
 
-| Caminho | Papel |
+| Caminho · [Arquitetura](#arquitetura) | Papel |
 |---------|-------|
 | `core/tree` | Superfície de harness c1–c8 · [Arquitetura](#arquitetura) |
 | `core/spec` | BenchSpec + seam do adapter · [Benchmarks](#benchmarks) |

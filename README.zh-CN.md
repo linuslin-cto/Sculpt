@@ -377,7 +377,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 布局
 
-| 路径 | 职责 |
+| 路径 · [架构](#架构) | 职责 |
 |------|------|
 | `core/tree` | c1–c8 装具表面 · [架构](#架构) |
 | `core/spec` | BenchSpec + 适配器缝合面 · [基准](#基准) |
