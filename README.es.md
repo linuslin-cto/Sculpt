@@ -351,7 +351,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 |------|-------------|
 | `--k K` | Presupuesto de recursión (`R=4k` rollouts, `P=3k` sesiones improver) · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--modes parallel,sequential` | Namespaces `agg` / `seq` · [Arquitectura](#arquitectura) |
-| `--substrate oc \| cx` | OpenCode o Codex |
+| `--substrate oc \| cx` | OpenCode o Codex · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | Restringir dominios |
 | `--max-tasks N` | Tope por dominio |
 | `--dry-run` | Solo vista previa del stream |
@@ -363,9 +363,9 @@ Judge y report deben reutilizar el mismo bench, substrate, `--k`, modes y seed.
 | Opción | Comportamiento |
 |--------|----------------|
 | `--k 1` | Un paso Propose–Probe–Compose |
-| `--k K --modes parallel` | Explora pools más anchos, luego compone |
-| `--k K --modes sequential` | Refina más profundo en `K` pasos sucesivos |
-| `--substrate cx` | Codex en lugar de OpenCode |
+| `--k K --modes parallel` | Explora pools más anchos, luego compone · [Arquitectura](#arquitectura) |
+| `--k K --modes sequential` | Refina más profundo en `K` pasos sucesivos · [Arquitectura](#arquitectura) |
+| `--substrate cx` | Codex en lugar de OpenCode · [SETUP](docs/SETUP.md) |
 
 Diagrama + FAQ: [Arquitectura · modes](#paralelo-explora--secuencial-profundiza) · [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential).
 

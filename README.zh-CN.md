@@ -344,7 +344,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 |------|------|
 | `--k K` | 递归预算（`R=4k` 次 rollout，`P=3k` 次改进会话） · [FAQ](docs/FAQ.zh-CN.md#r4k--p3k-是什么意思) |
 | `--modes parallel,sequential` | `agg` / `seq` 命名空间 · [架构](#架构) |
-| `--substrate oc \| cx` | OpenCode 或 Codex |
+| `--substrate oc \| cx` | OpenCode 或 Codex · [SETUP](docs/SETUP.zh-CN.md) |
 | `--only-domains …` | 限制领域 |
 | `--max-tasks N` | 每领域上限 |
 | `--dry-run` | 仅预览任务流 |
@@ -356,9 +356,9 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | 选项 | 行为 |
 |------|------|
 | `--k 1` | 一次 Propose–Probe–Compose |
-| `--k K --modes parallel` | 更宽的候选探测，再组合 |
-| `--k K --modes sequential` | 连续 `K` 步更深精炼 |
-| `--substrate cx` | 使用 Codex |
+| `--k K --modes parallel` | 更宽的候选探测，再组合 · [架构](#架构) |
+| `--k K --modes sequential` | 连续 `K` 步更深精炼 · [架构](#架构) |
+| `--substrate cx` | 使用 Codex · [SETUP](docs/SETUP.zh-CN.md) |
 
 示意图 + FAQ：[架构 · 模式](#并行更宽--串行更深) · [并行和串行](docs/FAQ.zh-CN.md#并行和串行有何区别)。
 

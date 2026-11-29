@@ -350,7 +350,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 |--------|------|
 | `--k K` | 재귀 예산 (`R=4k` rollouts, `P=3k` improver sessions) · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--modes parallel,sequential` | `agg` / `seq` 네임스페이스 · [아키텍처](#아키텍처) |
-| `--substrate oc \| cx` | OpenCode 또는 Codex |
+| `--substrate oc \| cx` | OpenCode 또는 Codex · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | 도메인 제한 |
 | `--max-tasks N` | 도메인당 상한 |
 | `--dry-run` | 스트림 미리보기만 |
@@ -362,9 +362,9 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | 옵션 | 동작 |
 |------|------|
 | `--k 1` | Propose–Probe–Compose 1회 |
-| `--k K --modes parallel` | 더 넓은 후보를 탐침한 뒤 합성 |
-| `--k K --modes sequential` | `K`번 연속으로 더 깊게 정제 |
-| `--substrate cx` | Codex 사용 |
+| `--k K --modes parallel` | 더 넓은 후보를 탐침한 뒤 합성 · [아키텍처](#아키텍처) |
+| `--k K --modes sequential` | `K`번 연속으로 더 깊게 정제 · [아키텍처](#아키텍처) |
+| `--substrate cx` | Codex 사용 · [SETUP](docs/SETUP.md) |
 
 다이어그램 + FAQ: [아키텍처 · modes](#병렬은-넓게--순차는-깊게) · [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential).
 
