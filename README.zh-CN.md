@@ -379,7 +379,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 实验
 
-模式 FAQ：[并行和串行](docs/FAQ.zh-CN.md#并行和串行有何区别) · [架构](#架构)。
+模式 FAQ：[并行和串行](docs/FAQ.zh-CN.md#并行和串行有何区别) · [架构](#架构) · 图示：[并行更宽 · 串行更深](#并行更宽--串行更深)。
 
 | 选项 · [架构](#架构) | 行为 |
 |------|------|

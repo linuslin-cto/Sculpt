@@ -386,7 +386,7 @@ Judge y report deben reutilizar el mismo bench, substrate, `--k`, modes y seed �
 
 ## Experimentos
 
-FAQ de modos: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [Arquitectura](#arquitectura).
+FAQ de modos: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [Arquitectura](#arquitectura) · diagrama: [Paralelo explora](#paralelo-explora--secuencial-profundiza).
 
 | Opción · [Arquitectura](#arquitectura) | Comportamiento |
 |--------|----------------|

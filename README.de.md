@@ -386,7 +386,7 @@ Judge und Report müssen denselben Bench, Substrate, `--k`, Modes und Seed wiede
 
 ## Experimente
 
-Modi-FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [Architektur](#architektur).
+Modi-FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [Architektur](#architektur) · Diagramm: [Parallel exploriert](#parallel-exploriert--sequenziell-vertieft).
 
 | Option · [Architektur](#architektur) | Verhalten |
 |--------|-----------|

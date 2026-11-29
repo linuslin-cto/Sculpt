@@ -385,7 +385,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## 実験
 
-モード FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [アーキテクチャ](#アーキテクチャ)。
+モード FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [アーキテクチャ](#アーキテクチャ) · 図: [並列は広く · 直列は深く](#並列は広く--直列は深く)。
 
 | オプション · [アーキテクチャ](#アーキテクチャ) | 挙動 |
 |------------|------|

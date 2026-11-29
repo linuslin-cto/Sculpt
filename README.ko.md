@@ -385,7 +385,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 실험
 
-모드 FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [아키텍처](#아키텍처).
+모드 FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [아키텍처](#아키텍처) · 다이어그램: [병렬은 넓게 · 순차는 깊게](#병렬은-넓게--순차는-깊게).
 
 | 옵션 · [아키텍처](#아키텍처) | 동작 |
 |------|------|
