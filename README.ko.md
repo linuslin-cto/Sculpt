@@ -321,10 +321,10 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 | 명령 | 역할 |
 |------|------|
 | `sculpt-demo` | 오프라인 Propose–Probe–Compose · [실증](#실증) |
-| `sculpt` | Bench / live runner |
+| `sculpt` | Bench / live runner · [SETUP](docs/SETUP.md) |
 | `sculpt-judge` | refined + bases 채점 · [EVAL](docs/EVAL.md) |
 | `sculpt-report` | Δ 리포트 출력 · [EVAL](docs/EVAL.md) |
-| `sculpt-check` | 사전 점검 |
+| `sculpt-check` | 사전 점검 · [SETUP](docs/SETUP.md) |
 
 모든 CLI는 `--help`로 플래그와 재개 의미를 확인할 수 있습니다.
 

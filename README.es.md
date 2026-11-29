@@ -322,10 +322,10 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 | Comando | Rol |
 |---------|-----|
 | `sculpt-demo` | Propose–Probe–Compose offline · [Prueba](#prueba) |
-| `sculpt` | Runner de bench / live |
+| `sculpt` | Runner de bench / live · [SETUP](docs/SETUP.md) |
 | `sculpt-judge` | Puntuar refined + bases · [EVAL](docs/EVAL.md) |
 | `sculpt-report` | Emitir informe Δ · [EVAL](docs/EVAL.md) |
-| `sculpt-check` | Preflight |
+| `sculpt-check` | Preflight · [SETUP](docs/SETUP.md) |
 
 Cada CLI admite `--help` para flags y semántica de reanudación.
 
