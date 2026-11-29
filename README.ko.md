@@ -355,7 +355,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `--max-tasks N` | 도메인당 상한 · [아키텍처](#아키텍처) |
 | `--dry-run` | 스트림 미리보기만 · [SETUP](docs/SETUP.md) |
 
-judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용해야 합니다.
+judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용해야 합니다 · [EVAL](docs/EVAL.md).
 
 ## 실험
 

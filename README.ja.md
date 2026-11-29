@@ -355,7 +355,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `--max-tasks N` | ドメインあたり上限 · [アーキテクチャ](#アーキテクチャ) |
 | `--dry-run` | ストリームプレビューのみ · [SETUP](docs/SETUP.md) |
 
-judge / report は同じ bench、substrate、`--k`、modes、seed を再利用してください。
+judge / report は同じ bench、substrate、`--k`、modes、seed を再利用してください · [EVAL](docs/EVAL.md)。
 
 ## 実験
 

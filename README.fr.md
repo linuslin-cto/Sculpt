@@ -356,7 +356,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `--max-tasks N` | Plafond par domaine · [Architecture](#architecture) |
 | `--dry-run` | Aperçu du flux uniquement · [SETUP](docs/SETUP.md) |
 
-Judge et report doivent réutiliser le même bench, substrate, `--k`, modes et seed.
+Judge et report doivent réutiliser le même bench, substrate, `--k`, modes et seed · [EVAL](docs/EVAL.md).
 
 ## Expériences
 

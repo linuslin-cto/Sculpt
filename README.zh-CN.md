@@ -349,7 +349,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `--max-tasks N` | 每领域上限 · [架构](#架构) |
 | `--dry-run` | 仅预览任务流 · [SETUP](docs/SETUP.zh-CN.md) |
 
-评判与报告必须复用同一 bench、substrate、`--k`、modes 与 seed。
+评判与报告必须复用同一 bench、substrate、`--k`、modes 与 seed · [EVAL](docs/EVAL.zh-CN.md)。
 
 ## 实验
 

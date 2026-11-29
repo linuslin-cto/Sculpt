@@ -356,7 +356,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `--max-tasks N` | Cap pro Domain · [Architektur](#architektur) |
 | `--dry-run` | Nur Stream-Vorschau · [SETUP](docs/SETUP.md) |
 
-Judge und Report müssen denselben Bench, Substrate, `--k`, Modes und Seed wiederverwenden.
+Judge und Report müssen denselben Bench, Substrate, `--k`, Modes und Seed wiederverwenden · [EVAL](docs/EVAL.md).
 
 ## Experimente
 
