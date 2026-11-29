@@ -44,6 +44,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Contributing sections remind `ci-local` before opening a PR
 - Layout tables list `.github/` (templates · CODEOWNERS · Dependabot); docs index links CODEOWNERS
 - GitHub repo description mentions offline +100 pt and 8 locales
+- Hero i18n badge (8 locales → docs/i18n) on all README locales
 
 ## [0.1.0] - 2026-11-29
 
