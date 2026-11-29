@@ -3,6 +3,16 @@
 Suggested reading order for newcomers.
 Language switchers on the root READMEs link here as **Docs**.
 
+## 60-second start
+
+```bash
+git clone https://github.com/linuslin-cto/Sculpt.git && cd Sculpt
+go test ./demo -run TestSelfEvolution -count=1
+# or install: go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0
+```
+
+Latest release: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · Languages: [i18n](i18n/README.md) · Help: [Discussions](https://github.com/linuslin-cto/Sculpt/discussions)
+
 ## Start here
 
 | Doc | Why |
