@@ -39,6 +39,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Architecture notes `R=4k` / `P=3k` under the end-to-end Mermaid (+ API contract link)
 - Quick start shows `make demo` / `make check` shortcuts beside CLI one-liners; SETUP mirrors them
 - End-to-end Mermaid subgraph titles include PPC budgets + domain library hint
+- FAQ / i18n note `make self-evolution` · `make demo` beside offline one-liners
 
 ## [0.1.0] - 2026-11-29
 
