@@ -170,16 +170,16 @@ Sculpt 读写并校验的装具表面（与方法论文对齐）：
 
 ```mermaid
 flowchart LR
-  subgraph C["上下文"]
-    c1["system prompt"] --- c2["guardrails"]
-    c2 --- c3["memory"]
-    c3 --- c4["skills"]
+  subgraph C["上下文 · c1–c4"]
+    c1["c1 system prompt"] --- c2["c2 guardrails"]
+    c2 --- c3["c3 memory"]
+    c3 --- c4["c4 skills"]
   end
-  subgraph T["工具环"]
-    c5["tool guidance"] --- c6["scripts"]
+  subgraph T["工具环 · c5–c6"]
+    c5["c5 tool guidance"] --- c6["c6 scripts"]
   end
-  subgraph O["编排"]
-    c7["subagents"] --- c8["plugins"]
+  subgraph O["编排 · c7–c8"]
+    c7["c7 subagents"] --- c8["c8 plugins"]
   end
   C --- T --- O
 ```

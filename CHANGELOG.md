@@ -35,6 +35,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Status tables list `CITATION.cff` / Cite this repository
 - Package-map Mermaid includes `core/ledger` (linked from recursion + demo); i18n / RELEASING notes updated
 - Parallel/sequential Mermaid roots from `--modes` choice node across locales
+- Eight-component Mermaid labels use paper ids `c1`…`c8`
 
 ## [0.1.0] - 2026-11-29
 

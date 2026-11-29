@@ -173,16 +173,16 @@ Alinhados ao paper — a superfície que o Sculpt lê, escreve e valida:
 
 ```mermaid
 flowchart LR
-  subgraph C["Contexto"]
-    c1["system prompt"] --- c2["guardrails"]
-    c2 --- c3["memory"]
-    c3 --- c4["skills"]
+  subgraph C["Contexto · c1–c4"]
+    c1["c1 system prompt"] --- c2["c2 guardrails"]
+    c2 --- c3["c3 memory"]
+    c3 --- c4["c4 skills"]
   end
-  subgraph T["Loop de ferramentas"]
-    c5["tool guidance"] --- c6["scripts"]
+  subgraph T["Loop de ferramentas · c5–c6"]
+    c5["c5 tool guidance"] --- c6["c6 scripts"]
   end
-  subgraph O["Orquestração"]
-    c7["subagents"] --- c8["plugins"]
+  subgraph O["Orquestração · c7–c8"]
+    c7["c7 subagents"] --- c8["c8 plugins"]
   end
   C --- T --- O
 ```

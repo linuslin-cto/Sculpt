@@ -172,16 +172,16 @@ flowchart TB
 
 ```mermaid
 flowchart LR
-  subgraph C["コンテキスト"]
-    c1["system prompt"] --- c2["guardrails"]
-    c2 --- c3["memory"]
-    c3 --- c4["skills"]
+  subgraph C["コンテキスト · c1–c4"]
+    c1["c1 system prompt"] --- c2["c2 guardrails"]
+    c2 --- c3["c3 memory"]
+    c3 --- c4["c4 skills"]
   end
-  subgraph T["ツールループ"]
-    c5["tool guidance"] --- c6["scripts"]
+  subgraph T["ツールループ · c5–c6"]
+    c5["c5 tool guidance"] --- c6["c6 scripts"]
   end
-  subgraph O["オーケストレーション"]
-    c7["subagents"] --- c8["plugins"]
+  subgraph O["オーケストレーション · c7–c8"]
+    c7["c7 subagents"] --- c8["c8 plugins"]
   end
   C --- T --- O
 ```
