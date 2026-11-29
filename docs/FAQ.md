@@ -43,9 +43,10 @@ Diagram: [README · Parallel explores · sequential deepens](../README.md#parall
 Workflows under `.github/workflows/` may be local-only until the publishing token has the `workflow` scope. Run the same gates locally:
 
 ```bash
-bash scripts/ci-local.sh
+make ci-local
+# or: bash scripts/ci-local.sh
 # Windows: powershell -File scripts/ci-local.ps1
-# or: make ci-local
+# also: make help
 ```
 
 ## How do I cite Sculpt / Harness²?

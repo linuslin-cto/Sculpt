@@ -8,7 +8,7 @@
 
 - [ ] `go test ./...`
 - [ ] `go test ./demo -run TestSelfEvolution -count=1` ([Offline first](../SUPPORT.md#offline-first))
-- [ ] Local CI: `bash scripts/ci-local.sh` or `powershell -File scripts/ci-local.ps1` (or `make ci-local`)
+- [ ] Local CI: `make ci-local` (or `scripts/ci-local.sh` / `.ps1`; see `make help`)
 - [ ] Docs updated (English first; locales if user-facing; keep Mermaid ×4 in sync)
 - [ ] [CHANGELOG.md](../CHANGELOG.md) **Unreleased** note if user-visible
 

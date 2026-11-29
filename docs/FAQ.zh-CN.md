@@ -43,9 +43,10 @@ go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
 `.github/workflows/` 在发布 token 具备 `workflow` 权限前可能仅留在本地。请本地跑同等检查：
 
 ```bash
-bash scripts/ci-local.sh
+make ci-local
+# 或: bash scripts/ci-local.sh
 # Windows: powershell -File scripts/ci-local.ps1
-# 或: make ci-local
+# 另有: make help
 ```
 
 ## 如何引用 Sculpt / Harness²？

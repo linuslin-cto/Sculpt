@@ -26,6 +26,7 @@ The deterministic ledger demo is exact-match graded (`n_passed` / `n_criteria`):
 
 `go test ./demo -run TestSelfEvolution` (or `make self-evolution`) covers
 adoption/library; `TestSelfEvolutionScored` covers judge → bases → report scoring.
+Full local gates: `make ci-local` (see `make help`).
 
 The base harness’s positive-only `scripts/summarize.py` lives under the run
 harness tree (not the repo root). See [FAQ.md](FAQ.md) ·
