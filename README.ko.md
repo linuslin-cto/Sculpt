@@ -129,7 +129,7 @@ flowchart LR
   Hstar --> OUT["산출물 + summary.json"]
 ```
 
-예산은 `--k`에 비례: **R=4k** rollouts · **P=3k** improver sessions ([API contract](docs/API_CONTRACT.md)).
+예산은 `--k`에 비례: **R=4k** rollouts · **P=3k** improver sessions ([API contract](docs/API_CONTRACT.md)) · 오프라인 검증은 [실증](#실증).
 
 ### 병렬은 넓게 · 순차는 깊게
 
@@ -194,6 +194,8 @@ flowchart LR
   end
   C --- T --- O
 ```
+
+구현은 `core/tree` — [레이아웃](#레이아웃) 참고.
 
 ## 목차
 

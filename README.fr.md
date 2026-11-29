@@ -130,7 +130,7 @@ flowchart LR
   Hstar --> OUT["Livrable + summary.json"]
 ```
 
-Les budgets suivent `--k` : **R=4k** rollouts · **P=3k** improver sessions ([API contract](docs/API_CONTRACT.md)).
+Les budgets suivent `--k` : **R=4k** rollouts · **P=3k** improver sessions ([API contract](docs/API_CONTRACT.md)) · vérifier hors ligne dans [Preuve](#preuve).
 
 ### Le parallèle explore · le séquentiel approfondit
 
@@ -195,6 +195,8 @@ flowchart LR
   end
   C --- T --- O
 ```
+
+Implémenté sous `core/tree` — voir [Layout](#layout).
 
 ## Sommaire
 

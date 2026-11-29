@@ -26,6 +26,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Quick start CLI map: zero-key → Proof + SUPPORT; SETUP / ROADMAP Offline-first discoverability
 - Mermaid parallel/seq: caption with `--modes` · `agg`/`seq` · FAQ Parallel vs sequential (FAQ ↔ Architecture)
 - Mermaid package map: caption → Layout + `go.mod`
+- Mermaid E2E budget line → Proof; c1–c8 caption → `core/tree` + Layout
 
 #### Community & security
 
