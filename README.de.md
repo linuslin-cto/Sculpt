@@ -374,6 +374,7 @@ Denselben Befehl wiederholen zum **Fortsetzen**. Bei Modell- oder Task-Änderung
 | `core/library` | Domainweise Experience-Store |
 | `core/judge` · `eval` · `report` | Scores und Δ |
 | `demo` | Deterministischer Adapter / Proposer |
+| `runs/` | Local output roots (gitignored — never commit) |
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | OpenCode- / Codex-Oberflächen |
 | `cmd/sculpt*` | CLIs |

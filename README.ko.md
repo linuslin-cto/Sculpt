@@ -373,6 +373,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | `core/library` | 도메인별 경험 저장소 |
 | `core/judge` · `eval` · `report` | 점수와 Δ |
 | `demo` | 결정적 어댑터 / proposer |
+| `runs/` | Local output roots (gitignored — never commit) |
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | OpenCode / Codex 표면 |
 | `cmd/sculpt*` | CLI |

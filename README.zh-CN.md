@@ -367,6 +367,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `core/library` | 按领域的经验库 |
 | `core/judge` · `eval` · `report` | 打分与 Δ |
 | `demo` | 确定性适配器 / 提出器 |
+| `runs/` | 本地输出目录（已 gitignore — 勿提交） |
 | `benchmarks/*` | jb · lab · wb · 发现 |
 | `substrate` | OpenCode / Codex 表面 |
 | `cmd/sculpt*` | CLI |

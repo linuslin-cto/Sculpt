@@ -374,6 +374,7 @@ Répétez la même commande pour **reprendre**. Utilisez une nouvelle racine de 
 | `core/library` | Store d'expérience par domaine |
 | `core/judge` · `eval` · `report` | Scores et Δ |
 | `demo` | Adapter / proposer déterministe |
+| `runs/` | Local output roots (gitignored — never commit) |
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | Surfaces OpenCode / Codex |
 | `cmd/sculpt*` | CLIs |

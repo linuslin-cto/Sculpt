@@ -367,6 +367,7 @@ Repeat the same command to **resume**. Use a fresh output root when changing mod
 | `core/library` | Per-domain experience store |
 | `core/judge` · `eval` · `report` | Scores and Δ |
 | `demo` | Deterministic adapter / proposer |
+| `runs/` | Local output roots (gitignored — never commit) |
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | OpenCode / Codex surfaces |
 | `cmd/sculpt*` | CLIs |

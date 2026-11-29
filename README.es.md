@@ -374,6 +374,7 @@ Repite el mismo comando para **reanudar**. Usa una raíz de salida nueva al camb
 | `core/library` | Store de experiencia por dominio |
 | `core/judge` · `eval` · `report` | Scores y Δ |
 | `demo` | Adapter / proposer determinista |
+| `runs/` | Local output roots (gitignored — never commit) |
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | Superficies OpenCode / Codex |
 | `cmd/sculpt*` | CLIs |

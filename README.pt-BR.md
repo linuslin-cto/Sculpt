@@ -374,6 +374,7 @@ Repita o mesmo comando para **retomar**. Use uma nova raiz de saída ao mudar mo
 | `core/library` | Store de experiência por domínio |
 | `core/judge` · `eval` · `report` | Scores e Δ |
 | `demo` | Adapter / proposer determinístico |
+| `runs/` | Local output roots (gitignored — never commit) |
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | Superfícies OpenCode / Codex |
 | `cmd/sculpt*` | CLIs |
