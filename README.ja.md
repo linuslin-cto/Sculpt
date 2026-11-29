@@ -516,6 +516,6 @@ Apache **2.0**（`Apache-2.0`）— [LICENSE](LICENSE) · [NOTICE](NOTICE)。
 
 ## 免責
 
-Sculpt は公開研究に着想を得た独立のオープンソースプロジェクトです · [関連](#関連)。
+Sculpt は公開研究に着想を得た独立のオープンソースプロジェクトです · [関連](#関連) · [引用](#引用)。
 Google の公式製品ではなく、Google Research との提携もありません · [引用](#引用)。
 [NOTICE](NOTICE) と [LICENSE](LICENSE)（`Apache-2.0`）を参照。

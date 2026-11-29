@@ -517,6 +517,6 @@ A árvore de pesquisa [harness2](https://github.com/google-research/harness2) **
 
 ## Aviso
 
-Sculpt é um projeto open-source independente inspirado em pesquisa publicada · [Relacionado](#relacionado).
+Sculpt é um projeto open-source independente inspirado em pesquisa publicada · [Relacionado](#relacionado) · [Citação](#citação).
 **Não** é um produto oficial do Google e não é afiliado ao Google Research · [Citação](#citação).
 Veja [NOTICE](NOTICE) e [LICENSE](LICENSE) (`Apache-2.0`).
