@@ -167,6 +167,8 @@ flowchart TB
   DEMO --> LED
 ```
 
+见 [布局](#布局) · 模块 [`go.mod`](go.mod)。
+
 ### 八个可编辑组件
 
 Sculpt 读写并校验的装具表面（与方法论文对齐）：

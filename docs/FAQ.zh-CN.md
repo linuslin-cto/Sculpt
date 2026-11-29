@@ -34,6 +34,8 @@ go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
 | 并行（`agg`） | `--modes parallel` | 候选池更宽，再合成 |
 | 串行（`seq`） | `--modes sequential` | 跨 `K` 步更深精炼 |
 
+示意图：[README · 并行更宽 · 串行更深](../README.zh-CN.md#并行更宽--串行更深)。
+
 ## 为什么我 fork 上的 Actions CI 不跑？
 
 `.github/workflows/` 在发布 token 具备 `workflow` 权限前可能仅留在本地。请本地跑同等检查：

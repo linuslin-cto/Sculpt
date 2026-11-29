@@ -167,6 +167,8 @@ flowchart TB
   DEMO --> LED
 ```
 
+See [Layout](#layout) · module [`go.mod`](go.mod).
+
 ### Eight editable components
 
 The surface Sculpt reads, writes, and validates (aligned with the method paper):

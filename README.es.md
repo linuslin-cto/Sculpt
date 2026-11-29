@@ -170,6 +170,8 @@ flowchart TB
   DEMO --> LED
 ```
 
+Ver [Layout](#layout) · módulo [`go.mod`](go.mod).
+
 ### Ocho componentes editables
 
 Alineados con el paper — la superficie que Sculpt lee, escribe y valida:

@@ -170,6 +170,8 @@ flowchart TB
   DEMO --> LED
 ```
 
+Siehe [Layout](#layout) · Modul [`go.mod`](go.mod).
+
 ### Acht editierbare Komponenten
 
 Am Methodenpaper ausgerichtet — die Oberfläche, die Sculpt liest, schreibt und validiert:

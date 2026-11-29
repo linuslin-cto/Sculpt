@@ -34,6 +34,8 @@ Budgets scale with `--k`: roughly **4k** rollouts and **3k** improver sessions f
 | Parallel (`agg`) | `--modes parallel` | Wider candidate pools, then compose |
 | Sequential (`seq`) | `--modes sequential` | Deeper refine across `K` steps |
 
+Diagram: [README · Parallel explores · sequential deepens](../README.md#parallel-explores--sequential-deepens).
+
 ## Why won’t CI run on my fork’s Actions?
 
 Workflows under `.github/workflows/` may be local-only until the publishing token has the `workflow` scope. Run the same gates locally:
