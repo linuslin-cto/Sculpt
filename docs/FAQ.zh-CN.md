@@ -26,6 +26,7 @@ go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
 ## `R=4k` / `P=3k` 是什么意思？
 
 预算随 `--k` 缩放：递归深度为 `k` 时大约 **4k** 次 rollout、**3k** 次 improver session。单步 Propose–Probe–Compose 用 `--k 1`。
+见架构预算行与 Mermaid 流水线：[README](../README.zh-CN.md#架构) · [API 约定](API_CONTRACT.zh-CN.md)。
 
 ## 并行和串行有何区别？
 
