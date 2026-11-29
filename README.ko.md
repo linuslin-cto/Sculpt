@@ -236,7 +236,7 @@ make self-evolution
 # or: go test ./demo -run TestSelfEvolution -count=1
 ```
 
-| 단계 | 오프라인 계약 |
+| 단계 · [EVAL](docs/EVAL.md) | 오프라인 계약 |
 |------|----------------|
 | 베이스 하네스 | **0%** · [EVAL](docs/EVAL.md) |
 | PPC 1회 후 | **100%** · [EVAL](docs/EVAL.md) |

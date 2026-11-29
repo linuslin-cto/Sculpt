@@ -234,7 +234,7 @@ make self-evolution
 # or: go test ./demo -run TestSelfEvolution -count=1
 ```
 
-| 阶段 | 离线约定 |
+| 阶段 · [EVAL](docs/EVAL.zh-CN.md) | 离线约定 |
 |------|----------|
 | 基线装具 | **0%** · [EVAL](docs/EVAL.zh-CN.md) |
 | 一次 PPC 之后 | **100%** · [EVAL](docs/EVAL.zh-CN.md) |

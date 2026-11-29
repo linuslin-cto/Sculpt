@@ -237,7 +237,7 @@ make self-evolution
 # or: go test ./demo -run TestSelfEvolution -count=1
 ```
 
-| Etapa | Contrato offline |
+| Etapa · [EVAL](docs/EVAL.md) | Contrato offline |
 |-------|------------------|
 | Harness base | **0%** · [EVAL](docs/EVAL.md) |
 | Tras un paso PPC | **100%** · [EVAL](docs/EVAL.md) |

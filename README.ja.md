@@ -236,7 +236,7 @@ make self-evolution
 # or: go test ./demo -run TestSelfEvolution -count=1
 ```
 
-| 段階 | オフライン契約 |
+| 段階 · [EVAL](docs/EVAL.md) | オフライン契約 |
 |------|----------------|
 | ベースハーネス | **0%** · [EVAL](docs/EVAL.md) |
 | 1 回の PPC 後 | **100%** · [EVAL](docs/EVAL.md) |
