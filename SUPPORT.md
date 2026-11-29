@@ -22,6 +22,7 @@
 4. Prefer a minimal repro; attach `summary.json` paths when relevant (scrub secrets).
 5. Try local CI when practical: `bash scripts/ci-local.sh` or `powershell -File scripts/ci-local.ps1`.
 6. For live / paid substrate runs, say which provider (`oc` / `cx` / etc.) without pasting keys.
+7. For Mermaid / Architecture doc drift, note which locale README and which diagram (E2E · modes · packages · c1–c8).
 
 ## Offline first
 

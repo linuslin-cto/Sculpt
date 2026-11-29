@@ -8,6 +8,7 @@ body:
       value: |
         Describe the user problem first. Keep the surface small — prefer adapters
         and docs over new top-level packages when possible.
+        Offline-first path for demos: SUPPORT.md#offline-first · Mermaid ×4 stays in sync across README locales.
   - type: textarea
     id: problem
     attributes:
@@ -33,6 +34,7 @@ body:
       label: Area
       options:
         - docs / i18n
+        - architecture / Mermaid
         - offline demo / eval
         - CLI / flags
         - adapters (jb / lab / wb)
