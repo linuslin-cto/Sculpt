@@ -90,6 +90,8 @@ Peaks & Δ: [Proof](#proof) · scoring contract: [EVAL](docs/EVAL.md).
 
 ### Why not just fine-tune?
 
+Weights stay frozen — adapt the harness instead · [Proof](#proof) · [Library](docs/API_CONTRACT.md#library).
+
 | Approach · [Proof](#proof) | Touches weights? | Cost to adapt to a new domain |
 |----------|------------------|-------------------------------|
 | Fine-tuning / RL | Yes | High — data, GPUs, redeploy · [Proof](#proof) |

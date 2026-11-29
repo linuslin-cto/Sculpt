@@ -93,6 +93,8 @@ Picos e Δ: [Prova](#prova) · contrato de scoring: [EVAL](docs/EVAL.md).
 
 ### Por que não só fine-tuning?
 
+Pesos congelados — adapte o harness · [Prova](#prova) · [Library](docs/API_CONTRACT.md#library).
+
 | Abordagem · [Prova](#prova) | Mexe nos pesos? | Custo de adaptar um novo domínio |
 |-----------|-----------------|----------------------------------|
 | Fine-tuning / RL | Sim | Alto — dados, GPUs, redeploy · [Prova](#prova) |

@@ -93,6 +93,8 @@ Pics et Δ : [Preuve](#preuve) · contrat de scoring : [EVAL](docs/EVAL.md).
 
 ### Pourquoi pas seulement du fine-tuning ?
 
+Poids figés — adapter le harness · [Preuve](#preuve) · [Library](docs/API_CONTRACT.md#library).
+
 | Approche · [Preuve](#preuve) | Touche les poids ? | Coût d'adapter un nouveau domaine |
 |----------|--------------------|------------------------------------|
 | Fine-tuning / RL | Oui | Élevé — data, GPUs, redeploy · [Preuve](#preuve) |

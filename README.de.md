@@ -93,6 +93,8 @@ Peaks & Δ: [Nachweis](#nachweis) · Scoring-Vertrag: [EVAL](docs/EVAL.md).
 
 ### Warum nicht nur Fine-Tuning?
 
+Gewichte bleiben eingefroren — den Harness anpassen · [Nachweis](#nachweis) · [Library](docs/API_CONTRACT.md#library).
+
 | Ansatz · [Nachweis](#nachweis) | Gewichte anfassen? | Kosten für neue Domain |
 |--------|--------------------|------------------------|
 | Fine-Tuning / RL | Ja | Hoch — Daten, GPUs, Redeploy · [Nachweis](#nachweis) |
