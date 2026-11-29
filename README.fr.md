@@ -495,7 +495,7 @@ Si vous utilisez la méthode de harnessing récursif, citez l'œuvre originale (
 
 ## Communauté
 
-Voies de support : [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions).
+Voies de support : [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · mainteneurs : [MAINTAINERS.md](MAINTAINERS.md).
 
 Si Sculpt aide votre stack d'agents, [⭐ mettez une étoile](https://github.com/linuslin-cto/Sculpt) ouvrez une [issue](https://github.com/linuslin-cto/Sculpt/issues) pour bugs/idées ou une [Discussion](https://github.com/linuslin-cto/Sculpt/discussions) pour les questions ([SUPPORT.md](SUPPORT.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first)). Traductions : [docs/i18n](docs/i18n/README.md). Maintainers : [MAINTAINERS.md](MAINTAINERS.md). Sécurité : [SECURITY.md](SECURITY.md) (advisories privés — pas d'issues publiques).
 

@@ -494,7 +494,7 @@ GitHub 「Cite this repository」는 [CITATION.cff](CITATION.cff).
 
 ## 커뮤니티
 
-지원 경로: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions).
+지원 경로: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · 유지보수: [MAINTAINERS.md](MAINTAINERS.md).
 
 Sculpt가 도움이 되었다면 [⭐ Star](https://github.com/linuslin-cto/Sculpt) 해 주시고, 버그/아이디어는 [Issues](https://github.com/linuslin-cto/Sculpt/issues), 질문은 [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) ([SUPPORT.md](SUPPORT.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first)). 번역은 [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md). 보안 보고: [SECURITY.md](SECURITY.md) (private advisory — 공개 이슈 금지).
 
