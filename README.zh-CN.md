@@ -124,6 +124,8 @@ flowchart LR
   Hstar --> OUT["交付物 + summary.json"]
 ```
 
+预算随 `--k` 缩放：**R=4k** 次 rollout · **P=3k** 次 improver session（[API 约定](docs/API_CONTRACT.zh-CN.md)）。
+
 ### 并行更宽 · 串行更深
 
 ```mermaid

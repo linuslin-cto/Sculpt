@@ -36,6 +36,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Package-map Mermaid includes `core/ledger` (linked from recursion + demo); i18n / RELEASING notes updated
 - Parallel/sequential Mermaid roots from `--modes` choice node across locales
 - Eight-component Mermaid + table use paper ids `c1`…`c8`; Layout `core/tree` uses en-dash `c1–c8`
+- Architecture notes `R=4k` / `P=3k` under the end-to-end Mermaid (+ API contract link)
 
 ## [0.1.0] - 2026-11-29
 

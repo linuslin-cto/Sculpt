@@ -124,6 +124,8 @@ flowchart LR
   Hstar --> OUT["Deliverable + summary.json"]
 ```
 
+Budgets scale with `--k`: **R=4k** rollouts · **P=3k** improver sessions ([API contract](docs/API_CONTRACT.md)).
+
 ### Parallel explores · sequential deepens
 
 ```mermaid

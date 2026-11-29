@@ -127,6 +127,8 @@ flowchart LR
   Hstar --> OUT["Entregável + summary.json"]
 ```
 
+Orçamentos escalam com `--k`: **R=4k** rollouts · **P=3k** improver sessions ([API contract](docs/API_CONTRACT.md)).
+
 ### Paralelo explora · sequencial aprofunda
 
 ```mermaid

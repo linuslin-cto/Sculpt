@@ -126,6 +126,8 @@ flowchart LR
   Hstar --> OUT["成果物 + summary.json"]
 ```
 
+予算は `--k` に比例：**R=4k** rollouts · **P=3k** improver sessions（[API contract](docs/API_CONTRACT.md)）。
+
 ### 並列は広く · 直列は深く
 
 ```mermaid
