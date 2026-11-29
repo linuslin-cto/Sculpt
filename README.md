@@ -493,7 +493,7 @@ If Sculpt helps your agent stack, [⭐ star the repo](https://github.com/linusli
 
 ## Contributing
 
-Before a PR: `make ci-local` · guide: [CONTRIBUTING.md](CONTRIBUTING.md).
+Before a PR: `make ci-local` · guide: [CONTRIBUTING.md](CONTRIBUTING.md) · vulns: [SECURITY.md](SECURITY.md).
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). For translations, follow [docs/i18n/README.md](docs/i18n/README.md).
 First hour: `make self-evolution` · [Offline first](SUPPORT.md#offline-first). Before a PR: `make ci-local` (or `scripts/ci-local.sh` / `.ps1`; see `make help`).
