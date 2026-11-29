@@ -150,7 +150,7 @@ flowchart TB
   end
 ```
 
-Flag `--modes` · 命名空间 `agg` / `seq` · [FAQ · 并行和串行](docs/FAQ.zh-CN.md#并行和串行有何区别)。
+Flag `--modes` · 命名空间 `agg` / `seq` · [FAQ · 并行和串行](docs/FAQ.zh-CN.md#并行和串行有何区别) · [API 约定](docs/API_CONTRACT.md)。
 
 ### 包结构
 

@@ -150,7 +150,7 @@ flowchart TB
   end
 ```
 
-Flag `--modes` · namespaces `agg` / `seq` · [FAQ · Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential).
+Flag `--modes` · namespaces `agg` / `seq` · [FAQ · Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [API contract](docs/API_CONTRACT.md).
 
 ### Package map
 

@@ -152,7 +152,7 @@ flowchart TB
   end
 ```
 
-Flag `--modes` · 네임스페이스 `agg` / `seq` · [FAQ · Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential).
+Flag `--modes` · 네임스페이스 `agg` / `seq` · [FAQ · Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [API 계약](docs/API_CONTRACT.md).
 
 ### 패키지 맵
 
