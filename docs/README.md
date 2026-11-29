@@ -1,4 +1,4 @@
-# Sculpt documentation
+﻿# Sculpt documentation
 
 Suggested reading order for newcomers.
 Language switchers on the root READMEs link here as **Docs**.
@@ -41,7 +41,7 @@ Contracts, locales, paper notes — after the Offline path works.
 
 ## Project ops
 
-Ship / support / security surfaces. Local gate: `make ci-local` · [scripts](../scripts/README.md).
+Ship / support / security surfaces. Local gate: `make ci-local` · [scripts](../scripts/README.md) · [papers](papers/README.md).
 
 | Doc | Why |
 |-----|-----|

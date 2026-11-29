@@ -168,7 +168,7 @@ Flag `--modes` · namespaces `agg` / `seq` · [FAQ · Parallel vs sequential](do
 
 ### Package map
 
-Tree ↔ dirs: [Layout](#layout) · module: [`go.mod`](go.mod).
+Tree ↔ dirs: [Layout](#layout) · module: [`go.mod`](go.mod) · [papers](docs/papers/README.md).
 
 ```mermaid
 flowchart TB

@@ -171,7 +171,7 @@ Flag `--modes` · namespaces `agg` / `seq` · [FAQ · Parallel vs sequential](do
 
 ### Carte des packages
 
-Arbre ↔ dossiers : [Layout](#layout) · module : [`go.mod`](go.mod).
+Arbre ↔ dossiers : [Layout](#layout) · module : [`go.mod`](go.mod) · [papers](docs/papers/README.md).
 
 ```mermaid
 flowchart TB
@@ -505,7 +505,7 @@ Si Sculpt aide votre stack d'agents, [⭐ mettez une étoile](https://github.com
 Avant une PR : `make ci-local` · guide : [CONTRIBUTING.md](CONTRIBUTING.md) · vulns : [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md).
 
 Voir [CONTRIBUTING.md](CONTRIBUTING.md). Traductions : [docs/i18n/README.md](docs/i18n/README.md).
-Première heure : `make self-evolution` · [Offline first](SUPPORT.md#offline-first). Avant une PR : `make ci-local` (ou `scripts/ci-local.sh` / `.ps1` ; voir `make help`).
+Première heure : `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md). Avant une PR : `make ci-local` (ou `scripts/ci-local.sh` / `.ps1` ; voir `make help`).
 
 ## Licence
 

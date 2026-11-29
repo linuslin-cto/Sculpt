@@ -168,7 +168,7 @@ Flag `--modes` · 命名空间 `agg` / `seq` · [FAQ · 并行和串行](docs/FA
 
 ### 包结构
 
-树 ↔ 目录：[布局](#布局) · 模块：[`go.mod`](go.mod)。
+树 ↔ 目录：[布局](#布局) · 模块：[`go.mod`](go.mod) · [papers](docs/papers/README.md)。
 
 ```mermaid
 flowchart TB
@@ -499,7 +499,7 @@ GitHub「Cite this repository」见 [CITATION.cff](CITATION.cff)。
 提 PR 前：`make ci-local` · 指南：[CONTRIBUTING.md](CONTRIBUTING.md) · 漏洞：[SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md)。
 
 见 [CONTRIBUTING.md](CONTRIBUTING.md)。文档翻译请遵循 [docs/i18n/README.md](docs/i18n/README.md)。
-第一小时：`make self-evolution` · [离线优先](SUPPORT.md#offline-first)。提 PR 前：`make ci-local`（或 `scripts/ci-local.sh` / `.ps1`；见 `make help`）。
+第一小时：`make self-evolution` · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md)。提 PR 前：`make ci-local`（或 `scripts/ci-local.sh` / `.ps1`；见 `make help`）。
 
 ## 许可证
 
