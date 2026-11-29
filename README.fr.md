@@ -252,7 +252,7 @@ Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBud
 | Demo offline + Propose–Probe–Compose | ✅ Ready |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready |
 | Resume / selection failure / rejudge-merge | ✅ Tested |
-| Eval d'auto-évolution (`make self-evolution` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** |
+| Eval d'auto-évolution (`make self-evolution` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Preuve](#preuve) |
 | Smoke Live DeepSeek | ✅ **100/100** |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready |
 | Adapters JobBench / LAB / WorkBuddy | ✅ Wired |
