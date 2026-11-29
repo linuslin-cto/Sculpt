@@ -411,7 +411,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 레이아웃
 
-모듈 루트: [`go.mod`](go.mod) · 계약: [API](docs/API_CONTRACT.md).
+모듈 루트: [`go.mod`](go.mod) · 계약: [API](docs/API_CONTRACT.md) · 트리: [패키지 맵](#패키지-맵).
 
 | 경로 · [아키텍처](#아키텍처) | 역할 |
 |------|------|

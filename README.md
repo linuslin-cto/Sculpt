@@ -405,7 +405,7 @@ Repeat the same command to **resume** ([API contract](docs/API_CONTRACT.md#resum
 
 ## Layout
 
-Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md).
+Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tree: [Package map](#package-map).
 
 | Path · [Architecture](#architecture) | Role |
 |------|------|

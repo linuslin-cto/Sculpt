@@ -412,7 +412,7 @@ Répétez la même commande pour **reprendre** ([API contract](docs/API_CONTRACT
 
 ## Layout
 
-Racine du module : [`go.mod`](go.mod) · contrats : [API](docs/API_CONTRACT.md).
+Racine du module : [`go.mod`](go.mod) · contrats : [API](docs/API_CONTRACT.md) · arbre : [Carte des packages](#carte-des-packages).
 
 | Chemin · [Architecture](#architecture) | Rôle |
 |--------|------|

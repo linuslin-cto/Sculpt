@@ -412,7 +412,7 @@ Denselben Befehl wiederholen zum **Fortsetzen** ([API contract](docs/API_CONTRAC
 
 ## Layout
 
-Modulwurzel: [`go.mod`](go.mod) · Verträge: [API](docs/API_CONTRACT.md).
+Modulwurzel: [`go.mod`](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum: [Package-Map](#package-map).
 
 | Pfad · [Architektur](#architektur) | Rolle |
 |------|-------|

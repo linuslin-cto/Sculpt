@@ -411,7 +411,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## レイアウト
 
-モジュール根: [`go.mod`](go.mod) · 契約: [API](docs/API_CONTRACT.md)。
+モジュール根: [`go.mod`](go.mod) · 契約: [API](docs/API_CONTRACT.md) · ツリー: [パッケージマップ](#パッケージマップ)。
 
 | パス · [アーキテクチャ](#アーキテクチャ) | 役割 |
 |------|------|

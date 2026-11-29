@@ -405,7 +405,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 布局
 
-模块根：[`go.mod`](go.mod) · 约定：[API](docs/API_CONTRACT.zh-CN.md)。
+模块根：[`go.mod`](go.mod) · 约定：[API](docs/API_CONTRACT.zh-CN.md) · 树：[包结构](#包结构)。
 
 | 路径 · [架构](#架构) | 职责 |
 |------|------|
