@@ -270,7 +270,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 所有 CLI 均支持 `--help`，可查看参数与续跑语义。
 
-便捷目标（GNU Make）：`make test` · `make self-evolution` · `make demo` · `make check`。
+便捷目标（GNU Make）：`make help` · `make test` · `make self-evolution` · `make demo` · `make check`。
 
 ## 基准
 

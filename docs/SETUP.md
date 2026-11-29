@@ -27,6 +27,9 @@ go run ./cmd/sculpt-demo --output runs/demo --k 1
 
 # optional: install CLIs onto GOPATH/bin
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
+
+# optional: GNU Make shortcuts (make help)
+make self-evolution
 ```
 
 Module path: `github.com/linuslin-cto/Sculpt`. No cloud login is required for the deterministic demo.

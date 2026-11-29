@@ -1,4 +1,11 @@
-.PHONY: test demo check self-evolution
+.PHONY: help test demo check self-evolution
+
+help:
+	@echo "Sculpt make targets:"
+	@echo "  make test            - go test ./..."
+	@echo "  make self-evolution  - offline +100 pt contract"
+	@echo "  make demo            - sculpt-demo --k 1 --seed 7"
+	@echo "  make check           - sculpt-check for demo bench"
 
 test:
 	go test ./...
