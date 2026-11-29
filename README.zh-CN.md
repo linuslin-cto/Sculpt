@@ -251,6 +251,7 @@ go test ./demo -run TestSelfEvolution -count=1
 | Dependabot（gomod / Actions / security updates） | ✅ 已启用 |
 | Cite this repository（`CITATION.cff`） | ✅ 可用 |
 | 多语言 README | ✅ 8 种语言（[i18n](docs/i18n/README.md)） |
+| 架构 Mermaid（×4） | ✅ PPC · modes · packages · c1–c8 |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · 安全策略 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
 | GitHub Actions workflow | ⏳ 等待 token `workflow` 权限 |
