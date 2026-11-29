@@ -218,7 +218,7 @@ go test ./...
 - `PATH`의 Python **3.x** (demo 실행기가 `scripts/summarize.py` 실행)
 - 선택적 라이브 경로: OpenCode 또는 Codex, 데이터셋, `SCULPT_*` / 프로바이더 키
 
-[docs/SETUP.md](docs/SETUP.md) 참고. 비밀은 커밋하지 마세요 — gitignore된 `.env`를 사용하세요.
+[docs/SETUP.md](docs/SETUP.md) 참고. [`.env.example`](.env.example) → `.env` 로 복사 — 비밀은 커밋하지 마세요.
 
 ## 빠른 시작
 

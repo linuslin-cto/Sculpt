@@ -219,7 +219,7 @@ go test ./...
 - Python **3.x** en `PATH` (el ejecutor demo corre `scripts/summarize.py`)
 - Ruta live opcional: OpenCode o Codex, datasets, `SCULPT_*` / keys de proveedor
 
-Ver [docs/SETUP.md](docs/SETUP.md). Nunca commits de secretos — usa un `.env` gitignored.
+Ver [docs/SETUP.md](docs/SETUP.md). Copia [`.env.example`](.env.example) → `.env` — nunca commits de secretos.
 
 ## Inicio rápido
 

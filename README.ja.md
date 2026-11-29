@@ -218,7 +218,7 @@ go test ./...
 - `PATH` 上の Python **3.x**（demo 実行器が `scripts/summarize.py` を実行）
 - 任意のライブ経路：OpenCode または Codex、データセット、`SCULPT_*` / プロバイダキー
 
-詳細は [docs/SETUP.md](docs/SETUP.md)。秘密情報はコミットしないでください — gitignore された `.env` を使います。
+詳細は [docs/SETUP.md](docs/SETUP.md)。[`.env.example`](.env.example) を `.env` にコピー — 秘密情報はコミットしないでください。
 
 ## クイックスタート
 

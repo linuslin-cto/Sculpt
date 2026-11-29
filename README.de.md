@@ -219,7 +219,7 @@ go test ./...
 - Python **3.x** auf `PATH` (Demo-Executor führt `scripts/summarize.py` aus)
 - Optionaler Live-Pfad: OpenCode oder Codex, Datasets, `SCULPT_*` / Provider-Keys
 
-Siehe [docs/SETUP.md](docs/SETUP.md). Niemals Secrets committen — nutze eine gitignorierte `.env`.
+Siehe [docs/SETUP.md](docs/SETUP.md). Kopiere [`.env.example`](.env.example) → `.env` — niemals Secrets committen.
 
 ## Schnellstart
 
