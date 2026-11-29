@@ -148,6 +148,8 @@ Budgets skalieren mit `--k`: **R=4k** Rollouts · **P=3k** Improver-Sessions ([A
 
 ### Parallel exploriert · sequenziell vertieft
 
+Modi-FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · Rezepte: [Experimente](#experimente).
+
 ```mermaid
 flowchart TB
   MODE["--modes parallel | sequential"]

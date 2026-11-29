@@ -148,6 +148,8 @@ Orçamentos escalam com `--k`: **R=4k** rollouts · **P=3k** improver sessions (
 
 ### Paralelo explora · sequencial aprofunda
 
+FAQ de modos: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · receitas: [Experimentos](#experimentos).
+
 ```mermaid
 flowchart TB
   MODE["--modes parallel | sequential"]

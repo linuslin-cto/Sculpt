@@ -148,6 +148,8 @@ Les budgets suivent `--k` : **R=4k** rollouts · **P=3k** improver sessions ([AP
 
 ### Le parallèle explore · le séquentiel approfondit
 
+FAQ modes : [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · recettes : [Expériences](#expériences).
+
 ```mermaid
 flowchart TB
   MODE["--modes parallel | sequential"]

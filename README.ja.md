@@ -147,6 +147,8 @@ flowchart LR
 
 ### 並列は広く · 直列は深く
 
+モード FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · レシピ: [実験](#実験)。
+
 ```mermaid
 flowchart TB
   MODE["--modes parallel | sequential"]

@@ -145,6 +145,8 @@ Budgets scale with `--k`: **R=4k** rollouts · **P=3k** improver sessions ([API 
 
 ### Parallel explores · sequential deepens
 
+Modes FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · recipes: [Experiments](#experiments).
+
 ```mermaid
 flowchart TB
   MODE["--modes parallel | sequential"]

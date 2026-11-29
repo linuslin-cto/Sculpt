@@ -147,6 +147,8 @@ flowchart LR
 
 ### 병렬은 넓게 · 순차는 깊게
 
+모드 FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · 레시피: [실험](#실험).
+
 ```mermaid
 flowchart TB
   MODE["--modes parallel | sequential"]
