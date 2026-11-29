@@ -9,10 +9,10 @@
 离线 demo 与多数单测 **不需要** — [离线优先](../SUPPORT.md#offline-first) / 术语 [Offline-first](i18n/glossary.zh-CN.md)：
 
 ```bash
-go test ./demo -run TestSelfEvolution -count=1
-# or: make self-evolution
-go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
-# or: make demo
+make self-evolution
+# or: go test ./demo -run TestSelfEvolution -count=1
+make demo
+# or: go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
 # also: make help · make ci-local
 ```
 

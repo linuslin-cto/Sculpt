@@ -30,10 +30,10 @@
 Most demos and unit tests need **no API keys** (prove the **+100 pt** contract before live benches):
 
 ```bash
-go test ./demo -run TestSelfEvolution -count=1
-# or: make self-evolution
-go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
-# or: make demo
+make self-evolution
+# or: go test ./demo -run TestSelfEvolution -count=1
+make demo
+# or: go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
 # also: make help · make ci-local
 ```
 

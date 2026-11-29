@@ -9,10 +9,10 @@ Short answers for first-hour setup. Deeper detail: [SETUP](SETUP.md) · [EVAL](E
 **No** for the offline demo and most unit tests — [Offline-first](../SUPPORT.md#offline-first) / glossary [Offline-first](i18n/glossary.md):
 
 ```bash
-go test ./demo -run TestSelfEvolution -count=1
-# or: make self-evolution
-go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
-# or: make demo
+make self-evolution
+# or: go test ./demo -run TestSelfEvolution -count=1
+make demo
+# or: go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
 # also: make help · make ci-local
 ```
 

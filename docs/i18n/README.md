@@ -61,7 +61,8 @@ Supporting docs for other locales may fall back to English until translated.
 ## Style
 
 - Lead with what the reader can **run in 60 seconds**.
-- Hero command strip: `go test …TestSelfEvolution` · `make self-evolution` · `go run ./cmd/sculpt-demo --k 2` · offline / zero-keys beat.
+- Hero command strip: `make self-evolution` · `go test …TestSelfEvolution` · `go run ./cmd/sculpt-demo --k 2` · offline / zero-keys beat.
+- Why-teams Offline-first + Proof snippets lead with `make self-evolution` (go test as alternate).
 - Put badges and language links above the fold.
 - Hero **jump links** (localized labels, matching TOC anchors): Proof · Status · Install · Quick start · Architecture · Layout · Citation.
 - **Four Mermaid diagrams**: end-to-end pipeline (subgraph titles note PPC · `R=4k`/`P=3k` · domain library; budget line → Proof) · parallel vs sequential (from `--modes`; caption → FAQ Parallel vs sequential + `agg`/`seq`; FAQ links back to Architecture) · package map (incl. `core/ledger`; caption → Layout + `go.mod`) · eight components (`c1`…`c8`; caption → `core/tree` + Layout).

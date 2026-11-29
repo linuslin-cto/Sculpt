@@ -37,6 +37,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Makefile `help` lists itself; `.env.example` Offline line adds `ci-local` · `help`
 - Why-teams Offline-first (×8) + feature template: `make self-evolution`
 - Proof (×8) + glossary: lead with `make self-evolution`
+- SUPPORT / FAQ / i18n style: Offline snippets lead with `make self-evolution` · `make demo`
 - Status: Discussions · SECURITY · CITATION.cff · 8 locales · Mermaid ×4 · Dependabot · release · local CI
 - Why-teams Offline-first / +100 pt; SPDX `Apache-2.0`; Make targets (`self-evolution` · `demo` · `check` · `ci-local`)
 - Mermaid ×4 captions: PPC budgets → Proof · `--modes`/`agg`/`seq` ↔ FAQ · packages → Layout/`go.mod` · c1–c8 → `core/tree`
