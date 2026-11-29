@@ -74,12 +74,14 @@ e melhora o harness com dois loops aninhados — o mesmo método de
 
 ## Por que Sculpt
 
-- **Pesos congelados** — todos os ganhos vêm do sistema ao redor do modelo.
-- **O juiz não vaza para o improver** — a seleção é cega ao ground truth.
-- **Nativo em Go** — seams tipados, testes rápidos, CLIs de um único binário.
-- Recursão **paralela e sequencial** (`agg` / `seq`) com orçamentos `R=4k` / `P=3k`.
-- **Autoevolução mensurável** — julga base vs refined e reporta Δ em pontos percentuais.
-- **Adapters prontos** — JobBench, LAB, WorkBuddy-Bench (+ demo offline).
+| | |
+|---|---|
+| **Pesos congelados** | Todos os ganhos vêm do sistema *ao redor* do modelo |
+| **Seleção cega** | O improver não vê o juiz — sem vazamento de GT |
+| **Nativo em Go** | Seams `BenchmarkAdapter`, CLIs mono-binário, testes em segundos |
+| **Dois modos de recursão** | Paralelo (`agg`) explora · sequencial (`seq`) aprofunda |
+| **Orçamentos explícitos** | `R=4k` rollouts · `P=3k` improver sessions |
+| **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · demo offline |
 
 ## Arquitetura
 

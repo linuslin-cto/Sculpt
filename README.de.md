@@ -74,12 +74,14 @@ fix; zwei verschachtelte Schleifen verbessern das Harness — dieselbe Methode w
 
 ## Warum Sculpt
 
-- **Gewichte eingefroren** — alle Gewinne kommen vom System um das Modell.
-- **Kein Judge-Leak in Improver** — Auswahl ist blind gegenüber Ground Truth.
-- **Go-nativ** — typisierte Seams, schnelle Tests, Single-Binary-CLIs.
-- **Parallele und sequenzielle** Rekursion (`agg` / `seq`) mit expliziten `R=4k` / `P=3k`.
-- **Messbare Selbst-Evolution** — bewertet base vs refined, meldet Δ in Prozentpunkten.
-- **Bench-ready Adapter** — JobBench, LAB, WorkBuddy-Bench (+ Offline-Demo).
+| | |
+|---|---|
+| **Gewichte eingefroren** | Alle Gewinne kommen vom System *um* das Modell |
+| **Blinde Auswahl** | Improver sieht den Judge nicht — kein GT-Leak |
+| **Go-nativ** | `BenchmarkAdapter`-Seams, Single-Binary-CLIs, Tests in Sekunden |
+| **Zwei Rekursionsmodi** | Parallel (`agg`) exploriert · sequenziell (`seq`) vertieft |
+| **Explizite Budgets** | `R=4k` Rollouts · `P=3k` Improver-Sessions |
+| **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · Offline-Demo |
 
 ## Architektur
 

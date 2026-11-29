@@ -74,12 +74,14 @@ fixes ; deux boucles imbriquées améliorent le harness — la même méthode qu
 
 ## Pourquoi Sculpt
 
-- **Poids gelés** — tous les gains viennent du système autour du modèle.
-- **Le juge ne fuit pas vers l'improver** — la sélection est aveugle à la vérité terrain.
-- **Natif Go** — seams typés, tests rapides, CLIs mono-binaire.
-- Récursion **parallèle et séquentielle** (`agg` / `seq`) avec budgets `R=4k` / `P=3k`.
-- **Auto-évolution mesurable** — juge base vs refined, rapporte Δ en points de pourcentage.
-- **Adapters prêts** — JobBench, LAB, WorkBuddy-Bench (+ demo offline).
+| | |
+|---|---|
+| **Poids gelés** | Tous les gains viennent du système *autour* du modèle |
+| **Sélection aveugle** | L'improver ne voit pas le juge — pas de fuite GT |
+| **Natif Go** | Seams `BenchmarkAdapter`, CLIs mono-binaire, tests en secondes |
+| **Deux modes de récursion** | Parallèle (`agg`) explore · séquentiel (`seq`) approfondit |
+| **Budgets explicites** | `R=4k` rollouts · `P=3k` improver sessions |
+| **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · demo offline |
 
 ## Architecture
 
