@@ -38,6 +38,7 @@ Latest release: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.
 | [RELEASING.md](RELEASING.md) | Cut a SemVer tag |
 | [../CHANGELOG.md](../CHANGELOG.md) | What shipped |
 | [../SUPPORT.md](../SUPPORT.md) | Issues vs Discussions |
+| [../SECURITY.md](../SECURITY.md) | Private vulnerability reports ([advisory form](https://github.com/linuslin-cto/Sculpt/security/advisories/new)) |
 | [../CONTRIBUTING.md](../CONTRIBUTING.md) · [../MAINTAINERS.md](../MAINTAINERS.md) | Contribute / maintain |
 
 Local CI: [`scripts/ci-local.sh`](../scripts/ci-local.sh) / [`.ps1`](../scripts/ci-local.ps1) · `make ci-local`.

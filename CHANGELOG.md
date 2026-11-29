@@ -17,7 +17,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Discussions badge + issue-template contact link for Q&A
 - [docs/README.md](docs/README.md) documentation index / reading order (hero **Docs** · **i18n** links; 60-second start)
 - Hero language label `Português (BR)` aligned with the i18n table
-- SECURITY.md prefers GitHub private advisories; issue-template / SUPPORT / CoC / MAINTAINERS link the advisory form
+- SECURITY.md prefers GitHub private advisories; issue-template / SUPPORT / CoC / MAINTAINERS / CONTRIBUTING / FAQ / docs index link the advisory form
 
 ## [0.1.0] - 2026-11-29
 

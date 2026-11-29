@@ -69,8 +69,9 @@ Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Security
 
-See [SECURITY.md](SECURITY.md) for private vulnerability reporting. Never paste
-secrets into issues or PRs.
+See [SECURITY.md](SECURITY.md) or open a
+[private advisory](https://github.com/linuslin-cto/Sculpt/security/advisories/new).
+Never paste secrets into issues or PRs.
 
 ## Maintainers
 
