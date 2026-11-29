@@ -328,7 +328,7 @@ Cada CLI admite `--help` para flags y semántica de reanudación.
 
 Targets de conveniencia (GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local`.
 
-Ruta sin claves: [Prueba](#prueba) · [SUPPORT · Offline first](SUPPORT.md#offline-first).
+Ruta sin claves: `make self-evolution` · [Prueba](#prueba) · [SUPPORT · Offline first](SUPPORT.md#offline-first).
 
 ## Benchmarks
 

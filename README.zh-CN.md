@@ -321,7 +321,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 便捷目标（GNU Make）：`make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local`。
 
-零 Key 路径：[实证](#实证) · [SUPPORT · 离线优先](SUPPORT.md#offline-first)。
+零 Key 路径：`make self-evolution` · [实证](#实证) · [SUPPORT · 离线优先](SUPPORT.md#offline-first)。
 
 ## 基准
 
