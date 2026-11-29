@@ -12,3 +12,5 @@
 
 Pull requests are welcome. Prefer focused changes and the local CI gate
 (`scripts/ci-local.sh` / `scripts/ci-local.ps1` or `make ci-local`).
+
+Cutting a release: follow [docs/RELEASING.md](docs/RELEASING.md).

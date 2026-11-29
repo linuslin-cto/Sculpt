@@ -116,6 +116,7 @@ Expected offline Δ: **base 0% → refined 100% (+100 pt)**. See [EVAL.md](EVAL.
 
 - [FAQ.md](FAQ.md) — first-hour questions
 - [ROADMAP.md](ROADMAP.md) — near-term priorities
+- [RELEASING.md](RELEASING.md) — cut a tagged release
 - [API_CONTRACT.md](API_CONTRACT.md) — runtime invariants
 - [EVAL.md](EVAL.md) — judge / report pipeline
 - [i18n/README.md](i18n/README.md) — documentation locales
