@@ -448,6 +448,8 @@ Status führt dies als **Mehrsprachige READMEs · 8 Locales** · **Architektur-M
 
 ## Verwandtes
 
+Methode: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · Docs: [docs/README.md](docs/README.md).
+
 - Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local`
 - Methoden-Forschung: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)

@@ -447,6 +447,8 @@ Status는 **다국어 README · 8 locales** · **아키텍처 Mermaid (×4)** ·
 
 ## 관련
 
+방법: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · docs: [docs/README.md](docs/README.md).
+
 - Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local`
 - 방법 연구: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
