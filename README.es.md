@@ -287,8 +287,8 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 **Requisitos**
 
 - Go **1.22+**
-- Python **3.x** en `PATH` (el demo materializa `scripts/summarize.py` **dentro del harness de cada run**, no en la raíz del repo)
-- Ruta live opcional: OpenCode o Codex, datasets, `SCULPT_*` / keys de proveedor
+- Python **3.x** en `PATH` (el demo materializa `scripts/summarize.py` **dentro del harness de cada run**, no en la raíz del repo · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy))
+- Ruta live opcional: OpenCode o Codex, datasets, `SCULPT_*` / keys de proveedor · [SETUP](docs/SETUP.md)
 
 Ver [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first). Copia [`.env.example`](.env.example) → `.env` — nunca commits de secretos.
 
