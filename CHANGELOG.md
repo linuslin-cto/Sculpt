@@ -2,9 +2,17 @@
 
 All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
-and this project follows [Semantic Versioning](https://semver.org/) once tagged releases start.
+and this project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
+
+### Added
+
+- (none yet)
+
+## [0.1.0] - 2026-11-29
+
+First public tagged release of Sculpt on GitHub.
 
 ### Added
 
@@ -18,12 +26,9 @@ and this project follows [Semantic Versioning](https://semver.org/) once tagged 
 - Expanded `.env.example` aligned with `docs/SETUP.md` (provider keys + optional `SCULPT_*`)
 - Dependabot (`.github/dependabot.yml`) for Go modules and GitHub Actions
 - [docs/FAQ.md](docs/FAQ.md) / [docs/FAQ.zh-CN.md](docs/FAQ.zh-CN.md) for first-hour questions; SETUP/EVAL/API_CONTRACT cross-link FAQ
-- `Makefile` shortcuts (`test`, `self-evolution`, `demo`, `check`, `help`, `fmt` via `go fmt`, `vet`) and `.editorconfig`
+- `Makefile` shortcuts (`test`, `self-evolution`, `demo`, `check`, `help`, `fmt` via `go fmt`, `vet`, `ci-local`) and `.editorconfig`
 - [docs/ROADMAP.md](docs/ROADMAP.md) for near-term docs / CI / product priorities
-- Document local CI equivalent (`go fmt` · `go vet` · tests) in CONTRIBUTING / FAQ while Actions publish awaits `workflow` scope
-- `scripts/ci-local.sh` / `scripts/ci-local.ps1` and `make ci-local` for one-shot local gates
-- Status tables note local CI ready vs Actions awaiting `workflow` scope
-- [scripts/README.md](scripts/README.md) clarifying repo `scripts/` vs harness-local `summarize.py`
+- Local CI scripts: `scripts/ci-local.sh` / `scripts/ci-local.ps1` (+ [scripts/README.md](scripts/README.md))
 - Go module path `github.com/linuslin-cto/Sculpt` with `go install …@latest` docs
 - Offline self-evolution demo and dual-track eval notes (deterministic + live DeepSeek smoke)
 
@@ -32,7 +37,14 @@ and this project follows [Semantic Versioning](https://semver.org/) once tagged 
 - pkg.go.dev reference badges after module retarget
 - Go language version pinned to **1.22** in `go.mod` for broader install support
 
+### Known gaps
+
+- GitHub Actions workflow publish still needs a token with `workflow` scope
+- Live benches need substrate checkouts + credentials
+
 ## Notes
 
-- Tagged releases will appear here as `[x.y.z]` sections with compare links.
 - Method paper: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) (Harness²).
+
+[Unreleased]: https://github.com/linuslin-cto/Sculpt/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0

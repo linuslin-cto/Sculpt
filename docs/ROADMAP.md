@@ -8,7 +8,7 @@ Near-term priorities for Sculpt (not a commitment schedule).
 - [x] Community health files (`SUPPORT`, `SECURITY`, `CODE_OF_CONDUCT`, `CHANGELOG`, `NOTICE`)
 - [x] FAQ (EN / zh-CN)
 - [ ] Additional FAQ locales as translators land
-- [ ] First tagged release + Changelog `[x.y.z]` section
+- [x] First tagged release + Changelog `[0.1.0]` section
 
 ## CI & packaging
 
