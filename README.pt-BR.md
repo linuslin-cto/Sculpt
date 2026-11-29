@@ -261,7 +261,7 @@ Picos do paper em benches live (alvos qualitativos, não gates de CI): WorkBuddy
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled |
 | Cite this repository (`CITATION.cff`) | ✅ Ready |
 | READMEs multilíngues | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
-| Mermaid de arquitetura (×4) | ✅ PPC · modes · packages · c1–c8 |
+| Mermaid de arquitetura (×4) | ✅ PPC · modes · packages · c1–c8 · [Arquitetura](#arquitetura) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · política de segurança | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
 | GitHub Actions workflow | ⏳ Aguarda escopo `workflow` do token |

@@ -260,7 +260,7 @@ make self-evolution
 | Dependabot（gomod / Actions / security updates） | ✅ Enabled |
 | Cite this repository（`CITATION.cff`） | ✅ Ready |
 | 多言語 README | ✅ 8 locales（[i18n](docs/i18n/README.md)） |
-| アーキテクチャ Mermaid（×4） | ✅ PPC · modes · packages · c1–c8 |
+| アーキテクチャ Mermaid（×4） | ✅ PPC · modes · packages · c1–c8 · [アーキテクチャ](#アーキテクチャ) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · セキュリティ方針 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
 | GitHub Actions workflow | ⏳ token の `workflow` scope 待ち |
