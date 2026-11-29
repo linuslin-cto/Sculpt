@@ -25,6 +25,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Makefile `help`: Offline-first tip; NOTICE SPDX `Apache-2.0`
 - RELEASING step 1: Local CI includes Offline-first +100 pt gate
 - scripts/README: `make help` · `self-evolution` · `ci-local` pointers
+- FAQ Offline-first snippet: `make help` · `make ci-local`
 - Status: Discussions · SECURITY · CITATION.cff · 8 locales · Mermaid ×4 · Dependabot · release · local CI
 - Why-teams Offline-first / +100 pt; SPDX `Apache-2.0`; Make targets (`self-evolution` · `demo` · `check` · `ci-local`)
 - Mermaid ×4 captions: PPC budgets → Proof · `--modes`/`agg`/`seq` ↔ FAQ · packages → Layout/`go.mod` · c1–c8 → `core/tree`
