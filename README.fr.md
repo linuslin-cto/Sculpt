@@ -97,6 +97,8 @@ fixes ; deux boucles imbriquées améliorent le harness — la même méthode qu
 | Prompts seuls | Non | Faible — fragile, sans mémoire |
 | **Sculpt harnessing** | **Non** | **Recycle l'évidence dans une library de domaine** |
 
+Colonne harnessing, offline : [Preuve](#preuve) · **+100 pt** sans toucher les poids.
+
 ## Pourquoi Sculpt
 
 | Capacité | Pourquoi ça compte |
@@ -200,7 +202,7 @@ flowchart LR
   C --- T --- O
 ```
 
-Implémenté sous `core/tree` — voir [Layout](#layout).
+Implémenté sous `core/tree` — voir [Layout](#layout) · surface méthode c1–c8 · [EVAL](docs/EVAL.md).
 
 ## Sommaire
 

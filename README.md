@@ -94,6 +94,8 @@ typed seams, fast tests, resume-safe CLIs, and a measurable base → refined **�
 | Prompt-only edits | No | Low — but brittle, no memory |
 | **Sculpt harnessing** | **No** | **Recycle evidence into a domain library** |
 
+Harnessing column, offline: [Proof](#proof) · **+100 pt** without touching weights.
+
 ## Why teams pick Sculpt
 
 | Capability | Why it matters |
@@ -197,7 +199,7 @@ flowchart LR
   C --- T --- O
 ```
 
-Implemented under `core/tree` — see [Layout](#layout).
+Implemented under `core/tree` — see [Layout](#layout) · method surface c1–c8 · [EVAL](docs/EVAL.md).
 
 ## Contents
 

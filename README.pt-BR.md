@@ -97,6 +97,8 @@ e melhora o harness com dois loops aninhados — o mesmo método de
 | Só prompts | Não | Baixo — frágil, sem memória |
 | **Sculpt harnessing** | **Não** | **Recicla evidência numa library de domínio** |
 
+Coluna harnessing, offline: [Prova](#prova) · **+100 pt** sem tocar nos pesos.
+
 ## Por que Sculpt
 
 | Capacidade | Por que importa |
@@ -200,7 +202,7 @@ flowchart LR
   C --- T --- O
 ```
 
-Implementado em `core/tree` — veja [Layout](#layout).
+Implementado em `core/tree` — veja [Layout](#layout) · superfície do método c1–c8 · [EVAL](docs/EVAL.md).
 
 ## Conteúdo
 

@@ -97,6 +97,8 @@ fix; zwei verschachtelte Schleifen verbessern das Harness — dieselbe Methode w
 | Nur Prompts | Nein | Niedrig — spröde, kein Memory |
 | **Sculpt-Harnessing** | **Nein** | **Evidenz in Domain-Library wiederverwenden** |
 
+Harnessing-Spalte offline: [Nachweis](#nachweis) · **+100 pt** ohne Gewichtsanpassung.
+
 ## Warum Sculpt
 
 | Fähigkeit | Warum es zählt |
@@ -200,7 +202,7 @@ flowchart LR
   C --- T --- O
 ```
 
-Umgesetzt unter `core/tree` — siehe [Layout](#layout).
+Umgesetzt unter `core/tree` — siehe [Layout](#layout) · Methodenfläche c1–c8 · [EVAL](docs/EVAL.md).
 
 ## Inhalt
 

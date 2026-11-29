@@ -97,6 +97,8 @@ y mejora el harness con dos bucles anidados — el mismo método que
 | Solo prompts | No | Bajo — frágil, sin memoria |
 | **Sculpt harnessing** | **No** | **Recicla evidencia en una library de dominio** |
 
+Columna harnessing, offline: [Prueba](#prueba) · **+100 pt** sin tocar pesos.
+
 ## Por qué Sculpt
 
 | Capacidad | Por qué importa |
@@ -200,7 +202,7 @@ flowchart LR
   C --- T --- O
 ```
 
-Implementado en `core/tree` — ver [Layout](#layout).
+Implementado en `core/tree` — ver [Layout](#layout) · superficie del método c1–c8 · [EVAL](docs/EVAL.md).
 
 ## Contenidos
 
