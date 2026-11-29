@@ -445,12 +445,12 @@ GitHub 「Cite this repository」는 [CITATION.cff](CITATION.cff).
 
 ## 커뮤니티
 
-Sculpt가 도움이 되었다면 [⭐ Star](https://github.com/linuslin-cto/Sculpt) 해 주시고, 버그/아이디어는 [Issues](https://github.com/linuslin-cto/Sculpt/issues), 질문은 [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) ([SUPPORT.md](SUPPORT.md)). 번역은 [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md). 보안 보고: [SECURITY.md](SECURITY.md) (private advisory — 공개 이슈 금지).
+Sculpt가 도움이 되었다면 [⭐ Star](https://github.com/linuslin-cto/Sculpt) 해 주시고, 버그/아이디어는 [Issues](https://github.com/linuslin-cto/Sculpt/issues), 질문은 [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) ([SUPPORT.md](SUPPORT.md) · [Offline first](SUPPORT.md#offline-first)). 번역은 [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md). 보안 보고: [SECURITY.md](SECURITY.md) (private advisory — 공개 이슈 금지).
 
 ## 기여
 
 [CONTRIBUTING.md](CONTRIBUTING.md) 참고. 번역은 [docs/i18n/README.md](docs/i18n/README.md).
-PR 전: `bash scripts/ci-local.sh` 또는 `powershell -File scripts/ci-local.ps1` (또는 `make ci-local`).
+첫 시간: [Offline first](SUPPORT.md#offline-first). PR 전: `bash scripts/ci-local.sh` 또는 `powershell -File scripts/ci-local.ps1` (또는 `make ci-local`).
 
 ## 라이선스
 

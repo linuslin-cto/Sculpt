@@ -440,12 +440,12 @@ GitHub「Cite this repository」见 [CITATION.cff](CITATION.cff)。
 
 ## 社区
 
-若 Sculpt 对你的智能体栈有帮助，欢迎 [⭐ Star](https://github.com/linuslin-cto/Sculpt)；缺陷/想法用 [Issues](https://github.com/linuslin-cto/Sculpt/issues)，提问用 [Discussions](https://github.com/linuslin-cto/Sculpt/discussions)（见 [SUPPORT.md](SUPPORT.md)）。翻译贡献见 [docs/i18n](docs/i18n/README.md)。维护者：[MAINTAINERS.md](MAINTAINERS.md)。安全报告：[SECURITY.md](SECURITY.md)（私密 advisory，勿开公开 Issue）。
+若 Sculpt 对你的智能体栈有帮助，欢迎 [⭐ Star](https://github.com/linuslin-cto/Sculpt)；缺陷/想法用 [Issues](https://github.com/linuslin-cto/Sculpt/issues)，提问用 [Discussions](https://github.com/linuslin-cto/Sculpt/discussions)（见 [SUPPORT.md](SUPPORT.md) · [离线优先](SUPPORT.md#offline-first)）。翻译贡献见 [docs/i18n](docs/i18n/README.md)。维护者：[MAINTAINERS.md](MAINTAINERS.md)。安全报告：[SECURITY.md](SECURITY.md)（私密 advisory，勿开公开 Issue）。
 
 ## 贡献
 
 见 [CONTRIBUTING.md](CONTRIBUTING.md)。文档翻译请遵循 [docs/i18n/README.md](docs/i18n/README.md)。
-提 PR 前：`bash scripts/ci-local.sh` 或 `powershell -File scripts/ci-local.ps1`（或 `make ci-local`）。
+第一小时：[离线优先](SUPPORT.md#offline-first)。提 PR 前：`bash scripts/ci-local.sh` 或 `powershell -File scripts/ci-local.ps1`（或 `make ci-local`）。
 
 ## 许可证
 

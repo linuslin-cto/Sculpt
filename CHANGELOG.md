@@ -27,6 +27,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Mermaid parallel/seq: caption with `--modes` · `agg`/`seq` · FAQ Parallel vs sequential (FAQ ↔ Architecture)
 - Mermaid package map: caption → Layout + `go.mod`
 - Mermaid E2E budget line → Proof; c1–c8 caption → `core/tree` + Layout
+- Community / Contributing: Offline-first first-hour; scripts/README self-evolution → SUPPORT + Proof
 
 #### Community & security
 
