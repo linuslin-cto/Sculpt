@@ -459,6 +459,8 @@ Methode: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · Docs: [docs/REA
 
 ## Zitation
 
+Maschinenlesbar: [CITATION.cff](CITATION.cff) · Notizen: [docs/papers](docs/papers/).
+
 Paper-Notes: [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
 GitHub „Cite this repository“ nutzt [CITATION.cff](CITATION.cff).
 
