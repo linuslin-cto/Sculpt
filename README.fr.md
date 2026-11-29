@@ -316,7 +316,7 @@ Voir [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolutio
 
 ## Démarrage rapide
 
-Chemin zéro clé : [Preuve](#preuve) · [Offline first](SUPPORT.md#offline-first).
+Chemin zéro clé : [Preuve](#preuve) · [Offline first](SUPPORT.md#offline-first) · live : [SETUP](docs/SETUP.md).
 
 ```bash
 # Propose–Probe–Compose déterministe (sans credentials)

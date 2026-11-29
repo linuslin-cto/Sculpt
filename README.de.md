@@ -316,7 +316,7 @@ Siehe [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evoluti
 
 ## Schnellstart
 
-Null-Key-Pfad: [Nachweis](#nachweis) · [Offline first](SUPPORT.md#offline-first).
+Null-Key-Pfad: [Nachweis](#nachweis) · [Offline first](SUPPORT.md#offline-first) · live: [SETUP](docs/SETUP.md).
 
 ```bash
 # Deterministisches Propose–Probe–Compose (keine Credentials)

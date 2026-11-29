@@ -316,7 +316,7 @@ Veja [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolutio
 
 ## Início rápido
 
-Caminho zero-key: [Prova](#prova) · [Offline first](SUPPORT.md#offline-first).
+Caminho zero-key: [Prova](#prova) · [Offline first](SUPPORT.md#offline-first) · live: [SETUP](docs/SETUP.md).
 
 ```bash
 # Propose–Probe–Compose determinístico (sem credenciais)

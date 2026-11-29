@@ -309,7 +309,7 @@ See [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution
 
 ## Quick start
 
-Zero-key path: [Proof](#proof) · [Offline first](SUPPORT.md#offline-first).
+Zero-key path: [Proof](#proof) · [Offline first](SUPPORT.md#offline-first) · live: [SETUP](docs/SETUP.md).
 
 ```bash
 # Deterministic Propose–Probe–Compose (no credentials)

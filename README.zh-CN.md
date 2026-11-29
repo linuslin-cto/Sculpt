@@ -309,7 +309,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
 ## 快速开始
 
-零 Key 路径：[实证](#实证) · [离线优先](SUPPORT.md#offline-first)。
+零 Key 路径：[实证](#实证) · [离线优先](SUPPORT.md#offline-first) · 线上：[SETUP](docs/SETUP.zh-CN.md)。
 
 ```bash
 # 确定性 Propose–Probe–Compose（无需凭证）

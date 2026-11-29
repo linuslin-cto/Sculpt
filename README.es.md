@@ -316,7 +316,7 @@ Ver [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution
 
 ## Inicio rápido
 
-Ruta sin keys: [Prueba](#prueba) · [Offline first](SUPPORT.md#offline-first).
+Ruta sin keys: [Prueba](#prueba) · [Offline first](SUPPORT.md#offline-first) · live: [SETUP](docs/SETUP.md).
 
 ```bash
 # Propose–Probe–Compose determinista (sin credenciales)
