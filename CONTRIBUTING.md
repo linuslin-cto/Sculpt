@@ -53,6 +53,10 @@ artifacts under `runs/`.
 - For live-bench work, say which substrate (`oc` / `cx`) and whether credentials
   were required (never paste secrets).
 
+## Code of conduct
+
+Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+
 ## Security
 
 See [SECURITY.md](SECURITY.md) for private vulnerability reporting. Never paste
