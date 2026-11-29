@@ -40,7 +40,7 @@ Diagram: [README · Parallel explores · sequential deepens](../README.md#parall
 
 ## Why won’t CI run on my fork’s Actions?
 
-Workflows under `.github/workflows/` may be local-only until the publishing token has the `workflow` scope. Run the same gates locally:
+Workflows under `.github/workflows/` may be local-only until the publishing token has the `workflow` scope ([ROADMAP](ROADMAP.md)). Run the same gates locally ([scripts/README.md](../scripts/README.md)):
 
 ```bash
 make ci-local

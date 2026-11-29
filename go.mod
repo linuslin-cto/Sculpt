@@ -1,3 +1,4 @@
+// Sculpt — recursive agent harnessing in Go. Offline: make self-evolution · docs/README.md
 module github.com/linuslin-cto/Sculpt
 
 go 1.22
