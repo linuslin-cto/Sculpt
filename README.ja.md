@@ -75,7 +75,7 @@
 [Harness²](https://github.com/google-research/harness2)
 （[論文](https://arxiv.org/abs/2610.14224)）と同じ方法です。
 
-| レベル | 何が起きるか |
+| レベル · [アーキテクチャ](#アーキテクチャ) | 何が起きるか |
 |--------|----------------|
 | **タスク** | 対照的な **Propose → Probe → Compose**：同一タスクで編集・プローブ・合成 — 改善ループに**真値フィードバックなし** · [アーキテクチャ](#アーキテクチャ) · [Blind selection](docs/API_CONTRACT.md#blind-selection) |
 | **ハーネス化** | 採用ハーネスと根拠付き教訓をドメイン別 **library** に残し、次タスクを導く · [Library](docs/API_CONTRACT.md#library) |

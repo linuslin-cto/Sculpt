@@ -76,7 +76,7 @@ fixes ; deux boucles imbriquées améliorent le harness — la même méthode qu
 [Harness²](https://github.com/google-research/harness2)
 ([paper](https://arxiv.org/abs/2610.14224)).
 
-| Niveau | Ce qui se passe |
+| Niveau · [Architecture](#architecture) | Ce qui se passe |
 |--------|-----------------|
 | **Tâche** | **Propose → Probe → Compose** contrastif sur la *même* tâche — **sans feedback de vérité terrain** dans l'improver · [Architecture](#architecture) · [Blind selection](docs/API_CONTRACT.md#blind-selection) |
 | **Harnessing** | Persiste le harness adopté + leçons étayées dans une **library** par domaine · [Library](docs/API_CONTRACT.md#library) |

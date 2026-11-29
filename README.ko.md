@@ -75,7 +75,7 @@
 [Harness²](https://github.com/google-research/harness2)
 ([논문](https://arxiv.org/abs/2610.14224))와 같은 방법입니다.
 
-| 수준 | 무엇이 일어나는가 |
+| 수준 · [아키텍처](#아키텍처) | 무엇이 일어나는가 |
 |------|-------------------|
 | **과제** | 대조적 **Propose → Probe → Compose**: *같은* 과제에서 편집·탐침·합성 — 개선 루프에 **정답 피드백 없음** · [아키텍처](#아키텍처) · [Blind selection](docs/API_CONTRACT.md#blind-selection) |
 | **하네싱** | 채택된 하네스와 근거 있는 교훈을 도메인별 **library**에 남겨 다음 과제를 안내 · [Library](docs/API_CONTRACT.md#library) |

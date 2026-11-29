@@ -73,7 +73,7 @@ prompts, tools, memory, skills, scripts, orchestration · [Architecture](#archit
 **recursive agent harnessing** ([paper](https://arxiv.org/abs/2610.14224)) to Go:
 typed seams, fast tests, resume-safe CLIs, and a measurable base → refined **Δ** · [Proof](#proof) · [EVAL](docs/EVAL.md) · [Quick start](#quick-start).
 
-| Level | What happens |
+| Level · [Architecture](#architecture) | What happens |
 |-------|----------------|
 | **Task** | Contrastive **Propose → Probe → Compose** on the *same* task — **no ground-truth feedback** in the improver loop · [Architecture](#architecture) · [Blind selection](docs/API_CONTRACT.md#blind-selection) |
 | **Harnessing** | Persist adopted harness + evidence-backed lessons in a per-domain **library** that guides the next task · [Library](docs/API_CONTRACT.md#library) |
