@@ -1,6 +1,6 @@
 # Scripts
 
-Prefer `make ci-local` before a PR · [CONTRIBUTING](../CONTRIBUTING.md) · Offline: `make self-evolution`.
+Prefer `make ci-local` before a PR · [CONTRIBUTING](../CONTRIBUTING.md) · Offline: `make self-evolution` · [papers](../docs/papers/README.md).
 
 Helper scripts that are **not** part of the demo harness tree
 (`scripts/summarize.py` is materialized per-run under `runs/.../harness/`).
