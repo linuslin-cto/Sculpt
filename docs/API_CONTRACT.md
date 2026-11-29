@@ -1,8 +1,8 @@
-# Sculpt API contract
+﻿# Sculpt API contract
 
 [English](API_CONTRACT.md) · [简体中文](API_CONTRACT.zh-CN.md)
 
-Runtime invariants (`R=4k`/`P=3k`, resume, library). Offline proof: `make self-evolution` · [EVAL](EVAL.md) · [FAQ](FAQ.md) · [papers](papers/README.md).
+Runtime invariants (`R=4k`/`P=3k`, resume, library). Offline proof: `make self-evolution` · [EVAL](EVAL.md) · [FAQ](FAQ.md) · [papers](papers/README.md) · [Sculpt ↔ Harness²](papers/README.md#sculpt--harness²).
 
 Critical invariants for the Go framework (aligned with the recursive harnessing method):
 

@@ -278,7 +278,7 @@ Local gate: `make ci-local` · [scripts/README](scripts/README.md) · [Offline f
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Ready · [Citation](#citation) |
 | Multilingual READMEs | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
-| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) | · [Status](#status) · [Architecture](#architecture) · [Proof](#proof)
+| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) | · [Status](#status) · [Architecture](#architecture) · [Proof](#proof)
 | Architecture Mermaid (×4) | ✅ PPC · modes · packages · c1–c8 · [Architecture](#architecture) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · security policy | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |

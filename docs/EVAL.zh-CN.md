@@ -1,8 +1,8 @@
-# 评测与自进化计分
+﻿# 评测与自进化计分
 
 [English](EVAL.md) · [简体中文](EVAL.zh-CN.md)
 
-判分 → 报告 → Δ。离线契约：`make self-evolution`（+100 pt）· [Proof](../README.zh-CN.md#基准) · [FAQ](FAQ.zh-CN.md) · [论文笔记](papers/README.md)。
+判分 → 报告 → Δ。离线契约：`make self-evolution`（+100 pt）· [Proof](../README.zh-CN.md#基准) · [FAQ](FAQ.zh-CN.md) · [论文笔记](papers/README.md) · [Sculpt ↔ Harness²](papers/README.md#sculpt--harness²)。
 
 Sculpt 对齐上游实验管线：
 
@@ -32,7 +32,7 @@ Sculpt 对齐上游实验管线：
 
 ## 论文线上峰值（参考）
 
-方法论文报告的峰值（定性目标，不是 CI 门槛）：
+方法论文报告的峰值（定性目标，不是 CI 门槛）· 对照：[Sculpt ↔ Harness²](papers/README.md#sculpt--harness²)：
 
 | Bench | 相对 base 的峰值增益 |
 |-------|----------------------|
@@ -47,5 +47,6 @@ Sculpt 对齐上游实验管线：
 - [FAQ.zh-CN.md](FAQ.zh-CN.md) — 密钥、harness 内 `summarize.py`、预算
 - [SETUP.zh-CN.md](SETUP.zh-CN.md) — 安装与环境变量
 - [API_CONTRACT.zh-CN.md](API_CONTRACT.zh-CN.md) — 预算 / resume 不变量
+- [papers/README.md](papers/README.md) — 方法笔记 · [Sculpt ↔ Harness² 对照](papers/README.md#sculpt--harness²)
 - [SUPPORT · 离线优先](../SUPPORT.md#offline-first) — 零 Key +100 pt 路径
 - 架构 Mermaid：[README](../README.zh-CN.md#架构)
