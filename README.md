@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Sculpt the harness. Freeze the weights.</b><br/>
-  A Go framework for <i>recursive agent harnessing</i> — improve the system around a model, then remember what worked. Offline <b>+100 pt</b> with zero API keys.
+  A Go framework for <i>recursive agent harnessing</i> — improve the system around a model, then remember what worked. Offline <b>+100 pt</b> with zero API keys · <a href="#proof">Proof</a>.
 </p>
 
 <p align="center">

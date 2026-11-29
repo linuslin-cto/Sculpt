@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Esculpe el harness. Congela los pesos.</b><br/>
-  Un framework Go de <i>harnessing recursivo de agentes</i> — mejora el sistema alrededor del modelo y recuerda lo que funcionó. Offline <b>+100 pt</b> sin API keys.
+  Un framework Go de <i>harnessing recursivo de agentes</i> — mejora el sistema alrededor del modelo y recuerda lo que funcionó. Offline <b>+100 pt</b> sin API keys · <a href="#prueba">Prueba</a>.
 </p>
 
 <p align="center">

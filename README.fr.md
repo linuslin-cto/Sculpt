@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Sculptez le harness. Gelez les poids.</b><br/>
-  Un framework Go de <i>harnessing récursif d'agents</i> — affine le système autour du modèle, puis mémorise ce qui a marché. Offline <b>+100 pt</b> sans clé API.
+  Un framework Go de <i>harnessing récursif d'agents</i> — affine le système autour du modèle, puis mémorise ce qui a marché. Offline <b>+100 pt</b> sans clé API · <a href="#preuve">Preuve</a>.
 </p>
 
 <p align="center">
