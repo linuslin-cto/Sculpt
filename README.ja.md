@@ -287,7 +287,7 @@ make self-evolution
 
 ## インストール
 
-詳細: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md)。
+詳細: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · ターゲット: `make help` · [Makefile](Makefile)。
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git

@@ -288,7 +288,7 @@ Gate local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline f
 
 ## Instalação
 
-Guia completo: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md).
+Guia completo: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · targets: `make help` · [Makefile](Makefile).
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
