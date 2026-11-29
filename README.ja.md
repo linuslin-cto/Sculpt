@@ -454,3 +454,4 @@ Apache **2.0**（`Apache-2.0`）— [LICENSE](LICENSE) · [NOTICE](NOTICE)。
 
 Sculpt は公開研究に着想を得た独立のオープンソースプロジェクトです。
 Google の公式製品ではなく、Google Research との提携もありません。
+[NOTICE](NOTICE) と [LICENSE](LICENSE)（`Apache-2.0`）を参照。

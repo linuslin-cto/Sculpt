@@ -17,6 +17,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Layout: linked `go.mod` · `Makefile` · `.editorconfig` · `.gitattributes` · `.env.example` · `CITATION.cff` · `docs/` · `.github/` (CODEOWNERS); Community meta + LICENSE; `runs/`
 - Docs index / SETUP / EVAL / FAQ / API_CONTRACT / RELEASING / i18n style / SUPPORT translations (8 locales) / CONTRIBUTING (`ci-local`, CODEOWNERS, `.editorconfig`)
 - `go install` for five `cmd/sculpt*` CLIs; `@v0.1.0` pin; Related → release · pkg.go.dev · arXiv homepage
+- Disclaimer sections point at NOTICE · LICENSE (`Apache-2.0`)
 
 #### Community & security
 

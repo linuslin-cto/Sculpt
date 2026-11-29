@@ -449,3 +449,4 @@ Apache **2.0**（`Apache-2.0`）—— 见 [LICENSE](LICENSE) · [NOTICE](NOTICE
 
 Sculpt 是受已发表研究启发的独立开源项目。
 它**不是** Google 官方产品，亦与 Google Research 无隶属关系。
+见 [NOTICE](NOTICE) 与 [LICENSE](LICENSE)（`Apache-2.0`）。

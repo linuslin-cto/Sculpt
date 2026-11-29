@@ -455,3 +455,4 @@ Der [harness2](https://github.com/google-research/harness2)-Forschungsbaum wird 
 
 Sculpt ist ein unabhängiges Open-Source-Projekt, inspiriert von veröffentlichter Forschung.
 Es ist **kein** offizielles Google-Produkt und nicht mit Google Research affiliert.
+Siehe [NOTICE](NOTICE) und [LICENSE](LICENSE) (`Apache-2.0`).
