@@ -53,6 +53,11 @@ artifacts under `runs/`.
 - For live-bench work, say which substrate (`oc` / `cx`) and whether credentials
   were required (never paste secrets).
 
+## Security
+
+See [SECURITY.md](SECURITY.md) for private vulnerability reporting. Never paste
+secrets into issues or PRs.
+
 ## License
 
 By contributing, you agree that your contributions are licensed under the
