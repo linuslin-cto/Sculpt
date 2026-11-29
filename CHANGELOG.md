@@ -23,6 +23,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Proof: align paper-peak footer + link [SUPPORT · Offline first](SUPPORT.md#offline-first); SUPPORT Offline-first lists `make self-evolution` / `make demo`
 - FAQ / docs index: Offline-first ↔ SUPPORT + glossary cross-links
 - Install / EVAL / CONTRIBUTING: Offline-first SUPPORT pointer
+- Quick start CLI map: zero-key → Proof + SUPPORT; SETUP / ROADMAP Offline-first discoverability
 
 #### Community & security
 

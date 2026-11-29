@@ -314,6 +314,8 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 便利ターゲット（GNU Make）: `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local`。
 
+ゼロキー経路：[実証](#実証) · [SUPPORT · Offline first](SUPPORT.md#offline-first)。
+
 ## ベンチマーク
 
 | ベンチマーク | 別名 | 焦点 |

@@ -315,6 +315,8 @@ Chaque CLI accepte `--help` pour les flags et la sémantique de reprise.
 
 Cibles pratiques (GNU Make) : `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local`.
 
+Chemin sans clé : [Preuve](#preuve) · [SUPPORT · Offline first](SUPPORT.md#offline-first).
+
 ## Benchmarks
 
 | Benchmark | Alias | Focus |

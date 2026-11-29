@@ -308,6 +308,8 @@ Every CLI supports `--help` for flags and resume semantics.
 
 Convenience targets (GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local`.
 
+Zero-key path: [Proof](#proof) · [SUPPORT · Offline first](SUPPORT.md#offline-first).
+
 ## Benchmarks
 
 | Benchmark | Alias | Focus |
