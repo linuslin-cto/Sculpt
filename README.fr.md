@@ -391,7 +391,7 @@ Répétez la même commande pour **reprendre**. Utilisez une nouvelle racine de 
 | `core/ledger` | Identité `R=4k` / `P=3k` · [API contract](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | PPC parallèle + séquentielle · [Architecture](#architecture) |
 | `core/selection` | Choix aveugle + réflexion · [API contract](docs/API_CONTRACT.md#blind-selection) |
-| `core/schedule` | Namespaces · streams · domaines |
+| `core/schedule` | Namespaces · streams · domaines · [Architecture](#architecture) |
 | `core/library` | Store d'expérience par domaine · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Scores et Δ · [EVAL](docs/EVAL.md) |
 | `demo` | Adapter / proposer déterministe |

@@ -384,7 +384,7 @@ Repeat the same command to **resume**. Use a fresh output root when changing mod
 | `core/ledger` | `R=4k` / `P=3k` identity · [API contract](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | parallel + sequential PPC · [Architecture](#architecture) |
 | `core/selection` | Blind choice + reflection · [API contract](docs/API_CONTRACT.md#blind-selection) |
-| `core/schedule` | Namespaces · streams · domains |
+| `core/schedule` | Namespaces · streams · domains · [Architecture](#architecture) |
 | `core/library` | Per-domain experience store · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Scores and Δ · [EVAL](docs/EVAL.md) |
 | `demo` | Deterministic adapter / proposer |

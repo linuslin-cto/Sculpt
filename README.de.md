@@ -391,7 +391,7 @@ Denselben Befehl wiederholen zum **Fortsetzen**. Bei Modell- oder Task-Änderung
 | `core/ledger` | `R=4k` / `P=3k`-Identität · [API contract](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | Paralleles + sequenzielles PPC · [Architektur](#architektur) |
 | `core/selection` | Blinde Wahl + Reflection · [API contract](docs/API_CONTRACT.md#blind-selection) |
-| `core/schedule` | Namespaces · Streams · Domains |
+| `core/schedule` | Namespaces · Streams · Domains · [Architektur](#architektur) |
 | `core/library` | Domainweise Experience-Store · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Scores und Δ · [EVAL](docs/EVAL.md) |
 | `demo` | Deterministischer Adapter / Proposer |

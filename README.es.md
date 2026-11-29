@@ -391,7 +391,7 @@ Repite el mismo comando para **reanudar**. Usa una raíz de salida nueva al camb
 | `core/ledger` | Identidad `R=4k` / `P=3k` · [API contract](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | PPC paralelo + secuencial · [Arquitectura](#arquitectura) |
 | `core/selection` | Elección ciega + reflexión · [API contract](docs/API_CONTRACT.md#blind-selection) |
-| `core/schedule` | Namespaces · streams · dominios |
+| `core/schedule` | Namespaces · streams · dominios · [Arquitectura](#arquitectura) |
 | `core/library` | Store de experiencia por dominio · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Scores y Δ · [EVAL](docs/EVAL.md) |
 | `demo` | Adapter / proposer determinista |
