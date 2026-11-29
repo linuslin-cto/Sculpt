@@ -250,6 +250,8 @@ Method-paper peaks on live benches (qualitative targets, not CI gates): WorkBudd
 
 ## Status
 
+Local gate: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first).
+
 | Area · [Proof](#proof) | State |
 |------|--------|
 | Offline demo + Propose–Probe–Compose | ✅ Ready · [Proof](#proof) |

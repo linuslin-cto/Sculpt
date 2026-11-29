@@ -253,6 +253,8 @@ Paper-Peaks auf Live-Benches (qualitative Ziele, keine CI-Gates): WorkBuddy **+1
 
 ## Status
 
+Lokales Gate: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first).
+
 | Bereich · [Nachweis](#nachweis) | Zustand |
 |---------|---------|
 | Offline-Demo + Propose–Probe–Compose | ✅ Ready · [Nachweis](#nachweis) |

@@ -253,6 +253,8 @@ Picos do paper em benches live (alvos qualitativos, não gates de CI): WorkBuddy
 
 ## Status
 
+Gate local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first).
+
 | Área · [Prova](#prova) | Estado |
 |------|--------|
 | Demo offline + Propose–Probe–Compose | ✅ Ready · [Prova](#prova) |

@@ -252,6 +252,8 @@ make self-evolution
 
 ## 상태
 
+로컬 게이트: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first).
+
 | 영역 · [실증](#실증) | 상태 |
 |------|------|
 | 오프라인 demo + Propose–Probe–Compose | ✅ Ready · [실증](#실증) |

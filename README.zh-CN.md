@@ -250,6 +250,8 @@ make self-evolution
 
 ## 状态
 
+本地门禁：`make ci-local` · [scripts/README](scripts/README.md) · [离线优先](SUPPORT.md#offline-first)。
+
 | 能力 · [实证](#实证) | 状态 |
 |------|------|
 | 离线 demo + Propose–Probe–Compose | ✅ 可用 · [实证](#实证) |

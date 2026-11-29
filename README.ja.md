@@ -252,6 +252,8 @@ make self-evolution
 
 ## ステータス
 
+ローカルゲート: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first)。
+
 | 領域 · [実証](#実証) | 状態 |
 |------|------|
 | オフライン demo + Propose–Probe–Compose | ✅ Ready · [実証](#実証) |
