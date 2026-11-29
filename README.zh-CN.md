@@ -181,7 +181,7 @@ Sculpt 读写并校验的装具表面（与方法论文对齐）：
 
 | 上下文 (c1–c4) | 工具环 (c5–c6) | 编排 (c7–c8) |
 |--------|--------|------|
-| c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins |
+| c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins · [布局](#布局) · [EVAL](docs/EVAL.zh-CN.md) |
 
 ```mermaid
 flowchart LR

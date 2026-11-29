@@ -181,7 +181,7 @@ The surface Sculpt reads, writes, and validates (aligned with the method paper):
 
 | Context (c1–c4) | Tool loop (c5–c6) | Orchestration (c7–c8) |
 |---------|-----------|---------------|
-| c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins |
+| c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins · [Layout](#layout) · [EVAL](docs/EVAL.md) |
 
 ```mermaid
 flowchart LR
