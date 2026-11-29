@@ -328,7 +328,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 各 CLI は `--help` でフラグと再開セマンティクスを確認できます · [SETUP](docs/SETUP.md) · [Resume](docs/API_CONTRACT.md#resume)。
 
-便利ターゲット（GNU Make）: `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local`。
+便利ターゲット（GNU Make）: `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [Local CI](scripts/README.md) · [実証](#実証)。
 
 ゼロキー経路：`make self-evolution` · [実証](#実証) · [SUPPORT · Offline first](SUPPORT.md#offline-first)。
 

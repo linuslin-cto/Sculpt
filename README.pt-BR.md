@@ -329,7 +329,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 Todo CLI aceita `--help` para flags e semântica de retomada · [SETUP](docs/SETUP.md) · [Resume](docs/API_CONTRACT.md#resume).
 
-Alvos práticos (GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local`.
+Alvos práticos (GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [Local CI](scripts/README.md) · [Prova](#prova).
 
 Caminho sem chaves: `make self-evolution` · [Prova](#prova) · [SUPPORT · Offline first](SUPPORT.md#offline-first).
 

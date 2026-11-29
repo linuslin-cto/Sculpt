@@ -329,7 +329,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 Chaque CLI accepte `--help` pour les flags et la sémantique de reprise · [SETUP](docs/SETUP.md) · [Resume](docs/API_CONTRACT.md#resume).
 
-Cibles pratiques (GNU Make) : `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local`.
+Cibles pratiques (GNU Make) : `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [Local CI](scripts/README.md) · [Preuve](#preuve).
 
 Chemin sans clé : `make self-evolution` · [Preuve](#preuve) · [SUPPORT · Offline first](SUPPORT.md#offline-first).
 
