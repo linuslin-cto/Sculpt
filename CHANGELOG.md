@@ -21,6 +21,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Internationalization sections note Status “8 locales” tracking; i18n style lists that beat
 - Glossary: Offline-first term (EN / zh-CN); Internationalization dual-links both glossaries
 - Proof: align paper-peak footer + link [SUPPORT · Offline first](SUPPORT.md#offline-first); SUPPORT Offline-first lists `make self-evolution` / `make demo`
+- FAQ / docs index: Offline-first ↔ SUPPORT + glossary cross-links
 
 #### Community & security
 

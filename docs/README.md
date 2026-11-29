@@ -20,8 +20,9 @@ Latest release: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.
 |-----|-----|
 | [../README.md](../README.md) | Product overview, Mermaid architecture, quick start |
 | [SETUP.md](SETUP.md) · [SETUP.zh-CN.md](SETUP.zh-CN.md) | Install, env, substrates |
-| [FAQ.md](FAQ.md) · [FAQ.zh-CN.md](FAQ.zh-CN.md) | First-hour questions (keys, `summarize.py`, CI) |
+| [FAQ.md](FAQ.md) · [FAQ.zh-CN.md](FAQ.zh-CN.md) | First-hour questions (keys, `summarize.py`, CI) · Offline-first |
 | [EVAL.md](EVAL.md) · [EVAL.zh-CN.md](EVAL.zh-CN.md) | Judge / report / +100 pt contract |
+| [../SUPPORT.md#offline-first](../SUPPORT.md#offline-first) | Zero-key path before live benches |
 
 ## Deepen
 
@@ -38,7 +39,7 @@ Latest release: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.
 | [ROADMAP.md](ROADMAP.md) | Near-term priorities |
 | [RELEASING.md](RELEASING.md) | Cut a SemVer tag |
 | [../CHANGELOG.md](../CHANGELOG.md) | What shipped |
-| [../SUPPORT.md](../SUPPORT.md) | Issues vs Discussions |
+| [../SUPPORT.md](../SUPPORT.md) | Issues vs Discussions · [Offline first](../SUPPORT.md#offline-first) |
 | [../SECURITY.md](../SECURITY.md) | Private vulnerability reports ([advisory form](https://github.com/linuslin-cto/Sculpt/security/advisories/new)) |
 | [../CONTRIBUTING.md](../CONTRIBUTING.md) · [../MAINTAINERS.md](../MAINTAINERS.md) · [CODEOWNERS](../.github/CODEOWNERS) | Contribute / maintain |
 
