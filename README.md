@@ -425,6 +425,8 @@ Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md).
 
 ## Internationalization
 
+Locales and translation rules: [docs/i18n](docs/i18n/README.md) · coverage: [Status](#status).
+
 | Locale · [i18n](docs/i18n/README.md) | Entry |
 |--------|--------|
 | English | [README.md](README.md) |

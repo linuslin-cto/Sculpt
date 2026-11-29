@@ -432,6 +432,8 @@ Raiz do módulo: [`go.mod`](go.mod) · contratos: [API](docs/API_CONTRACT.md).
 
 ## Internacionalização
 
+Locales e regras de tradução: [docs/i18n](docs/i18n/README.md) · cobertura: [Status](#status).
+
 | Locale · [i18n](docs/i18n/README.md) | Entrada |
 |--------|---------|
 | English | [README.md](README.md) |

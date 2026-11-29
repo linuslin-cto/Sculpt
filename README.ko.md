@@ -431,6 +431,8 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 국제화
 
+로케일과 번역 규칙: [docs/i18n](docs/i18n/README.md) · 범위: [상태](#상태).
+
 | 로케일 · [i18n](docs/i18n/README.md) | 진입점 |
 |--------|--------|
 | English | [README.md](README.md) |

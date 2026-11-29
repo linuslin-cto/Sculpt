@@ -431,6 +431,8 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## 国際化
 
+ロケールと翻訳ルール: [docs/i18n](docs/i18n/README.md) · カバレッジ: [ステータス](#ステータス)。
+
 | ロケール · [i18n](docs/i18n/README.md) | 入口 |
 |----------|------|
 | English | [README.md](README.md) |

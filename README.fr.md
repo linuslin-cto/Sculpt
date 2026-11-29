@@ -432,6 +432,8 @@ Racine du module : [`go.mod`](go.mod) · contrats : [API](docs/API_CONTRACT.md).
 
 ## Internationalisation
 
+Locales et règles de traduction : [docs/i18n](docs/i18n/README.md) · couverture : [État](#état).
+
 | Locale · [i18n](docs/i18n/README.md) | Entrée |
 |--------|--------|
 | English | [README.md](README.md) |
