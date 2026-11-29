@@ -31,9 +31,11 @@ Examples of unacceptable behavior include:
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the project maintainers (prefer private contact; see
-[SECURITY.md](SECURITY.md) for sensitive reports). All complaints will be
-reviewed and investigated promptly and fairly.
+reported to the project maintainers listed in [MAINTAINERS.md](MAINTAINERS.md)
+(prefer private GitHub contact). For security-sensitive reports, use
+[SECURITY.md](SECURITY.md) / [private advisories](https://github.com/linuslin-cto/Sculpt/security/advisories/new)
+instead of a public issue. All complaints will be reviewed and investigated
+promptly and fairly.
 
 ## Attribution
 

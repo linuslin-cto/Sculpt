@@ -7,7 +7,7 @@
 ## Contact
 
 - Bugs / features: [GitHub Issues](https://github.com/linuslin-cto/Sculpt/issues) (see [SUPPORT.md](SUPPORT.md))
-- Security: [SECURITY.md](SECURITY.md)
+- Security: [SECURITY.md](SECURITY.md) · [private advisories](https://github.com/linuslin-cto/Sculpt/security/advisories/new)
 - Conduct: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
 
 Pull requests are welcome. Prefer focused changes and the local CI gate

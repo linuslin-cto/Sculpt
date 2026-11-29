@@ -11,7 +11,7 @@
 | Translations | [docs/i18n/README.md](docs/i18n/README.md) |
 | Contributing | [CONTRIBUTING.md](CONTRIBUTING.md) |
 | Maintainers | [MAINTAINERS.md](MAINTAINERS.md) |
-| Security reports | [SECURITY.md](SECURITY.md) — **not** public issues |
+| Security reports | [SECURITY.md](SECURITY.md) · [private advisory](https://github.com/linuslin-cto/Sculpt/security/advisories/new) — **not** public issues |
 | Community norms | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) |
 
 ## Before opening an issue
