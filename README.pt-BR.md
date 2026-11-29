@@ -377,6 +377,7 @@ Repita o mesmo comando para **retomar**. Use uma nova raiz de saída ao mudar mo
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | Superfícies OpenCode / Codex |
 | `cmd/sculpt*` | CLIs |
+| `go.mod` | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | `scripts/` | Helpers de CI local — [scripts/README.md](scripts/README.md) |
 | Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) |
