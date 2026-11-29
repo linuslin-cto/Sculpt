@@ -49,7 +49,7 @@ Supporting docs for other locales may fall back to English until translated.
    <a href="README.es.md">Español</a> ·
    <a href="README.fr.md">Français</a> ·
    <a href="README.de.md">Deutsch</a> ·
-   <a href="README.pt-BR.md">Português</a> ·
+   <a href="README.pt-BR.md">Português (BR)</a> ·
    <a href="docs/README.md">Docs</a> · <a href="docs/i18n/README.md">i18n</a>
    ```
 4. Add a row to the table above and link from [README.md](../../README.md).

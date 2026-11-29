@@ -16,6 +16,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - GitHub Discussions enabled; Community / FAQ / SUPPORT route questions there
 - Discussions badge + issue-template contact link for Q&A
 - [docs/README.md](docs/README.md) documentation index / reading order (hero **Docs** · **i18n** links; 60-second start)
+- Hero language label `Português (BR)` aligned with the i18n table
 
 ## [0.1.0] - 2026-11-29
 
