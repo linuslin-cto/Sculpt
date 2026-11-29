@@ -241,7 +241,7 @@ flowchart LR
 
 ## 실증
 
-오프라인 재현: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first).
+오프라인 재현: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · 표: [벤치마크](#벤치마크).
 
 연구 데모 / 실험 가이드와 같은 평가 형태 · [실증](#실증) · [EVAL](docs/EVAL.md):
 

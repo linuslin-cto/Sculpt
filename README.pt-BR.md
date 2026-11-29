@@ -242,7 +242,7 @@ Hub de docs: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [Offline 
 
 ## Prova
 
-Reproduzir offline: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first).
+Reproduzir offline: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · tabelas: [Benchmarks](#benchmarks).
 
 Mesma forma de avaliação do demo / guia de experimentos da pesquisa · [Prova](#prova) · [EVAL](docs/EVAL.md):
 

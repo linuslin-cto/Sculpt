@@ -242,7 +242,7 @@ Implementado en `core/tree` — ver [Layout](#layout) · superficie del método 
 
 ## Prueba
 
-Reproducir offline: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first).
+Reproducir offline: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · tablas: [Benchmarks](#benchmarks).
 
 Misma forma de evaluación que el demo / guía de experimentos de la investigación · [Prueba](#prueba) · [EVAL](docs/EVAL.md):
 

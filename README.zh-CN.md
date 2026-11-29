@@ -239,7 +239,7 @@ flowchart LR
 
 ## 实证
 
-离线复现：`make self-evolution` · [EVAL](docs/EVAL.zh-CN.md) · [离线优先](SUPPORT.md#offline-first)。
+离线复现：`make self-evolution` · [EVAL](docs/EVAL.zh-CN.md) · [离线优先](SUPPORT.md#offline-first) · 表：[基准](#基准)。
 
 评测形态对齐研究 demo · [实证](#实证) · [EVAL](docs/EVAL.zh-CN.md)：
 

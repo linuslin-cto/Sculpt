@@ -242,7 +242,7 @@ Docs-Hub: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [Offline fir
 
 ## Nachweis
 
-Offline reproduzieren: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first).
+Offline reproduzieren: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · Tabellen: [Benchmarks](#benchmarks).
 
 Gleiche Evaluationsform wie Demo / Experiment-Guide der Forschung · [Nachweis](#nachweis) · [EVAL](docs/EVAL.md):
 

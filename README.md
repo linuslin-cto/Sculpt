@@ -239,7 +239,7 @@ Docs hub: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [Offline fir
 
 ## Proof
 
-Reproduce offline: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first).
+Reproduce offline: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · tables: [Benchmarks](#benchmarks).
 
 Same evaluation shape as the research demo · [Proof](#proof) · [EVAL](docs/EVAL.md):
 
