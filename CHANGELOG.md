@@ -33,6 +33,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - API_CONTRACT Related links: RELEASING · glossary · local CI
 - License sections show SPDX `Apache-2.0` id across README locales; docs index / i18n style updated
 - Status tables list `CITATION.cff` / Cite this repository
+- Package-map Mermaid includes `core/ledger` (linked from recursion + demo)
 
 ## [0.1.0] - 2026-11-29
 

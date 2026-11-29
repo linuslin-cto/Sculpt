@@ -150,12 +150,14 @@ flowchart TB
   REC --> PROP["core/proposer"]
   REC --> SEL["core/selection"]
   REC --> TREE["core/tree"]
+  REC --> LED["core/ledger"]
   SCH --> LIB["core/library"]
   CLI --> JUD["core/judge + eval + report"]
   SCH --> BENCH["benchmarks/*"]
   BENCH --> SUB["substrate<br/>OpenCode / Codex"]
   DEMO["demo"] --> SCH
   DEMO --> PROP
+  DEMO --> LED
 ```
 
 ### 8 つの編集可能コンポーネント
