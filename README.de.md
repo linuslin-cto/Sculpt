@@ -104,10 +104,10 @@ Harnessing-Spalte offline: [Nachweis](#nachweis) · **+100 pt** ohne Gewichtsanp
 | Fähigkeit | Warum es zählt |
 |-----------|----------------|
 | **Gewichte eingefroren** | Alle Gewinne kommen vom System *um* das Modell |
-| **Blinde Auswahl** | Improver sieht den Judge nicht — kein GT-Leak |
+| **Blinde Auswahl** | Improver sieht den Judge nicht — kein GT-Leak · `core/selection` · [Layout](#layout) |
 | **Go-nativ** | `BenchmarkAdapter`-Seams, Single-Binary-CLIs, Tests in Sekunden |
 | **Zwei Rekursionsmodi** | Parallel (`agg`) exploriert · sequenziell (`seq`) vertieft |
-| **Explizite Budgets** | `R=4k` Rollouts · `P=3k` Improver-Sessions |
+| **Explizite Budgets** | `R=4k` Rollouts · `P=3k` Improver-Sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [API](docs/API_CONTRACT.md) |
 | **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · Offline-Demo |
 | **Offline-first** | Beweist **+100 pt** ohne API-Keys (`make self-evolution`) |
 

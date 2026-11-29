@@ -104,10 +104,10 @@ Colonne harnessing, offline : [Preuve](#preuve) · **+100 pt** sans toucher les 
 | Capacité | Pourquoi ça compte |
 |----------|--------------------|
 | **Poids gelés** | Tous les gains viennent du système *autour* du modèle |
-| **Sélection aveugle** | L'improver ne voit pas le juge — pas de fuite GT |
+| **Sélection aveugle** | L'improver ne voit pas le juge — pas de fuite GT · `core/selection` · [Layout](#layout) |
 | **Natif Go** | Seams `BenchmarkAdapter`, CLIs mono-binaire, tests en secondes |
 | **Deux modes de récursion** | Parallèle (`agg`) explore · séquentiel (`seq`) approfondit |
-| **Budgets explicites** | `R=4k` rollouts · `P=3k` improver sessions |
+| **Budgets explicites** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [API](docs/API_CONTRACT.md) |
 | **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · demo offline |
 | **Offline-first** | Prouve **+100 pt** sans clé API (`make self-evolution`) |
 

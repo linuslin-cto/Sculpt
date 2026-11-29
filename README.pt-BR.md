@@ -104,10 +104,10 @@ Coluna harnessing, offline: [Prova](#prova) · **+100 pt** sem tocar nos pesos.
 | Capacidade | Por que importa |
 |------------|-----------------|
 | **Pesos congelados** | Todos os ganhos vêm do sistema *ao redor* do modelo |
-| **Seleção cega** | O improver não vê o juiz — sem vazamento de GT |
+| **Seleção cega** | O improver não vê o juiz — sem vazamento de GT · `core/selection` · [Layout](#layout) |
 | **Nativo em Go** | Seams `BenchmarkAdapter`, CLIs mono-binário, testes em segundos |
 | **Dois modos de recursão** | Paralelo (`agg`) explora · sequencial (`seq`) aprofunda |
-| **Orçamentos explícitos** | `R=4k` rollouts · `P=3k` improver sessions |
+| **Orçamentos explícitos** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [API](docs/API_CONTRACT.md) |
 | **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · demo offline |
 | **Offline-first** | Prova **+100 pt** sem API keys (`make self-evolution`) |
 

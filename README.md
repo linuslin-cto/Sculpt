@@ -101,10 +101,10 @@ Harnessing column, offline: [Proof](#proof) · **+100 pt** without touching weig
 | Capability | Why it matters |
 |------------|----------------|
 | **Weights frozen** | All gains come from the system *around* the model |
-| **Blind selection** | Improvers never see the grader — no GT leakage |
+| **Blind selection** | Improvers never see the grader — no GT leakage · `core/selection` · [Layout](#layout) |
 | **Go-native** | `BenchmarkAdapter` seams, single-binary CLIs, seconds-not-minutes tests |
 | **Two recursion modes** | Parallel (`agg`) explores wider · sequential (`seq`) refines deeper |
-| **Explicit budgets** | `R=4k` rollouts · `P=3k` improver sessions |
+| **Explicit budgets** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [API](docs/API_CONTRACT.md) |
 | **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · offline demo |
 | **Offline-first** | Prove **+100 pt** with zero API keys (`make self-evolution`) |
 

@@ -103,10 +103,10 @@
 | 能力 | なぜ重要か |
 |------|------------|
 | **重みは凍結** | 改善はすべてモデル*周囲*から |
-| **盲目選択** | Improver は採点器を見ない — 真値リークなし |
+| **盲目選択** | Improver は採点器を見ない — 真値リークなし · `core/selection` · [レイアウト](#レイアウト) |
 | **Go ネイティブ** | `BenchmarkAdapter` シーム、単一バイナリ CLI、秒単位のテスト |
 | **2 つの再帰モード** | 並列（`agg`）は広く · 直列（`seq`）は深く |
-| **明示的予算** | `R=4k` rollouts · `P=3k` improver sessions |
+| **明示的予算** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [API](docs/API_CONTRACT.md) |
 | **ベンチ対応** | JobBench · LAB · WorkBuddy-Bench · オフライン demo |
 | **オフライン優先** | API キーなしで **+100 pt** を実証（`make self-evolution`） |
 
