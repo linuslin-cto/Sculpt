@@ -383,7 +383,7 @@ Repeat the same command to **resume**. Use a fresh output root when changing mod
 | `core/spec` | BenchSpec + adapter seam |
 | `core/ledger` | `R=4k` / `P=3k` identity · [API contract](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | parallel + sequential PPC |
-| `core/selection` | Blind choice + reflection |
+| `core/selection` | Blind choice + reflection · [API contract](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | Namespaces · streams · domains |
 | `core/library` | Per-domain experience store · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Scores and Δ |

@@ -383,7 +383,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `core/spec` | BenchSpec + 适配器缝合面 |
 | `core/ledger` | `R=4k` / `P=3k` 预算恒等式 · [API 契约](docs/API_CONTRACT.zh-CN.md#预算恒等) |
 | `core/recursion` | 并行 + 串行 PPC |
-| `core/selection` | 盲选 + 反思 |
+| `core/selection` | 盲选 + 反思 · [API 契约](docs/API_CONTRACT.zh-CN.md#盲选择) |
 | `core/schedule` | 命名空间 · 任务流 · 领域 |
 | `core/library` | 按领域的经验库 · [API 契约](docs/API_CONTRACT.zh-CN.md#library) |
 | `core/judge` · `eval` · `report` | 打分与 Δ |

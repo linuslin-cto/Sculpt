@@ -390,7 +390,7 @@ Repite el mismo comando para **reanudar**. Usa una raíz de salida nueva al camb
 | `core/spec` | BenchSpec + seam del adapter |
 | `core/ledger` | Identidad `R=4k` / `P=3k` · [API contract](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | PPC paralelo + secuencial |
-| `core/selection` | Elección ciega + reflexión |
+| `core/selection` | Elección ciega + reflexión · [API contract](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | Namespaces · streams · dominios |
 | `core/library` | Store de experiencia por dominio · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Scores y Δ |

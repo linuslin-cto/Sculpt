@@ -21,6 +21,10 @@ Critical invariants for the Go framework (aligned with the recursive harnessing 
 
 Each mode runs with `R = 4k` rollouts and `P = 3k` improver sessions per task (invariant 1). Implemented in `core/ledger`. See also [FAQ](FAQ.md#what-does-r4k--p3k-mean).
 
+## Blind selection
+
+Candidates are probed on the same task; selection is blind to ground truth, with leak globs filtered from context (invariant 2). Implemented in `core/selection`.
+
 ## Library
 
 Successful experience is stored per domain/mode and prefixed into later tasks in the stream (invariant 4). Implemented in `core/library`.
