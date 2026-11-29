@@ -80,8 +80,8 @@ fixes ; deux boucles imbriquées améliorent le harness — la même méthode qu
 
 ## Pourquoi Sculpt
 
-| | |
-|---|---|
+| Capacité | Pourquoi ça compte |
+|----------|--------------------|
 | **Poids gelés** | Tous les gains viennent du système *autour* du modèle |
 | **Sélection aveugle** | L'improver ne voit pas le juge — pas de fuite GT |
 | **Natif Go** | Seams `BenchmarkAdapter`, CLIs mono-binaire, tests en secondes |

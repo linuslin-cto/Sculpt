@@ -80,8 +80,8 @@ fix; zwei verschachtelte Schleifen verbessern das Harness — dieselbe Methode w
 
 ## Warum Sculpt
 
-| | |
-|---|---|
+| Fähigkeit | Warum es zählt |
+|-----------|----------------|
 | **Gewichte eingefroren** | Alle Gewinne kommen vom System *um* das Modell |
 | **Blinde Auswahl** | Improver sieht den Judge nicht — kein GT-Leak |
 | **Go-nativ** | `BenchmarkAdapter`-Seams, Single-Binary-CLIs, Tests in Sekunden |

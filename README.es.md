@@ -80,8 +80,8 @@ y mejora el harness con dos bucles anidados — el mismo método que
 
 ## Por qué Sculpt
 
-| | |
-|---|---|
+| Capacidad | Por qué importa |
+|-----------|-----------------|
 | **Pesos congelados** | Todas las ganancias vienen del sistema *alrededor* del modelo |
 | **Selección ciega** | El improver no ve al juez — sin fuga de GT |
 | **Nativo en Go** | Seams `BenchmarkAdapter`, CLIs mono-binario, tests en segundos |

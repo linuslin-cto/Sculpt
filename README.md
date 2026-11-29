@@ -77,8 +77,8 @@ typed seams, fast tests, resume-safe CLIs, and a measurable base → refined **�
 
 ## Why teams pick Sculpt
 
-| | |
-|---|---|
+| Capability | Why it matters |
+|------------|----------------|
 | **Weights frozen** | All gains come from the system *around* the model |
 | **Blind selection** | Improvers never see the grader — no GT leakage |
 | **Go-native** | `BenchmarkAdapter` seams, single-binary CLIs, seconds-not-minutes tests |
