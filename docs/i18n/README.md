@@ -62,7 +62,7 @@ Supporting docs for other locales may fall back to English until translated.
 - Put badges and language links above the fold.
 - Hero **jump links** (localized labels, matching TOC anchors): Proof · Status · Install · Quick start · Architecture · Layout · Citation.
 - **Four Mermaid diagrams**: end-to-end pipeline (subgraph titles note PPC · `R=4k`/`P=3k` · domain library) · parallel vs sequential (from `--modes`) · package map (incl. `core/ledger`) · eight components (`c1`…`c8`).
-- Keep these beats in every locale: one-liner · headline results · fine-tune comparison · Why-teams (incl. Offline-first) · Proof before Status (incl. 8-locale + CITATION rows) · CLI map · env table (+ SETUP / `.env.example` pointer) · Related (method · releases · pkg.go.dev · docs) · Community CTA (incl. SECURITY) · Citation / `CITATION.cff` · License with SPDX `Apache-2.0` · Disclaimer → NOTICE · LICENSE.
+- Keep these beats in every locale: one-liner · headline results · fine-tune comparison · Why-teams (incl. Offline-first) · Proof before Status (incl. 8-locale + CITATION rows) · CLI map · env table (+ SETUP / `.env.example` pointer) · Internationalization (locale table + Status “8 locales” note) · Related (method · releases · pkg.go.dev · docs) · Community CTA (incl. SECURITY) · Citation / `CITATION.cff` · License with SPDX `Apache-2.0` · Disclaimer → NOTICE · LICENSE.
 - Hero badges include security + i18n-8-locales linking [this page](README.md).
 - Percent-encode non-ASCII in shields.io badge URLs.
 - Mirror section order across locales so anchors stay predictable.
