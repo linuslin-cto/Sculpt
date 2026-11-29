@@ -120,6 +120,8 @@
 
 ### エンドツーエンド・パイプライン
 
+Propose→Probe→Compose の流れ: [アーキテクチャ](#アーキテクチャ) · 契約: [API](docs/API_CONTRACT.md)。
+
 ```mermaid
 flowchart LR
   subgraph Task["タスクレベル · PPC · R=4k / P=3k"]

@@ -118,6 +118,8 @@ Contracts: [API](docs/API_CONTRACT.md) · package tree: [Layout](#layout).
 
 ### End-to-end pipeline
 
+Propose→Probe→Compose flow: [Architecture](#architecture) · contracts: [API](docs/API_CONTRACT.md).
+
 ```mermaid
 flowchart LR
   subgraph Task["Task-level · PPC · R=4k / P=3k"]

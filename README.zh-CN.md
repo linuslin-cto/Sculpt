@@ -118,6 +118,8 @@
 
 ### 端到端流水线
 
+Propose→Probe→Compose 流程：[架构](#架构) · 契约：[API](docs/API_CONTRACT.md)。
+
 ```mermaid
 flowchart LR
   subgraph Task["任务级 · PPC · R=4k / P=3k"]

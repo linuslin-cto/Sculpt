@@ -120,6 +120,8 @@
 
 ### 엔드투엔드 파이프라인
 
+Propose→Probe→Compose 흐름: [아키텍처](#아키텍처) · 계약: [API](docs/API_CONTRACT.md).
+
 ```mermaid
 flowchart LR
   subgraph Task["과제 수준 · PPC · R=4k / P=3k"]

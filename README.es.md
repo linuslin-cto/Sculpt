@@ -121,6 +121,8 @@ Contratos: [API](docs/API_CONTRACT.md) · árbol: [Layout](#layout).
 
 ### Pipeline de extremo a extremo
 
+Flujo Propose→Probe→Compose: [Arquitectura](#arquitectura) · contratos: [API](docs/API_CONTRACT.md).
+
 ```mermaid
 flowchart LR
   subgraph Task["Nivel tarea · PPC · R=4k / P=3k"]
