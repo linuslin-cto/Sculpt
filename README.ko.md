@@ -229,6 +229,8 @@ flowchart LR
 
 ## 실증
 
+오프라인 재현: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first).
+
 연구 데모 / 실험 가이드와 같은 평가 형태 · [실증](#실증) · [EVAL](docs/EVAL.md):
 
 1. **베이스 실패** — 양수만 더하는 `scripts/summarize.py`가 대변을 누락. · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)

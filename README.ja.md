@@ -229,6 +229,8 @@ flowchart LR
 
 ## 実証
 
+オフライン再現: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first)。
+
 研究デモ / 実験ガイドと同じ評価形 · [実証](#実証) · [EVAL](docs/EVAL.md)：
 
 1. **ベース失敗** — 正の加算のみの `scripts/summarize.py` が貸方を落とす。 · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)

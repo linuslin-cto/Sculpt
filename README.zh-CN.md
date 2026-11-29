@@ -227,6 +227,8 @@ flowchart LR
 
 ## 实证
 
+离线复现：`make self-evolution` · [EVAL](docs/EVAL.zh-CN.md) · [离线优先](SUPPORT.md#offline-first)。
+
 评测形态对齐研究 demo · [实证](#实证) · [EVAL](docs/EVAL.zh-CN.md)：
 
 1. **基线失败** —— 只加正数的 `scripts/summarize.py` 漏掉贷方。 · [FAQ](docs/FAQ.zh-CN.md#scriptssummarizepy-在哪里)

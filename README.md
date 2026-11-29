@@ -227,6 +227,8 @@ Docs hub: [docs/README.md](docs/README.md).
 
 ## Proof
 
+Reproduce offline: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first).
+
 Same evaluation shape as the research demo · [Proof](#proof) · [EVAL](docs/EVAL.md):
 
 1. **Base fails** — positive-only `scripts/summarize.py` drops credits. · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)

@@ -230,6 +230,8 @@ Hub docs : [docs/README.md](docs/README.md).
 
 ## Preuve
 
+Reproduire offline : `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first).
+
 Même forme d'évaluation que le demo / guide d'expériences de la recherche · [Preuve](#preuve) · [EVAL](docs/EVAL.md) :
 
 1. **La base échoue** — `scripts/summarize.py` additif positif omet les crédits. · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)

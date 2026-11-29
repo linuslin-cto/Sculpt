@@ -230,6 +230,8 @@ Docs-Hub: [docs/README.md](docs/README.md).
 
 ## Nachweis
 
+Offline reproduzieren: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first).
+
 Gleiche Evaluationsform wie Demo / Experiment-Guide der Forschung · [Nachweis](#nachweis) · [EVAL](docs/EVAL.md):
 
 1. **Basis scheitert** — positiv-additives `scripts/summarize.py` lässt Credits fallen. · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)
