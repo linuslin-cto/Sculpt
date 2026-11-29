@@ -159,6 +159,7 @@ Alignés sur le paper — la surface que Sculpt lit, écrit et valide :
 - [Layout](#layout)
 - [Internationalisation](#internationalisation)
 - [Citation](#citation)
+- [Communauté](#communauté)
 - [Contribuer](#contribuer)
 - [Licence](#licence)
 - [Avertissement](#avertissement)

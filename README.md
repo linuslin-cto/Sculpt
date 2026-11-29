@@ -156,6 +156,7 @@ The surface Sculpt reads, writes, and validates (aligned with the method paper):
 - [Layout](#layout)
 - [Internationalization](#internationalization)
 - [Citation](#citation)
+- [Community](#community)
 - [Contributing](#contributing)
 - [License](#license)
 - [Disclaimer](#disclaimer)

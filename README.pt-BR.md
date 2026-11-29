@@ -159,6 +159,7 @@ Alinhados ao paper — a superfície que o Sculpt lê, escreve e valida:
 - [Layout](#layout)
 - [Internacionalização](#internacionalização)
 - [Citação](#citação)
+- [Comunidade](#comunidade)
 - [Contribuir](#contribuir)
 - [Licença](#licença)
 - [Aviso](#aviso)

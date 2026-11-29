@@ -159,6 +159,7 @@ Am Methodenpaper ausgerichtet — die Oberfläche, die Sculpt liest, schreibt un
 - [Layout](#layout)
 - [Internationalisierung](#internationalisierung)
 - [Zitation](#zitation)
+- [Community](#community)
 - [Mitwirken](#mitwirken)
 - [Lizenz](#lizenz)
 - [Haftungsausschluss](#haftungsausschluss)
