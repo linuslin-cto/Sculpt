@@ -276,6 +276,8 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 모든 CLI는 `--help`로 플래그와 재개 의미를 확인할 수 있습니다.
 
+편의 타깃(GNU Make): `make test` · `make self-evolution` · `make demo` · `make check`.
+
 ## 벤치마크
 
 | 벤치마크 | 별칭 | 초점 |

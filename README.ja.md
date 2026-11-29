@@ -276,6 +276,8 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 各 CLI は `--help` でフラグと再開セマンティクスを確認できます。
 
+便利ターゲット（GNU Make）: `make test` · `make self-evolution` · `make demo` · `make check`。
+
 ## ベンチマーク
 
 | ベンチマーク | 別名 | 焦点 |

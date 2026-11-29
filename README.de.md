@@ -277,6 +277,8 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 Jeder CLI unterstützt `--help` für Flags und Resume-Semantik.
 
+Komfort-Targets (GNU Make): `make test` · `make self-evolution` · `make demo` · `make check`.
+
 ## Benchmarks
 
 | Benchmark | Alias | Fokus |

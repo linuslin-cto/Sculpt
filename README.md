@@ -270,6 +270,8 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 Every CLI supports `--help` for flags and resume semantics.
 
+Convenience targets (GNU Make): `make test` · `make self-evolution` · `make demo` · `make check`.
+
 ## Benchmarks
 
 | Benchmark | Alias | Focus |
@@ -329,6 +331,7 @@ Repeat the same command to **resume**. Use a fresh output root when changing mod
 | `benchmarks/*` | jb · lab · wb · discovery |
 | `substrate` | OpenCode / Codex surfaces |
 | `cmd/sculpt*` | CLIs |
+| `Makefile` | `test` · `self-evolution` · `demo` · `check` |
 | `docs/` | Setup · eval · i18n · paper notes |
 
 ## Internationalization

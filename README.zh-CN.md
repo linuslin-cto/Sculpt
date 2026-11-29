@@ -270,6 +270,8 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 所有 CLI 均支持 `--help`，可查看参数与续跑语义。
 
+便捷目标（GNU Make）：`make test` · `make self-evolution` · `make demo` · `make check`。
+
 ## 基准
 
 | 基准 | 别名 | 侧重 |
@@ -329,6 +331,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `benchmarks/*` | jb · lab · wb · 发现 |
 | `substrate` | OpenCode / Codex 表面 |
 | `cmd/sculpt*` | CLI |
+| `Makefile` | `test` · `self-evolution` · `demo` · `check` |
 | `docs/` | 安装 · 评测 · i18n · 论文笔记 |
 
 ## 国际化
