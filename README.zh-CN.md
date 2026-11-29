@@ -405,7 +405,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 国际化
 
-| 语言 | 入口 |
+| 语言 · [i18n](docs/i18n/README.md) | 入口 |
 |------|------|
 | English | [README.md](README.md) |
 | 简体中文 | [README.zh-CN.md](README.zh-CN.md) |

@@ -411,7 +411,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 국제화
 
-| 로케일 | 진입점 |
+| 로케일 · [i18n](docs/i18n/README.md) | 진입점 |
 |--------|--------|
 | English | [README.md](README.md) |
 | 简体中文 | [README.zh-CN.md](README.zh-CN.md) |

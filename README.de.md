@@ -412,7 +412,7 @@ Denselben Befehl wiederholen zum **Fortsetzen** ([API contract](docs/API_CONTRAC
 
 ## Internationalisierung
 
-| Locale | Einstieg |
+| Locale · [i18n](docs/i18n/README.md) | Einstieg |
 |--------|----------|
 | English | [README.md](README.md) |
 | 简体中文 | [README.zh-CN.md](README.zh-CN.md) |

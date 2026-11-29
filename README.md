@@ -405,7 +405,7 @@ Repeat the same command to **resume** ([API contract](docs/API_CONTRACT.md#resum
 
 ## Internationalization
 
-| Locale | Entry |
+| Locale · [i18n](docs/i18n/README.md) | Entry |
 |--------|--------|
 | English | [README.md](README.md) |
 | 简体中文 | [README.zh-CN.md](README.zh-CN.md) |

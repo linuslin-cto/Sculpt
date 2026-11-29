@@ -412,7 +412,7 @@ Répétez la même commande pour **reprendre** ([API contract](docs/API_CONTRACT
 
 ## Internationalisation
 
-| Locale | Entrée |
+| Locale · [i18n](docs/i18n/README.md) | Entrée |
 |--------|--------|
 | English | [README.md](README.md) |
 | 简体中文 | [README.zh-CN.md](README.zh-CN.md) |

@@ -412,7 +412,7 @@ Repite el mismo comando para **reanudar** ([API contract](docs/API_CONTRACT.md#r
 
 ## Internacionalización
 
-| Locale | Entrada |
+| Locale · [i18n](docs/i18n/README.md) | Entrada |
 |--------|---------|
 | English | [README.md](README.md) |
 | 简体中文 | [README.zh-CN.md](README.zh-CN.md) |

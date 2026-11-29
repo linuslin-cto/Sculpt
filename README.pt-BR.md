@@ -412,7 +412,7 @@ Repita o mesmo comando para **retomar** ([API contract](docs/API_CONTRACT.md#res
 
 ## Internacionalização
 
-| Locale | Entrada |
+| Locale · [i18n](docs/i18n/README.md) | Entrada |
 |--------|---------|
 | English | [README.md](README.md) |
 | 简体中文 | [README.zh-CN.md](README.zh-CN.md) |

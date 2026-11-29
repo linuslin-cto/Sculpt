@@ -411,7 +411,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## 国際化
 
-| ロケール | 入口 |
+| ロケール · [i18n](docs/i18n/README.md) | 入口 |
 |----------|------|
 | English | [README.md](README.md) |
 | 简体中文 | [README.zh-CN.md](README.zh-CN.md) |
