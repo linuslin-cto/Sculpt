@@ -226,8 +226,8 @@ Implemented under `core/tree` — see [Layout](#layout) · method surface c1–c
 Same evaluation shape as the research demo:
 
 1. **Base fails** — positive-only `scripts/summarize.py` drops credits.
-2. **Task-level PPC** — propose · probe · compose without reading `reference_answer.txt`.
-3. **Harnessing-level** — adopted harness + experience land in `library/` for the next task.
+2. **Task-level PPC** — propose · probe · compose without reading `reference_answer.txt`. · [Blind selection](docs/API_CONTRACT.md#blind-selection)
+3. **Harnessing-level** — adopted harness + experience land in `library/` for the next task. · [Library](docs/API_CONTRACT.md#library)
 
 ```bash
 make self-evolution

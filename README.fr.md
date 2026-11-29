@@ -229,8 +229,8 @@ Implémenté sous `core/tree` — voir [Layout](#layout) · surface méthode c1�
 Même forme d'évaluation que le demo / guide d'expériences de la recherche :
 
 1. **La base échoue** — `scripts/summarize.py` additif positif omet les crédits.
-2. **PPC niveau tâche** — propose · probe · compose sans lire `reference_answer.txt`.
-3. **Niveau harnessing** — harness adopté + expérience atterrissent dans `library/` pour la suite.
+2. **PPC niveau tâche** — propose · probe · compose sans lire `reference_answer.txt`. · [Blind selection](docs/API_CONTRACT.md#blind-selection)
+3. **Niveau harnessing** — harness adopté + expérience atterrissent dans `library/` pour la suite. · [Library](docs/API_CONTRACT.md#library)
 
 ```bash
 make self-evolution

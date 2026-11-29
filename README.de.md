@@ -229,8 +229,8 @@ Umgesetzt unter `core/tree` — siehe [Layout](#layout) · Methodenfläche c1–
 Gleiche Evaluationsform wie Demo / Experiment-Guide der Forschung:
 
 1. **Basis scheitert** — positiv-additives `scripts/summarize.py` lässt Credits fallen.
-2. **Task-Level-PPC** — propose · probe · compose ohne `reference_answer.txt` zu lesen.
-3. **Harnessing-Level** — adoptiertes Harness + Experience landen in `library/` für die nächste Task.
+2. **Task-Level-PPC** — propose · probe · compose ohne `reference_answer.txt` zu lesen. · [Blind selection](docs/API_CONTRACT.md#blind-selection)
+3. **Harnessing-Level** — adoptiertes Harness + Experience landen in `library/` für die nächste Task. · [Library](docs/API_CONTRACT.md#library)
 
 ```bash
 make self-evolution

@@ -228,8 +228,8 @@ flowchart LR
 研究デモ / 実験ガイドと同じ評価形：
 
 1. **ベース失敗** — 正の加算のみの `scripts/summarize.py` が貸方を落とす。
-2. **タスクレベル PPC** — `reference_answer.txt` を読まず propose · probe · compose。
-3. **ハーネス化レベル** — 採用ハーネスと経験が `library/` に入り次タスクを導く。
+2. **タスクレベル PPC** — `reference_answer.txt` を読まず propose · probe · compose。 · [Blind selection](docs/API_CONTRACT.md#blind-selection)
+3. **ハーネス化レベル** — 採用ハーネスと経験が `library/` に入り次タスクを導く。 · [Library](docs/API_CONTRACT.md#library)
 
 ```bash
 make self-evolution

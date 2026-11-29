@@ -228,8 +228,8 @@ flowchart LR
 연구 데모 / 실험 가이드와 같은 평가 형태:
 
 1. **베이스 실패** — 양수만 더하는 `scripts/summarize.py`가 대변을 누락.
-2. **과제 수준 PPC** — `reference_answer.txt`를 읽지 않고 propose · probe · compose.
-3. **하네싱 수준** — 채택 하네스와 경험이 `library/`에 들어가 다음 과제를 안내.
+2. **과제 수준 PPC** — `reference_answer.txt`를 읽지 않고 propose · probe · compose. · [Blind selection](docs/API_CONTRACT.md#blind-selection)
+3. **하네싱 수준** — 채택 하네스와 경험이 `library/`에 들어가 다음 과제를 안내. · [Library](docs/API_CONTRACT.md#library)
 
 ```bash
 make self-evolution

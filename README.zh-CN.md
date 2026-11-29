@@ -226,8 +226,8 @@ flowchart LR
 评测形态对齐研究 demo：
 
 1. **基线失败** —— 只加正数的 `scripts/summarize.py` 漏掉贷方。
-2. **任务级 PPC** —— 提出 · 探测 · 组合，不读 `reference_answer.txt`。
-3. **装具化级** —— 采纳装具与经验写入 `library/`，供后续任务使用。
+2. **任务级 PPC** —— 提出 · 探测 · 组合，不读 `reference_answer.txt`。 · [盲选择](docs/API_CONTRACT.zh-CN.md#盲选择)
+3. **装具化级** —— 采纳装具与经验写入 `library/`，供后续任务使用。 · [Library](docs/API_CONTRACT.zh-CN.md#library)
 
 ```bash
 make self-evolution

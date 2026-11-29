@@ -229,8 +229,8 @@ Implementado en `core/tree` — ver [Layout](#layout) · superficie del método 
 Misma forma de evaluación que el demo / guía de experimentos de la investigación:
 
 1. **Base falla** — `scripts/summarize.py` solo-positivos omite créditos.
-2. **PPC a nivel de tarea** — propose · probe · compose sin leer `reference_answer.txt`.
-3. **Nivel de harnessing** — harness adoptado + experiencia aterrizan en `library/` para la siguiente tarea.
+2. **PPC a nivel de tarea** — propose · probe · compose sin leer `reference_answer.txt`. · [Blind selection](docs/API_CONTRACT.md#blind-selection)
+3. **Nivel de harnessing** — harness adoptado + experiencia aterrizan en `library/` para la siguiente tarea. · [Library](docs/API_CONTRACT.md#library)
 
 ```bash
 make self-evolution
