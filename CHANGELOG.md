@@ -29,6 +29,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - SETUP Offline install: `make help` + Offline-first module note
 - RELEASING Local CI: prefer `make ci-local` · `make help`
 - MAINTAINERS / SECURITY / docs index: `make ci-local` · `make help` · `self-evolution`
+- SUPPORT pre-issue checklist: prefer `make ci-local` · `make help`
 - Status: Discussions · SECURITY · CITATION.cff · 8 locales · Mermaid ×4 · Dependabot · release · local CI
 - Why-teams Offline-first / +100 pt; SPDX `Apache-2.0`; Make targets (`self-evolution` · `demo` · `check` · `ci-local`)
 - Mermaid ×4 captions: PPC budgets → Proof · `--modes`/`agg`/`seq` ↔ FAQ · packages → Layout/`go.mod` · c1–c8 → `core/tree`
