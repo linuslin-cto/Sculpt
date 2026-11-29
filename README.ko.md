@@ -361,6 +361,9 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 재귀적 하네싱 방법을 사용할 경우 원작을 인용해 주세요:
 
+<details>
+<summary>BibTeX</summary>
+
 ```bibtex
 @article{xu2026harness2,
   title   = {Harness$^2$: Recursive Agent Harnessing for an Open World},
@@ -370,6 +373,8 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
   url     = {https://arxiv.org/abs/2610.14224}
 }
 ```
+
+</details>
 
 ## 커뮤니티
 

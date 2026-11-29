@@ -362,6 +362,9 @@ Notes du paper : [English](docs/papers/2610.14224_en.md) · [中文](docs/papers
 
 Si vous utilisez la méthode de harnessing récursif, citez l'œuvre originale :
 
+<details>
+<summary>BibTeX</summary>
+
 ```bibtex
 @article{xu2026harness2,
   title   = {Harness$^2$: Recursive Agent Harnessing for an Open World},
@@ -371,6 +374,8 @@ Si vous utilisez la méthode de harnessing récursif, citez l'œuvre originale :
   url     = {https://arxiv.org/abs/2610.14224}
 }
 ```
+
+</details>
 
 ## Communauté
 

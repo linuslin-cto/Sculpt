@@ -355,6 +355,9 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 若使用递归装具化方法，请引用原作：
 
+<details>
+<summary>BibTeX</summary>
+
 ```bibtex
 @article{xu2026harness2,
   title   = {Harness$^2$: Recursive Agent Harnessing for an Open World},
@@ -364,6 +367,8 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
   url     = {https://arxiv.org/abs/2610.14224}
 }
 ```
+
+</details>
 
 ## 社区
 

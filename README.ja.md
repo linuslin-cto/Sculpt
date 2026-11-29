@@ -361,6 +361,9 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 再帰的ハーネス化手法を使う場合は原著を引用してください：
 
+<details>
+<summary>BibTeX</summary>
+
 ```bibtex
 @article{xu2026harness2,
   title   = {Harness$^2$: Recursive Agent Harnessing for an Open World},
@@ -370,6 +373,8 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
   url     = {https://arxiv.org/abs/2610.14224}
 }
 ```
+
+</details>
 
 ## コミュニティ
 
