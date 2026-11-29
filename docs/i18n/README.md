@@ -1,9 +1,13 @@
 # Internationalization (i18n)
 
+Eight locales share one English source of truth. Start Offline: `make self-evolution` · [docs hub](../README.md) · [glossary](glossary.md).
+
 Sculpt documentation is maintained with a **primary English tree** and
 locale-specific entry points that stay in sync for user-facing pages.
 
 ## Languages
+
+Canonical READMEs + dual-language supporting docs. New locale? see [How to add a language](#how-to-add-a-language).
 
 | Locale | Code | Entry | Status |
 |--------|------|-------|--------|
@@ -59,6 +63,8 @@ Supporting docs for other locales may fall back to English until translated.
    hero **CI** → [scripts/README.md](../../scripts/README.md).
 
 ## Style
+
+Keep Offline-first beats, Mermaid ×4, and hero jump links identical across locales.
 
 - Lead with what the reader can **run in 60 seconds**.
 - Hero command strip: `make self-evolution` · `go test …TestSelfEvolution` · `go run ./cmd/sculpt-demo --k 2` · offline / zero-keys beat.
