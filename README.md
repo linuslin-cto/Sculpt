@@ -244,7 +244,7 @@ Method-paper peaks on live benches (qualitative targets, not CI gates): WorkBudd
 
 ## Status
 
-| Area | State |
+| Area · [Proof](#proof) | State |
 |------|--------|
 | Offline demo + Propose–Probe–Compose | ✅ Ready · [Proof](#proof) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready · [Layout](#layout) |

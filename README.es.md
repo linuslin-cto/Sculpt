@@ -247,7 +247,7 @@ Picos del paper en benches live (objetivos cualitativos, no gates de CI): WorkBu
 
 ## Estado
 
-| Área | Estado |
+| Área · [Prueba](#prueba) | Estado |
 |------|--------|
 | Demo offline + Propose–Probe–Compose | ✅ Ready · [Prueba](#prueba) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready · [Layout](#layout) |

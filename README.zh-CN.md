@@ -244,7 +244,7 @@ make self-evolution
 
 ## 状态
 
-| 能力 | 状态 |
+| 能力 · [实证](#实证) | 状态 |
 |------|------|
 | 离线 demo + Propose–Probe–Compose | ✅ 可用 · [实证](#实证) |
 | tree · ledger · recursion · selection · schedule · library · judge | ✅ 可用 · [布局](#布局) |

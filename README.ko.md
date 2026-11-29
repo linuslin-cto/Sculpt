@@ -246,7 +246,7 @@ make self-evolution
 
 ## 상태
 
-| 영역 | 상태 |
+| 영역 · [실증](#실증) | 상태 |
 |------|------|
 | 오프라인 demo + Propose–Probe–Compose | ✅ Ready · [실증](#실증) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready · [레이아웃](#레이아웃) |

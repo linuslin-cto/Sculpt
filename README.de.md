@@ -247,7 +247,7 @@ Paper-Peaks auf Live-Benches (qualitative Ziele, keine CI-Gates): WorkBuddy **+1
 
 ## Status
 
-| Bereich | Zustand |
+| Bereich · [Nachweis](#nachweis) | Zustand |
 |---------|---------|
 | Offline-Demo + Propose–Probe–Compose | ✅ Ready · [Nachweis](#nachweis) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready · [Layout](#layout) |

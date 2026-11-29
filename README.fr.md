@@ -247,7 +247,7 @@ Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBud
 
 ## État
 
-| Domaine | État |
+| Domaine · [Preuve](#preuve) | État |
 |---------|------|
 | Demo offline + Propose–Probe–Compose | ✅ Ready · [Preuve](#preuve) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready · [Layout](#layout) |

@@ -247,7 +247,7 @@ Picos do paper em benches live (alvos qualitativos, não gates de CI): WorkBuddy
 
 ## Status
 
-| Área | Estado |
+| Área · [Prova](#prova) | Estado |
 |------|--------|
 | Demo offline + Propose–Probe–Compose | ✅ Ready · [Prova](#prova) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready · [Layout](#layout) |

@@ -246,7 +246,7 @@ make self-evolution
 
 ## ステータス
 
-| 領域 | 状態 |
+| 領域 · [実証](#実証) | 状態 |
 |------|------|
 | オフライン demo + Propose–Probe–Compose | ✅ Ready · [実証](#実証) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready · [レイアウト](#レイアウト) |
