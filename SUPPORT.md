@@ -9,6 +9,7 @@
 | Releases | [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all](https://github.com/linuslin-cto/Sculpt/releases) |
 | Translations | [docs/i18n/README.md](docs/i18n/README.md) |
 | Contributing | [CONTRIBUTING.md](CONTRIBUTING.md) |
+| Maintainers | [MAINTAINERS.md](MAINTAINERS.md) |
 | Security reports | [SECURITY.md](SECURITY.md) — **not** public issues |
 | Community norms | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) |
 

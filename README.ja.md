@@ -351,7 +351,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `cmd/sculpt*` | CLI |
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | `scripts/` | Local CI helpers — [scripts/README.md](scripts/README.md) |
-| Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` |
+| Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` · `MAINTAINERS` |
 | `CITATION.cff` | GitHub「Cite this repository」 |
 | `docs/` | Setup · eval · FAQ · roadmap · i18n · 論文ノート |
 
@@ -376,7 +376,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 - 手法研究: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
-- ドキュメント: [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API contract](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [Roadmap](docs/ROADMAP.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md)
+- ドキュメント: [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API contract](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [Roadmap](docs/ROADMAP.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md)
 
 ## 引用
 

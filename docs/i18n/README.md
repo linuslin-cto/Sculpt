@@ -58,7 +58,7 @@ Supporting docs for other locales may fall back to English until translated.
 - Lead with what the reader can **run in 60 seconds**.
 - Put badges and language links above the fold.
 - **Four Mermaid diagrams**: end-to-end pipeline · parallel vs sequential · package map · eight components.
-- Keep these beats in every locale: one-liner · headline results · fine-tune comparison · Proof before Status · CLI map · env table (+ SETUP / `.env.example` pointer) · Related links · Community CTA · Citation / `CITATION.cff`.
+- Keep these beats in every locale: one-liner · headline results · fine-tune comparison · Proof before Status · CLI map · env table (+ SETUP / `.env.example` pointer) · Related (method · releases · pkg.go.dev · docs) · Community CTA · Citation / `CITATION.cff`.
 - Percent-encode non-ASCII in shields.io badge URLs.
 - Mirror section order across locales so anchors stay predictable.
 
