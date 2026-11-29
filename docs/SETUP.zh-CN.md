@@ -51,7 +51,7 @@ make check     # sculpt-check demo bench
 ## 环境变量
 
 在仓库根目录创建本地 `.env`（已被 gitignore）。可从 [`.env.example`](../.env.example) 复制。
-Shell 中已导出的变量优先于文件。
+Shell 中已导出的变量优先于文件。Provider 密钥仅用于**线上**基准——启用前请先完成 [离线优先](../SUPPORT.md#offline-first)。
 
 | 变量 | 作用 |
 |------|------|

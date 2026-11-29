@@ -6,6 +6,9 @@ contact_links:
   - name: Setup & docs
     url: https://github.com/linuslin-cto/Sculpt/blob/main/SUPPORT.md
     about: Where to get help before opening an issue
+  - name: Offline first (+100 pt)
+    url: https://github.com/linuslin-cto/Sculpt/blob/main/SUPPORT.md#offline-first
+    about: Zero-key path — prove the offline contract before live substrates
   - name: Security report
     url: https://github.com/linuslin-cto/Sculpt/security/advisories/new
     about: Privately report vulnerabilities — do not file a public issue
