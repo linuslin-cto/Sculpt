@@ -425,7 +425,7 @@ Veja [CONTRIBUTING.md](CONTRIBUTING.md). Traduções: [docs/i18n/README.md](docs
 
 ## Licença
 
-Apache **2.0** — veja [LICENSE](LICENSE) · [NOTICE](NOTICE).
+Apache **2.0** (`Apache-2.0`) — veja [LICENSE](LICENSE) · [NOTICE](NOTICE).
 
 Método upstream, benches e runners de terceiros mantêm as próprias licenças.
 A árvore de pesquisa [harness2](https://github.com/google-research/harness2) **não** é redistribuída como superfície de produto do Sculpt.

@@ -31,6 +31,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Community CTAs point at SECURITY private advisories across locales
 - Enable Dependabot vulnerability alerts / automated security updates; clarify `ci-local` gate list + exit semantics
 - API_CONTRACT Related links: RELEASING · glossary · local CI
+- License sections show SPDX `Apache-2.0` id across README locales
 
 ## [0.1.0] - 2026-11-29
 

@@ -424,7 +424,7 @@ Sculpt가 도움이 되었다면 [⭐ Star](https://github.com/linuslin-cto/Scul
 
 ## 라이선스
 
-Apache **2.0** — [LICENSE](LICENSE) · [NOTICE](NOTICE).
+Apache **2.0** (`Apache-2.0`) — [LICENSE](LICENSE) · [NOTICE](NOTICE).
 
 업스트림 방법·벤치·서드파티 runner는 각자의 라이선스를 유지합니다.
 [harness2](https://github.com/google-research/harness2) 연구 트리는 Sculpt 제품 면으로 재배포하지 않습니다.
