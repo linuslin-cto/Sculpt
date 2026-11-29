@@ -256,7 +256,7 @@ make self-evolution
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready |
 | JobBench / LAB / WorkBuddy 어댑터 | ✅ Wired |
 | OpenCode / Codex Live Execute | ⏳ checkout + 자격 증명 필요 |
-| Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready |
+| Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled |
 | Cite this repository (`CITATION.cff`) | ✅ Ready · [인용](#인용) |
 | 다국어 README | ✅ 8 locales ([i18n](docs/i18n/README.md)) |

@@ -257,7 +257,7 @@ Picos do paper em benches live (alvos qualitativos, não gates de CI): WorkBuddy
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready |
 | Adapters JobBench / LAB / WorkBuddy | ✅ Wired |
 | Live Execute via OpenCode / Codex | ⏳ Precisa de checkouts + credenciais |
-| CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready |
+| CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled |
 | Cite this repository (`CITATION.cff`) | ✅ Ready · [Citação](#citação) |
 | READMEs multilíngues | ✅ 8 locales ([i18n](docs/i18n/README.md)) |

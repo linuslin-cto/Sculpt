@@ -254,7 +254,7 @@ Method-paper peaks on live benches (qualitative targets, not CI gates): WorkBudd
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready |
 | JobBench / LAB / WorkBuddy adapters | ✅ Wired |
 | Live Execute via OpenCode / Codex | ⏳ Needs checkouts + credentials |
-| Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready |
+| Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled |
 | Cite this repository (`CITATION.cff`) | ✅ Ready · [Citation](#citation) |
 | Multilingual READMEs | ✅ 8 locales ([i18n](docs/i18n/README.md)) |

@@ -257,7 +257,7 @@ Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBud
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready |
 | Adapters JobBench / LAB / WorkBuddy | ✅ Wired |
 | Live Execute via OpenCode / Codex | ⏳ Checkouts + credentials requis |
-| CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready |
+| CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled |
 | Cite this repository (`CITATION.cff`) | ✅ Ready · [Citation](#citation) |
 | READMEs multilingues | ✅ 8 locales ([i18n](docs/i18n/README.md)) |

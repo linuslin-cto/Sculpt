@@ -254,7 +254,7 @@ make self-evolution
 | CLI：`sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 可用 |
 | JobBench / LAB / WorkBuddy 适配器 | ✅ 已接线 |
 | OpenCode / Codex 在线 Execute | ⏳ 需 checkout + 凭证 |
-| 本地 CI（`make ci-local` · `scripts/ci-local.*`） | ✅ 可用 |
+| 本地 CI（`make ci-local` · `scripts/ci-local.*`） | ✅ 可用 · [scripts](scripts/README.md) |
 | Dependabot（gomod / Actions / security updates） | ✅ 已启用 |
 | Cite this repository（`CITATION.cff`） | ✅ 可用 · [引用](#引用) |
 | 多语言 README | ✅ 8 种语言（[i18n](docs/i18n/README.md)） |
