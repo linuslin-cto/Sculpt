@@ -80,6 +80,8 @@ typed seams, fast tests, resume-safe CLIs, and a measurable base → refined **�
 
 ### Headline results
 
+Peaks & Δ: [Proof](#proof) · scoring contract: [EVAL](docs/EVAL.md).
+
 | Signal | Value |
 |--------|-------|
 | Offline self-evolution (deterministic) | **base 0% → refined 100% (+100 pt)** · 100/100 · [Proof](#proof) |

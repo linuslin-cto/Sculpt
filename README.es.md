@@ -83,6 +83,8 @@ y mejora el harness con dos bucles anidados — el mismo método que
 
 ### Resultados destacados
 
+Picos y Δ: [Prueba](#prueba) · contrato de scoring: [EVAL](docs/EVAL.md).
+
 | Señal | Valor |
 |-------|-------|
 | Autoevolución offline (determinista) | **base 0% → refined 100% (+100 pt)** · 100/100 · [Prueba](#prueba) |

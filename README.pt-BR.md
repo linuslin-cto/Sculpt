@@ -83,6 +83,8 @@ e melhora o harness com dois loops aninhados — o mesmo método de
 
 ### Resultados em destaque
 
+Picos e Δ: [Prova](#prova) · contrato de scoring: [EVAL](docs/EVAL.md).
+
 | Sinal | Valor |
 |-------|-------|
 | Autoevolução offline (determinística) | **base 0% → refined 100% (+100 pt)** · 100/100 · [Prova](#prova) |

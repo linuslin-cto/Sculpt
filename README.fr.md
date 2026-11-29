@@ -83,6 +83,8 @@ fixes ; deux boucles imbriquées améliorent le harness — la même méthode qu
 
 ### Résultats phares
 
+Pics et Δ : [Preuve](#preuve) · contrat de scoring : [EVAL](docs/EVAL.md).
+
 | Signal | Valeur |
 |--------|--------|
 | Auto-évolution offline (déterministe) | **base 0% → refined 100% (+100 pt)** · 100/100 · [Preuve](#preuve) |
