@@ -51,7 +51,7 @@ make ci-local
 
 ## How do I cite Sculpt / Harness²?
 
-Use GitHub **Cite this repository** ([CITATION.cff](../CITATION.cff)) and the BibTeX block in the README Citation section for the method paper ([arXiv:2610.14224](https://arxiv.org/abs/2610.14224)).
+Use GitHub **Cite this repository** ([CITATION.cff](../CITATION.cff) · [paper notes](papers/README.md)) and the BibTeX block in the README Citation section for the method paper ([arXiv:2610.14224](https://arxiv.org/abs/2610.14224)).
 
 ## Where should I ask for help?
 

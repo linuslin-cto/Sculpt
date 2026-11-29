@@ -51,7 +51,7 @@ make ci-local
 
 ## 如何引用 Sculpt / Harness²？
 
-用 GitHub **Cite this repository**（[CITATION.cff](../CITATION.cff)），方法论文 BibTeX 见 README 引用区（[arXiv:2610.14224](https://arxiv.org/abs/2610.14224)）。
+用 GitHub **Cite this repository**（[CITATION.cff](../CITATION.cff) · [论文笔记](papers/README.md)），方法论文 BibTeX 见 README 引用区（[arXiv:2610.14224](https://arxiv.org/abs/2610.14224)）。
 
 ## 去哪里求助？
 

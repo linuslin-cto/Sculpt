@@ -1,3 +1,4 @@
+# Sculpt — Offline first: make self-evolution · Local CI: make ci-local · scripts/README.md · docs/README.md
 .PHONY: help test demo check self-evolution fmt vet ci-local
 
 help:
