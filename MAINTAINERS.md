@@ -1,6 +1,6 @@
 # Maintainers
 
-Primary contact for reviews and releases. Issues vs security: [SUPPORT.md](SUPPORT.md) · [SECURITY.md](SECURITY.md).
+Primary contact for reviews and releases. Issues vs security: [SUPPORT.md](SUPPORT.md) · [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md).
 
 | GitHub | Role |
 |--------|------|
