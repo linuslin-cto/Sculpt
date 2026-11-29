@@ -255,7 +255,7 @@ make self-evolution
 | Live DeepSeek 수리 스모크 | ✅ **100/100** |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready · [빠른 시작](#빠른-시작) |
 | JobBench / LAB / WorkBuddy 어댑터 | ✅ Wired · [벤치마크](#벤치마크) |
-| OpenCode / Codex Live Execute | ⏳ checkout + 자격 증명 필요 |
+| OpenCode / Codex Live Execute | ⏳ checkout + 자격 증명 필요 · [SETUP](docs/SETUP.md) |
 | Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Ready · [인용](#인용) |

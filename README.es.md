@@ -256,7 +256,7 @@ Picos del paper en benches live (objetivos cualitativos, no gates de CI): WorkBu
 | Smoke Live DeepSeek | ✅ **100/100** |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready · [Inicio rápido](#inicio-rápido) |
 | Adapters JobBench / LAB / WorkBuddy | ✅ Wired · [Benchmarks](#benchmarks) |
-| Live Execute vía OpenCode / Codex | ⏳ Necesita checkouts + credenciales |
+| Live Execute vía OpenCode / Codex | ⏳ Necesita checkouts + credenciales · [SETUP](docs/SETUP.md) |
 | CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Ready · [Cita](#cita) |

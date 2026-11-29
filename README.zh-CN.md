@@ -253,7 +253,7 @@ make self-evolution
 | Live DeepSeek 修复冒烟 | ✅ **100/100** |
 | CLI：`sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 可用 · [快速开始](#快速开始) |
 | JobBench / LAB / WorkBuddy 适配器 | ✅ 已接线 · [基准](#基准) |
-| OpenCode / Codex 在线 Execute | ⏳ 需 checkout + 凭证 |
+| OpenCode / Codex 在线 Execute | ⏳ 需 checkout + 凭证 · [SETUP](docs/SETUP.zh-CN.md) |
 | 本地 CI（`make ci-local` · `scripts/ci-local.*`） | ✅ 可用 · [scripts](scripts/README.md) |
 | Dependabot（gomod / Actions / security updates） | ✅ 已启用 · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository（`CITATION.cff`） | ✅ 可用 · [引用](#引用) |

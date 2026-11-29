@@ -253,7 +253,7 @@ Method-paper peaks on live benches (qualitative targets, not CI gates): WorkBudd
 | Live DeepSeek repair smoke | ✅ **100/100** |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready · [Quick start](#quick-start) |
 | JobBench / LAB / WorkBuddy adapters | ✅ Wired · [Benchmarks](#benchmarks) |
-| Live Execute via OpenCode / Codex | ⏳ Needs checkouts + credentials |
+| Live Execute via OpenCode / Codex | ⏳ Needs checkouts + credentials · [SETUP](docs/SETUP.md) |
 | Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Ready · [Citation](#citation) |
