@@ -477,6 +477,8 @@ If you use the recursive harnessing method, please cite the original work ([arXi
 
 ## Community
 
+Support routes: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions).
+
 If Sculpt helps your agent stack, [⭐ star the repo](https://github.com/linuslin-cto/Sculpt), open an [issue](https://github.com/linuslin-cto/Sculpt/issues) for bugs/ideas, or start a [Discussion](https://github.com/linuslin-cto/Sculpt/discussions) for questions (see [SUPPORT.md](SUPPORT.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first)). Translations welcome via [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md). Security reports: [SECURITY.md](SECURITY.md) (private advisories — not public issues).
 
 ## Contributing
