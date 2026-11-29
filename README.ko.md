@@ -24,6 +24,7 @@
 <p align="center">
   <a href="https://github.com/linuslin-cto/Sculpt/stargazers"><img src="https://img.shields.io/github/stars/linuslin-cto/Sculpt?style=social" alt="Stars" /></a>
   <a href="https://github.com/linuslin-cto/Sculpt/network/members"><img src="https://img.shields.io/github/forks/linuslin-cto/Sculpt?style=social" alt="Forks" /></a>
+  <a href="https://github.com/linuslin-cto/Sculpt/issues"><img src="https://img.shields.io/github/issues/linuslin-cto/Sculpt" alt="Issues" /></a>
   &nbsp;
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-34A853?logo=apache&logoColor=white" alt="License" /></a>
   <a href="https://go.dev/"><img src="https://img.shields.io/badge/go-1.22+-00ADD8?logo=go&logoColor=white" alt="Go" /></a>
@@ -37,10 +38,12 @@
   &nbsp;·&nbsp;
   <code>go run ./cmd/sculpt-demo --k 2</code>
   &nbsp;·&nbsp;
-  <b>오프라인 루프에는 API 키가 필요 없습니다</b>
+  <b>오프라인 루프 · API 키 불필요</b>
 </p>
 
 ---
+
+> **한 줄:** 가중치는 고정. 매 과제에서 **Propose → Probe → Compose**로 더 나은 하네스를 만들고, 증거를 도메인 **library**에 접어 넣습니다.
 
 **하네스**는 모델이 에이전트로 동작하도록 감싸는 전체 시스템입니다 —
 프롬프트, 도구, 메모리, 스킬, 스크립트, 오케스트레이션.

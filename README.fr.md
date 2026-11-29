@@ -24,6 +24,7 @@
 <p align="center">
   <a href="https://github.com/linuslin-cto/Sculpt/stargazers"><img src="https://img.shields.io/github/stars/linuslin-cto/Sculpt?style=social" alt="Stars" /></a>
   <a href="https://github.com/linuslin-cto/Sculpt/network/members"><img src="https://img.shields.io/github/forks/linuslin-cto/Sculpt?style=social" alt="Forks" /></a>
+  <a href="https://github.com/linuslin-cto/Sculpt/issues"><img src="https://img.shields.io/github/issues/linuslin-cto/Sculpt" alt="Issues" /></a>
   &nbsp;
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-34A853?logo=apache&logoColor=white" alt="License" /></a>
   <a href="https://go.dev/"><img src="https://img.shields.io/badge/go-1.22+-00ADD8?logo=go&logoColor=white" alt="Go" /></a>
@@ -37,10 +38,12 @@
   &nbsp;·&nbsp;
   <code>go run ./cmd/sculpt-demo --k 2</code>
   &nbsp;·&nbsp;
-  <b>aucune clé API pour la boucle offline</b>
+  <b>boucle offline · zéro clé API</b>
 </p>
 
 ---
+
+> **En une ligne :** poids fixes. À chaque tâche, **Propose → Probe → Compose** un meilleur harness, puis pliez l'évidence dans une **library** de domaine.
 
 Un **harness** est tout ce qui entoure un modèle pour qu'il agisse comme agent —
 prompts, outils, mémoire, skills, scripts, orchestration.
