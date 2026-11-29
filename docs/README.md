@@ -1,6 +1,7 @@
 # Sculpt documentation
 
 Suggested reading order for newcomers.
+Language switchers on the root READMEs link here as **Docs**.
 
 ## Start here
 

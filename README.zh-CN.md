@@ -18,7 +18,7 @@
   <a href="README.fr.md">Français</a> ·
   <a href="README.de.md">Deutsch</a> ·
   <a href="README.pt-BR.md">Português</a> ·
-  <a href="docs/i18n/README.md">更多</a>
+  <a href="docs/README.md">文档</a>
 </p>
 
 <p align="center">
