@@ -113,6 +113,8 @@ Colonne harnessing, offline : [Preuve](#preuve) · **+100 pt** sans toucher les 
 
 ## Architecture
 
+Contrats : [API](docs/API_CONTRACT.md) · arbre : [Layout](#layout).
+
 ### Pipeline de bout en bout
 
 ```mermaid

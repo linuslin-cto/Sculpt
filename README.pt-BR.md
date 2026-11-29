@@ -113,6 +113,8 @@ Coluna harnessing, offline: [Prova](#prova) · **+100 pt** sem tocar nos pesos.
 
 ## Arquitetura
 
+Contratos: [API](docs/API_CONTRACT.md) · árvore: [Layout](#layout).
+
 ### Pipeline ponta a ponta
 
 ```mermaid

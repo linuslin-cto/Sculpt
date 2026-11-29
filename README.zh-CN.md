@@ -110,6 +110,8 @@
 
 ## 架构
 
+约定：[API](docs/API_CONTRACT.zh-CN.md) · 包树：[布局](#布局)。
+
 ### 端到端流水线
 
 ```mermaid

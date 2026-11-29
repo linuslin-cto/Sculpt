@@ -110,6 +110,8 @@ Harnessing column, offline: [Proof](#proof) · **+100 pt** without touching weig
 
 ## Architecture
 
+Contracts: [API](docs/API_CONTRACT.md) · package tree: [Layout](#layout).
+
 ### End-to-end pipeline
 
 ```mermaid

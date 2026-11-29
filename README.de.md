@@ -113,6 +113,8 @@ Harnessing-Spalte offline: [Nachweis](#nachweis) · **+100 pt** ohne Gewichtsanp
 
 ## Architektur
 
+Verträge: [API](docs/API_CONTRACT.md) · Paketbaum: [Layout](#layout).
+
 ### End-to-end-Pipeline
 
 ```mermaid
