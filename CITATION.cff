@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: >-
   If you use Sculpt, please cite this software and the Harness² method paper
-  (preferred-citation below).
+  (preferred-citation below). Paper notes: docs/papers/README.md.
 type: software
 title: "Sculpt: Recursive Agent Harnessing in Go"
 abstract: >-
