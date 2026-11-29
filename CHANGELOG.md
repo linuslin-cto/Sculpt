@@ -30,6 +30,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Proof blocks show `make self-evolution` beside the `go test` one-liner; EVAL docs match
 - Community CTAs point at SECURITY private advisories across locales
 - Enable Dependabot vulnerability alerts / automated security updates; clarify `ci-local` gate list + exit semantics
+- API_CONTRACT Related links: RELEASING · glossary · local CI
 
 ## [0.1.0] - 2026-11-29
 
