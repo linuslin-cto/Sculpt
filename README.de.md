@@ -496,6 +496,8 @@ Erste Stunde: `make self-evolution` · [Offline first](SUPPORT.md#offline-first)
 
 ## Lizenz
 
+Bedingungen: [LICENSE](LICENSE) · Drittanbieter: [NOTICE](NOTICE).
+
 Apache **2.0** (`Apache-2.0`) — siehe [LICENSE](LICENSE) · [NOTICE](NOTICE).
 
 Upstream-Methode, Benches und Third-Party-Runner behalten eigene Lizenzen · [NOTICE](NOTICE) · [Verwandtes](#verwandtes).

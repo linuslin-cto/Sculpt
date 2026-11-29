@@ -496,6 +496,8 @@ Première heure : `make self-evolution` · [Offline first](SUPPORT.md#offline-fi
 
 ## Licence
 
+Conditions : [LICENSE](LICENSE) · tiers : [NOTICE](NOTICE).
+
 Apache **2.0** (`Apache-2.0`) — voir [LICENSE](LICENSE) · [NOTICE](NOTICE).
 
 Méthode upstream, benches et runners tiers conservent leurs licences · [NOTICE](NOTICE) · [Liens](#liens).

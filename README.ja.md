@@ -495,6 +495,8 @@ PR 前: `make ci-local` · ガイド: [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 ## ライセンス
 
+条件: [LICENSE](LICENSE) · サードパーティ: [NOTICE](NOTICE)。
+
 Apache **2.0**（`Apache-2.0`）— [LICENSE](LICENSE) · [NOTICE](NOTICE)。
 
 上流の手法・ベンチ・サードパーティ runner は各自のライセンスを保持します · [NOTICE](NOTICE) · [関連](#関連)。

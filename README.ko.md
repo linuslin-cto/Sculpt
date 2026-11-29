@@ -495,6 +495,8 @@ PR 전: `make ci-local` · 가이드: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## 라이선스
 
+조건: [LICENSE](LICENSE) · 서드파티: [NOTICE](NOTICE).
+
 Apache **2.0** (`Apache-2.0`) — [LICENSE](LICENSE) · [NOTICE](NOTICE).
 
 업스트림 방법·벤치·서드파티 runner는 각자의 라이선스를 유지합니다 · [NOTICE](NOTICE) · [관련](#관련).

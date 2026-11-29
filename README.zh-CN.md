@@ -490,6 +490,8 @@ GitHub「Cite this repository」见 [CITATION.cff](CITATION.cff)。
 
 ## 许可证
 
+条款：[LICENSE](LICENSE) · 第三方：[NOTICE](NOTICE)。
+
 Apache **2.0**（`Apache-2.0`）—— 见 [LICENSE](LICENSE) · [NOTICE](NOTICE)。
 
 上游方法、基准与第三方 runner 保留各自许可证 · [NOTICE](NOTICE) · [相关链接](#相关链接)。

@@ -490,6 +490,8 @@ First hour: `make self-evolution` · [Offline first](SUPPORT.md#offline-first). 
 
 ## License
 
+Terms: [LICENSE](LICENSE) · third-party: [NOTICE](NOTICE).
+
 Apache **2.0** (`Apache-2.0`) — see [LICENSE](LICENSE) · [NOTICE](NOTICE).
 
 Upstream method, benchmarks, and third-party runners keep their own licenses · [NOTICE](NOTICE) · [Related](#related).
