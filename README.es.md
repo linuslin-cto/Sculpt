@@ -61,9 +61,6 @@ y mejora el harness con dos bucles anidados — el mismo método que
 | **Nivel de tarea** | **Propose → Probe → Compose** contrastivo: edita, sonda en la *misma* tarea, compone desde contrastes de comportamiento — **sin feedback de ground truth** en el improver. |
 | **Nivel de harnessing** | Persiste el harness adoptado + lecciones con evidencia en una **library** por dominio que guía la siguiente tarea. |
 
-> Contrato offline (verificado): **base 0% → refined 100% (+100 pt)** en 100/100 rondas deterministas.
-> Smoke de reparación Live DeepSeek: **100/100** con el mismo contrato Δ.
-
 ### Resultados destacados
 
 | Señal | Valor |

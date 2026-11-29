@@ -61,9 +61,6 @@ fixes ; deux boucles imbriquées améliorent le harness — la même méthode qu
 | **Niveau tâche** | **Propose → Probe → Compose** contrastif : édite, sonde sur la *même* tâche, compose depuis des contrastes comportementaux — **sans feedback de vérité terrain** dans l'improver. |
 | **Niveau harnessing** | Persiste le harness adopté + leçons étayées dans une **library** par domaine qui guide la tâche suivante. |
 
-> Contrat offline (vérifié) : **base 0% → refined 100% (+100 pt)** sur 100/100 tours déterministes.
-> Smoke de réparation Live DeepSeek : **100/100** sur le même contrat Δ.
-
 ### Résultats phares
 
 | Signal | Valeur |

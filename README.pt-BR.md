@@ -61,9 +61,6 @@ e melhora o harness com dois loops aninhados — o mesmo método de
 | **Nível de tarefa** | **Propose → Probe → Compose** contrastivo: edita, sonda na *mesma* tarefa, compõe a partir de contrastes comportamentais — **sem feedback de ground truth** no improver. |
 | **Nível de harnessing** | Persiste o harness adotado + lições com evidência numa **library** por domínio que guia a próxima tarefa. |
 
-> Contrato offline (verificado): **base 0% → refined 100% (+100 pt)** em 100/100 rodadas determinísticas.
-> Smoke de reparo Live DeepSeek: **100/100** no mesmo contrato Δ.
-
 ### Resultados em destaque
 
 | Sinal | Valor |

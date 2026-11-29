@@ -61,9 +61,6 @@ fix; zwei verschachtelte Schleifen verbessern das Harness — dieselbe Methode w
 | **Task-Ebene** | Kontrastives **Propose → Probe → Compose**: editieren, auf derselben Aufgabe probe, aus Verhaltenskontrasten compose — **kein Ground-Truth-Feedback** im Improver. |
 | **Harnessing-Ebene** | Speichert adoptiertes Harness + evidenzgestützte Lessons in einer domainweisen **library**, die die nächste Aufgabe führt. |
 
-> Offline-Vertrag (verifiziert): **base 0% → refined 100% (+100 pt)** über 100/100 deterministische Runden.
-> Live-DeepSeek-Repair-Smoke: **100/100** unter demselben Δ-Vertrag.
-
 ### Headline-Ergebnisse
 
 | Signal | Wert |
