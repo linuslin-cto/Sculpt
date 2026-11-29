@@ -338,9 +338,9 @@ Ruta sin claves: `make self-evolution` · [Prueba](#prueba) · [SUPPORT · Offli
 | Benchmark | Alias | Enfoque |
 |-----------|-------|---------|
 | Demo offline | `demo` | Ledger / PPC determinista · `make self-evolution` · [Prueba](#prueba) · [Offline first](SUPPORT.md#offline-first) |
-| JobBench | `jb` | Trabajo profesional |
-| LAB | `lab` | Trabajo legal |
-| WorkBuddy-Bench | `wb` | Office · web · code |
+| JobBench | `jb` | Trabajo profesional · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
+| LAB | `lab` | Trabajo legal · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
+| WorkBuddy-Bench | `wb` | Office · web · code · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
 
 ```bash
 go run ./cmd/sculpt --bench demo --k 1 --seed 7 --dry-run

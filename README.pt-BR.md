@@ -338,9 +338,9 @@ Caminho sem chaves: `make self-evolution` · [Prova](#prova) · [SUPPORT · Offl
 | Benchmark | Alias | Foco |
 |-----------|-------|------|
 | Demo offline | `demo` | Ledger / PPC determinístico · `make self-evolution` · [Prova](#prova) · [Offline first](SUPPORT.md#offline-first) |
-| JobBench | `jb` | Trabalho profissional |
-| LAB | `lab` | Trabalho jurídico |
-| WorkBuddy-Bench | `wb` | Office · web · code |
+| JobBench | `jb` | Trabalho profissional · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
+| LAB | `lab` | Trabalho jurídico · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
+| WorkBuddy-Bench | `wb` | Office · web · code · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
 
 ```bash
 go run ./cmd/sculpt --bench demo --k 1 --seed 7 --dry-run

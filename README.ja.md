@@ -337,9 +337,9 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 | ベンチマーク | 別名 | 焦点 |
 |--------------|------|------|
 | オフライン demo | `demo` | 決定的 ledger / PPC · `make self-evolution` · [実証](#実証) · [Offline first](SUPPORT.md#offline-first) |
-| JobBench | `jb` | 専門業務 |
-| LAB | `lab` | 法律業務 |
-| WorkBuddy-Bench | `wb` | Office · web · code |
+| JobBench | `jb` | 専門業務 · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
+| LAB | `lab` | 法律業務 · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
+| WorkBuddy-Bench | `wb` | Office · web · code · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
 
 ```bash
 go run ./cmd/sculpt --bench demo --k 1 --seed 7 --dry-run

@@ -338,9 +338,9 @@ Null-Key-Pfad: `make self-evolution` · [Nachweis](#nachweis) · [SUPPORT · Off
 | Benchmark | Alias | Fokus |
 |-----------|-------|-------|
 | Offline-Demo | `demo` | Deterministisches Ledger / PPC · `make self-evolution` · [Nachweis](#nachweis) · [Offline first](SUPPORT.md#offline-first) |
-| JobBench | `jb` | Professionelle Arbeit |
-| LAB | `lab` | Juristische Arbeit |
-| WorkBuddy-Bench | `wb` | Office · web · code |
+| JobBench | `jb` | Professionelle Arbeit · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
+| LAB | `lab` | Juristische Arbeit · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
+| WorkBuddy-Bench | `wb` | Office · web · code · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
 
 ```bash
 go run ./cmd/sculpt --bench demo --k 1 --seed 7 --dry-run
