@@ -434,7 +434,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | Local CI (`make ci-local` · `ci-local.sh` / `.ps1`) |
-| Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
+| Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub 「Cite this repository」 |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR templates · CODEOWNERS · Dependabot |
 | [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · 논문 노트 |

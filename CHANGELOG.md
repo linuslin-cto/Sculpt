@@ -1,6 +1,6 @@
-# Changelog
+﻿# Changelog
 
-Release how-to: [RELEASING.md](docs/RELEASING.md) · cite: [CITATION.cff](CITATION.cff) · docs hub: [docs/README.md](docs/README.md).
+Release how-to: [RELEASING.md](docs/RELEASING.md) · cite: [CITATION.cff](CITATION.cff) · docs hub: [docs/README.md](docs/README.md) · [papers](docs/papers/README.md).
 
 All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
@@ -12,6 +12,8 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- Status / Layout Community meta / CoC / SECURITY / i18n / make help · papers discoverability (×8 locales)
+- Issue contact + PR template · CHANGELOG / `.env.example` · EN paper extract header → papers index
 - docs/papers/README.md index · Related/Citation/SUPPORT/FAQ deep-links across locales
 - Hero subtitle Offline +100 pt · Headline→Proof · Parallel Mermaid→API_CONTRACT · package-map offline demo wires · c1–c8→EVAL · fine-tune→Proof · Why-teams Blind/budgets→Layout/FAQ · Contents fine-tune link (×8)
 - Hero: jump links · security / i18n-8 / `ci-local` / Mermaid ×4 badges · `Português (BR)` label · offline Δ → Proof

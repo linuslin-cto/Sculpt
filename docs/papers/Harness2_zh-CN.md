@@ -1,5 +1,7 @@
 # Harness 2：面向开放世界的递归式智能体装具优化
 
+> 笔记索引：[papers/README.md](README.md) · 产品文档：[docs hub](../README.md) · 离线：`make self-evolution`
+
 **原文**：[arXiv:2610.14224](https://arxiv.org/abs/2610.14224)  
 **PDF**：[`2610.14224.pdf`](./2610.14224.pdf)  
 **代码**：[github.com/google-research/harness2](https://github.com/google-research/harness2)｜[harness2.github.io](https://harness2.github.io)

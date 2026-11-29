@@ -15,3 +15,6 @@ contact_links:
   - name: Local CI
     url: https://github.com/linuslin-cto/Sculpt/blob/main/scripts/README.md
     about: Prefer make ci-local before filing — same gates as draft Actions
+  - name: Method paper notes
+    url: https://github.com/linuslin-cto/Sculpt/blob/main/docs/papers/README.md
+    about: Harness² notes · arXiv:2610.14224 · in-repo EN / zh extracts
