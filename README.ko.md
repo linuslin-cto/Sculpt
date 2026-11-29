@@ -439,7 +439,7 @@ Status는 **다국어 README · 8 locales** · **아키텍처 Mermaid (×4)** ·
 논문 노트: [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
 GitHub 「Cite this repository」는 [CITATION.cff](CITATION.cff).
 
-재귀적 하네싱 방법을 사용할 경우 원작을 인용해 주세요:
+재귀적 하네싱 방법을 사용할 경우 원작을 인용해 주세요 ([arXiv:2610.14224](https://arxiv.org/abs/2610.14224)):
 
 <details>
 <summary>BibTeX</summary>

@@ -440,7 +440,7 @@ L'état le suit comme **READMEs multilingues · 8 locales** · **Mermaid d'archi
 Notes du paper : [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
 GitHub « Cite this repository » utilise [CITATION.cff](CITATION.cff).
 
-Si vous utilisez la méthode de harnessing récursif, citez l'œuvre originale :
+Si vous utilisez la méthode de harnessing récursif, citez l'œuvre originale ([arXiv:2610.14224](https://arxiv.org/abs/2610.14224)) :
 
 <details>
 <summary>BibTeX</summary>

@@ -434,7 +434,7 @@ Status tracks this as **Multilingual READMEs · 8 locales** · **Architecture Me
 Paper notes in-repo: [English markdown](docs/papers/2610.14224_en.md) · [中文整理](docs/papers/Harness2_zh-CN.md).
 GitHub “Cite this repository” uses [CITATION.cff](CITATION.cff).
 
-If you use the recursive harnessing method, please cite the original work:
+If you use the recursive harnessing method, please cite the original work ([arXiv:2610.14224](https://arxiv.org/abs/2610.14224)):
 
 <details>
 <summary>BibTeX</summary>

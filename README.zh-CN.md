@@ -434,7 +434,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 仓库内论文笔记：[英文 Markdown](docs/papers/2610.14224_en.md) · [中文整理](docs/papers/Harness2_zh-CN.md)。
 GitHub「Cite this repository」见 [CITATION.cff](CITATION.cff)。
 
-若使用递归装具化方法，请引用原作：
+若使用递归装具化方法，请引用原作（[arXiv:2610.14224](https://arxiv.org/abs/2610.14224)）：
 
 <details>
 <summary>BibTeX</summary>

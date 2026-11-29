@@ -440,7 +440,7 @@ Status lo registra como **READMEs multilingües · 8 locales** · **Mermaid de a
 Notas del paper: [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
 GitHub “Cite this repository” usa [CITATION.cff](CITATION.cff).
 
-Si usas el método de harnessing recursivo, cita el trabajo original:
+Si usas el método de harnessing recursivo, cita el trabajo original ([arXiv:2610.14224](https://arxiv.org/abs/2610.14224)):
 
 <details>
 <summary>BibTeX</summary>

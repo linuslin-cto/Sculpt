@@ -440,7 +440,7 @@ Status führt dies als **Mehrsprachige READMEs · 8 Locales** · **Architektur-M
 Paper-Notes: [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
 GitHub „Cite this repository“ nutzt [CITATION.cff](CITATION.cff).
 
-Wenn du die rekursive Harnessing-Methode nutzt, zitiere bitte die Originalarbeit:
+Wenn du die rekursive Harnessing-Methode nutzt, zitiere bitte die Originalarbeit ([arXiv:2610.14224](https://arxiv.org/abs/2610.14224)):
 
 <details>
 <summary>BibTeX</summary>

@@ -439,7 +439,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 論文ノート：[English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md)。
 GitHub「Cite this repository」は [CITATION.cff](CITATION.cff)。
 
-再帰的ハーネス化手法を使う場合は原著を引用してください：
+再帰的ハーネス化手法を使う場合は原著を引用してください（[arXiv:2610.14224](https://arxiv.org/abs/2610.14224)）：
 
 <details>
 <summary>BibTeX</summary>
