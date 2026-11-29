@@ -67,6 +67,7 @@ Supporting docs for other locales may fall back to English until translated.
 - Percent-encode non-ASCII in shields.io badge URLs.
 - Mirror section order across locales so anchors stay predictable.
 - Layout “Community meta” cells should be markdown links (not backticks-only).
+- Prefer linked Layout paths for `go.mod`, `.editorconfig`, `.gitattributes`, `.env.example`, `CITATION.cff`, `docs/`, `.github/` (→ CODEOWNERS).
 
 ## Ownership
 
