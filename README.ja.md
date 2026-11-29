@@ -264,7 +264,7 @@ make self-evolution
 
 ## ステータス
 
-ローカルゲート: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first)。
+ローカルゲート: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · 出荷: [CHANGELOG](CHANGELOG.md)。
 
 | 領域 · [実証](#実証) | 状態 |
 |------|------|

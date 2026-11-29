@@ -265,7 +265,7 @@ Picos del paper en benches live (objetivos cualitativos, no gates de CI): WorkBu
 
 ## Estado
 
-Gate local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first).
+Gate local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · shipped: [CHANGELOG](CHANGELOG.md).
 
 | Área · [Prueba](#prueba) | Estado |
 |------|--------|

@@ -265,7 +265,7 @@ Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBud
 
 ## État
 
-Gate local : `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first).
+Gate local : `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · livré : [CHANGELOG](CHANGELOG.md).
 
 | Domaine · [Preuve](#preuve) | État |
 |---------|------|

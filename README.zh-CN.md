@@ -262,7 +262,7 @@ make self-evolution
 
 ## 状态
 
-本地门禁：`make ci-local` · [scripts/README](scripts/README.md) · [离线优先](SUPPORT.md#offline-first)。
+本地门禁：`make ci-local` · [scripts/README](scripts/README.md) · [离线优先](SUPPORT.md#offline-first) · 已发布：[CHANGELOG](CHANGELOG.md)。
 
 | 能力 · [实证](#实证) | 状态 |
 |------|------|
