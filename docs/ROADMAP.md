@@ -4,9 +4,10 @@ Near-term priorities for Sculpt (not a commitment schedule).
 
 ## Docs & community
 
-- [x] Multilingual READMEs + Mermaid architecture
+- [x] Multilingual READMEs + Mermaid architecture (8 locales; `c1`–`c8` / `--modes` / ledger annotated)
 - [x] Community health files (`SUPPORT`, `SECURITY`, `CODE_OF_CONDUCT`, `CHANGELOG`, `NOTICE`)
 - [x] Private vulnerability advisories preferred; linked from SUPPORT / CoC / FAQ / CONTRIBUTING / Status
+- [x] CODEOWNERS + enriched issue/PR templates + Dependabot security updates
 - [x] GitHub Discussions enabled (wiki off)
 - [x] FAQ (EN / zh-CN)
 - [ ] Additional FAQ locales as translators land

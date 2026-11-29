@@ -43,6 +43,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Install blocks hint `make help` · `make self-evolution` · `make ci-local`
 - Contributing sections remind `ci-local` before opening a PR
 - Layout tables list `.github/` (templates · CODEOWNERS · Dependabot); docs index links CODEOWNERS
+- GitHub repo description mentions offline +100 pt and 8 locales
 
 ## [0.1.0] - 2026-11-29
 
