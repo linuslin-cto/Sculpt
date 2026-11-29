@@ -7,5 +7,5 @@ contact_links:
     url: https://github.com/linuslin-cto/Sculpt/blob/main/SUPPORT.md
     about: Where to get help before opening an issue
   - name: Security report
-    url: https://github.com/linuslin-cto/Sculpt/blob/main/SECURITY.md
+    url: https://github.com/linuslin-cto/Sculpt/security/advisories/new
     about: Privately report vulnerabilities — do not file a public issue
