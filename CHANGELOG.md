@@ -41,6 +41,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - End-to-end Mermaid subgraph titles include PPC budgets + domain library hint
 - FAQ / i18n note `make self-evolution` · `make demo` beside offline one-liners
 - Install blocks hint `make help` · `make self-evolution` · `make ci-local`
+- Contributing sections remind `ci-local` before opening a PR
 
 ## [0.1.0] - 2026-11-29
 

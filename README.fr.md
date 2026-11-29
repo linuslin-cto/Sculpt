@@ -432,6 +432,7 @@ Si Sculpt aide votre stack d'agents, [⭐ mettez une étoile](https://github.com
 ## Contribuer
 
 Voir [CONTRIBUTING.md](CONTRIBUTING.md). Traductions : [docs/i18n/README.md](docs/i18n/README.md).
+Avant une PR : `bash scripts/ci-local.sh` ou `powershell -File scripts/ci-local.ps1` (ou `make ci-local`).
 
 ## Licence
 

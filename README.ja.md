@@ -431,6 +431,7 @@ Sculpt が役に立ったら [⭐ Star](https://github.com/linuslin-cto/Sculpt) 
 ## 貢献
 
 [CONTRIBUTING.md](CONTRIBUTING.md) を参照。翻訳は [docs/i18n/README.md](docs/i18n/README.md)。
+PR 前: `bash scripts/ci-local.sh` または `powershell -File scripts/ci-local.ps1`（もしくは `make ci-local`）。
 
 ## ライセンス
 

@@ -426,6 +426,7 @@ GitHub「Cite this repository」见 [CITATION.cff](CITATION.cff)。
 ## 贡献
 
 见 [CONTRIBUTING.md](CONTRIBUTING.md)。文档翻译请遵循 [docs/i18n/README.md](docs/i18n/README.md)。
+提 PR 前：`bash scripts/ci-local.sh` 或 `powershell -File scripts/ci-local.ps1`（或 `make ci-local`）。
 
 ## 许可证
 

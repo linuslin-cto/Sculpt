@@ -431,6 +431,7 @@ Sculpt가 도움이 되었다면 [⭐ Star](https://github.com/linuslin-cto/Scul
 ## 기여
 
 [CONTRIBUTING.md](CONTRIBUTING.md) 참고. 번역은 [docs/i18n/README.md](docs/i18n/README.md).
+PR 전: `bash scripts/ci-local.sh` 또는 `powershell -File scripts/ci-local.ps1` (또는 `make ci-local`).
 
 ## 라이선스
 

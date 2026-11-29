@@ -426,6 +426,7 @@ If Sculpt helps your agent stack, [⭐ star the repo](https://github.com/linusli
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). For translations, follow [docs/i18n/README.md](docs/i18n/README.md).
+Before a PR: `bash scripts/ci-local.sh` or `powershell -File scripts/ci-local.ps1` (or `make ci-local`).
 
 ## License
 
