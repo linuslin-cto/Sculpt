@@ -90,7 +90,7 @@ typed seams, fast tests, resume-safe CLIs, and a measurable base → refined **�
 
 | Approach | Touches weights? | Cost to adapt to a new domain |
 |----------|------------------|-------------------------------|
-| Fine-tuning / RL | Yes | High — data, GPUs, redeploy |
+| Fine-tuning / RL | Yes | High — data, GPUs, redeploy · [Proof](#proof) |
 | Prompt-only edits | No | Low — but brittle, no memory · [Library](docs/API_CONTRACT.md#library) |
 | **Sculpt harnessing** | **No** | **Recycle evidence into a domain library** · [Proof](#proof) · [Library](docs/API_CONTRACT.md#library) |
 

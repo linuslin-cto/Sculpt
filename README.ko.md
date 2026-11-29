@@ -92,7 +92,7 @@
 
 | 접근 | 가중치 변경? | 새 도메인 적응 비용 |
 |------|--------------|---------------------|
-| Fine-tuning / RL | 예 | 높음 — 데이터·GPU·재배포 |
+| Fine-tuning / RL | 예 | 높음 — 데이터·GPU·재배포 · [실증](#실증) |
 | Prompt만 | 아니오 | 낮음 — 취약, 기억 없음 · [Library](docs/API_CONTRACT.md#library) |
 | **Sculpt 하네싱** | **아니오** | **증거를 도메인 library에 재사용** · [실증](#실증) · [Library](docs/API_CONTRACT.md#library) |
 

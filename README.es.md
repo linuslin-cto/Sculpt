@@ -93,7 +93,7 @@ y mejora el harness con dos bucles anidados — el mismo método que
 
 | Enfoque | ¿Toca pesos? | Coste de adaptar un dominio nuevo |
 |---------|--------------|-----------------------------------|
-| Fine-tuning / RL | Sí | Alto — datos, GPUs, redeploy |
+| Fine-tuning / RL | Sí | Alto — datos, GPUs, redeploy · [Prueba](#prueba) |
 | Solo prompts | No | Bajo — frágil, sin memoria · [Library](docs/API_CONTRACT.md#library) |
 | **Sculpt harnessing** | **No** | **Recicla evidencia en una library de dominio** · [Prueba](#prueba) · [Library](docs/API_CONTRACT.md#library) |
 

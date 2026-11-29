@@ -93,7 +93,7 @@ fix; zwei verschachtelte Schleifen verbessern das Harness — dieselbe Methode w
 
 | Ansatz | Gewichte anfassen? | Kosten für neue Domain |
 |--------|--------------------|------------------------|
-| Fine-Tuning / RL | Ja | Hoch — Daten, GPUs, Redeploy |
+| Fine-Tuning / RL | Ja | Hoch — Daten, GPUs, Redeploy · [Nachweis](#nachweis) |
 | Nur Prompts | Nein | Niedrig — spröde, kein Memory · [Library](docs/API_CONTRACT.md#library) |
 | **Sculpt-Harnessing** | **Nein** | **Evidenz in Domain-Library wiederverwenden** · [Nachweis](#nachweis) · [Library](docs/API_CONTRACT.md#library) |
 
