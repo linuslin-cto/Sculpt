@@ -33,6 +33,7 @@ go test ./demo -run TestSelfEvolution -count=1
 # or: make self-evolution
 go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
 # or: make demo
+# also: make help · make ci-local
 ```
 
 See [README.md](README.md#proof) · [FAQ](docs/FAQ.md) · glossary term [Offline-first](docs/i18n/glossary.md).
