@@ -13,3 +13,5 @@ The recursive agent harnessing method is described in:
 
 Upstream method code, benchmarks, and third-party runners retain their
 own licenses and are not redistributed as Sculpt's product surface.
+
+License terms: LICENSE · product docs: README.md · Related: README.md#related · Citation: CITATION.cff.
