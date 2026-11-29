@@ -227,7 +227,7 @@ flowchart LR
 
 연구 데모 / 실험 가이드와 같은 평가 형태:
 
-1. **베이스 실패** — 양수만 더하는 `scripts/summarize.py`가 대변을 누락.
+1. **베이스 실패** — 양수만 더하는 `scripts/summarize.py`가 대변을 누락. · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)
 2. **과제 수준 PPC** — `reference_answer.txt`를 읽지 않고 propose · probe · compose. · [Blind selection](docs/API_CONTRACT.md#blind-selection)
 3. **하네싱 수준** — 채택 하네스와 경험이 `library/`에 들어가 다음 과제를 안내. · [Library](docs/API_CONTRACT.md#library)
 
@@ -238,8 +238,8 @@ make self-evolution
 
 | 단계 | 오프라인 계약 |
 |------|----------------|
-| 베이스 하네스 | **0%** |
-| PPC 1회 후 | **100%** |
+| 베이스 하네스 | **0%** · [EVAL](docs/EVAL.md) |
+| PPC 1회 후 | **100%** · [EVAL](docs/EVAL.md) |
 | Δ | **+100 pt** · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
 
 라이브 벤치 논문 피크(정성 목표, CI 게이트 아님): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first).

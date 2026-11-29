@@ -228,7 +228,7 @@ Implementado en `core/tree` — ver [Layout](#layout) · superficie del método 
 
 Misma forma de evaluación que el demo / guía de experimentos de la investigación:
 
-1. **Base falla** — `scripts/summarize.py` solo-positivos omite créditos.
+1. **Base falla** — `scripts/summarize.py` solo-positivos omite créditos. · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)
 2. **PPC a nivel de tarea** — propose · probe · compose sin leer `reference_answer.txt`. · [Blind selection](docs/API_CONTRACT.md#blind-selection)
 3. **Nivel de harnessing** — harness adoptado + experiencia aterrizan en `library/` para la siguiente tarea. · [Library](docs/API_CONTRACT.md#library)
 
@@ -239,8 +239,8 @@ make self-evolution
 
 | Etapa | Contrato offline |
 |-------|------------------|
-| Harness base | **0%** |
-| Tras un paso PPC | **100%** |
+| Harness base | **0%** · [EVAL](docs/EVAL.md) |
+| Tras un paso PPC | **100%** · [EVAL](docs/EVAL.md) |
 | Δ | **+100 pt** · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
 
 Picos del paper en benches live (objetivos cualitativos, no gates de CI): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — ver [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first).

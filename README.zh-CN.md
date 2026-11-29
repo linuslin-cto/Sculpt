@@ -225,7 +225,7 @@ flowchart LR
 
 评测形态对齐研究 demo：
 
-1. **基线失败** —— 只加正数的 `scripts/summarize.py` 漏掉贷方。
+1. **基线失败** —— 只加正数的 `scripts/summarize.py` 漏掉贷方。 · [FAQ](docs/FAQ.zh-CN.md#scriptssummarizepy-在哪里)
 2. **任务级 PPC** —— 提出 · 探测 · 组合，不读 `reference_answer.txt`。 · [盲选择](docs/API_CONTRACT.zh-CN.md#盲选择)
 3. **装具化级** —— 采纳装具与经验写入 `library/`，供后续任务使用。 · [Library](docs/API_CONTRACT.zh-CN.md#library)
 
@@ -236,8 +236,8 @@ make self-evolution
 
 | 阶段 | 离线约定 |
 |------|----------|
-| 基线装具 | **0%** |
-| 一次 PPC 之后 | **100%** |
+| 基线装具 | **0%** · [EVAL](docs/EVAL.zh-CN.md) |
+| 一次 PPC 之后 | **100%** · [EVAL](docs/EVAL.zh-CN.md) |
 | Δ | **+100 pt** · [EVAL](docs/EVAL.zh-CN.md) · [Adoption](docs/API_CONTRACT.zh-CN.md#adoption) |
 
 方法论文 live 峰值（定性目标，非 CI 门禁）：WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** — [EVAL](docs/EVAL.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md) · `make self-evolution` · [SUPPORT · 离线优先](SUPPORT.md#offline-first)。

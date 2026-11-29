@@ -227,7 +227,7 @@ flowchart LR
 
 研究デモ / 実験ガイドと同じ評価形：
 
-1. **ベース失敗** — 正の加算のみの `scripts/summarize.py` が貸方を落とす。
+1. **ベース失敗** — 正の加算のみの `scripts/summarize.py` が貸方を落とす。 · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)
 2. **タスクレベル PPC** — `reference_answer.txt` を読まず propose · probe · compose。 · [Blind selection](docs/API_CONTRACT.md#blind-selection)
 3. **ハーネス化レベル** — 採用ハーネスと経験が `library/` に入り次タスクを導く。 · [Library](docs/API_CONTRACT.md#library)
 
@@ -238,8 +238,8 @@ make self-evolution
 
 | 段階 | オフライン契約 |
 |------|----------------|
-| ベースハーネス | **0%** |
-| 1 回の PPC 後 | **100%** |
+| ベースハーネス | **0%** · [EVAL](docs/EVAL.md) |
+| 1 回の PPC 後 | **100%** · [EVAL](docs/EVAL.md) |
 | Δ | **+100 pt** · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
 
 ライブベンチの論文ピーク（定性目標、CI ゲートではない）：WorkBuddy **+11.5**、JobBench **+4.5**、LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first)。

@@ -228,7 +228,7 @@ Implémenté sous `core/tree` — voir [Layout](#layout) · surface méthode c1�
 
 Même forme d'évaluation que le demo / guide d'expériences de la recherche :
 
-1. **La base échoue** — `scripts/summarize.py` additif positif omet les crédits.
+1. **La base échoue** — `scripts/summarize.py` additif positif omet les crédits. · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)
 2. **PPC niveau tâche** — propose · probe · compose sans lire `reference_answer.txt`. · [Blind selection](docs/API_CONTRACT.md#blind-selection)
 3. **Niveau harnessing** — harness adopté + expérience atterrissent dans `library/` pour la suite. · [Library](docs/API_CONTRACT.md#library)
 
@@ -239,8 +239,8 @@ make self-evolution
 
 | Étape | Contrat offline |
 |-------|-----------------|
-| Harness de base | **0%** |
-| Après un pas PPC | **100%** |
+| Harness de base | **0%** · [EVAL](docs/EVAL.md) |
+| Après un pas PPC | **100%** · [EVAL](docs/EVAL.md) |
 | Δ | **+100 pt** · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
 
 Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — voir [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first).

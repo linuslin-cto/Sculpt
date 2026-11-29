@@ -228,7 +228,7 @@ Umgesetzt unter `core/tree` — siehe [Layout](#layout) · Methodenfläche c1–
 
 Gleiche Evaluationsform wie Demo / Experiment-Guide der Forschung:
 
-1. **Basis scheitert** — positiv-additives `scripts/summarize.py` lässt Credits fallen.
+1. **Basis scheitert** — positiv-additives `scripts/summarize.py` lässt Credits fallen. · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)
 2. **Task-Level-PPC** — propose · probe · compose ohne `reference_answer.txt` zu lesen. · [Blind selection](docs/API_CONTRACT.md#blind-selection)
 3. **Harnessing-Level** — adoptiertes Harness + Experience landen in `library/` für die nächste Task. · [Library](docs/API_CONTRACT.md#library)
 
@@ -239,8 +239,8 @@ make self-evolution
 
 | Stufe | Offline-Vertrag |
 |-------|-----------------|
-| Basis-Harness | **0%** |
-| Nach einem PPC-Schritt | **100%** |
+| Basis-Harness | **0%** · [EVAL](docs/EVAL.md) |
+| Nach einem PPC-Schritt | **100%** · [EVAL](docs/EVAL.md) |
 | Δ | **+100 pt** · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
 
 Paper-Peaks auf Live-Benches (qualitative Ziele, keine CI-Gates): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — siehe [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first).
