@@ -1,0 +1,26 @@
+# Roadmap
+
+Near-term priorities for Sculpt (not a commitment schedule).
+
+## Docs & community
+
+- [x] Multilingual READMEs + Mermaid architecture
+- [x] Community health files (`SUPPORT`, `SECURITY`, `CODE_OF_CONDUCT`, `CHANGELOG`, `NOTICE`)
+- [x] FAQ (EN / zh-CN)
+- [ ] Additional FAQ locales as translators land
+- [ ] First tagged release + Changelog `[x.y.z]` section
+
+## CI & packaging
+
+- [ ] Publish `.github/workflows/ci.yml` once the remote token has `workflow` scope
+- [x] Dependabot for Go modules / Actions
+- [x] `make fmt` / `make vet` contributor shortcuts
+- [ ] Optional GoReleaser / release binaries
+
+## Product surface
+
+- [x] Offline self-evolution demo (+100 pt contract)
+- [ ] Broader live-bench smoke docs (credentials scrubbed)
+- [ ] More adapter examples beyond jb / lab / wb
+
+Contributions welcome via [CONTRIBUTING.md](../CONTRIBUTING.md) and [SUPPORT.md](../SUPPORT.md).

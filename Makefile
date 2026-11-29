@@ -22,7 +22,7 @@ check:
 	go run ./cmd/sculpt-check --bench demo --output runs/check-demo
 
 fmt:
-	gofmt -w $$(go list -f '{{.Dir}}' ./...)
+	go fmt ./...
 
 vet:
 	go vet ./...

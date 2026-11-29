@@ -18,7 +18,8 @@ and this project follows [Semantic Versioning](https://semver.org/) once tagged 
 - Expanded `.env.example` aligned with `docs/SETUP.md` (provider keys + optional `SCULPT_*`)
 - Dependabot (`.github/dependabot.yml`) for Go modules and GitHub Actions
 - [docs/FAQ.md](docs/FAQ.md) / [docs/FAQ.zh-CN.md](docs/FAQ.zh-CN.md) for first-hour questions; SETUP/EVAL/API_CONTRACT cross-link FAQ
-- `Makefile` shortcuts (`test`, `self-evolution`, `demo`, `check`, `help`, `fmt`, `vet`) and `.editorconfig`
+- `Makefile` shortcuts (`test`, `self-evolution`, `demo`, `check`, `help`, `fmt` via `go fmt`, `vet`) and `.editorconfig`
+- [docs/ROADMAP.md](docs/ROADMAP.md) for near-term docs / CI / product priorities
 - Go module path `github.com/linuslin-cto/Sculpt` with `go install …@latest` docs
 - Offline self-evolution demo and dual-track eval notes (deterministic + live DeepSeek smoke)
 

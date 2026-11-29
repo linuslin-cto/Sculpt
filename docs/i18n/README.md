@@ -24,6 +24,7 @@ locale-specific entry points that stay in sync for user-facing pages.
 | Evaluation | [EVAL.md](../EVAL.md) | [EVAL.zh-CN.md](../EVAL.zh-CN.md) |
 | API contract | [API_CONTRACT.md](../API_CONTRACT.md) | [API_CONTRACT.zh-CN.md](../API_CONTRACT.zh-CN.md) |
 | FAQ | [FAQ.md](../FAQ.md) | [FAQ.zh-CN.md](../FAQ.zh-CN.md) |
+| Roadmap | [ROADMAP.md](../ROADMAP.md) | — (English) |
 | Glossary | [glossary.md](glossary.md) | [glossary.zh-CN.md](glossary.zh-CN.md) |
 
 Supporting docs for other locales may fall back to English until translated.
