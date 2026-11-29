@@ -414,7 +414,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 가이드: [docs/i18n/README.md](docs/i18n/README.md) · 용어집: [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 
 **규칙:** 명령, 경로, 플래그, `SCULPT_*` 이름은 번역하지 마세요.
-Status는 **다국어 README · 8 locales**로 추적합니다.
+Status는 **다국어 README · 8 locales** · **아키텍처 Mermaid (×4)** 로 추적합니다.
 
 ## 관련
 

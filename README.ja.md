@@ -414,7 +414,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 ガイド：[docs/i18n/README.md](docs/i18n/README.md) · 用語集：[glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md)。
 
 **規則：** コマンド、パス、フラグ、`SCULPT_*` 名は翻訳しない。
-ステータスは **多言語 README · 8 locales** として追跡。
+ステータスは **多言語 README · 8 locales** · **アーキテクチャ Mermaid（×4）** として追跡。
 
 ## 関連
 

@@ -415,7 +415,7 @@ Repite el mismo comando para **reanudar**. Usa una raíz de salida nueva al camb
 Guía: [docs/i18n/README.md](docs/i18n/README.md) · glosario: [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 
 **Regla:** no traduzcas comandos, rutas, flags ni nombres `SCULPT_*`.
-Status lo registra como **READMEs multilingües · 8 locales**.
+Status lo registra como **READMEs multilingües · 8 locales** · **Mermaid de arquitectura (×4)**.
 
 ## Relacionado
 

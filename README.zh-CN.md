@@ -408,7 +408,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 贡献指南：[docs/i18n/README.md](docs/i18n/README.md) · 术语表：[glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md)。
 
 **约定：** 命令、路径、flags 与 `SCULPT_*` 名称保持英文，不要翻译。
-状态表以 **多语言 README · 8 种语言** 跟踪覆盖。
+状态表以 **多语言 README · 8 种语言** · **架构 Mermaid（×4）** 跟踪覆盖。
 
 ## 相关链接
 

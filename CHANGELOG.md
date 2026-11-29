@@ -29,6 +29,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Mermaid E2E budget line → Proof; c1–c8 caption → `core/tree` + Layout
 - Community / Contributing: Offline-first first-hour; scripts/README self-evolution → SUPPORT + Proof
 - Status: Architecture Mermaid (×4) row; GitHub topic `offline-first`
+- Internationalization: Status note also tracks Mermaid ×4
 
 #### Community & security
 
