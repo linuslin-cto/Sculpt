@@ -15,6 +15,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Benchmarks: offline `demo` row → Proof + SUPPORT Offline-first
 - SECURITY: Offline-first before live keys; CODEOWNERS Mermaid/i18n sync note
 - Experiments env footer: live keys only after Offline-first
+- CITATION.cff keywords: offline-first · mermaid · sculpt; CoC Enforcement → SUPPORT
 - Status: Discussions · SECURITY · CITATION.cff · 8 locales · Mermaid ×4 · Dependabot · release · local CI
 - Why-teams Offline-first / +100 pt; SPDX `Apache-2.0`; Make targets (`self-evolution` · `demo` · `check` · `ci-local`)
 - Mermaid ×4 captions: PPC budgets → Proof · `--modes`/`agg`/`seq` ↔ FAQ · packages → Layout/`go.mod` · c1–c8 → `core/tree`

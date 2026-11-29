@@ -23,6 +23,9 @@ keywords:
   - recursive
   - golang
   - propose-probe-compose
+  - offline-first
+  - mermaid
+  - sculpt
 preferred-citation:
   type: article
   title: "Harness²: Recursive Agent Harnessing for an Open World"
