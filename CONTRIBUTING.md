@@ -48,6 +48,7 @@ artifacts under `runs/`.
 
 ## Issues & PRs
 
+- See [SUPPORT.md](SUPPORT.md) for where to ask questions vs. report bugs.
 - Describe the problem or goal, what you changed, and how you tested.
 - Link related issues when applicable.
 - For live-bench work, say which substrate (`oc` / `cx`) and whether credentials
