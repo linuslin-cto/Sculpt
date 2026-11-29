@@ -226,7 +226,7 @@ Umgesetzt unter `core/tree` — siehe [Layout](#layout) · Methodenfläche c1–
 
 ## Nachweis
 
-Gleiche Evaluationsform wie Demo / Experiment-Guide der Forschung:
+Gleiche Evaluationsform wie Demo / Experiment-Guide der Forschung · [Nachweis](#nachweis) · [EVAL](docs/EVAL.md):
 
 1. **Basis scheitert** — positiv-additives `scripts/summarize.py` lässt Credits fallen. · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)
 2. **Task-Level-PPC** — propose · probe · compose ohne `reference_answer.txt` zu lesen. · [Blind selection](docs/API_CONTRACT.md#blind-selection)

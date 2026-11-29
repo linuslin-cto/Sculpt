@@ -223,7 +223,7 @@ Implemented under `core/tree` — see [Layout](#layout) · method surface c1–c
 
 ## Proof
 
-Same evaluation shape as the research demo:
+Same evaluation shape as the research demo · [Proof](#proof) · [EVAL](docs/EVAL.md):
 
 1. **Base fails** — positive-only `scripts/summarize.py` drops credits. · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)
 2. **Task-level PPC** — propose · probe · compose without reading `reference_answer.txt`. · [Blind selection](docs/API_CONTRACT.md#blind-selection)

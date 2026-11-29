@@ -225,7 +225,7 @@ flowchart LR
 
 ## 実証
 
-研究デモ / 実験ガイドと同じ評価形：
+研究デモ / 実験ガイドと同じ評価形 · [実証](#実証) · [EVAL](docs/EVAL.md)：
 
 1. **ベース失敗** — 正の加算のみの `scripts/summarize.py` が貸方を落とす。 · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)
 2. **タスクレベル PPC** — `reference_answer.txt` を読まず propose · probe · compose。 · [Blind selection](docs/API_CONTRACT.md#blind-selection)

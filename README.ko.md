@@ -225,7 +225,7 @@ flowchart LR
 
 ## 실증
 
-연구 데모 / 실험 가이드와 같은 평가 형태:
+연구 데모 / 실험 가이드와 같은 평가 형태 · [실증](#실증) · [EVAL](docs/EVAL.md):
 
 1. **베이스 실패** — 양수만 더하는 `scripts/summarize.py`가 대변을 누락. · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)
 2. **과제 수준 PPC** — `reference_answer.txt`를 읽지 않고 propose · probe · compose. · [Blind selection](docs/API_CONTRACT.md#blind-selection)

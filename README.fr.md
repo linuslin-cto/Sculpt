@@ -226,7 +226,7 @@ Implémenté sous `core/tree` — voir [Layout](#layout) · surface méthode c1�
 
 ## Preuve
 
-Même forme d'évaluation que le demo / guide d'expériences de la recherche :
+Même forme d'évaluation que le demo / guide d'expériences de la recherche · [Preuve](#preuve) · [EVAL](docs/EVAL.md) :
 
 1. **La base échoue** — `scripts/summarize.py` additif positif omet les crédits. · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)
 2. **PPC niveau tâche** — propose · probe · compose sans lire `reference_answer.txt`. · [Blind selection](docs/API_CONTRACT.md#blind-selection)

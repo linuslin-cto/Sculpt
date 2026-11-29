@@ -226,7 +226,7 @@ Implementado em `core/tree` — veja [Layout](#layout) · superfície do método
 
 ## Prova
 
-Mesma forma de avaliação do demo / guia de experimentos da pesquisa:
+Mesma forma de avaliação do demo / guia de experimentos da pesquisa · [Prova](#prova) · [EVAL](docs/EVAL.md):
 
 1. **Base falha** — `scripts/summarize.py` só-positivo deixa créditos de fora. · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)
 2. **PPC no nível da tarefa** — propose · probe · compose sem ler `reference_answer.txt`. · [Blind selection](docs/API_CONTRACT.md#blind-selection)

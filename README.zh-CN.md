@@ -223,7 +223,7 @@ flowchart LR
 
 ## 实证
 
-评测形态对齐研究 demo：
+评测形态对齐研究 demo · [实证](#实证) · [EVAL](docs/EVAL.zh-CN.md)：
 
 1. **基线失败** —— 只加正数的 `scripts/summarize.py` 漏掉贷方。 · [FAQ](docs/FAQ.zh-CN.md#scriptssummarizepy-在哪里)
 2. **任务级 PPC** —— 提出 · 探测 · 组合，不读 `reference_answer.txt`。 · [盲选择](docs/API_CONTRACT.zh-CN.md#盲选择)
