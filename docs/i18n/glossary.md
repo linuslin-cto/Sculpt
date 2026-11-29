@@ -1,0 +1,35 @@
+# Glossary (English)
+
+Canonical term list for translators and contributors.
+Do **not** translate commands, paths, flags, or `SCULPT_*` names in localized docs.
+
+| Term | Meaning | Notes |
+|------|---------|-------|
+| harness | Everything around a model so it can act as an agent (prompts, tools, memory, skills, scripts, orchestration) | Keep English; optional gloss on first use |
+| harnessing | Optimizing the harness **without** changing model weights | Process name; keep English |
+| Propose–Probe–Compose (PPC) | Task-level contrastive improvement loop | Prefer the English acronym |
+| task-level recursion | PPC on the *same* task; improvers never see the grader | |
+| harnessing-level recursion | Persist adopted harness + lessons into a domain library for later tasks | |
+| improver | Agent that proposes / probes / composes harness edits | Not “improver person” |
+| proposer | Model or agent that drafts harness candidates | |
+| rollout | One execution attempt counted against the `R=4k` budget | |
+| substrate | Live execution backend | `oc` = OpenCode · `cx` = Codex |
+| parallel / sequential | Recursion modes | Namespaces stay `agg` / `seq` |
+| experience library | Per-domain store of adopted harness evidence | Path remains `library/` |
+| adoption | Choosing a composed harness as `H*` | |
+| blind selection | Improver cannot see ground truth / grader | |
+| dry-run | Stream preview only | Flag `--dry-run` untranslated |
+| judge | Scoring refined + bases | CLI `sculpt-judge` |
+| report | Emit Δ / summary report | CLI `sculpt-report` |
+| self-evolution | Offline demo proving base → refined Δ | Test `TestSelfEvolution` |
+| base / refined | Baseline harness vs post-PPC harness | Report Δ as points or pp |
+| ledger | Demo task data shape under `core/ledger` | |
+| guardrails | Constraint files in the harness tree | Filename untranslated |
+| tool guidance | Tool-use instructions component | |
+| domain stream | Ordered tasks within a domain | |
+| resume | Continue a prior run root | |
+| preflight | Environment / dependency check | CLI `sculpt-check` |
+| transport attempts | Retry budget for substrate calls | `SCULPT_TRANSPORT_ATTEMPTS` |
+| dependencies | Third-party / dataset checkout root | `SCULPT_DEPENDENCIES` |
+
+Locale glossaries (e.g. [glossary.zh-CN.md](glossary.zh-CN.md)) should mirror this table, not invent APIs.

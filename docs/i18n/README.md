@@ -23,7 +23,7 @@ locale-specific entry points that stay in sync for user-facing pages.
 | Setup | [SETUP.md](../SETUP.md) | [SETUP.zh-CN.md](../SETUP.zh-CN.md) |
 | Evaluation | [EVAL.md](../EVAL.md) | [EVAL.zh-CN.md](../EVAL.zh-CN.md) |
 | API contract | [API_CONTRACT.md](../API_CONTRACT.md) | [API_CONTRACT.zh-CN.md](../API_CONTRACT.zh-CN.md) |
-| Glossary | — | [glossary.zh-CN.md](glossary.zh-CN.md) |
+| Glossary | [glossary.md](glossary.md) | [glossary.zh-CN.md](glossary.zh-CN.md) |
 
 Supporting docs for other locales may fall back to English until translated.
 
