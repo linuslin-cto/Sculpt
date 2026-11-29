@@ -13,7 +13,7 @@ make self-evolution
 # or install: go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0
 ```
 
-Latest release: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · Languages: [i18n](i18n/README.md) · Help: [Discussions](https://github.com/linuslin-cto/Sculpt/discussions)
+Latest release: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [CHANGELOG](../CHANGELOG.md) · cite: [CITATION.cff](../CITATION.cff) · Languages: [i18n](i18n/README.md) · Help: [Discussions](https://github.com/linuslin-cto/Sculpt/discussions)
 
 ## Start here
 
@@ -34,6 +34,8 @@ Latest release: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.
 | [papers/2610.14224_en.md](papers/2610.14224_en.md) · [papers/Harness2_zh-CN.md](papers/Harness2_zh-CN.md) | Method paper notes |
 
 ## Project ops
+
+Ship / support / security surfaces. Local gate: `make ci-local` · [scripts](../scripts/README.md).
 
 | Doc | Why |
 |-----|-----|
