@@ -426,7 +426,7 @@ Répétez la même commande pour **reprendre** ([API contract](docs/API_CONTRACT
 Guide : [docs/i18n/README.md](docs/i18n/README.md) · glossaire : [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 
 **Règle :** ne traduisez pas commandes, chemins, flags ni noms `SCULPT_*`.
-L'état le suit comme **READMEs multilingues · 8 locales** · **Mermaid d'architecture (×4)** · Offline-first (make self-evolution).
+L'état le suit comme **READMEs multilingues · 8 locales** · **Mermaid d'architecture (×4)** · Offline-first (make self-evolution) · [État](#état) · [Architecture](#architecture) · [Preuve](#preuve).
 
 ## Liens
 

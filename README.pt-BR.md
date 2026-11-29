@@ -426,7 +426,7 @@ Repita o mesmo comando para **retomar** ([API contract](docs/API_CONTRACT.md#res
 Guia: [docs/i18n/README.md](docs/i18n/README.md) · glossário: [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 
 **Regra:** não traduza comandos, caminhos, flags nem nomes `SCULPT_*`.
-Status registra isso como **READMEs multilíngues · 8 locales** · **Mermaid de arquitetura (×4)** · Offline-first (`make self-evolution`).
+Status registra isso como **READMEs multilíngues · 8 locales** · **Mermaid de arquitetura (×4)** · Offline-first (`make self-evolution`) · [Status](#status) · [Arquitetura](#arquitetura) · [Prova](#prova).
 
 ## Relacionado
 

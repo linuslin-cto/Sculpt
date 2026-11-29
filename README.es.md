@@ -426,7 +426,7 @@ Repite el mismo comando para **reanudar** ([API contract](docs/API_CONTRACT.md#r
 Guía: [docs/i18n/README.md](docs/i18n/README.md) · glosario: [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 
 **Regla:** no traduzcas comandos, rutas, flags ni nombres `SCULPT_*`.
-Status lo registra como **READMEs multilingües · 8 locales** · **Mermaid de arquitectura (×4)** · Offline-first (`make self-evolution`).
+Status lo registra como **READMEs multilingües · 8 locales** · **Mermaid de arquitectura (×4)** · Offline-first (`make self-evolution`) · [Estado](#estado) · [Arquitectura](#arquitectura) · [Prueba](#prueba).
 
 ## Relacionado
 
