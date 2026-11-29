@@ -14,6 +14,7 @@ Near-term priorities for Sculpt (not a commitment schedule).
 - [x] FAQ (EN / zh-CN)
 - [ ] Additional FAQ locales as translators land
 - [x] Offline-first discoverability (SUPPORT · FAQ · EVAL · SETUP · Install · Proof · Quick start · Related · Community · Benchmarks · SECURITY · MAINTAINERS · RELEASING · glossary · `make self-evolution`)
+- [x] Method papers index (`docs/papers/README.md` · Contents · Status · Layout · Citation · ops hubs)
 - [x] Local CI discoverability (`ci-local` hero badge · Related · scripts/README · `make help` · `make ci-local` · PR / issue templates · Dependabot tip)
 - [x] First tagged release + Changelog `[0.1.0]` section
 - [x] [RELEASING.md](RELEASING.md) checklist for the next tag

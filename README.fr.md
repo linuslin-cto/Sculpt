@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <img src="https://img.shields.io/badge/Sculpt-Harnessing%20r%C3%A9cursif%20d%27agents-0F766E?style=for-the-badge" alt="Sculpt" />
 </p>
 
@@ -265,7 +265,7 @@ Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBud
 
 ## État
 
-Gate local : `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · livré : [CHANGELOG](CHANGELOG.md).
+Gate local : `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · livré : [CHANGELOG](CHANGELOG.md).
 
 | Domaine · [Preuve](#preuve) | État |
 |---------|------|

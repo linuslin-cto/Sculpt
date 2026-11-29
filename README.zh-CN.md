@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <img src="https://img.shields.io/badge/Sculpt-%E9%80%92%E5%BD%92%E6%99%BA%E8%83%BD%E4%BD%93%E8%A3%85%E5%85%B7%E5%8C%96-0F766E?style=for-the-badge" alt="Sculpt" />
 </p>
 
@@ -262,7 +262,7 @@ make self-evolution
 
 ## 状态
 
-本地门禁：`make ci-local` · [scripts/README](scripts/README.md) · [离线优先](SUPPORT.md#offline-first) · 已发布：[CHANGELOG](CHANGELOG.md)。
+本地门禁：`make ci-local` · [scripts/README](scripts/README.md) · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · 已发布：[CHANGELOG](CHANGELOG.md)。
 
 | 能力 · [实证](#实证) | 状态 |
 |------|------|

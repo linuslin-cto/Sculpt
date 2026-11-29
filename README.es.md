@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <img src="https://img.shields.io/badge/Sculpt-Arn%C3%A9s%20recursivo%20de%20agentes-0F766E?style=for-the-badge" alt="Sculpt" />
 </p>
 
@@ -265,7 +265,7 @@ Picos del paper en benches live (objetivos cualitativos, no gates de CI): WorkBu
 
 ## Estado
 
-Gate local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · shipped: [CHANGELOG](CHANGELOG.md).
+Gate local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · shipped: [CHANGELOG](CHANGELOG.md).
 
 | Área · [Prueba](#prueba) | Estado |
 |------|--------|

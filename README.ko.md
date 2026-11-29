@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <img src="https://img.shields.io/badge/Sculpt-%EC%9E%AC%EA%B7%80%EC%A0%81%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%20%ED%95%98%EB%84%A4%EC%8B%B1-0F766E?style=for-the-badge" alt="Sculpt" />
 </p>
 
@@ -264,7 +264,7 @@ make self-evolution
 
 ## 상태
 
-로컬 게이트: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · 출시: [CHANGELOG](CHANGELOG.md).
+로컬 게이트: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · 출시: [CHANGELOG](CHANGELOG.md).
 
 | 영역 · [실증](#실증) | 상태 |
 |------|------|

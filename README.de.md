@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <img src="https://img.shields.io/badge/Sculpt-Rekursive%20Agenten%20Harnessing-0F766E?style=for-the-badge" alt="Sculpt" />
 </p>
 
@@ -265,7 +265,7 @@ Paper-Peaks auf Live-Benches (qualitative Ziele, keine CI-Gates): WorkBuddy **+1
 
 ## Status
 
-Lokales Gate: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · shipped: [CHANGELOG](CHANGELOG.md).
+Lokales Gate: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · shipped: [CHANGELOG](CHANGELOG.md).
 
 | Bereich · [Nachweis](#nachweis) | Zustand |
 |---------|---------|
