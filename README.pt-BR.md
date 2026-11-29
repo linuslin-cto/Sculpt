@@ -5,7 +5,7 @@
 <h1 align="center">Sculpt</h1>
 
 <p align="center">
-  <b>Esculpa o harness. Congele os pesos.</b><br/>
+  <b>Esculpa o harness. Congele os pesos.</b> · <a href="#por-que-não-só-fine-tuning">fine-tuning</a><br/>
   Um framework Go de <i>harnessing recursivo de agentes</i> — refine o sistema ao redor do modelo e lembre o que funcionou. Offline <b>+100 pt</b> sem API keys · <a href="#prova">Prova</a>.
 </p>
 

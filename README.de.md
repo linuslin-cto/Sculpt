@@ -5,7 +5,7 @@
 <h1 align="center">Sculpt</h1>
 
 <p align="center">
-  <b>Forme das Harness. Friere die Gewichte.</b><br/>
+  <b>Forme das Harness. Friere die Gewichte.</b> · <a href="#warum-nicht-nur-fine-tuning">Fine-Tuning</a><br/>
   Ein Go-Framework für <i>rekursives Agenten-Harnessing</i> — verbessere das System um das Modell und merke, was funktioniert hat. Offline <b>+100 pt</b> ohne API-Keys · <a href="#nachweis">Nachweis</a>.
 </p>
 
