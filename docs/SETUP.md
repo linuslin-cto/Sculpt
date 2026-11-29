@@ -35,10 +35,11 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-judge@latest
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-report@latest
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
-# optional: GNU Make shortcuts (make help)
-make self-evolution
-make demo      # sculpt-demo --k 1 --seed 7
-make check     # sculpt-check demo bench
+# optional: GNU Make shortcuts
+make help
+make self-evolution   # offline +100 pt · no API keys
+make demo             # sculpt-demo --k 1 --seed 7
+make check            # sculpt-check demo bench
 # also: make test · make fmt · make vet · make ci-local
 
 # one-shot local CI (same gates as the draft Actions workflow)
@@ -46,7 +47,8 @@ make check     # sculpt-check demo bench
 # powershell -File scripts/ci-local.ps1
 ```
 
-Module path: `github.com/linuslin-cto/Sculpt`. No cloud login is required for the deterministic demo.
+Module path: `github.com/linuslin-cto/Sculpt`. No cloud login is required for the deterministic demo
+([Offline first](../SUPPORT.md#offline-first)).
 
 ## Environment variables
 
