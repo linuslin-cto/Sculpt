@@ -1,0 +1,25 @@
+# Changelog
+
+All notable changes to this project are documented in this file.
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project follows [Semantic Versioning](https://semver.org/) once tagged releases start.
+
+## [Unreleased]
+
+### Added
+
+- Community health docs: `SUPPORT.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`
+- Multilingual READMEs (`en`, `zh-CN`, `ja`, `ko`, `es`, `fr`, `de`, `pt-BR`) with shared Mermaid architecture diagrams
+- `Makefile` shortcuts (`test`, `self-evolution`, `demo`, `check`, `help`) and `.editorconfig`
+- Go module path `github.com/linuslin-cto/Sculpt` with `go install …@latest` docs
+- Offline self-evolution demo and dual-track eval notes (deterministic + live DeepSeek smoke)
+
+### Changed
+
+- pkg.go.dev reference badges after module retarget
+- Go language version pinned to **1.22** in `go.mod` for broader install support
+
+## Notes
+
+- Tagged releases will appear here as `[x.y.z]` sections with compare links.
+- Method paper: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) (Harness²).

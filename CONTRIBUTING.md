@@ -31,7 +31,8 @@ artifacts under `runs/`.
    ```
 
 5. Update docs when behavior or flags change — English first, then locales
-   (see [docs/i18n/README.md](docs/i18n/README.md)).
+   (see [docs/i18n/README.md](docs/i18n/README.md)). Note user-facing
+   highlights in [CHANGELOG.md](CHANGELOG.md) under **Unreleased**.
 
 ## Code style
 
