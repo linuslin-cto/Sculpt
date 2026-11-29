@@ -250,7 +250,7 @@ Picos del paper en benches live (objetivos cualitativos, no gates de CI): WorkBu
 | Área | Estado |
 |------|--------|
 | Demo offline + Propose–Probe–Compose | ✅ Ready · [Prueba](#prueba) |
-| Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready |
+| Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready · [Layout](#layout) |
 | Resume / selection failure / rejudge-merge | ✅ Tested |
 | Eval de autoevolución (`make self-evolution` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Prueba](#prueba) |
 | Smoke Live DeepSeek | ✅ **100/100** |

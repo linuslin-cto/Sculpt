@@ -249,7 +249,7 @@ make self-evolution
 | 領域 | 状態 |
 |------|------|
 | オフライン demo + Propose–Probe–Compose | ✅ Ready · [実証](#実証) |
-| Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready |
+| Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready · [レイアウト](#レイアウト) |
 | Resume / selection failure / rejudge-merge | ✅ Tested |
 | 自己進化評価（`make self-evolution` · `TestSelfEvolution*`） | ✅ オフライン **+100 pt** · [実証](#実証) |
 | Live DeepSeek 修復スモーク | ✅ **100/100** |

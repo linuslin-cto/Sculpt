@@ -247,7 +247,7 @@ make self-evolution
 | 能力 | 状态 |
 |------|------|
 | 离线 demo + Propose–Probe–Compose | ✅ 可用 · [实证](#实证) |
-| tree · ledger · recursion · selection · schedule · library · judge | ✅ 可用 |
+| tree · ledger · recursion · selection · schedule · library · judge | ✅ 可用 · [布局](#布局) |
 | 断点续跑 / 选择失败 / rejudge-merge | ✅ 有测试 |
 | 自进化评测（`make self-evolution` · `TestSelfEvolution*`） | ✅ 离线 **+100 pt** · [实证](#实证) |
 | Live DeepSeek 修复冒烟 | ✅ **100/100** |
