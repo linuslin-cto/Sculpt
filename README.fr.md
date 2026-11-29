@@ -392,7 +392,7 @@ Répétez la même commande pour **reprendre**. Utilisez une nouvelle racine de 
 | `core/recursion` | PPC parallèle + séquentielle |
 | `core/selection` | Choix aveugle + réflexion |
 | `core/schedule` | Namespaces · streams · domaines |
-| `core/library` | Store d'expérience par domaine |
+| `core/library` | Store d'expérience par domaine · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Scores et Δ |
 | `demo` | Adapter / proposer déterministe |
 | `runs/` | Local output roots (gitignored — never commit) |

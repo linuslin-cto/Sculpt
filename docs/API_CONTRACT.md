@@ -21,6 +21,10 @@ Critical invariants for the Go framework (aligned with the recursive harnessing 
 
 Each mode runs with `R = 4k` rollouts and `P = 3k` improver sessions per task (invariant 1). Implemented in `core/ledger`. See also [FAQ](FAQ.md#what-does-r4k--p3k-mean).
 
+## Library
+
+Successful experience is stored per domain/mode and prefixed into later tasks in the stream (invariant 4). Implemented in `core/library`.
+
 ## Resume
 
 Completed summaries are **cache hits** unless adopted artifacts are corrupted or modes are re-requested (invariant 5). Selection-failure and rejudge-merge paths are covered by in-tree regression tests — see [EVAL](EVAL.md).

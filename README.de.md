@@ -392,7 +392,7 @@ Denselben Befehl wiederholen zum **Fortsetzen**. Bei Modell- oder Task-Änderung
 | `core/recursion` | Paralleles + sequenzielles PPC |
 | `core/selection` | Blinde Wahl + Reflection |
 | `core/schedule` | Namespaces · Streams · Domains |
-| `core/library` | Domainweise Experience-Store |
+| `core/library` | Domainweise Experience-Store · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Scores und Δ |
 | `demo` | Deterministischer Adapter / Proposer |
 | `runs/` | Local output roots (gitignored — never commit) |

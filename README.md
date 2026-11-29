@@ -385,7 +385,7 @@ Repeat the same command to **resume**. Use a fresh output root when changing mod
 | `core/recursion` | parallel + sequential PPC |
 | `core/selection` | Blind choice + reflection |
 | `core/schedule` | Namespaces · streams · domains |
-| `core/library` | Per-domain experience store |
+| `core/library` | Per-domain experience store · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Scores and Δ |
 | `demo` | Deterministic adapter / proposer |
 | `runs/` | Local output roots (gitignored — never commit) |

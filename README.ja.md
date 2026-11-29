@@ -391,7 +391,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `core/recursion` | 並列 + 直列 PPC |
 | `core/selection` | 盲目選択 + 反省 |
 | `core/schedule` | 名前空間 · ストリーム · ドメイン |
-| `core/library` | ドメイン別経験ストア |
+| `core/library` | ドメイン別経験ストア · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | スコアと Δ |
 | `demo` | 決定的アダプタ / proposer |
 | `runs/` | Local output roots (gitignored — never commit) |

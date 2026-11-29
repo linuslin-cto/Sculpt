@@ -15,6 +15,10 @@ Go 框架的关键不变量（与递归 harnessing 方法对齐）：
 
 每种 mode 每任务运行 `R = 4k` 次 rollout 与 `P = 3k` 次 improver session（不变量 1）。实现于 `core/ledger`。另见 [FAQ](FAQ.zh-CN.md#r4k--p3k-是什么意思)。
 
+## Library
+
+成功经验按 domain/mode 存储，并前缀注入同领域后续任务（不变量 4）。实现于 `core/library`。
+
 ## Resume（断点续跑）
 
 已完成 summary 视为**缓存命中**，除非采纳产物损坏或重新请求了 modes（不变量 5）。选择失败与 rejudge-merge 路径有树内回归测试覆盖 — 见 [EVAL](EVAL.zh-CN.md)。

@@ -392,7 +392,7 @@ Repita o mesmo comando para **retomar**. Use uma nova raiz de saída ao mudar mo
 | `core/recursion` | PPC paralelo + sequencial |
 | `core/selection` | Escolha cega + reflexão |
 | `core/schedule` | Namespaces · streams · domínios |
-| `core/library` | Store de experiência por domínio |
+| `core/library` | Store de experiência por domínio · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Scores e Δ |
 | `demo` | Adapter / proposer determinístico |
 | `runs/` | Local output roots (gitignored — never commit) |
