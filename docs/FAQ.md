@@ -15,6 +15,8 @@ go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
 
 Live benches (`--substrate oc|cx`, paid models) need provider keys in `.env` — start from [`.env.example`](../.env.example).
 
+Install a tagged CLI with `go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0` (or `@latest`).
+
 ## Where is `scripts/summarize.py`?
 
 It is **not** at the repo root. The offline demo materializes it under each run’s harness tree (e.g. `runs/demo/.../harness/scripts/summarize.py`). The base harness uses a positive-only sum; PPC rewrites it so credits are included — that is the +100 pt contract.

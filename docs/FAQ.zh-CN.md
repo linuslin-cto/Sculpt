@@ -15,6 +15,8 @@ go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
 
 线上基准（`--substrate oc|cx`、付费模型）需要在 `.env` 配置提供商密钥——从 [`.env.example`](../.env.example) 复制。
 
+安装已打 tag 的 CLI：`go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0`（或 `@latest`）。
+
 ## `scripts/summarize.py` 在哪里？
 
 **不在**仓库根目录。离线 demo 会在每次 run 的 harness 树下生成它（例如 `runs/demo/.../harness/scripts/summarize.py`）。基线 harness 使用正数-only 求和；PPC 会改写脚本以计入贷方——这就是 +100 pt 约定。

@@ -221,6 +221,7 @@ go test ./demo -run TestSelfEvolution -count=1
 | JobBench / LAB / WorkBuddy 适配器 | ✅ 已接线 |
 | OpenCode / Codex 在线 Execute | ⏳ 需 checkout + 凭证 |
 | 本地 CI（`scripts/ci-local.*` · `make ci-local`） | ✅ 可用 |
+| Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | GitHub Actions workflow | ⏳ 等待 token `workflow` 权限 |
 
 ## 安装
@@ -232,6 +233,7 @@ go test ./...
 
 # 可选：安装 CLI 到 GOPATH/bin
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
+# 锁定版本: go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0
 ```
 
 **依赖：** Go **1.22+** · `PATH` 上的 Python **3.x**（demo 会在**每次 run 的 harness 内**生成 `scripts/summarize.py`，不在仓库根目录） · 可选在线路径：OpenCode / Codex + `SCULPT_*` / 供应商密钥。

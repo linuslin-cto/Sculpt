@@ -30,6 +30,7 @@ go run ./cmd/sculpt-demo --output runs/demo --k 1
 
 # optional: install CLIs onto GOPATH/bin
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
+# pin: go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0
 
 # optional: GNU Make shortcuts (make help)
 make self-evolution

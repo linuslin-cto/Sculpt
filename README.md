@@ -221,6 +221,7 @@ Details: [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md).
 | JobBench / LAB / WorkBuddy adapters | ✅ Wired |
 | Live Execute via OpenCode / Codex | ⏳ Needs checkouts + credentials |
 | Local CI (`scripts/ci-local.*` · `make ci-local`) | ✅ Ready |
+| Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | GitHub Actions workflow | ⏳ Awaits token `workflow` scope |
 
 ## Install
@@ -232,6 +233,7 @@ go test ./...
 
 # optional: install CLIs onto GOPATH/bin
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
+# pin a release: go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0
 ```
 
 **Requirements:** Go **1.22+** · Python **3.x** on `PATH` (demo materializes `scripts/summarize.py` **inside each run harness**, not at repo root) · optional live path: OpenCode / Codex + `SCULPT_*` / provider keys.

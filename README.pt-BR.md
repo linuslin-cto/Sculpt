@@ -224,6 +224,7 @@ Picos do paper em benches live (alvos qualitativos, não gates de CI): WorkBuddy
 | Adapters JobBench / LAB / WorkBuddy | ✅ Wired |
 | Live Execute via OpenCode / Codex | ⏳ Precisa de checkouts + credenciais |
 | CI local (`scripts/ci-local.*` · `make ci-local`) | ✅ Ready |
+| Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | GitHub Actions workflow | ⏳ Aguarda escopo `workflow` do token |
 
 ## Instalação
@@ -235,6 +236,7 @@ go test ./...
 
 # opcional: instalar CLIs em GOPATH/bin
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
+# pin: go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0
 ```
 
 **Requisitos**

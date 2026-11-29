@@ -223,6 +223,7 @@ go test ./demo -run TestSelfEvolution -count=1
 | JobBench / LAB / WorkBuddy アダプタ | ✅ Wired |
 | OpenCode / Codex による Live Execute | ⏳ checkout + 資格情報が必要 |
 | Local CI（`scripts/ci-local.*` · `make ci-local`） | ✅ Ready |
+| Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | GitHub Actions workflow | ⏳ token の `workflow` scope 待ち |
 
 ## インストール
@@ -234,6 +235,7 @@ go test ./...
 
 # 任意: CLI を GOPATH/bin にインストール
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
+# pin: go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0
 ```
 
 **要件**

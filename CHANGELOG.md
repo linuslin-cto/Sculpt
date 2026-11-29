@@ -8,7 +8,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 ### Added
 
-- (none yet)
+- Install docs note `@v0.1.0` pin beside `@latest`; Status tables link the release
 
 ## [0.1.0] - 2026-11-29
 

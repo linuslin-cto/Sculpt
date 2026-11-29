@@ -223,6 +223,7 @@ go test ./demo -run TestSelfEvolution -count=1
 | JobBench / LAB / WorkBuddy 어댑터 | ✅ Wired |
 | OpenCode / Codex Live Execute | ⏳ checkout + 자격 증명 필요 |
 | Local CI (`scripts/ci-local.*` · `make ci-local`) | ✅ Ready |
+| Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | GitHub Actions workflow | ⏳ token `workflow` scope 대기 |
 
 ## 설치
@@ -234,6 +235,7 @@ go test ./...
 
 # 선택: CLI를 GOPATH/bin에 설치
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
+# pin: go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0
 ```
 
 **요구 사항**
