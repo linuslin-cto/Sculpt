@@ -205,7 +205,7 @@ go test ./demo -run TestSelfEvolution -count=1
 | 一次 PPC 之后 | **100%** |
 | Δ | **+100 pt** |
 
-详见 [docs/EVAL.zh-CN.md](docs/EVAL.zh-CN.md)。
+详见 [docs/EVAL.zh-CN.md](docs/EVAL.zh-CN.md) · [FAQ](docs/FAQ.md)。
 
 ## 状态
 
@@ -231,9 +231,9 @@ go test ./...
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
 ```
 
-**依赖：** Go **1.22+** · `PATH` 上的 Python **3.x**（demo 跑 `scripts/summarize.py`） · 可选在线路径：OpenCode / Codex + `SCULPT_*` / 供应商密钥。
+**依赖：** Go **1.22+** · `PATH` 上的 Python **3.x**（demo 会在**每次 run 的 harness 内**生成 `scripts/summarize.py`，不在仓库根目录） · 可选在线路径：OpenCode / Codex + `SCULPT_*` / 供应商密钥。
 
-详见 [docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md)。复制 [`.env.example`](.env.example) → `.env` —— 切勿提交密钥。
+详见 [docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · [FAQ](docs/FAQ.md)。复制 [`.env.example`](.env.example) → `.env` —— 切勿提交密钥。
 
 ## 快速开始
 
@@ -338,7 +338,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` |
 | 社区元文件 | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` |
 | `CITATION.cff` | GitHub「Cite this repository」 |
-| `docs/` | 安装 · 评测 · i18n · 论文笔记 |
+| `docs/` | 安装 · 评测 · FAQ · i18n · 论文笔记 |
 
 ## 国际化
 

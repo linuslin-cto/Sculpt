@@ -207,7 +207,7 @@ go test ./demo -run TestSelfEvolution -count=1
 | PPC 1회 후 | **100%** |
 | Δ | **+100 pt** |
 
-라이브 벤치 논문 피크(정성 목표, CI 게이트 아님): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md).
+라이브 벤치 논문 피크(정성 목표, CI 게이트 아님): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md).
 
 ## 상태
 
@@ -236,10 +236,10 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
 **요구 사항**
 
 - Go **1.22+**
-- `PATH`의 Python **3.x** (demo 실행기가 `scripts/summarize.py` 실행)
+- `PATH`의 Python **3.x** (demo가 **각 run harness 안**에 `scripts/summarize.py`를 생성. 저장소 루트 아님)
 - 선택적 라이브 경로: OpenCode 또는 Codex, 데이터셋, `SCULPT_*` / 프로바이더 키
 
-[docs/SETUP.md](docs/SETUP.md) 참고. [`.env.example`](.env.example) → `.env` 로 복사 — 비밀은 커밋하지 마세요.
+[docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) 참고. [`.env.example`](.env.example) → `.env` 로 복사 — 비밀은 커밋하지 마세요.
 
 ## 빠른 시작
 
@@ -344,7 +344,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` |
 | Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` |
 | `CITATION.cff` | GitHub 「Cite this repository」 |
-| `docs/` | Setup · eval · i18n · 논문 노트 |
+| `docs/` | Setup · eval · FAQ · i18n · 논문 노트 |
 
 ## 국제화
 

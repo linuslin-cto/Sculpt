@@ -207,7 +207,7 @@ go test ./demo -run TestSelfEvolution -count=1
 | 1 回の PPC 後 | **100%** |
 | Δ | **+100 pt** |
 
-ライブベンチの論文ピーク（定性目標、CI ゲートではない）：WorkBuddy **+11.5**、JobBench **+4.5**、LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md)。
+ライブベンチの論文ピーク（定性目標、CI ゲートではない）：WorkBuddy **+11.5**、JobBench **+4.5**、LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md)。
 
 ## ステータス
 
@@ -236,10 +236,10 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
 **要件**
 
 - Go **1.22+**
-- `PATH` 上の Python **3.x**（demo 実行器が `scripts/summarize.py` を実行）
+- `PATH` 上の Python **3.x**（demo は **各 run の harness 内**に `scripts/summarize.py` を生成。リポジトリ直下ではない）
 - 任意のライブ経路：OpenCode または Codex、データセット、`SCULPT_*` / プロバイダキー
 
-詳細は [docs/SETUP.md](docs/SETUP.md)。[`.env.example`](.env.example) を `.env` にコピー — 秘密情報はコミットしないでください。
+詳細は [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md)。[`.env.example`](.env.example) を `.env` にコピー — 秘密情報はコミットしないでください。
 
 ## クイックスタート
 
@@ -344,7 +344,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` |
 | Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` |
 | `CITATION.cff` | GitHub「Cite this repository」 |
-| `docs/` | Setup · eval · i18n · 論文ノート |
+| `docs/` | Setup · eval · FAQ · i18n · 論文ノート |
 
 ## 国際化
 

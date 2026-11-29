@@ -205,7 +205,7 @@ go test ./demo -run TestSelfEvolution -count=1
 | After one PPC step | **100%** |
 | Δ | **+100 pt** |
 
-Details: [docs/EVAL.md](docs/EVAL.md).
+Details: [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md).
 
 ## Status
 
@@ -231,9 +231,9 @@ go test ./...
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
 ```
 
-**Requirements:** Go **1.22+** · Python **3.x** on `PATH` (demo runs `scripts/summarize.py`) · optional live path: OpenCode / Codex + `SCULPT_*` / provider keys.
+**Requirements:** Go **1.22+** · Python **3.x** on `PATH` (demo materializes `scripts/summarize.py` **inside each run harness**, not at repo root) · optional live path: OpenCode / Codex + `SCULPT_*` / provider keys.
 
-See [docs/SETUP.md](docs/SETUP.md). Copy [`.env.example`](.env.example) → `.env` — never commit secrets.
+See [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md). Copy [`.env.example`](.env.example) → `.env` — never commit secrets.
 
 ## Quick start
 
@@ -338,7 +338,7 @@ Repeat the same command to **resume**. Use a fresh output root when changing mod
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` |
 | Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` |
 | `CITATION.cff` | GitHub “Cite this repository” |
-| `docs/` | Setup · eval · i18n · paper notes |
+| `docs/` | Setup · eval · FAQ · i18n · paper notes |
 
 ## Internationalization
 

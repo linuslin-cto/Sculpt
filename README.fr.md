@@ -208,7 +208,7 @@ go test ./demo -run TestSelfEvolution -count=1
 | Après un pas PPC | **100%** |
 | Δ | **+100 pt** |
 
-Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — voir [docs/EVAL.md](docs/EVAL.md).
+Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — voir [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md).
 
 ## État
 
@@ -237,10 +237,10 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
 **Prérequis**
 
 - Go **1.22+**
-- Python **3.x** sur `PATH` (l'exécuteur demo lance `scripts/summarize.py`)
+- Python **3.x** sur `PATH` (le demo matérialise `scripts/summarize.py` **dans le harness de chaque run**, pas à la racine du dépôt)
 - Chemin live optionnel : OpenCode ou Codex, datasets, `SCULPT_*` / clés fournisseur
 
-Voir [docs/SETUP.md](docs/SETUP.md). Copiez [`.env.example`](.env.example) → `.env` — ne committez jamais de secrets.
+Voir [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md). Copiez [`.env.example`](.env.example) → `.env` — ne committez jamais de secrets.
 
 ## Démarrage rapide
 
@@ -345,7 +345,7 @@ Répétez la même commande pour **reprendre**. Utilisez une nouvelle racine de 
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` |
 | Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` |
 | `CITATION.cff` | GitHub « Cite this repository » |
-| `docs/` | Setup · eval · i18n · notes paper |
+| `docs/` | Setup · eval · FAQ · i18n · notes paper |
 
 ## Internationalisation
 

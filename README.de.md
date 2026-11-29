@@ -208,7 +208,7 @@ go test ./demo -run TestSelfEvolution -count=1
 | Nach einem PPC-Schritt | **100%** |
 | Δ | **+100 pt** |
 
-Paper-Peaks auf Live-Benches (qualitative Ziele, keine CI-Gates): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — siehe [docs/EVAL.md](docs/EVAL.md).
+Paper-Peaks auf Live-Benches (qualitative Ziele, keine CI-Gates): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — siehe [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md).
 
 ## Status
 
@@ -237,10 +237,10 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
 **Voraussetzungen**
 
 - Go **1.22+**
-- Python **3.x** auf `PATH` (Demo-Executor führt `scripts/summarize.py` aus)
+- Python **3.x** auf `PATH` (Demo materialisiert `scripts/summarize.py` **im Harness jedes Runs**, nicht im Repo-Root)
 - Optionaler Live-Pfad: OpenCode oder Codex, Datasets, `SCULPT_*` / Provider-Keys
 
-Siehe [docs/SETUP.md](docs/SETUP.md). Kopiere [`.env.example`](.env.example) → `.env` — niemals Secrets committen.
+Siehe [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md). Kopiere [`.env.example`](.env.example) → `.env` — niemals Secrets committen.
 
 ## Schnellstart
 
@@ -345,7 +345,7 @@ Denselben Befehl wiederholen zum **Fortsetzen**. Bei Modell- oder Task-Änderung
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` |
 | Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` |
 | `CITATION.cff` | GitHub „Cite this repository“ |
-| `docs/` | Setup · Eval · i18n · Paper-Notes |
+| `docs/` | Setup · Eval · FAQ · i18n · Paper-Notes |
 
 ## Internationalisierung
 
