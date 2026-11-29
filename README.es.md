@@ -95,7 +95,7 @@ y mejora el harness con dos bucles anidados — el mismo método que
 |---------|--------------|-----------------------------------|
 | Fine-tuning / RL | Sí | Alto — datos, GPUs, redeploy |
 | Solo prompts | No | Bajo — frágil, sin memoria |
-| **Sculpt harnessing** | **No** | **Recicla evidencia en una library de dominio** |
+| **Sculpt harnessing** | **No** | **Recicla evidencia en una library de dominio** · [Prueba](#prueba) · [Library](docs/API_CONTRACT.md#library) |
 
 Columna harnessing, offline: [Prueba](#prueba) · **+100 pt** sin tocar pesos.
 

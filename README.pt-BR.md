@@ -95,7 +95,7 @@ e melhora o harness com dois loops aninhados — o mesmo método de
 |-----------|-----------------|----------------------------------|
 | Fine-tuning / RL | Sim | Alto — dados, GPUs, redeploy |
 | Só prompts | Não | Baixo — frágil, sem memória |
-| **Sculpt harnessing** | **Não** | **Recicla evidência numa library de domínio** |
+| **Sculpt harnessing** | **Não** | **Recicla evidência numa library de domínio** · [Prova](#prova) · [Library](docs/API_CONTRACT.md#library) |
 
 Coluna harnessing, offline: [Prova](#prova) · **+100 pt** sem tocar nos pesos.
 

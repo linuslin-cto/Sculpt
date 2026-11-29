@@ -95,7 +95,7 @@ fixes ; deux boucles imbriquées améliorent le harness — la même méthode qu
 |----------|--------------------|------------------------------------|
 | Fine-tuning / RL | Oui | Élevé — data, GPUs, redeploy |
 | Prompts seuls | Non | Faible — fragile, sans mémoire |
-| **Sculpt harnessing** | **Non** | **Recycle l'évidence dans une library de domaine** |
+| **Sculpt harnessing** | **Non** | **Recycle l'évidence dans une library de domaine** · [Preuve](#preuve) · [Library](docs/API_CONTRACT.md#library) |
 
 Colonne harnessing, offline : [Preuve](#preuve) · **+100 pt** sans toucher les poids.
 

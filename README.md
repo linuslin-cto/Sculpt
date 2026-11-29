@@ -92,7 +92,7 @@ typed seams, fast tests, resume-safe CLIs, and a measurable base → refined **�
 |----------|------------------|-------------------------------|
 | Fine-tuning / RL | Yes | High — data, GPUs, redeploy |
 | Prompt-only edits | No | Low — but brittle, no memory |
-| **Sculpt harnessing** | **No** | **Recycle evidence into a domain library** |
+| **Sculpt harnessing** | **No** | **Recycle evidence into a domain library** · [Proof](#proof) · [Library](docs/API_CONTRACT.md#library) |
 
 Harnessing column, offline: [Proof](#proof) · **+100 pt** without touching weights.
 

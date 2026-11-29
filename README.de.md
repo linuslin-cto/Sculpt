@@ -95,7 +95,7 @@ fix; zwei verschachtelte Schleifen verbessern das Harness — dieselbe Methode w
 |--------|--------------------|------------------------|
 | Fine-Tuning / RL | Ja | Hoch — Daten, GPUs, Redeploy |
 | Nur Prompts | Nein | Niedrig — spröde, kein Memory |
-| **Sculpt-Harnessing** | **Nein** | **Evidenz in Domain-Library wiederverwenden** |
+| **Sculpt-Harnessing** | **Nein** | **Evidenz in Domain-Library wiederverwenden** · [Nachweis](#nachweis) · [Library](docs/API_CONTRACT.md#library) |
 
 Harnessing-Spalte offline: [Nachweis](#nachweis) · **+100 pt** ohne Gewichtsanpassung.
 
