@@ -75,8 +75,8 @@ Never paste secrets into issues or PRs.
 
 ## Maintainers
 
-See [MAINTAINERS.md](MAINTAINERS.md). Maintainers cutting a release should follow
-[docs/RELEASING.md](docs/RELEASING.md).
+See [MAINTAINERS.md](MAINTAINERS.md) and [`.github/CODEOWNERS`](.github/CODEOWNERS).
+Maintainers cutting a release should follow [docs/RELEASING.md](docs/RELEASING.md).
 
 ## License
 

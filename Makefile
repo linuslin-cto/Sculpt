@@ -8,7 +8,7 @@ help:
 	@echo "  make check           - sculpt-check for demo bench"
 	@echo "  make fmt             - go fmt ./..."
 	@echo "  make vet             - go vet ./..."
-	@echo "  make ci-local        - fmt check · vet · test · self-evolution"
+	@echo "  make ci-local        - fmt check · vet · test · self-evolution (bash; on Windows use scripts/ci-local.ps1)"
 
 test:
 	go test ./...

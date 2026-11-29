@@ -25,6 +25,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Bug template: Python version + local-CI checkboxes; feature template: Area + CONTRIBUTING ack
 - GitHub topics: add `apache2`, `harnessing`
 - Hero jump links (Proof / Status / Install / Quick start / Architecture / Citation) on all README locales
+- i18n style guide covers jump links + linked community-meta; Makefile help notes Windows `ci-local.ps1`; CONTRIBUTING links CODEOWNERS
 
 ## [0.1.0] - 2026-11-29
 
