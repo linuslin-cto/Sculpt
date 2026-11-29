@@ -277,6 +277,7 @@ Voir [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md). Copiez [`.env.example
 # Propose–Probe–Compose déterministe (sans credentials)
 go run ./cmd/sculpt-demo --output runs/demo --k 2
 go run ./cmd/sculpt-demo --output runs/demo-s7 --k 1 --seed 7
+# or: make demo   # --k 1 --seed 7
 
 # Aperçu du flux de tâches
 go run ./cmd/sculpt --bench demo --output runs/demo --k 1 --seed 7 --dry-run

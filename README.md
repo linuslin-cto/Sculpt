@@ -270,6 +270,7 @@ See [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md). Copy [`.env.example`](
 # Deterministic Propose–Probe–Compose (no credentials)
 go run ./cmd/sculpt-demo --output runs/demo --k 2
 go run ./cmd/sculpt-demo --output runs/demo-s7 --k 1 --seed 7
+# or: make demo   # --k 1 --seed 7
 
 # Preview the task stream
 go run ./cmd/sculpt --bench demo --output runs/demo --k 1 --seed 7 --dry-run

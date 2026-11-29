@@ -276,6 +276,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 # 決定的 Propose–Probe–Compose（資格情報不要）
 go run ./cmd/sculpt-demo --output runs/demo --k 2
 go run ./cmd/sculpt-demo --output runs/demo-s7 --k 1 --seed 7
+# or: make demo   # --k 1 --seed 7
 
 # タスクストリームのプレビュー
 go run ./cmd/sculpt --bench demo --output runs/demo --k 1 --seed 7 --dry-run

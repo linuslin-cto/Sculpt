@@ -276,6 +276,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 # 결정적 Propose–Probe–Compose (자격 증명 불필요)
 go run ./cmd/sculpt-demo --output runs/demo --k 2
 go run ./cmd/sculpt-demo --output runs/demo-s7 --k 1 --seed 7
+# or: make demo   # --k 1 --seed 7
 
 # 과제 스트림 미리보기
 go run ./cmd/sculpt --bench demo --output runs/demo --k 1 --seed 7 --dry-run

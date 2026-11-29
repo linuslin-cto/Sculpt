@@ -270,6 +270,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 # 确定性 Propose–Probe–Compose（无需凭证）
 go run ./cmd/sculpt-demo --output runs/demo --k 2
 go run ./cmd/sculpt-demo --output runs/demo-s7 --k 1 --seed 7
+# or: make demo   # --k 1 --seed 7
 
 # 预览任务流
 go run ./cmd/sculpt --bench demo --output runs/demo --k 1 --seed 7 --dry-run
