@@ -46,6 +46,15 @@
   <b>boucle offline · zéro clé API</b>
 </p>
 
+<p align="center">
+  <a href="#preuve">Preuve</a> ·
+  <a href="#état">État</a> ·
+  <a href="#installation">Installation</a> ·
+  <a href="#démarrage-rapide">Démarrage rapide</a> ·
+  <a href="#architecture">Architecture</a> ·
+  <a href="#citation">Citation</a>
+</p>
+
 ---
 
 > **En une ligne :** poids fixes. À chaque tâche, **Propose → Probe → Compose** un meilleur harness, puis pliez l'évidence dans une **library** de domaine.

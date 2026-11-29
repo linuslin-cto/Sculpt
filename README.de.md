@@ -46,6 +46,15 @@
   <b>Offline-Schleife · null API-Keys</b>
 </p>
 
+<p align="center">
+  <a href="#nachweis">Nachweis</a> ·
+  <a href="#status">Status</a> ·
+  <a href="#installation">Installation</a> ·
+  <a href="#schnellstart">Schnellstart</a> ·
+  <a href="#architektur">Architektur</a> ·
+  <a href="#zitation">Zitation</a>
+</p>
+
 ---
 
 > **Kurz gesagt:** Gewichte bleiben fest. Pro Task **Propose → Probe → Compose** ein besseres Harness und falte Evidenz in eine Domain-**library**.

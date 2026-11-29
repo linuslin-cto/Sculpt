@@ -46,6 +46,15 @@
   <b>loop offline · zero API keys</b>
 </p>
 
+<p align="center">
+  <a href="#prova">Prova</a> ·
+  <a href="#status">Status</a> ·
+  <a href="#instalação">Instalação</a> ·
+  <a href="#início-rápido">Início rápido</a> ·
+  <a href="#arquitetura">Arquitetura</a> ·
+  <a href="#citação">Citação</a>
+</p>
+
 ---
 
 > **Em uma linha:** pesos fixos. Em cada tarefa, **Propose → Probe → Compose** um harness melhor e dobre a evidência numa **library** de domínio.

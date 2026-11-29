@@ -46,6 +46,15 @@
   <b>bucle offline · cero API keys</b>
 </p>
 
+<p align="center">
+  <a href="#prueba">Prueba</a> ·
+  <a href="#estado">Estado</a> ·
+  <a href="#instalación">Instalación</a> ·
+  <a href="#inicio-rápido">Inicio rápido</a> ·
+  <a href="#arquitectura">Arquitectura</a> ·
+  <a href="#cita">Cita</a>
+</p>
+
 ---
 
 > **En una línea:** pesos fijos. En cada tarea, **Propose → Probe → Compose** un mejor harness y pliega la evidencia en una **library** de dominio.

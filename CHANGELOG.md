@@ -23,6 +23,8 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Hero security badge (private advisories) on all README locales; ROADMAP notes advisory links
 - `.github/CODEOWNERS`; glossary terms for private advisory + ci-local (EN / zh-CN)
 - Bug template: Python version + local-CI checkboxes; feature template: Area + CONTRIBUTING ack
+- GitHub topics: add `apache2`, `harnessing`
+- Hero jump links (Proof / Status / Install / Quick start / Architecture / Citation) on all README locales
 
 ## [0.1.0] - 2026-11-29
 

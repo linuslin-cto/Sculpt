@@ -45,6 +45,15 @@
   <b>offline loop · zero API keys</b>
 </p>
 
+<p align="center">
+  <a href="#proof">Proof</a> ·
+  <a href="#status">Status</a> ·
+  <a href="#install">Install</a> ·
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#architecture">Architecture</a> ·
+  <a href="#citation">Citation</a>
+</p>
+
 ---
 
 > **One-liner:** keep model weights fixed. Let agents **Propose → Probe → Compose** a better harness on each task, then fold evidence into a domain **library** for the next one.
