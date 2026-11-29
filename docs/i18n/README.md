@@ -82,5 +82,7 @@ Keep Offline-first beats, Mermaid ×4, and hero jump links identical across loca
 
 ## Ownership
 
+Do not invent flags or env vars in locales — mirror English semantics · [API_CONTRACT](../API_CONTRACT.md).
+
 English is the source of truth for behavior and flag semantics.
 Locales may adapt metaphors and examples, but must not invent APIs.

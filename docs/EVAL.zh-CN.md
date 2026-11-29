@@ -1,8 +1,8 @@
 # 评测与自进化计分
 
-判分 → 报告 → Δ。离线契约：`make self-evolution`（+100 pt）· [Proof](../README.zh-CN.md#基准) · [FAQ](FAQ.zh-CN.md).
-
 [English](EVAL.md) · [简体中文](EVAL.zh-CN.md)
+
+判分 → 报告 → Δ。离线契约：`make self-evolution`（+100 pt）· [Proof](../README.zh-CN.md#基准) · [FAQ](FAQ.zh-CN.md)。
 
 Sculpt 对齐上游实验管线：
 

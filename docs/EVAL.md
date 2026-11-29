@@ -1,8 +1,8 @@
 # Evaluation and self-evolution scoring
 
-Judge → report → Δ. Offline contract: `make self-evolution` (+100 pt) · [Proof](../README.md#proof) · [FAQ](FAQ.md).
-
 [English](EVAL.md) · [简体中文](EVAL.zh-CN.md)
+
+Judge → report → Δ. Offline contract: `make self-evolution` (+100 pt) · [Proof](../README.md#proof) · [FAQ](FAQ.md).
 
 Sculpt follows the upstream experiment pipeline:
 
