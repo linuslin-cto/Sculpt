@@ -465,7 +465,7 @@ GitHub「Cite this repository」见 [CITATION.cff](CITATION.cff)。
 Apache **2.0**（`Apache-2.0`）—— 见 [LICENSE](LICENSE) · [NOTICE](NOTICE)。
 
 上游方法、基准与第三方 runner 保留各自许可证。
-[harness2](https://github.com/google-research/harness2) 研究代码**不**作为 Sculpt 产品表面再分发。
+[harness2](https://github.com/google-research/harness2) 研究代码**不**作为 Sculpt 产品表面再分发 · [相关链接](#相关链接) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)。
 
 ## 免责声明
 
