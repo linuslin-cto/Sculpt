@@ -134,7 +134,7 @@ flowchart LR
   Hstar --> OUT["Livrable + summary.json"]
 ```
 
-Les budgets suivent `--k` : **R=4k** rollouts · **P=3k** improver sessions ([API contract](docs/API_CONTRACT.md)) · vérifier hors ligne dans [Preuve](#preuve).
+Les budgets suivent `--k` : **R=4k** rollouts · **P=3k** improver sessions ([API contract](docs/API_CONTRACT.md)) · vérifier hors ligne avec `make self-evolution` · [Preuve](#preuve).
 
 ### Le parallèle explore · le séquentiel approfondit
 
@@ -334,7 +334,7 @@ Chemin sans clé : `make self-evolution` · [Preuve](#preuve) · [SUPPORT · Off
 
 | Benchmark | Alias | Focus |
 |-----------|-------|-------|
-| Demo offline | `demo` | Ledger / PPC déterministe · [Preuve](#preuve) · [Offline first](SUPPORT.md#offline-first) |
+| Demo offline | `demo` | Ledger / PPC déterministe · `make self-evolution` · [Preuve](#preuve) · [Offline first](SUPPORT.md#offline-first) |
 | JobBench | `jb` | Travail professionnel |
 | LAB | `lab` | Travail juridique |
 | WorkBuddy-Bench | `wb` | Office · web · code |

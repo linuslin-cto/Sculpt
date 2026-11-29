@@ -134,7 +134,7 @@ flowchart LR
   Hstar --> OUT["Deliverable + summary.json"]
 ```
 
-Budgets skalieren mit `--k`: **R=4k** Rollouts · **P=3k** Improver-Sessions ([API contract](docs/API_CONTRACT.md)) · offline prüfen unter [Nachweis](#nachweis).
+Budgets skalieren mit `--k`: **R=4k** Rollouts · **P=3k** Improver-Sessions ([API contract](docs/API_CONTRACT.md)) · offline prüfen mit `make self-evolution` · [Nachweis](#nachweis).
 
 ### Parallel exploriert · sequenziell vertieft
 
@@ -334,7 +334,7 @@ Null-Key-Pfad: `make self-evolution` · [Nachweis](#nachweis) · [SUPPORT · Off
 
 | Benchmark | Alias | Fokus |
 |-----------|-------|-------|
-| Offline-Demo | `demo` | Deterministisches Ledger / PPC · [Nachweis](#nachweis) · [Offline first](SUPPORT.md#offline-first) |
+| Offline-Demo | `demo` | Deterministisches Ledger / PPC · `make self-evolution` · [Nachweis](#nachweis) · [Offline first](SUPPORT.md#offline-first) |
 | JobBench | `jb` | Professionelle Arbeit |
 | LAB | `lab` | Juristische Arbeit |
 | WorkBuddy-Bench | `wb` | Office · web · code |

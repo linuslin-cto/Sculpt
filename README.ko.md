@@ -133,7 +133,7 @@ flowchart LR
   Hstar --> OUT["산출물 + summary.json"]
 ```
 
-예산은 `--k`에 비례: **R=4k** rollouts · **P=3k** improver sessions ([API contract](docs/API_CONTRACT.md)) · 오프라인 검증은 [실증](#실증).
+예산은 `--k`에 비례: **R=4k** rollouts · **P=3k** improver sessions ([API contract](docs/API_CONTRACT.md)) · 오프라인 검증: `make self-evolution` · [실증](#실증).
 
 ### 병렬은 넓게 · 순차는 깊게
 
@@ -333,7 +333,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 | 벤치마크 | 별칭 | 초점 |
 |----------|------|------|
-| 오프라인 demo | `demo` | 결정적 ledger / PPC · [실증](#실증) · [Offline first](SUPPORT.md#offline-first) |
+| 오프라인 demo | `demo` | 결정적 ledger / PPC · `make self-evolution` · [실증](#실증) · [Offline first](SUPPORT.md#offline-first) |
 | JobBench | `jb` | 전문 업무 |
 | LAB | `lab` | 법률 업무 |
 | WorkBuddy-Bench | `wb` | Office · web · code |

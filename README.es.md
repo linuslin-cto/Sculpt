@@ -134,7 +134,7 @@ flowchart LR
   Hstar --> OUT["Entregable + summary.json"]
 ```
 
-Los presupuestos escalan con `--k`: **R=4k** rollouts · **P=3k** improver sessions ([API contract](docs/API_CONTRACT.md)) · verifica offline en [Prueba](#prueba).
+Los presupuestos escalan con `--k`: **R=4k** rollouts · **P=3k** improver sessions ([API contract](docs/API_CONTRACT.md)) · verifica offline con `make self-evolution` · [Prueba](#prueba).
 
 ### Paralelo explora · secuencial profundiza
 
@@ -334,7 +334,7 @@ Ruta sin claves: `make self-evolution` · [Prueba](#prueba) · [SUPPORT · Offli
 
 | Benchmark | Alias | Enfoque |
 |-----------|-------|---------|
-| Demo offline | `demo` | Ledger / PPC determinista · [Prueba](#prueba) · [Offline first](SUPPORT.md#offline-first) |
+| Demo offline | `demo` | Ledger / PPC determinista · `make self-evolution` · [Prueba](#prueba) · [Offline first](SUPPORT.md#offline-first) |
 | JobBench | `jb` | Trabajo profesional |
 | LAB | `lab` | Trabajo legal |
 | WorkBuddy-Bench | `wb` | Office · web · code |

@@ -133,7 +133,7 @@ flowchart LR
   Hstar --> OUT["成果物 + summary.json"]
 ```
 
-予算は `--k` に比例：**R=4k** rollouts · **P=3k** improver sessions（[API contract](docs/API_CONTRACT.md)）· オフライン検証は [実証](#実証)。
+予算は `--k` に比例：**R=4k** rollouts · **P=3k** improver sessions（[API contract](docs/API_CONTRACT.md)）· オフライン検証：`make self-evolution` · [実証](#実証)。
 
 ### 並列は広く · 直列は深く
 
@@ -333,7 +333,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 | ベンチマーク | 別名 | 焦点 |
 |--------------|------|------|
-| オフライン demo | `demo` | 決定的 ledger / PPC · [実証](#実証) · [Offline first](SUPPORT.md#offline-first) |
+| オフライン demo | `demo` | 決定的 ledger / PPC · `make self-evolution` · [実証](#実証) · [Offline first](SUPPORT.md#offline-first) |
 | JobBench | `jb` | 専門業務 |
 | LAB | `lab` | 法律業務 |
 | WorkBuddy-Bench | `wb` | Office · web · code |

@@ -131,7 +131,7 @@ flowchart LR
   Hstar --> OUT["Deliverable + summary.json"]
 ```
 
-Budgets scale with `--k`: **R=4k** rollouts · **P=3k** improver sessions ([API contract](docs/API_CONTRACT.md)) · verify offline in [Proof](#proof).
+Budgets scale with `--k`: **R=4k** rollouts · **P=3k** improver sessions ([API contract](docs/API_CONTRACT.md)) · verify offline with `make self-evolution` · [Proof](#proof).
 
 ### Parallel explores · sequential deepens
 
@@ -327,7 +327,7 @@ Zero-key path: `make self-evolution` · [Proof](#proof) · [SUPPORT · Offline f
 
 | Benchmark | Alias | Focus |
 |-----------|-------|--------|
-| Offline demo | `demo` | Deterministic ledger / PPC · [Proof](#proof) · [Offline first](SUPPORT.md#offline-first) |
+| Offline demo | `demo` | Deterministic ledger / PPC · `make self-evolution` · [Proof](#proof) · [Offline first](SUPPORT.md#offline-first) |
 | JobBench | `jb` | Professional work |
 | LAB | `lab` | Legal work |
 | WorkBuddy-Bench | `wb` | Office · web · code |

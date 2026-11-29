@@ -131,7 +131,7 @@ flowchart LR
   Hstar --> OUT["交付物 + summary.json"]
 ```
 
-预算随 `--k` 缩放：**R=4k** 次 rollout · **P=3k** 次 improver session（[API 约定](docs/API_CONTRACT.zh-CN.md)）· 离线验证见 [实证](#实证)。
+预算随 `--k` 缩放：**R=4k** 次 rollout · **P=3k** 次 improver session（[API 约定](docs/API_CONTRACT.zh-CN.md)）· 离线验证：`make self-evolution` · [实证](#实证)。
 
 ### 并行更宽 · 串行更深
 
@@ -327,7 +327,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 | 基准 | 别名 | 侧重 |
 |------|------|------|
-| 离线 demo | `demo` | 确定性账本 / PPC · [实证](#实证) · [离线优先](SUPPORT.md#offline-first) |
+| 离线 demo | `demo` | 确定性账本 / PPC · `make self-evolution` · [实证](#实证) · [离线优先](SUPPORT.md#offline-first) |
 | JobBench | `jb` | 专业工作 |
 | LAB | `lab` | 法律工作 |
 | WorkBuddy-Bench | `wb` | 办公 · Web · 代码 |
