@@ -462,7 +462,7 @@ Status registra isso como **READMEs multilíngues · 8 locales** · **Mermaid de
 
 ## Relacionado
 
-Método: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · docs: [docs/README.md](docs/README.md).
+Método: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · docs: [docs/README.md](docs/README.md) · plano: [ROADMAP](docs/ROADMAP.md).
 
 - Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local`
 - Pesquisa do método: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
