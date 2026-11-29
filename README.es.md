@@ -103,12 +103,12 @@ Columna harnessing, offline: [Prueba](#prueba) · **+100 pt** sin tocar pesos.
 
 | Capacidad | Por qué importa |
 |-----------|-----------------|
-| **Pesos congelados** | Todas las ganancias vienen del sistema *alrededor* del modelo |
+| **Pesos congelados** | Todas las ganancias vienen del sistema *alrededor* del modelo · [fine-tuning](#por-qué-no-solo-fine-tuning) |
 | **Selección ciega** | El improver no ve al juez — sin fuga de GT · `core/selection` · [Layout](#layout) |
 | **Nativo en Go** | Seams `BenchmarkAdapter`, CLIs mono-binario, tests en segundos · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) |
-| **Dos modos de recursión** | Paralelo (`agg`) explora · secuencial (`seq`) profundiza |
+| **Dos modos de recursión** | Paralelo (`agg`) explora · secuencial (`seq`) profundiza · [Arquitectura](#paralelo-explora--secuencial-profundiza) |
 | **Presupuestos explícitos** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [API](docs/API_CONTRACT.md) |
-| **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · demo offline |
+| **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · demo offline · [Benchmarks](#benchmarks) |
 | **Offline-first** | Demuestra **+100 pt** sin API keys (`make self-evolution`) |
 
 ## Arquitectura

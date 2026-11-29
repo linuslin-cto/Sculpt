@@ -103,12 +103,12 @@ Harnessing-Spalte offline: [Nachweis](#nachweis) · **+100 pt** ohne Gewichtsanp
 
 | Fähigkeit | Warum es zählt |
 |-----------|----------------|
-| **Gewichte eingefroren** | Alle Gewinne kommen vom System *um* das Modell |
+| **Gewichte eingefroren** | Alle Gewinne kommen vom System *um* das Modell · [Fine-Tuning](#warum-nicht-nur-fine-tuning) |
 | **Blinde Auswahl** | Improver sieht den Judge nicht — kein GT-Leak · `core/selection` · [Layout](#layout) |
 | **Go-nativ** | `BenchmarkAdapter`-Seams, Single-Binary-CLIs, Tests in Sekunden · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) |
-| **Zwei Rekursionsmodi** | Parallel (`agg`) exploriert · sequenziell (`seq`) vertieft |
+| **Zwei Rekursionsmodi** | Parallel (`agg`) exploriert · sequenziell (`seq`) vertieft · [Architektur](#parallel-exploriert--sequenziell-vertieft) |
 | **Explizite Budgets** | `R=4k` Rollouts · `P=3k` Improver-Sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [API](docs/API_CONTRACT.md) |
-| **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · Offline-Demo |
+| **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · Offline-Demo · [Benchmarks](#benchmarks) |
 | **Offline-first** | Beweist **+100 pt** ohne API-Keys (`make self-evolution`) |
 
 ## Architektur
