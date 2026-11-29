@@ -107,6 +107,7 @@ go run ./cmd/sculpt-report --bench demo --output runs/demo --k 1
 ## 相关文档
 
 - [FAQ.zh-CN.md](FAQ.zh-CN.md) — 上手常见问题
+- [ROADMAP.md](ROADMAP.md) — 近期优先级
 - [API_CONTRACT.zh-CN.md](API_CONTRACT.zh-CN.md) — 运行时不变量
 - [EVAL.zh-CN.md](EVAL.zh-CN.md) — judge / report 管线
 - [i18n/README.md](i18n/README.md) — 文档多语言

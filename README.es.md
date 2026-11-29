@@ -345,7 +345,7 @@ Repite el mismo comando para **reanudar**. Usa una raíz de salida nueva al camb
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` |
 | Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` |
 | `CITATION.cff` | GitHub “Cite this repository” |
-| `docs/` | Setup · eval · FAQ · i18n · notas del paper |
+| `docs/` | Setup · eval · FAQ · roadmap · i18n · notas del paper |
 
 ## Internacionalización
 

@@ -345,7 +345,7 @@ Denselben Befehl wiederholen zum **Fortsetzen**. Bei Modell- oder Task-Änderung
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` |
 | Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` |
 | `CITATION.cff` | GitHub „Cite this repository“ |
-| `docs/` | Setup · Eval · FAQ · i18n · Paper-Notes |
+| `docs/` | Setup · Eval · FAQ · Roadmap · i18n · Paper-Notes |
 
 ## Internationalisierung
 

@@ -344,7 +344,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` |
 | Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` |
 | `CITATION.cff` | GitHub 「Cite this repository」 |
-| `docs/` | Setup · eval · FAQ · i18n · 논문 노트 |
+| `docs/` | Setup · eval · FAQ · roadmap · i18n · 논문 노트 |
 
 ## 국제화
 

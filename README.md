@@ -338,7 +338,7 @@ Repeat the same command to **resume**. Use a fresh output root when changing mod
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` |
 | Community meta | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` |
 | `CITATION.cff` | GitHub “Cite this repository” |
-| `docs/` | Setup · eval · FAQ · i18n · paper notes |
+| `docs/` | Setup · eval · FAQ · roadmap · i18n · paper notes |
 
 ## Internationalization
 

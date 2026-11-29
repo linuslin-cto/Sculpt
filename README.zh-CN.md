@@ -338,7 +338,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `Makefile` | `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` |
 | 社区元文件 | `SUPPORT` · `SECURITY` · `CODE_OF_CONDUCT` · `CHANGELOG` · `CONTRIBUTING` · `NOTICE` |
 | `CITATION.cff` | GitHub「Cite this repository」 |
-| `docs/` | 安装 · 评测 · FAQ · i18n · 论文笔记 |
+| `docs/` | 安装 · 评测 · FAQ · 路线图 · i18n · 论文笔记 |
 
 ## 国际化
 
