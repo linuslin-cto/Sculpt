@@ -10,36 +10,19 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
-- Hero: jump links (Proof · Status · Install · Quick start · Architecture · Layout · Citation), security + i18n-8 badges, language label `Português (BR)`
-- Status: Discussions · SECURITY · CITATION.cff · 8-locale READMEs · Dependabot · release tag
-- Why-teams: Offline-first / +100 pt; License: SPDX `Apache-2.0`; Proof / Quick start / Install: `make self-evolution` · `make demo` · `make check` · `make help` · `ci-local`
-- Mermaid: `--modes` root · `core/ledger` · `c1`…`c8` · PPC budgets / domain library subgraph titles · `R=4k`/`P=3k` note
-- Layout: linked `go.mod` · `Makefile` · `scripts/` · `.editorconfig` · `.gitattributes` · `.env.example` · `CITATION.cff` · `docs/` · `.github/` (CODEOWNERS); Community meta + LICENSE; `runs/`
-- Docs index / SETUP / EVAL / FAQ / API_CONTRACT / RELEASING / i18n style / SUPPORT translations (8 locales) / CONTRIBUTING (`ci-local`, CODEOWNERS, `.editorconfig`)
-- `go install` for five `cmd/sculpt*` CLIs; `@v0.1.0` pin; Related → release · pkg.go.dev · arXiv homepage
-- Disclaimer sections point at NOTICE · LICENSE (`Apache-2.0`); i18n style lists that beat
-- Internationalization sections note Status “8 locales” tracking; i18n style lists that beat
-- Glossary: Offline-first term (EN / zh-CN); Internationalization dual-links both glossaries
-- Proof: align paper-peak footer + link [SUPPORT · Offline first](SUPPORT.md#offline-first); SUPPORT Offline-first lists `make self-evolution` / `make demo`
-- FAQ / docs index: Offline-first ↔ SUPPORT + glossary cross-links
-- Install / EVAL / CONTRIBUTING: Offline-first SUPPORT pointer
-- Quick start CLI map: zero-key → Proof + SUPPORT; SETUP / ROADMAP Offline-first discoverability
-- Mermaid parallel/seq: caption with `--modes` · `agg`/`seq` · FAQ Parallel vs sequential (FAQ ↔ Architecture)
-- Mermaid package map: caption → Layout + `go.mod`
-- Mermaid E2E budget line → Proof; c1–c8 caption → `core/tree` + Layout
-- Community / Contributing: Offline-first first-hour; scripts/README self-evolution → SUPPORT + Proof
-- Status: Architecture Mermaid (×4) row; GitHub topic `offline-first`
-- Internationalization: Status note also tracks Mermaid ×4
-- Hero: `ci-local` badge → scripts/README.md
-- Related: Local CI → scripts/README.md; GitHub topic `mermaid`
-- Glossary: Architecture Mermaid (×4); ci-local notes hero badge; RELEASING Status/badge checklist
-- FAQ / API_CONTRACT: R=4k/P=3k → Architecture Mermaid
+- Hero: jump links · security / i18n-8 / `ci-local` badges · `Português (BR)` label · offline Δ → Proof
+- Status: Discussions · SECURITY · CITATION.cff · 8 locales · Mermaid ×4 · Dependabot · release · local CI
+- Why-teams Offline-first / +100 pt; SPDX `Apache-2.0`; Make targets (`self-evolution` · `demo` · `check` · `ci-local`)
+- Mermaid ×4 captions: PPC budgets → Proof · `--modes`/`agg`/`seq` ↔ FAQ · packages → Layout/`go.mod` · c1–c8 → `core/tree`
+- Offline-first mesh: SUPPORT · FAQ · EVAL · SETUP · Install · Proof · Quick start · Community · Contributing · ROADMAP
+- Layout / Related / glossaries: linked meta paths · dual EN/zh-CN glossaries · Architecture Mermaid + ci-local terms
+- Docs tree + RELEASING badge checklist; `go install` five CLIs (`@v0.1.0`); Disclaimer → NOTICE · LICENSE
 
 #### Community & security
 
-- SECURITY private advisories linked from issue-template / SUPPORT / CoC / MAINTAINERS / CONTRIBUTING / FAQ / docs / Community CTAs / hero badge
-- [MAINTAINERS.md](MAINTAINERS.md); Discussions + badge; [CODEOWNERS](.github/CODEOWNERS); enriched bug/feature templates; topics `apache2` · `harnessing`
-- Dependabot vulnerability alerts / security updates; repo description mentions offline +100 pt and 8 locales
+- SECURITY private advisories linked from templates / SUPPORT / CoC / MAINTAINERS / CONTRIBUTING / FAQ / Community / hero
+- [MAINTAINERS.md](MAINTAINERS.md); Discussions; [CODEOWNERS](.github/CODEOWNERS); Dependabot security updates
+- Topics: `apache2` · `harnessing` · `offline-first` · `mermaid`; description mentions offline +100 pt and 8 locales
 
 ## [0.1.0] - 2026-11-29
 

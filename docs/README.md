@@ -18,7 +18,7 @@ Latest release: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.
 
 | Doc | Why |
 |-----|-----|
-| [../README.md](../README.md) | Product overview, Mermaid architecture, quick start |
+| [../README.md](../README.md) | Product overview, Mermaid ×4 architecture, quick start, Offline-first |
 | [SETUP.md](SETUP.md) · [SETUP.zh-CN.md](SETUP.zh-CN.md) | Install, env, substrates |
 | [FAQ.md](FAQ.md) · [FAQ.zh-CN.md](FAQ.zh-CN.md) | First-hour questions (keys, `summarize.py`, CI) · Offline-first |
 | [EVAL.md](EVAL.md) · [EVAL.zh-CN.md](EVAL.zh-CN.md) | Judge / report / +100 pt contract |
