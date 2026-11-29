@@ -328,7 +328,7 @@ Zero-key path: `make self-evolution` · [Proof](#proof) · [SUPPORT · Offline f
 
 ## Benchmarks
 
-| Benchmark | Alias | Focus |
+| Benchmark · [EVAL](docs/EVAL.md) | Alias | Focus |
 |-----------|-------|--------|
 | Offline demo | `demo` | Deterministic ledger / PPC · `make self-evolution` · [Proof](#proof) · [Offline first](SUPPORT.md#offline-first) |
 | JobBench | `jb` | Professional work · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |

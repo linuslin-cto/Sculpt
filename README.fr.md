@@ -335,7 +335,7 @@ Chemin sans clé : `make self-evolution` · [Preuve](#preuve) · [SUPPORT · Off
 
 ## Benchmarks
 
-| Benchmark | Alias | Focus |
+| Benchmark · [EVAL](docs/EVAL.md) | Alias | Focus |
 |-----------|-------|-------|
 | Demo offline | `demo` | Ledger / PPC déterministe · `make self-evolution` · [Preuve](#preuve) · [Offline first](SUPPORT.md#offline-first) |
 | JobBench | `jb` | Travail professionnel · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |

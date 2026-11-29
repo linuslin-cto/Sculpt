@@ -335,7 +335,7 @@ Ruta sin claves: `make self-evolution` · [Prueba](#prueba) · [SUPPORT · Offli
 
 ## Benchmarks
 
-| Benchmark | Alias | Enfoque |
+| Benchmark · [EVAL](docs/EVAL.md) | Alias | Enfoque |
 |-----------|-------|---------|
 | Demo offline | `demo` | Ledger / PPC determinista · `make self-evolution` · [Prueba](#prueba) · [Offline first](SUPPORT.md#offline-first) |
 | JobBench | `jb` | Trabajo profesional · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |

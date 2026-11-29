@@ -335,7 +335,7 @@ Null-Key-Pfad: `make self-evolution` · [Nachweis](#nachweis) · [SUPPORT · Off
 
 ## Benchmarks
 
-| Benchmark | Alias | Fokus |
+| Benchmark · [EVAL](docs/EVAL.md) | Alias | Fokus |
 |-----------|-------|-------|
 | Offline-Demo | `demo` | Deterministisches Ledger / PPC · `make self-evolution` · [Nachweis](#nachweis) · [Offline first](SUPPORT.md#offline-first) |
 | JobBench | `jb` | Professionelle Arbeit · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |

@@ -334,7 +334,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 ## 벤치마크
 
-| 벤치마크 | 별칭 | 초점 |
+| 벤치마크 · [EVAL](docs/EVAL.md) | 별칭 | 초점 |
 |----------|------|------|
 | 오프라인 demo | `demo` | 결정적 ledger / PPC · `make self-evolution` · [실증](#실증) · [Offline first](SUPPORT.md#offline-first) |
 | JobBench | `jb` | 전문 업무 · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
