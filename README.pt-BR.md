@@ -154,7 +154,7 @@ Alinhados ao paper — a superfície que o Sculpt lê, escreve e valida:
 |----------|---------------------|--------------|
 | system prompt · guardrails · memory · skills | tool guidance · scripts | subagents · plugins |
 
-`mermaid
+```mermaid
 flowchart LR
   subgraph C["Contexto"]
     c1["system prompt"] --- c2["guardrails"]
@@ -168,6 +168,7 @@ flowchart LR
     c7["subagents"] --- c8["plugins"]
   end
   C --- T --- O
+```n
 `
 
 ## Conteúdo

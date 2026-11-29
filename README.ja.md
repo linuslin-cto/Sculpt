@@ -153,7 +153,7 @@ flowchart TB
 |------|--------------|----------------------|
 | system prompt · guardrails · memory · skills | tool guidance · scripts | subagents · plugins |
 
-`mermaid
+```mermaid
 flowchart LR
   subgraph C["コンテキスト"]
     c1["system prompt"] --- c2["guardrails"]
@@ -167,6 +167,7 @@ flowchart LR
     c7["subagents"] --- c8["plugins"]
   end
   C --- T --- O
+```n
 `
 
 ## 目次
