@@ -103,7 +103,7 @@
 | 역량 | 왜 중요한가 |
 |------|-------------|
 | **가중치 동결** | 이득은 모두 모델 *주변*에서 · [파인튜닝](#왜-파인튜닝만-하지-않나) |
-| **맹목 선택** | Improver는 채점기를 보지 않음 — GT 누수 없음 · `core/selection` · [레이아웃](#레이아웃) |
+| **맹목 선택** | Improver는 채점기를 보지 않음 — GT 누수 없음 · `core/selection` · [레이아웃](#레이아웃) · [Blind selection](docs/API_CONTRACT.md#blind-selection) |
 | **Go 네이티브** | `BenchmarkAdapter` 시임, 단일 바이너리 CLI, 초 단위 테스트 · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [빠른 시작](#빠른-시작) · [레이아웃](#레이아웃) |
 | **두 가지 재귀 모드** | 병렬(`agg`)은 더 넓게 · 순차(`seq`)는 더 깊게 · [아키텍처](#병렬은-넓게--순차는-깊게) |
 | **명시적 예산** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [API](docs/API_CONTRACT.md) |

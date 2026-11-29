@@ -104,7 +104,7 @@ Colonne harnessing, offline : [Preuve](#preuve) · **+100 pt** sans toucher les 
 | Capacité | Pourquoi ça compte |
 |----------|--------------------|
 | **Poids gelés** | Tous les gains viennent du système *autour* du modèle · [fine-tuning](#pourquoi-pas-seulement-du-fine-tuning-) |
-| **Sélection aveugle** | L'improver ne voit pas le juge — pas de fuite GT · `core/selection` · [Layout](#layout) |
+| **Sélection aveugle** | L'improver ne voit pas le juge — pas de fuite GT · `core/selection` · [Layout](#layout) · [Blind selection](docs/API_CONTRACT.md#blind-selection) |
 | **Natif Go** | Seams `BenchmarkAdapter`, CLIs mono-binaire, tests en secondes · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Démarrage rapide](#démarrage-rapide) · [Layout](#layout) |
 | **Deux modes de récursion** | Parallèle (`agg`) explore · séquentiel (`seq`) approfondit · [Architecture](#le-parallèle-explore--le-séquentiel-approfondit) |
 | **Budgets explicites** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [API](docs/API_CONTRACT.md) |
