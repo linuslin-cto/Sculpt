@@ -371,7 +371,7 @@ Diagramm + FAQ: [Architektur · modes](#parallel-exploriert--sequenziell-vertief
 
 | Env | Rolle |
 |-----|-------|
-| `SCULPT_PHASE_WIDTH` | Propose/Rollout-Concurrency (Default `2`) |
+| `SCULPT_PHASE_WIDTH` | Propose/Rollout-Concurrency (Default `2`) · [API contract](docs/API_CONTRACT.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | Transport-Retries (Default `2`) |
 | `SCULPT_IMPROVER_MODEL` | Improver-Modell-ID (Provider-Präfix für OpenCode) |
 | `SCULPT_SOLVER_MODEL` | Solver-Modell für Live-Execute |

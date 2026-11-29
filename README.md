@@ -364,7 +364,7 @@ Diagram + FAQ: [Architecture · modes](#parallel-explores--sequential-deepens) �
 
 | Env | Role |
 |-----|------|
-| `SCULPT_PHASE_WIDTH` | Propose/rollout concurrency (default `2`) |
+| `SCULPT_PHASE_WIDTH` | Propose/rollout concurrency (default `2`) · [API contract](docs/API_CONTRACT.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | Transport retries (default `2`) |
 | `SCULPT_IMPROVER_MODEL` | Improver model id (provider-prefixed for OpenCode) |
 | `SCULPT_SOLVER_MODEL` | Solver model for live execute |

@@ -364,7 +364,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 | 环境变量 | 作用 |
 |----------|------|
-| `SCULPT_PHASE_WIDTH` | 提出/rollout 并发（默认 `2`） |
+| `SCULPT_PHASE_WIDTH` | 提出/rollout 并发（默认 `2`） · [API 契约](docs/API_CONTRACT.zh-CN.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | 传输重试（默认 `2`） |
 | `SCULPT_IMPROVER_MODEL` | 改进器模型 id（OpenCode 需带 provider 前缀） |
 | `SCULPT_SOLVER_MODEL` | 在线执行求解模型 |

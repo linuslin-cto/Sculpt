@@ -371,7 +371,7 @@ Diagramme + FAQ : [Architecture · modes](#le-parallèle-explore--le-séquentiel
 
 | Env | Rôle |
 |-----|------|
-| `SCULPT_PHASE_WIDTH` | Concurrence Propose/rollout (défaut `2`) |
+| `SCULPT_PHASE_WIDTH` | Concurrence Propose/rollout (défaut `2`) · [API contract](docs/API_CONTRACT.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | Tentatives de transport (défaut `2`) |
 | `SCULPT_IMPROVER_MODEL` | Id modèle improver (préfixe provider pour OpenCode) |
 | `SCULPT_SOLVER_MODEL` | Modèle solver pour l'execute live |
