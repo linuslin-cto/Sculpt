@@ -180,7 +180,7 @@ flowchart TB
 3. **ハーネス化レベル** — 採用ハーネスと経験が `library/` に入り次タスクを導く。
 
 ```bash
-go test ./demo -run TestSelfEvolution
+go test ./demo -run TestSelfEvolution -count=1
 ```
 
 | 段階 | オフライン契約 |

@@ -181,7 +181,7 @@ Même forme d'évaluation que le demo / guide d'expériences de la recherche :
 3. **Niveau harnessing** — harness adopté + expérience atterrissent dans `library/` pour la suite.
 
 ```bash
-go test ./demo -run TestSelfEvolution
+go test ./demo -run TestSelfEvolution -count=1
 ```
 
 | Étape | Contrat offline |

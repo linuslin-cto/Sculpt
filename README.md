@@ -178,7 +178,7 @@ Same evaluation shape as the research demo:
 3. **Harnessing-level** — adopted harness + experience land in `library/` for the next task.
 
 ```bash
-go test ./demo -run TestSelfEvolution
+go test ./demo -run TestSelfEvolution -count=1
 ```
 
 | Stage | Offline contract |
