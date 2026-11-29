@@ -101,6 +101,8 @@ Harnessing-Spalte offline: [Nachweis](#nachweis) · **+100 pt** ohne Gewichtsanp
 
 ## Warum Sculpt
 
+Vergleich: [Fine-Tuning](#warum-nicht-nur-fine-tuning) · Nachweis: [Nachweis](#nachweis).
+
 | Fähigkeit · [Architektur](#architektur) | Warum es zählt |
 |-----------|----------------|
 | **Gewichte eingefroren** | Alle Gewinne kommen vom System *um* das Modell · [Fine-Tuning](#warum-nicht-nur-fine-tuning) |

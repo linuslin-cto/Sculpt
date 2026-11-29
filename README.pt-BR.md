@@ -101,6 +101,8 @@ Coluna harnessing, offline: [Prova](#prova) · **+100 pt** sem tocar nos pesos.
 
 ## Por que Sculpt
 
+Comparar: [fine-tuning](#por-que-não-só-fine-tuning) · prova: [Prova](#prova).
+
 | Capacidade · [Arquitetura](#arquitetura) | Por que importa |
 |------------|-----------------|
 | **Pesos congelados** | Todos os ganhos vêm do sistema *ao redor* do modelo · [fine-tuning](#por-que-não-só-fine-tuning) |

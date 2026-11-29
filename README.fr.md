@@ -101,6 +101,8 @@ Colonne harnessing, offline : [Preuve](#preuve) · **+100 pt** sans toucher les 
 
 ## Pourquoi Sculpt
 
+Comparer : [fine-tuning](#pourquoi-pas-seulement-du-fine-tuning-) · preuve : [Preuve](#preuve).
+
 | Capacité · [Architecture](#architecture) | Pourquoi ça compte |
 |----------|--------------------|
 | **Poids gelés** | Tous les gains viennent du système *autour* du modèle · [fine-tuning](#pourquoi-pas-seulement-du-fine-tuning-) |

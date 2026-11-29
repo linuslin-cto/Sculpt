@@ -98,6 +98,8 @@ Harnessing column, offline: [Proof](#proof) · **+100 pt** without touching weig
 
 ## Why teams pick Sculpt
 
+Compare approaches: [fine-tune](#why-not-just-fine-tune) · prove offline: [Proof](#proof).
+
 | Capability · [Architecture](#architecture) | Why it matters |
 |------------|----------------|
 | **Weights frozen** | All gains come from the system *around* the model · [fine-tune](#why-not-just-fine-tune) |
