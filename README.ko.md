@@ -205,6 +205,8 @@ flowchart LR
 
 ## 목차
 
+문서 허브: [docs/README.md](docs/README.md).
+
 - [왜 파인튜닝만 하지 않나?](#왜-파인튜닝만-하지-않나)
 - [왜 Sculpt인가](#왜-sculpt인가)
 - [아키텍처](#아키텍처)

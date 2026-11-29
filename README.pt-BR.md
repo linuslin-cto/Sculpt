@@ -206,6 +206,8 @@ Implementado em `core/tree` — veja [Layout](#layout) · superfície do método
 
 ## Conteúdo
 
+Hub de docs: [docs/README.md](docs/README.md).
+
 - [Por que não só fine-tuning?](#por-que-não-só-fine-tuning)
 - [Por que Sculpt](#por-que-sculpt)
 - [Arquitetura](#arquitetura)

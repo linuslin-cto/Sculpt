@@ -203,6 +203,8 @@ flowchart LR
 
 ## 目录
 
+文档入口：[docs/README.md](docs/README.md)。
+
 - [为什么不只微调？](#为什么不只微调)
 - [为什么选 Sculpt](#为什么选-sculpt)
 - [架构](#架构)

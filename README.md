@@ -203,6 +203,8 @@ Implemented under `core/tree` — see [Layout](#layout) · method surface c1–c
 
 ## Contents
 
+Docs hub: [docs/README.md](docs/README.md).
+
 - [Why not just fine-tune?](#why-not-just-fine-tune)
 - [Why teams pick Sculpt](#why-teams-pick-sculpt)
 - [Architecture](#architecture)

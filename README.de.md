@@ -206,6 +206,8 @@ Umgesetzt unter `core/tree` — siehe [Layout](#layout) · Methodenfläche c1–
 
 ## Inhalt
 
+Docs-Hub: [docs/README.md](docs/README.md).
+
 - [Warum nicht nur Fine-Tuning?](#warum-nicht-nur-fine-tuning)
 - [Warum Sculpt](#warum-sculpt)
 - [Architektur](#architektur)

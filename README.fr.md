@@ -206,6 +206,8 @@ Implémenté sous `core/tree` — voir [Layout](#layout) · surface méthode c1�
 
 ## Sommaire
 
+Hub docs : [docs/README.md](docs/README.md).
+
 - [Pourquoi pas seulement du fine-tuning ?](#pourquoi-pas-seulement-du-fine-tuning-)
 - [Pourquoi Sculpt](#pourquoi-sculpt)
 - [Architecture](#architecture)
