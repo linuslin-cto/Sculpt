@@ -1,4 +1,4 @@
-# Sculpt — Offline first: make self-evolution · Local CI: make ci-local · scripts/README.md · docs/README.md · docs/papers/README.md#sculpt--harness² · docs/papers/README.md#suggested-reading-order
+# Sculpt — Offline first: make self-evolution · make check · Local CI: make ci-local · scripts/README.md · docs/README.md · docs/papers/README.md#sculpt--harness² · docs/papers/README.md#suggested-reading-order
 .PHONY: help test demo check self-evolution fmt vet ci-local
 
 help:
@@ -6,12 +6,12 @@ help:
 	@echo "  make help            - show this list"
 	@echo "  make test            - go test ./..."
 	@echo "  make self-evolution  - offline +100 pt contract (no API keys)"
-	@echo "  make demo            - sculpt-demo --k 1 --seed 7"
-	@echo "  make check           - sculpt-check for demo bench"
+	@echo "  make demo            - Offline first sculpt-demo --k 1 --seed 7"
+	@echo "  make check           - Offline first sculpt-check --bench demo"
 	@echo "  make fmt             - go fmt ./..."
 	@echo "  make vet             - go vet ./..."
 	@echo "  make ci-local        - fmt · vet · test · self-evolution (bash; Windows: scripts/ci-local.ps1)"
-	@echo "Offline first: SUPPORT.md#offline-first · CLIs --bench demo · docs/FAQ.md · docs/papers/README.md#sculpt--harness² · docs/papers/README.md#suggested-reading-order · make self-evolution"
+	@echo "Offline first: SUPPORT.md#offline-first · CLIs --bench demo · docs/FAQ.md · docs/papers/README.md#sculpt--harness² · docs/papers/README.md#suggested-reading-order · make self-evolution · make check"
 
 test:
 	go test ./...
@@ -19,7 +19,7 @@ test:
 self-evolution:
 	go test ./demo -run TestSelfEvolution -count=1
 
-demo:
+demo:  # Offline first local adapter
 	go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
 
 check:  # Offline first readiness (no API keys)
