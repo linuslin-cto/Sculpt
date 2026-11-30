@@ -444,7 +444,7 @@ Modulwurzel: [go.mod](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum:
 
 ## Internationalisierung
 
-Locales und Übersetzungsregeln: [docs/i18n](docs/i18n/README.md) · [Glossar](docs/i18n/glossary.md) · Offline-zuerst: [SUPPORT](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · Abdeckung: [Stand](#stand).
+Locales und Übersetzungsregeln: [docs/i18n](docs/i18n/README.md) · [Glossar](docs/i18n/glossary.md) · Offline-zuerst: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · Abdeckung: [Stand](#stand).
 
 | Locale · [i18n](docs/i18n/README.md) | Einstieg |
 |--------|----------|

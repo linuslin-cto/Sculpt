@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Internationalization Offline make check (×8)
 - Disclaimer Offline make check (×8) · i18n Community CTA
 - Locale Citation/License Offline make check (×7)
 - FAQ/SUPPORT Offline blocks · sculpt/demo/judge/report tips · PR/bug checklists
