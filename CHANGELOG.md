@@ -11,39 +11,11 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
-- FAQ.zh header · core/benchmarks Offline make check godocs
-- FAQ Offline code block make check · eval/judge/report/config godoc
-- SUPPORT Offline block make check · judge/report/DemoReady tips
-- sculpt/demo CLI tips · PR/bug Offline make check
-- SETUP/glossary/i18n + preflight godoc Offline make check
-- CONTRIBUTING/FAQ/SUPPORT/scripts/ROADMAP · sculpt-check Ready tip
-- EVAL/SECURITY/MAINTAINERS/papers-map Offline make check
-- Locale zero-key seconds · API/papers/CoC/CITATION make check
-- Docs hub + remaining locale zero-key paths make check
-- Quick start / zero-key paths Offline make check (×8)
-- Proof Offline intros make check (×8) · API Related Offline/ci-local
-- EVAL Related/gates · Community Support routes Offline first (×8)
-- Layout scripts row · SECURITY: ci-local sculpt-check (verified locally)
-- Why-teams Offline first make check (×8)
-- RELEASING/SUPPORT/MAINTAINERS/papers: ci-local sculpt-check note
-- FAQ/CONTRIBUTING/issue Local CI contact: sculpt-check gate
-- glossary/Status/FAQ/ROADMAP/PR: ci-local includes sculpt-check
-- Benchmarks Offline demo make check (×8) · ci-local sculpt-check gate
-- Status Local gate make check (×8) · docs hub ops
-- Install Offline first intros (×8) · papers header make check
-- Makefile Offline first header/help · demo/check target notes
-- Condensed Unreleased Offline discoverability bullets; restored Community & security section
-- pt-BR/ko Status-i18n make check · locale i18n Offline SUPPORT intros
-- Status/i18n Offline make check beats (×8)
-- Citation Offline first (×8) · ci-local headers make check
-- Disclaimer Offline first (×8) · feature_request/gitattributes Offline tips
-- locale License Offline first (×7) · bug_report Offline tip
-- PR template/i18n package-map caption/EN License/Dependabot Offline tips
-- package-map Offline first caption (×8) · issues/ROADMAP Offline tips
-- locale Community/Contributing make check (zh/ja/ko/es/fr/de/pt)
-- zh Arch + EN Community/Contributing + glossary self-evolution make check
-- ja Related + FAQ.zh + Architecture Offline make check
-- Prior Offline first / make check / Layout / godoc / locale discoverability pass (condensed; see git history since v0.1.0)
+- FAQ/SUPPORT Offline blocks · sculpt/demo/judge/report tips · PR/bug checklists
+- SETUP/glossary/i18n · EVAL/SECURITY/MAINTAINERS/papers-map · docs hub zero-key paths
+- Locale zero-key / Proof / Why-teams / Install / Status Offline make check (×8)
+- core/benchmarks Offline make check godocs · CLI Ready tip · ci-local sculpt-check gate
+- Prior Offline first / make check / Layout / locale discoverability pass (condensed; see git history since v0.1.0)
 
 
 #### Community & security

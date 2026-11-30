@@ -467,7 +467,7 @@ Method: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notes: [docs/pap
 
 ## Citation
 
-Machine-readable: [CITATION.cff](CITATION.cff) · Offline first: [SUPPORT](SUPPORT.md#offline-first) · notes: [docs/papers](docs/papers/README.md) · map: [Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · tags: [RELEASING](docs/RELEASING.md).
+Machine-readable: [CITATION.cff](CITATION.cff) · Offline first: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · notes: [docs/papers](docs/papers/README.md) · map: [Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · tags: [RELEASING](docs/RELEASING.md).
 
 Paper notes in-repo: [English markdown](docs/papers/2610.14224_en.md) · [中文整理](docs/papers/Harness2_zh-CN.md).
 GitHub “Cite this repository” uses [CITATION.cff](CITATION.cff).
@@ -504,7 +504,7 @@ First hour: `make self-evolution` · `make check` · [Offline first](SUPPORT.md#
 
 ## License
 
-Terms: [LICENSE](LICENSE) · third-party: [NOTICE](NOTICE) · Offline first: [SUPPORT](SUPPORT.md#offline-first) · method notes: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Terms: [LICENSE](LICENSE) · third-party: [NOTICE](NOTICE) · Offline first: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · method notes: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 Apache **2.0** (`Apache-2.0`) — see [LICENSE](LICENSE) · [NOTICE](NOTICE).
 
