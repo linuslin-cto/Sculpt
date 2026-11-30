@@ -28,7 +28,7 @@ Near-term priorities for Sculpt (not a commitment schedule).
 - [x] Dependabot for Go modules / Actions (+ vulnerability alerts / security updates)
 - [x] `make fmt` / `make vet` contributor shortcuts
 - [x] Document local CI equivalent in CONTRIBUTING / FAQ
-- [x] `scripts/ci-local.sh` + `scripts/ci-local.ps1` (+ `make ci-local`)
+- [x] `scripts/ci-local.sh` + `scripts/ci-local.ps1` (+ `make ci-local` · includes Offline first sculpt-check)
 - [ ] Optional GoReleaser / release binaries
 
 ## Product surface

@@ -278,7 +278,7 @@ Lokales Gate: `make ci-local` · `make check` · [scripts/README](scripts/README
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Bereit · [Schnellstart](#schnellstart) |
 | JobBench- / LAB- / WorkBuddy-Adapter | ✅ Angebunden · [Messreihen](#messreihen) |
 | Live Execute via OpenCode / Codex | ⏳ Braucht Checkouts + Credentials · [SETUP](docs/SETUP.md) |
-| Lokale CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Bereit · [scripts](scripts/README.md) |
+| Lokale CI (`make ci-local` · sculpt-check · `scripts/ci-local.*`) | ✅ Bereit · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / Sicherheitsupdates) | ✅ Aktiv · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Bereit · [Zitation](#zitation) |
 | Mehrsprachige READMEs | ✅ 8 Sprachen ([i18n](docs/i18n/README.md)) |

@@ -10,7 +10,7 @@ Before opening: Offline `make self-evolution` · `make check` · gate `make ci-l
 
 - [ ] `go test ./...`
 - [ ] `go test ./demo -run TestSelfEvolution -count=1` ([Offline first](../SUPPORT.md#offline-first)) · optional: `make check`
-- [ ] Local CI: `make ci-local` (or `scripts/ci-local.sh` / `.ps1`; see `make help`)
+- [ ] Local CI: `make ci-local` (fmt · vet · test · self-evolution · sculpt-check; or `scripts/ci-local.sh` / `.ps1`; see `make help`)
 - [ ] Docs updated (English first; locales if user-facing; keep Mermaid ×4 in sync)
 - [ ] [CHANGELOG.md](../CHANGELOG.md) **Unreleased** note if user-visible
 

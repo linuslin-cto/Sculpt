@@ -277,7 +277,7 @@ make self-evolution
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 준비됨 · [빠른 시작](#빠른-시작) |
 | JobBench / LAB / WorkBuddy 어댑터 | ✅ 연결됨 · [벤치마크](#벤치마크) |
 | OpenCode / Codex Live Execute | ⏳ checkout + 자격 증명 필요 · [SETUP](docs/SETUP.md) |
-| 로컬 CI (`make ci-local` · `scripts/ci-local.*`) | ✅ 준비됨 · [scripts](scripts/README.md) |
+| 로컬 CI (`make ci-local` · sculpt-check · `scripts/ci-local.*`) | ✅ 준비됨 · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / 보안 업데이트) | ✅ 활성 · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ 준비됨 · [인용](#인용) |
 | 다국어 README | ✅ 8개 언어 ([i18n](docs/i18n/README.md)) |
