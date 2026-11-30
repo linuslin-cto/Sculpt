@@ -18,7 +18,7 @@ Ungraded judge failures are excluded from the denominator (never forced to zero)
 
 ## Offline demo contract
 
-The deterministic ledger demo is exact-match graded (`n_passed` / `n_criteria`): · `make help`.
+The deterministic ledger demo is exact-match graded (`n_passed` / `n_criteria`):
 
 | Stage | Expected |
 |-------|----------|
@@ -28,7 +28,7 @@ The deterministic ledger demo is exact-match graded (`n_passed` / `n_criteria`):
 
 `make self-evolution` · `make check` (or `go test ./demo -run TestSelfEvolution`) covers
 adoption/library; `TestSelfEvolutionScored` covers judge → bases → report scoring.
-Full local gates: `make ci-local` (fmt · vet · test · self-evolution · sculpt-check; see `make help`).
+Full local gates: `make ci-local` (fmt · vet · test · self-evolution · sculpt-check; see `make help`) · [FAQ](FAQ.md).
 
 The base harness’s positive-only `scripts/summarize.py` lives under the run
 harness tree (not the repo root). See [FAQ.md](FAQ.md) ·
