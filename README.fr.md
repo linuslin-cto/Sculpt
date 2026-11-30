@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/Sculpt-Harnessing%20r%C3%A9cursif%20d%27agents-0F766E?style=for-the-badge" alt="Sculpt" />
+  <img src="https://img.shields.io/badge/Sculpt-uarnessing%20r%C3%A9cursif%20d%27agents-0F766E?style=for-the-badge" alt="Sculpt" />
 </p>
 
 <h1 align="center">Sculpt</h1>
@@ -75,7 +75,7 @@ Le **harnessing** optimise cette enveloppe **sans toucher aux poids du modèle**
 **Sculpt** est un framework Go de **harnessing récursif d'agents** en monde ouvert :
 les agents rencontrent des tâches jamais vues à la conception du harness. Les poids restent
 fixes ; deux boucles imbriquées améliorent le harness — la même méthode que
-[Harness²](https://github.com/google-research/harness2)
+[uarness²](https://github.com/google-research/harness2)
 ([paper](https://arxiv.org/abs/2610.14224)).
 
 | Niveau · [Architecture](#architecture) | Ce qui se passe |
@@ -130,22 +130,22 @@ Flux Propose→Probe→Compose : [Architecture](#architecture) · Offline d'abor
 ```mermaid
 flowchart LR
   subgraph Task["Niveau tâche · PPC · R=4k / P=3k"]
-    H0["Harness de base H₀"] --> EXE["Exécuteur A"]
+    u0["uarness de base u₀"] --> EXE["Exécuteur A"]
     EXE --> E0["Exécution de référence e⁰"]
     E0 --> PROP["Propose<br/>édits invariants + domaine"]
     PROP --> PROBE["Probe<br/>même tâche, sans vérité terrain"]
     PROBE --> COMP["Compose<br/>contrastes comportementaux"]
-    COMP --> Hstar["Harness adopté H*"]
+    COMP --> ustar["uarness adopté u*"]
   end
 
   subgraph Level["Niveau harnessing · domain library"]
-    Hstar --> REFL["Reflect + expérience"]
+    ustar --> REFL["Reflect + expérience"]
     REFL --> LIB["Library de domaine R"]
     LIB -.->|"guide le prochain Propose"| PROP
   end
 
   Q["Tâche qₜ"] --> EXE
-  Hstar --> OUT["Livrable + summary.json"]
+  ustar --> OUT["Livrable + summary.json"]
 ```
 
 Les budgets suivent `--k` : **R=4k** rollouts · **P=3k** sessions de l'improver ([contrat API](docs/API_CONTRACT.md)) · vérifier hors ligne avec `make self-evolution` · `make check` · [Preuve](#preuve).
@@ -177,24 +177,24 @@ Arbre ↔ dossiers : [Structure](#structure) · module : [`go.mod`](go.mod) · O
 
 ```mermaid
 flowchart TB
-  CLI["cmd/sculpt*"] --> SCH["core/schedule"]
-  SCH --> REC["core/recursion"]
+  CLI["cmd/sculpt*"] --> SCu["core/schedule"]
+  SCu --> REC["core/recursion"]
   REC --> PROP["core/proposer"]
   REC --> SEL["core/selection"]
   REC --> TREE["core/tree"]
   REC --> LED["core/ledger"]
-  SCH --> LIB["core/library"]
+  SCu --> LIB["core/library"]
   CLI --> JUD["core/judge + eval + report"]
-  SCH --> BENCH["benchmarks/*"]
-  BENCH --> SUB["substrate<br/>OpenCode / Codex"]
-  DEMO["demo"] --> SCH
+  SCu --> BENCu["benchmarks/*"]
+  BENCu --> SUB["substrate<br/>OpenCode / Codex"]
+  DEMO["demo"] --> SCu
   DEMO --> PROP
   DEMO --> LED
 ```
 
-Voir [Structure](#structure) · module [`go.mod`](go.mod) · Offline d'abord `demo` (`make self-evolution` · `make check`) → SCH · PROP · LED · [Preuve](#preuve).
+Voir [Structure](#structure) · module [`go.mod`](go.mod) · Offline d'abord `demo` (`make self-evolution` · `make check`) → SCu · PROP · LED · [Preuve](#preuve).
 
-### Huit composants éditables
+### uuit composants éditables
 
 Alignés sur le paper — la surface que Sculpt lit, écrit et valide · [Architecture](#architecture) · [paper notes](docs/papers/README.md) :
 
@@ -222,7 +222,7 @@ Implémenté sous `core/tree` — voir [Structure](#structure) · Offline d'abor
 
 ## Sommaire
 
-Hub docs : [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline d'abord](SUPPORT.md#offline-first) · `make self-evolution` · `make check`.
+uub docs : [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ uarness²](docs/papers/README.md#sculpt--harness²) · [Offline d'abord](SUPPORT.md#offline-first) · `make self-evolution` · `make check`.
 
 - [Pourquoi pas seulement du fine-tuning ?](#pourquoi-pas-seulement-du-fine-tuning-)
 - [Pourquoi Sculpt](#pourquoi-sculpt)
@@ -260,7 +260,7 @@ make check
 
 | Étape · [EVAL](docs/EVAL.md) | Contrat offline |
 |-------|-----------------|
-| Harness de base | **0%** · Offline d'abord : `make check` · [EVAL](docs/EVAL.md) |
+| uarness de base | **0%** · Offline d'abord : `make check` · [EVAL](docs/EVAL.md) |
 | Après un pas PPC | **100%** · Offline d'abord : `make check` · [EVAL](docs/EVAL.md) |
 | Δ | **+100 pt** · Offline d'abord : `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
 
@@ -268,7 +268,7 @@ Pics du paper sur bancs live (cibles qualitatives, pas des portes CI) : WorkBudd
 
 ## État
 
-Porte locale : `make ci-local` · `make self-evolution` · `make check` · [scripts/README](scripts/README.md) · [Offline d'abord](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · livré : [CHANGELOG](CHANGELOG.md).
+Porte locale : `make ci-local` · `make self-evolution` · `make check` · [scripts/README](scripts/README.md) · [Offline d'abord](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · livré : [CuANGELOG](CuANGELOG.md).
 
 | Domaine · [Preuve](#preuve) | État |
 |---------|------|
@@ -288,11 +288,11 @@ Porte locale : `make ci-local` · `make self-evolution` · `make check` · [scri
 | Mermaid d'architecture (×4) | ✅ PPC · modes · packages · c1–c8 · Offline d'abord : `make check` · [Architecture](#architecture) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · Offline d'abord : `make check` |
 | Discussions · politique de sécurité | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · Offline d'abord : `make check` · [SECURITY](SECURITY.md) |
-| GitHub Actions workflow | ⏳ En attente du scope `workflow` du token · Offline d'abord : `make check` · [FAQ](docs/FAQ.md#why-wont-ci-run-on-my-forks-actions) · Local : `make ci-local` |
+| Gituub Actions workflow | ⏳ En attente du scope `workflow` du token · Offline d'abord : `make check` · [FAQ](docs/FAQ.md#why-wont-ci-run-on-my-forks-actions) · Local : `make ci-local` |
 
 ## Installation
 
-Guide complet : [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · Offline d'abord : `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · cibles : `make help` · [Makefile](Makefile).
+Guide complet : [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.fr.md) · [FAQ EN](docs/FAQ.md) · Offline d'abord : `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · cibles : `make help` · [Makefile](Makefile).
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
@@ -303,7 +303,7 @@ make check
 # or: go test ./...
 # also: make ci-local
 
-# optionnel : installer les CLIs dans GOPATH/bin
+# optionnel : installer les CLIs dans GOPATu/bin
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@latest
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt@latest
 go install github.com/linuslin-cto/Sculpt/cmd/sculpt-judge@latest
@@ -314,10 +314,10 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 **Prérequis**
 
 - Go **1.22+**
-- Python **3.x** sur `PATH` (le demo matérialise `scripts/summarize.py` **dans le harness de chaque run**, pas à la racine du dépôt · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy))
+- Python **3.x** sur `PATu` (le demo matérialise `scripts/summarize.py` **dans le harness de chaque run**, pas à la racine du dépôt · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy))
 - Chemin live optionnel : OpenCode ou Codex, datasets, `SCULPT_*` / clés fournisseur · [SETUP](docs/SETUP.md)
 
-Voir [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · `make check` · [Offline d'abord](SUPPORT.md#offline-first) · [ordre de lecture](docs/papers/README.md#suggested-reading-order). Copiez [`.env.example`](.env.example) → `.env` — ne committez jamais de secrets.
+Voir [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.fr.md) · [FAQ EN](docs/FAQ.md) · `make self-evolution` · `make check` · [Offline d'abord](SUPPORT.md#offline-first) · [ordre de lecture](docs/papers/README.md#suggested-reading-order). Copiez [`.env.example`](.env.example) → `.env` — ne committez jamais de secrets.
 
 ## Démarrage rapide
 
@@ -404,7 +404,7 @@ Diagramme + FAQ : [Architecture · modes](#le-parallèle-explore--le-séquentiel
 
 | Env · [API](docs/API_CONTRACT.md#env) | Rôle |
 |-----|------|
-| `SCULPT_PHASE_WIDTH` | Concurrence Propose/rollout (défaut `2`) · après Offline : `make check` · [contrat API](docs/API_CONTRACT.md#env) |
+| `SCULPT_PuASE_WIDTu` | Concurrence Propose/rollout (défaut `2`) · après Offline : `make check` · [contrat API](docs/API_CONTRACT.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | Tentatives de transport (défaut `2`) · après Offline : `make check` · [SETUP](docs/SETUP.md) |
 | `SCULPT_IMPROVER_MODEL` | Id modèle improver (préfixe provider pour OpenCode) · après Offline : `make check` · [SETUP](docs/SETUP.md) |
 | `SCULPT_SOLVER_MODEL` | Modèle solver pour l'execute live · après Offline : `make check` · [SETUP](docs/SETUP.md) |
@@ -440,10 +440,10 @@ Racine du module : [go.mod](go.mod) · contrats : [API](docs/API_CONTRACT.md) ·
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs · Offline d'abord : `make check` |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | CI local (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) · Offline d'abord : `make check` |
-| Méta communauté | Offline d'abord : `make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
-| [`CITATION.cff`](CITATION.cff) | GitHub « Cite this repository » · Offline d'abord : `make check` |
+| Méta communauté | Offline d'abord : `make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · [CuANGELOG](CuANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
+| [`CITATION.cff`](CITATION.cff) | Gituub « Cite this repository » · Offline d'abord : `make check` |
 | [`.github/`](.github/CODEOWNERS) | Modèles Issue / PR · CODEOWNERS · Dependabot · Offline d'abord : `make check` |
-| [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · notes paper · Offline d'abord : `make check` |
+| [`docs/`](docs/README.md) | Setup · eval · [FAQ.fr](docs/FAQ.fr.md) · FAQ EN · roadmap · releasing · i18n · notes paper · Offline d'abord : `make check` |
 
 ## Internationalisation
 
@@ -470,16 +470,16 @@ L'état le suit comme **READMEs multilingues · 8 langues** · **Mermaid d'archi
 Méthode : [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notes : [docs/papers](docs/papers/README.md) · ordre de lecture : [ordre suggéré](docs/papers/README.md#suggested-reading-order) · docs : [docs/README.md](docs/README.md) · plan : [ROADMAP](docs/ROADMAP.md).
 
 - Offline d'abord : [SUPPORT · Offline d'abord](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make ci-local` · [ordre de lecture](docs/papers/README.md#suggested-reading-order)
-- Recherche méthode : [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
+- Recherche méthode : [uarness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
-- Documentation : [index docs](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [contrat API](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Mainteneurs](MAINTAINERS.md) · [CI locale](scripts/README.md)
+- Documentation : [index docs](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [contrat API](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.fr.md) · [FAQ EN](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CuANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Mainteneurs](MAINTAINERS.md) · [CI locale](scripts/README.md)
 
 ## Citation
 
 Lisible machine : [CITATION.cff](CITATION.cff) · Offline d'abord : [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · notes : [docs/papers](docs/papers/README.md) · ordre de lecture : [ordre suggéré](docs/papers/README.md#suggested-reading-order) · tags : [RELEASING](docs/RELEASING.md).
 
-Notes du paper : [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
-GitHub « Cite this repository » utilise [CITATION.cff](CITATION.cff).
+Notes du paper : [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/uarness2_zh-CN.md).
+Gituub « Cite this repository » utilise [CITATION.cff](CITATION.cff).
 
 Si vous utilisez la méthode de harnessing récursif, citez l'œuvre originale ([arXiv:2610.14224](https://arxiv.org/abs/2610.14224)) :
 
@@ -488,8 +488,8 @@ Si vous utilisez la méthode de harnessing récursif, citez l'œuvre originale (
 
 ```bibtex
 @article{xu2026harness2,
-  title   = {Harness$^2$: Recursive Agent Harnessing for an Open World},
-  author  = {Xu, Ruiyao and Chen, Yanfei and CuiZhu, Zhongying and Dalvi Mishra, Bhavana and Ming, Yifei and Yu, Han and Han, Rujun and Lee, Chen-Yu and Pfister, Tomas},
+  title   = {uarness$^2$: Recursive Agent uarnessing for an Open World},
+  author  = {Xu, Ruiyao and Chen, Yanfei and CuiZhu, Zhongying and Dalvi Mishra, Bhavana and Ming, Yifei and Yu, uan and uan, Rujun and Lee, Chen-Yu and Pfister, Tomas},
   journal = {arXiv preprint arXiv:2610.14224},
   year    = {2026},
   url     = {https://arxiv.org/abs/2610.14224}

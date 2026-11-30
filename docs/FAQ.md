@@ -2,7 +2,7 @@
 
 [English](FAQ.md) · [简体中文](FAQ.zh-CN.md)
 
-Short answers for first-hour setup. Locales: [zh-CN](FAQ.zh-CN.md) · [de](FAQ.de.md). Deeper detail: [SETUP](SETUP.md) · [EVAL](EVAL.md) · [SUPPORT](../SUPPORT.md) · [docs hub](README.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order). Local gate: `make ci-local` · Offline: `make self-evolution` · `make check`.
+Short answers for first-hour setup. Locales: [zh-CN](FAQ.zh-CN.md) · [de](FAQ.de.md) · [fr](FAQ.fr.md). Deeper detail: [SETUP](SETUP.md) · [EVAL](EVAL.md) · [SUPPORT](../SUPPORT.md) · [docs hub](README.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order). Local gate: `make ci-local` · Offline: `make self-evolution` · `make check`.
 
 ## Do I need API keys?
 

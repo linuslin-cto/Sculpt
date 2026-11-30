@@ -222,7 +222,7 @@ Umgesetzt unter `core/tree` — siehe [Struktur](#struktur) · Offline-zuerst: `
 
 ## Inhalt
 
-Dokumentation: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.de.md) · [FAQ EN](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline-zuerst](SUPPORT.md#offline-first) · `make self-evolution` · `make check`.
+Dokumentation: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.de.md) · [FAQ EN](docs/FAQ.md) · [FAQ.fr](docs/FAQ.fr.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline-zuerst](SUPPORT.md#offline-first) · `make self-evolution` · `make check`.
 
 - [Warum nicht nur Fine-Tuning?](#warum-nicht-nur-fine-tuning)
 - [Warum Sculpt](#warum-sculpt)

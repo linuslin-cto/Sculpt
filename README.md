@@ -219,7 +219,7 @@ Implemented under `core/tree` — see [Layout](#layout) · Offline first: `make 
 
 ## Contents
 
-Docs hub: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [FAQ.de](docs/FAQ.de.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make check`.
+Docs hub: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [FAQ.de](docs/FAQ.de.md) · [FAQ.fr](docs/FAQ.fr.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make check`.
 
 - [Why not just fine-tune?](#why-not-just-fine-tune)
 - [Why teams pick Sculpt](#why-teams-pick-sculpt)
