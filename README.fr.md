@@ -396,8 +396,8 @@ FAQ modes : [parallèle vs séquentiel](docs/FAQ.md#parallel-vs-sequential) · O
 | Option · [Architecture](#architecture) | Comportement |
 |--------|--------------|
 | `--k 1` | Un pas Propose–Probe–Compose · Offline d'abord : `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
-| `--k K --modes parallel` | Explore des pools plus larges, puis compose · [Architecture](#architecture) |
-| `--k K --modes sequential` | Affine plus profondément sur `K` pas successifs · [Architecture](#architecture) |
+| `--k K --modes parallel` | Explore des pools plus larges, puis compose · Offline d'abord : `make self-evolution` · `make check` · [Architecture](#architecture) |
+| `--k K --modes sequential` | Affine plus profondément sur `K` pas successifs · Offline d'abord : `make self-evolution` · `make check` · [Architecture](#architecture) |
 | `--substrate cx` | Codex à la place d'OpenCode · [SETUP](docs/SETUP.md) |
 
 Diagramme + FAQ : [Architecture · modes](#le-parallèle-explore--le-séquentiel-approfondit) · [parallèle vs séquentiel](docs/FAQ.md#parallel-vs-sequential).
@@ -422,11 +422,11 @@ Racine du module : [go.mod](go.mod) · contrats : [API](docs/API_CONTRACT.md) ·
 | Chemin · [Architecture](#architecture) | Rôle |
 |--------|------|
 | `core/tree` | Surface harness c1–c8 · Offline d'abord : `make self-evolution` · `make check` · [Architecture](#architecture) |
-| `core/spec` | BenchSpec + seam adapter · [Bancs](#bancs) |
+| `core/spec` | BenchSpec + seam adapter · Offline d'abord : `make self-evolution` · `make check` · [Bancs](#bancs) |
 | `core/ledger` | Identité `R=4k` / `P=3k` · Offline d'abord : `make self-evolution` · `make check` · [contrat API](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | PPC parallèle + séquentielle · Offline d'abord : `make self-evolution` · `make check` · [Architecture](#architecture) |
 | `core/selection` | Choix aveugle + réflexion · Offline d'abord : `make self-evolution` · `make check` · [contrat API](docs/API_CONTRACT.md#blind-selection) |
-| `core/schedule` | Espaces de noms · flux · domaines ·  [Architecture](#architecture) |
+| `core/schedule` | Espaces de noms · flux · domaines · Offline d'abord : `make self-evolution` · `make check` · [Architecture](#architecture) |
 | `core/library` | Magasin d'expérience par domaine · Offline d'abord : `make self-evolution` · `make check` · [contrat API](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Notes et Δ · Offline d'abord : `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) |
 | `demo` | Adapter / proposer déterministe · Offline d'abord (`make self-evolution` · `make check`) · [Preuve](#preuve) |

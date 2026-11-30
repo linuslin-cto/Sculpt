@@ -390,8 +390,8 @@ Modes FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · Offli
 | Option · [Architecture](#architecture) | Behavior |
 |--------|----------|
 | `--k 1` | One Propose–Probe–Compose step · Offline first: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
-| `--k K --modes parallel` | Explore wider candidate pools, then compose · [Architecture](#architecture) |
-| `--k K --modes sequential` | Refine deeper across `K` successive steps · [Architecture](#architecture) |
+| `--k K --modes parallel` | Explore wider candidate pools, then compose · Offline first: `make self-evolution` · `make check` · [Architecture](#architecture) |
+| `--k K --modes sequential` | Refine deeper across `K` successive steps · Offline first: `make self-evolution` · `make check` · [Architecture](#architecture) |
 | `--substrate cx` | Codex instead of OpenCode · [SETUP](docs/SETUP.md) |
 
 Diagram + FAQ: [Architecture · modes](#parallel-explores--sequential-deepens) · [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential).
@@ -416,11 +416,11 @@ Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tre
 | Path · [Architecture](#architecture) | Role |
 |------|------|
 | `core/tree` | c1–c8 harness surface · Offline first: `make self-evolution` · `make check` · [Architecture](#architecture) |
-| `core/spec` | BenchSpec + adapter seam · [Benchmarks](#benchmarks) |
+| `core/spec` | BenchSpec + adapter seam · Offline first: `make self-evolution` · `make check` · [Benchmarks](#benchmarks) |
 | `core/ledger` | `R=4k` / `P=3k` identity · Offline first: `make self-evolution` · `make check` · [API contract](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | parallel + sequential PPC · Offline first: `make self-evolution` · `make check` · [Architecture](#architecture) |
 | `core/selection` | Blind choice + reflection · Offline first: `make self-evolution` · `make check` · [API contract](docs/API_CONTRACT.md#blind-selection) |
-| `core/schedule` | Namespaces · streams · domains · [Architecture](#architecture) |
+| `core/schedule` | Namespaces · streams · domains · Offline first: `make self-evolution` · `make check` · [Architecture](#architecture) |
 | `core/library` | Per-domain experience store · Offline first: `make self-evolution` · `make check` · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Scores and Δ · Offline first: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) |
 | `demo` | Deterministic adapter / proposer · Offline first (`make self-evolution` · `make check`) · [Proof](#proof) |

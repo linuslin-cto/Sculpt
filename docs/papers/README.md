@@ -26,9 +26,9 @@ How the Go product surfaces the method (weights stay frozen):
 | Method idea | Sculpt surface |
 |-------------|----------------|
 | Propose–Probe–Compose (task-level) | `core/recursion` · offline [Proof](../../README.md#proof) · `make self-evolution` · `make check` |
-| Parallel / sequential recursion | `--modes` · FAQ [Parallel vs sequential](../FAQ.md#parallel-vs-sequential) · [Architecture Mermaid ×4](../../README.md#architecture) |
-| Budgets `R` / `P` | `R=4k` · `P=3k` · [API · Budget identity](../API_CONTRACT.md#budget-identity) |
-| Harness components c1–c8 | `core/tree` · [Architecture](../../README.md#architecture) · [EVAL](../EVAL.md) |
+| Parallel / sequential recursion | `--modes` · Offline first: `make self-evolution` · `make check` · FAQ [Parallel vs sequential](../FAQ.md#parallel-vs-sequential) · [Architecture Mermaid ×4](../../README.md#architecture) |
+| Budgets `R` / `P` | `R=4k` · `P=3k` · Offline first: `make self-evolution` · `make check` · [API · Budget identity](../API_CONTRACT.md#budget-identity) |
+| Harness components c1–c8 | `core/tree` · Offline first: `make self-evolution` · `make check` · [Architecture](../../README.md#architecture) · [EVAL](../EVAL.md) |
 | Experience / library | `core/library` · [API · Library](../API_CONTRACT.md#library) |
 | Live benches (qualitative peaks) | JobBench · LAB · WorkBuddy · [EVAL](../EVAL.md) · not CI gates |
 | Offline proof / local CI | `make self-evolution` · `make check` · `make ci-local` (incl. sculpt-check) · [SUPPORT · Offline first](../../SUPPORT.md#offline-first) |

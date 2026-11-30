@@ -395,8 +395,8 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | 옵션 · [아키텍처](#아키텍처) | 동작 |
 |------|------|
 | `--k 1` | Propose–Probe–Compose 1회 · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
-| `--k K --modes parallel` | 더 넓은 후보를 탐침한 뒤 합성 · [아키텍처](#아키텍처) |
-| `--k K --modes sequential` | `K`번 연속으로 더 깊게 정제 · [아키텍처](#아키텍처) |
+| `--k K --modes parallel` | 더 넓은 후보를 탐침한 뒤 합성 · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) |
+| `--k K --modes sequential` | `K`번 연속으로 더 깊게 정제 · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) |
 | `--substrate cx` | Codex 사용 · [SETUP](docs/SETUP.md) |
 
 다이어그램 + FAQ: [아키텍처 · 모드](#병렬은-넓게--순차는-깊게) · [병렬 vs 순차](docs/FAQ.md#parallel-vs-sequential).
@@ -421,11 +421,11 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | 경로 · [아키텍처](#아키텍처) | 역할 |
 |------|------|
 | `core/tree` | c1–c8 하네스 표면 · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) |
-| `core/spec` | BenchSpec + 어댑터 시임 · [벤치마크](#벤치마크) |
+| `core/spec` | BenchSpec + 어댑터 시임 · 오프라인 우선: `make self-evolution` · `make check` · [벤치마크](#벤치마크) |
 | `core/ledger` | `R=4k` / `P=3k` 항등식 · 오프라인 우선: `make self-evolution` · `make check` · [API 계약](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | 병렬 + 순차 PPC · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) |
 | `core/selection` | 맹목 선택 + 성찰 · 오프라인 우선: `make self-evolution` · `make check` · [API 계약](docs/API_CONTRACT.md#blind-selection) |
-| `core/schedule` | 네임스페이스 · 스트림 · 도메인 · [아키텍처](#아키텍처) |
+| `core/schedule` | 네임스페이스 · 스트림 · 도메인 · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) |
 | `core/library` | 도메인별 경험 저장소 · 오프라인 우선: `make self-evolution` · `make check` · [API 계약](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | 점수와 Δ · 오프라인 우선: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) |
 | `demo` | 결정적 어댑터 / proposer · 오프라인 우선(`make self-evolution` · `make check`) · [실증](#실증) |

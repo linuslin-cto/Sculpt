@@ -389,8 +389,8 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | 选项 · [架构](#架构) | 行为 |
 |------|------|
 | `--k 1` | 一次 Propose–Probe–Compose · 离线优先：`make self-evolution` · `make check` · [FAQ](docs/FAQ.zh-CN.md#r4k--p3k-是什么意思) |
-| `--k K --modes parallel` | 更宽的候选探测，再组合 · [架构](#架构) |
-| `--k K --modes sequential` | 连续 `K` 步更深精炼 · [架构](#架构) |
+| `--k K --modes parallel` | 更宽的候选探测，再组合 · 离线优先：`make self-evolution` · `make check` · [架构](#架构) |
+| `--k K --modes sequential` | 连续 `K` 步更深精炼 · 离线优先：`make self-evolution` · `make check` · [架构](#架构) |
 | `--substrate cx` | 使用 Codex · [SETUP](docs/SETUP.zh-CN.md) |
 
 示意图 + FAQ：[架构 · 模式](#并行更宽--串行更深) · [并行和串行](docs/FAQ.zh-CN.md#并行和串行有何区别)。
@@ -415,11 +415,11 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | 路径 · [架构](#架构) | 职责 |
 |------|------|
 | `core/tree` | c1–c8 装具表面 · 离线优先：`make self-evolution` · `make check` · [架构](#架构) |
-| `core/spec` | BenchSpec + 适配器缝合面 · [基准](#基准) |
+| `core/spec` | BenchSpec + 适配器缝合面 · 离线优先：`make self-evolution` · `make check` · [基准](#基准) |
 | `core/ledger` | `R=4k` / `P=3k` 预算恒等式 · 离线优先：`make self-evolution` · `make check` · [API 契约](docs/API_CONTRACT.zh-CN.md#预算恒等) |
 | `core/recursion` | 并行 + 串行 PPC · 离线优先：`make self-evolution` · `make check` · [架构](#架构) |
 | `core/selection` | 盲选 + 反思 · 离线优先：`make self-evolution` · `make check` · [API 契约](docs/API_CONTRACT.zh-CN.md#盲选择) |
-| `core/schedule` | 命名空间 · 任务流 · 领域 · [架构](#架构) |
+| `core/schedule` | 命名空间 · 任务流 · 领域 · 离线优先：`make self-evolution` · `make check` · [架构](#架构) |
 | `core/library` | 按领域的经验库 · 离线优先：`make self-evolution` · `make check` · [API 契约](docs/API_CONTRACT.zh-CN.md#library) |
 | `core/judge` · `eval` · `report` | 打分与 Δ · 离线优先：`make self-evolution` · `make check` · [EVAL](docs/EVAL.zh-CN.md) |
 | `demo` | 确定性适配器 / 提出器 · 离线优先（`make self-evolution` · `make check`）· [实证](#实证) |

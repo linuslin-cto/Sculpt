@@ -15,7 +15,7 @@ Go 框架的关键不变量（与递归 harnessing 方法对齐）：
 
 ## 预算恒等
 
-每种 mode 每任务运行 `R = 4k` 次 rollout 与 `P = 3k` 次 improver session（不变量 1）。实现于 `core/ledger`。另见 [FAQ](FAQ.zh-CN.md#r4k--p3k-是什么意思)。
+每种 mode 每任务运行 `R = 4k` 次 rollout 与 `P = 3k` 次 improver session（不变量 1）。实现于 `core/ledger`。离线优先：`make self-evolution` · `make check`。另见 [FAQ](FAQ.zh-CN.md#r4k--p3k-是什么意思)。
 
 ## Adoption
 
@@ -23,7 +23,7 @@ Go 框架的关键不变量（与递归 harnessing 方法对齐）：
 
 ## 盲选择
 
-候选在同一任务上探测；选择对标准答案盲视，context 过滤 leak glob（不变量 2）。实现于 `core/selection`。
+候选在同一任务上探测；选择对标准答案盲视，context 过滤 leak glob（不变量 2）。实现于 `core/selection`。离线优先：`make self-evolution` · `make check`。
 
 ## Library
 

@@ -395,8 +395,8 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | オプション · [アーキテクチャ](#アーキテクチャ) | 挙動 |
 |------------|------|
 | `--k 1` | 1 回の Propose–Probe–Compose · オフライン優先: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
-| `--k K --modes parallel` | より広い候補を探り、合成 · [アーキテクチャ](#アーキテクチャ) |
-| `--k K --modes sequential` | `K` 連続ステップでより深く精錬 · [アーキテクチャ](#アーキテクチャ) |
+| `--k K --modes parallel` | より広い候補を探り、合成 · オフライン優先: `make self-evolution` · `make check` · [アーキテクチャ](#アーキテクチャ) |
+| `--k K --modes sequential` | `K` 連続ステップでより深く精錬 · オフライン優先: `make self-evolution` · `make check` · [アーキテクチャ](#アーキテクチャ) |
 | `--substrate cx` | Codex を使用 · [SETUP](docs/SETUP.md) |
 
 図 + FAQ：[アーキテクチャ · モード](#並列は広く--直列は深く) · [並列 vs 直列](docs/FAQ.md#parallel-vs-sequential)。
@@ -421,11 +421,11 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | パス · [アーキテクチャ](#アーキテクチャ) | 役割 |
 |------|------|
 | `core/tree` | c1–c8 ハーネス面 · オフライン優先: `make self-evolution` · `make check` · [アーキテクチャ](#アーキテクチャ) |
-| `core/spec` | BenchSpec + アダプタシーム · [ベンチマーク](#ベンチマーク) |
+| `core/spec` | BenchSpec + アダプタシーム · オフライン優先: `make self-evolution` · `make check` · [ベンチマーク](#ベンチマーク) |
 | `core/ledger` | `R=4k` / `P=3k` 恒等式 · オフライン優先: `make self-evolution` · `make check` · [API 契約](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | 並列 + 直列 PPC · オフライン優先: `make self-evolution` · `make check` · [アーキテクチャ](#アーキテクチャ) |
 | `core/selection` | 盲目選択 + 反省 · オフライン優先: `make self-evolution` · `make check` · [API 契約](docs/API_CONTRACT.md#blind-selection) |
-| `core/schedule` | 名前空間 · ストリーム · ドメイン · [アーキテクチャ](#アーキテクチャ) |
+| `core/schedule` | 名前空間 · ストリーム · ドメイン · オフライン優先: `make self-evolution` · `make check` · [アーキテクチャ](#アーキテクチャ) |
 | `core/library` | ドメイン別経験ストア · オフライン優先: `make self-evolution` · `make check` · [API 契約](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | スコアと Δ · オフライン優先: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) |
 | `demo` | 決定的アダプタ / proposer · オフライン優先（`make self-evolution` · `make check`）· [実証](#実証) |
