@@ -362,7 +362,7 @@ Ruta sin claves: `make self-evolution` · [Prueba](#prueba) · [SUPPORT · Offli
 
 Puntuación + Δ: [EVAL](docs/EVAL.md) · setup en vivo: [SETUP](docs/SETUP.md) · picos: [Prueba](#prueba) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
-| Benchmark · [EVAL](docs/EVAL.md) | Alias | Enfoque |
+| Banco · [EVAL](docs/EVAL.md) | Alias | Enfoque |
 |-----------|-------|---------|
 | Demo offline | `demo` | Ledger / PPC determinista · `make self-evolution` · [Prueba](#prueba) · [Offline primero](SUPPORT.md#offline-first) |
 | JobBench | `jb` | Trabajo profesional · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
@@ -374,7 +374,7 @@ go run ./cmd/sculpt --bench demo --k 1 --seed 7 --dry-run
 go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 ```
 
-| Flag · [SETUP](docs/SETUP.md) | Significado |
+| Opción · [SETUP](docs/SETUP.md) | Significado |
 |------|-------------|
 | `--k K` | Presupuesto de recursión (`R=4k` rollouts, `P=3k` sesiones improver) · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--modes parallel,sequential` | Espacios de nombres `agg` / `seq` · [Arquitectura](#arquitectura) |

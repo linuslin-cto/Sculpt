@@ -53,7 +53,7 @@
 
 <p align="center">
   <a href="#prova">Prova</a> ·
-  <a href="#status">Status</a> ·
+  <a href="#estado">Estado</a> ·
   <a href="#instalação">Instalação</a> ·
   <a href="#início-rápido">Início rápido</a> ·
   <a href="#arquitetura">Arquitetura</a> ·
@@ -226,7 +226,7 @@ Hub de docs: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers �
 - [Por que Sculpt](#por-que-sculpt)
 - [Arquitetura](#arquitetura)
 - [Prova](#prova)
-- [Status](#status)
+- [Estado](#estado)
 - [Instalação](#instalação)
 - [Início rápido](#início-rápido)
 - [Bancos](#bancos)
@@ -263,7 +263,7 @@ make self-evolution
 
 Picos do paper em benches live (alvos qualitativos, não gates de CI): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — veja [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline primeiro](SUPPORT.md#offline-first) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
 
-## Status
+## Estado
 
 Porta local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline primeiro](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · shipped: [CHANGELOG](CHANGELOG.md).
 
@@ -362,7 +362,7 @@ Caminho sem chaves: `make self-evolution` · [Prova](#prova) · [SUPPORT · Offl
 
 Pontuação + Δ: [EVAL](docs/EVAL.md) · setup ao vivo: [SETUP](docs/SETUP.md) · picos: [Prova](#prova) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
 
-| Benchmark · [EVAL](docs/EVAL.md) | Alias | Foco |
+| Banco · [EVAL](docs/EVAL.md) | Alias | Foco |
 |-----------|-------|------|
 | Demo offline | `demo` | Ledger / PPC determinístico · `make self-evolution` · [Prova](#prova) · [Offline primeiro](SUPPORT.md#offline-first) |
 | JobBench | `jb` | Trabalho profissional · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
@@ -443,7 +443,7 @@ Raiz do módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) · �
 
 ## Internacionalização
 
-Locales e regras de tradução: [docs/i18n](docs/i18n/README.md) · [glossário](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · cobertura: [Status](#status).
+Locales e regras de tradução: [docs/i18n](docs/i18n/README.md) · [glossário](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · cobertura: [Status](#estado).
 
 | Locale · [i18n](docs/i18n/README.md) | Entrada |
 |--------|---------|
@@ -459,7 +459,7 @@ Locales e regras de tradução: [docs/i18n](docs/i18n/README.md) · [glossário]
 Guia: [docs/i18n/README.md](docs/i18n/README.md) · glossário: [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 
 **Regra:** não traduza comandos, caminhos, flags nem nomes `SCULPT_*` · [i18n](docs/i18n/README.md).
-Status registra isso como **READMEs multilíngues · 8 locales** · **Mermaid de arquitetura (×4)** · Offline-first (`make self-evolution`) · [Status](#status) · [Arquitetura](#arquitetura) · [Prova](#prova).
+O estado registra isso como **READMEs multilíngues · 8 locales** · **Mermaid de arquitetura (×4)** · Offline primeiro (`make self-evolution`) · [Status](#estado) · [Arquitetura](#arquitetura) · [Prova](#prova).
 
 ## Relacionado
 
