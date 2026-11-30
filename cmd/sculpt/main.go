@@ -23,13 +23,13 @@ func main() {
 	substrate := flag.String("substrate", "oc", "oc | cx")
 	output := flag.String("output", "runs", "workspace / runs root (Offline first · make check demo writes under runs/)")
 	k := flag.Int("k", 1, "scale: R=4k rollouts, P=3k improver sessions per task")
-	seedFlag := flag.Int("seed", 0, "stream-order seed; omit for sorted task order (Offline demo: make check)")
+	seedFlag := flag.Int("seed", 0, "stream-order seed; omit for sorted task order (Offline demo: make check; docs/FAQ.md)")
 	modesRaw := flag.String("modes", "parallel,sequential", "comma list: parallel | sequential (agg | seq)")
 	modeAlias := flag.String("mode", "", "alias for --modes (single mode)")
 	split := flag.String("split", "all", "all | train | test")
 	onlyDomains := flag.String("only-domains", "", "comma list restricting the sweep to these domains")
 	maxTasks := flag.Int("max-tasks", 0, "per-domain cap on the stream; 0 means no cap")
-	dryRun := flag.Bool("dry-run", false, "print stream order and namespaces, then exit (Offline first: make check)")
+	dryRun := flag.Bool("dry-run", false, "print stream order and namespaces, then exit (Offline first: make check; docs/FAQ.md)")
 	flag.Parse()
 
 	seedSet := false

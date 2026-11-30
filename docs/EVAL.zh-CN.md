@@ -44,7 +44,7 @@ Sculpt 对齐上游实验管线：
 
 ## 相关文档
 
-- [FAQ.zh-CN.md](FAQ.zh-CN.md) — 密钥、harness 内 `summarize.py`、预算
+- [FAQ.zh-CN.md](FAQ.zh-CN.md) — 密钥、harness 内 `summarize.py`、预算、[`--dry-run`/`--seed`](FAQ.zh-CN.md)
 - [SETUP.zh-CN.md](SETUP.zh-CN.md) — 安装与环境变量
 - [API_CONTRACT.zh-CN.md](API_CONTRACT.zh-CN.md) — 预算 / resume 不变量
 - [papers/README.md](papers/README.md#sculpt--harness²) — 方法笔记 · 对照 · [阅读顺序](papers/README.md#suggested-reading-order)

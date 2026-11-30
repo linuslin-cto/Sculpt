@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Glossary dry-run/seed; SUPPORT/EVAL.zh/API.zh/RELEASING/dependabot/sculpt flags FAQ tips
 - README/CLI `--dry-run` → FAQ; PR/CONTRIBUTING/API/`.env`/feature tips
 - Cross-link FAQ `--dry-run`/`--seed` from EVAL/SETUP/papers/scripts/bug template
 - FAQ `--dry-run`/`--seed`; NOTICE/CODEOWNERS/Makefile/ISSUE FAQ×8 tips

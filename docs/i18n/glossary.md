@@ -20,7 +20,7 @@ Do **not** translate commands, paths, flags, or `SCULPT_*` names in localized do
 | experience library | Per-domain store of adopted harness evidence | Path remains `library/` · Offline first: `make check` |
 | adoption | Choosing a composed harness as `H*` | Offline first: `make self-evolution` · `make check` |
 | blind selection | Improver cannot see ground truth / grader | |
-| dry-run | Stream preview only | Flag `--dry-run` untranslated |
+| dry-run / seed | Stream preview + RNG pin | Flags `--dry-run`/`--seed` untranslated · [FAQ](../FAQ.md#what-is---dry-run-----seed) |
 | judge | Scoring refined + bases | CLI `sculpt-judge` |
 | report | Emit Δ / summary report | CLI `sculpt-report` |
 | self-evolution | Offline demo proving base → refined Δ | `make self-evolution` · `make check` · test `TestSelfEvolution` |

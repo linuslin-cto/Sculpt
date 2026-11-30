@@ -38,7 +38,7 @@ Go 框架的关键不变量（与递归 harnessing 方法对齐）：
 离线优先：`make self-evolution` · `make check`，再谈 live 续跑。已完成 summary 视为**缓存命中**，除非采纳产物损坏或重新请求了 modes（不变量 5）。选择失败与 rejudge-merge 路径有树内回归测试覆盖 — 见 [EVAL](EVAL.zh-CN.md)。
 ## 相关文档
 
-- [SETUP.zh-CN.md](SETUP.zh-CN.md) · [EVAL.zh-CN.md](EVAL.zh-CN.md) · [FAQ.zh-CN.md](FAQ.zh-CN.md) · [RELEASING.md](RELEASING.md) · [papers](papers/README.md#sculpt--harness²)
+- [SETUP.zh-CN.md](SETUP.zh-CN.md) · [EVAL.zh-CN.md](EVAL.zh-CN.md) · [FAQ.zh-CN.md](FAQ.zh-CN.md) · [`--dry-run`/`--seed`](FAQ.zh-CN.md) · [RELEASING.md](RELEASING.md) · [papers](papers/README.md#sculpt--harness²)
 - 架构 Mermaid（PPC · modes · packages · c1–c8）：[README](../README.zh-CN.md#架构)
 - 方法笔记：[papers](papers/README.md#sculpt--harness²) · [阅读顺序](papers/README.md#suggested-reading-order)
 - 多语言指南：[i18n/README.md](i18n/README.md) · 术语表：[i18n/glossary.zh-CN.md](i18n/glossary.zh-CN.md)
