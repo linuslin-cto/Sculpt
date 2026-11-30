@@ -2,7 +2,7 @@
 
 [English](API_CONTRACT.md) · [简体中文](API_CONTRACT.zh-CN.md)
 
-运行时不变量（`R=4k`/`P=3k`、resume、library）。离线优先验证：`make self-evolution` · [EVAL](EVAL.zh-CN.md) · [FAQ](FAQ.zh-CN.md) · [论文笔记 · Sculpt ↔ Harness²](papers/README.md#sculpt--harness²) · [阅读顺序](papers/README.md#suggested-reading-order)。
+运行时不变量（`R=4k`/`P=3k`、resume、library）。离线优先验证：`make self-evolution` · CLI 默认 `--bench demo` · [EVAL](EVAL.zh-CN.md) · [FAQ](FAQ.zh-CN.md) · [论文笔记 · Sculpt ↔ Harness²](papers/README.md#sculpt--harness²) · [阅读顺序](papers/README.md#suggested-reading-order)。
 
 Go 框架的关键不变量（与递归 harnessing 方法对齐）：
 

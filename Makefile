@@ -11,7 +11,7 @@ help:
 	@echo "  make fmt             - go fmt ./..."
 	@echo "  make vet             - go vet ./..."
 	@echo "  make ci-local        - fmt · vet · test · self-evolution (bash; Windows: scripts/ci-local.ps1)"
-	@echo "Offline first: SUPPORT.md#offline-first · docs/FAQ.md · docs/papers/README.md#sculpt--harness² · docs/papers/README.md#suggested-reading-order · make self-evolution"
+	@echo "Offline first: SUPPORT.md#offline-first · CLIs --bench demo · docs/FAQ.md · docs/papers/README.md#sculpt--harness² · docs/papers/README.md#suggested-reading-order · make self-evolution"
 
 test:
 	go test ./...

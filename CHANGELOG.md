@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- API/SECURITY/Makefile Offline first CLI defaults
 - EVAL/.env/ROADMAP Offline first CLI defaults
 - MAINTAINERS/RELEASING/scripts Offline first CLI defaults
 - SETUP.zh/FAQ/SUPPORT Offline first CLI defaults
