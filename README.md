@@ -287,7 +287,7 @@ Local gate: `make ci-local` · [scripts/README](scripts/README.md) · [Offline f
 
 ## Install
 
-Full guide: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · targets: `make help` · [Makefile](Makefile).
+Full guide: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · Offline first: `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · targets: `make help` · [Makefile](Makefile).
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git

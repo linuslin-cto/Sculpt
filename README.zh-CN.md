@@ -287,7 +287,7 @@ make self-evolution
 
 ## 安装
 
-完整指南：[docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order) · 目标：`make help` · [Makefile](Makefile)。
+完整指南：[docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md) · 离线优先：`make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order) · 目标：`make help` · [Makefile](Makefile)。
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git

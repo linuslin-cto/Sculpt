@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Install Offline first intros (×8) · papers header make check
 - Makefile Offline first header/help · demo/check target notes
 - Condensed Unreleased Offline discoverability bullets; restored Community & security section
 - pt-BR/ko Status-i18n make check · locale i18n Offline SUPPORT intros
