@@ -2,6 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package prompts builds Propose–Probe–Compose mission text.
+// PPC text used Offline first by the deterministic demo improver path.
 package prompts
 
 import (

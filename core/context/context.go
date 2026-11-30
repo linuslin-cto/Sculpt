@@ -2,6 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package context builds improver evidence workspaces.
+// Evidence workspaces for Propose–Probe–Compose; no live keys Offline first.
 package context
 
 import (
