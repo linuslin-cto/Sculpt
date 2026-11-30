@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/Sculpt-uarnessing%20r%C3%A9cursif%20d%27agents-0F766E?style=for-the-badge" alt="Sculpt" />
+  <img src="https://img.shields.io/badge/Sculpt-Harnessing%20r%C3%A9cursif%20d%27agents-0F766E?style=for-the-badge" alt="Sculpt" />
 </p>
 
 <h1 align="center">Sculpt</h1>
@@ -75,7 +75,7 @@ Le **harnessing** optimise cette enveloppe **sans toucher aux poids du modèle**
 **Sculpt** est un framework Go de **harnessing récursif d'agents** en monde ouvert :
 les agents rencontrent des tâches jamais vues à la conception du harness. Les poids restent
 fixes ; deux boucles imbriquées améliorent le harness — la même méthode que
-[uarness²](https://github.com/google-research/harness2)
+[Harness²](https://github.com/google-research/harness2)
 ([paper](https://arxiv.org/abs/2610.14224)).
 
 | Niveau · [Architecture](#architecture) | Ce qui se passe |
@@ -130,22 +130,22 @@ Flux Propose→Probe→Compose : [Architecture](#architecture) · Offline d'abor
 ```mermaid
 flowchart LR
   subgraph Task["Niveau tâche · PPC · R=4k / P=3k"]
-    u0["uarness de base u₀"] --> EXE["Exécuteur A"]
+    H0["Harness de base u₀"] --> EXE["Exécuteur A"]
     EXE --> E0["Exécution de référence e⁰"]
     E0 --> PROP["Propose<br/>édits invariants + domaine"]
     PROP --> PROBE["Probe<br/>même tâche, sans vérité terrain"]
     PROBE --> COMP["Compose<br/>contrastes comportementaux"]
-    COMP --> ustar["uarness adopté u*"]
+    COMP --> Hstar["Harness adopté u*"]
   end
 
   subgraph Level["Niveau harnessing · domain library"]
-    ustar --> REFL["Reflect + expérience"]
+    Hstar --> REFL["Reflect + expérience"]
     REFL --> LIB["Library de domaine R"]
     LIB -.->|"guide le prochain Propose"| PROP
   end
 
   Q["Tâche qₜ"] --> EXE
-  ustar --> OUT["Livrable + summary.json"]
+  Hstar --> OUT["Livrable + summary.json"]
 ```
 
 Les budgets suivent `--k` : **R=4k** rollouts · **P=3k** sessions de l'improver ([contrat API](docs/API_CONTRACT.md)) · vérifier hors ligne avec `make self-evolution` · `make check` · [Preuve](#preuve).
@@ -222,7 +222,7 @@ Implémenté sous `core/tree` — voir [Structure](#structure) · Offline d'abor
 
 ## Sommaire
 
-uub docs : [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ uarness²](docs/papers/README.md#sculpt--harness²) · [Offline d'abord](SUPPORT.md#offline-first) · `make self-evolution` · `make check`.
+Hub docs : [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.fr.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline d'abord](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help`.
 
 - [Pourquoi pas seulement du fine-tuning ?](#pourquoi-pas-seulement-du-fine-tuning-)
 - [Pourquoi Sculpt](#pourquoi-sculpt)
@@ -260,7 +260,7 @@ make check
 
 | Étape · [EVAL](docs/EVAL.md) | Contrat offline |
 |-------|-----------------|
-| uarness de base | **0%** · Offline d'abord : `make check` · [EVAL](docs/EVAL.md) |
+| Harness de base | **0%** · Offline d'abord : `make check` · [EVAL](docs/EVAL.md) |
 | Après un pas PPC | **100%** · Offline d'abord : `make check` · [EVAL](docs/EVAL.md) |
 | Δ | **+100 pt** · Offline d'abord : `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
 
@@ -288,7 +288,7 @@ Porte locale : `make ci-local` · `make self-evolution` · `make check` · `make
 | Mermaid d'architecture (×4) | ✅ PPC · modes · packages · c1–c8 · Offline d'abord : `make check` · [Architecture](#architecture) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · Offline d'abord : `make check` |
 | Discussions · politique de sécurité | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · Offline d'abord : `make check` · [SECURITY](SECURITY.md) |
-| Gituub Actions workflow | ⏳ En attente du scope `workflow` du token · Offline d'abord : `make check` · [FAQ](docs/FAQ.md#why-wont-ci-run-on-my-forks-actions) · Local : `make ci-local` |
+| GitHub Actions workflow | ⏳ En attente du scope `workflow` du token · Offline d'abord : `make check` · [FAQ](docs/FAQ.md#why-wont-ci-run-on-my-forks-actions) · Local : `make ci-local` |
 
 ## Installation
 
@@ -441,7 +441,7 @@ Racine du module : [go.mod](go.mod) · contrats : [API](docs/API_CONTRACT.md) ·
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | CI local (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) · Offline d'abord : `make check` |
 | Méta communauté | Offline d'abord : `make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
-| [`CITATION.cff`](CITATION.cff) | Gituub « Cite this repository » · Offline d'abord : `make check` · `make help` |
+| [`CITATION.cff`](CITATION.cff) | GitHub « Cite this repository » · Offline d'abord : `make check` · `make help` |
 | [`.github/`](.github/CODEOWNERS) | Modèles Issue / PR · CODEOWNERS · Dependabot · Offline d'abord : `make check` |
 | [`docs/`](docs/README.md) | Setup · eval · [FAQ.fr](docs/FAQ.fr.md) · FAQ EN · roadmap · releasing · i18n · notes paper · Offline d'abord : `make check` |
 
@@ -470,7 +470,7 @@ L'état le suit comme **READMEs multilingues · 8 langues** · **Mermaid d'archi
 Méthode : [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notes : [docs/papers](docs/papers/README.md) · ordre de lecture : [ordre suggéré](docs/papers/README.md#suggested-reading-order) · docs : [docs/README.md](docs/README.md) · plan : [ROADMAP](docs/ROADMAP.md).
 
 - Offline d'abord : [SUPPORT · Offline d'abord](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help` · `make ci-local` · [FAQ](docs/FAQ.fr.md) · [ordre de lecture](docs/papers/README.md#suggested-reading-order)
-- Recherche méthode : [uarness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
+- Recherche méthode : [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
 - Documentation : [index docs](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [contrat API](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.fr.md) · [FAQ EN](docs/FAQ.md) · [FAQ.es](docs/FAQ.es.md) · [FAQ.ja](docs/FAQ.ja.md) · [FAQ.ko](docs/FAQ.ko.md) · [FAQ.pt-BR](docs/FAQ.pt-BR.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Mainteneurs](MAINTAINERS.md) · [CI locale](scripts/README.md)
 
@@ -478,8 +478,8 @@ Méthode : [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notes : [docs
 
 Lisible machine : [CITATION.cff](CITATION.cff) · Offline d'abord : [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.fr.md) · notes : [docs/papers](docs/papers/README.md) · ordre de lecture : [ordre suggéré](docs/papers/README.md#suggested-reading-order) · tags : [RELEASING](docs/RELEASING.md).
 
-Notes du paper : [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/uarness2_zh-CN.md).
-Gituub « Cite this repository » utilise [CITATION.cff](CITATION.cff).
+Notes du paper : [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
+GitHub « Cite this repository » utilise [CITATION.cff](CITATION.cff).
 
 Si vous utilisez la méthode de harnessing récursif, citez l'œuvre originale ([arXiv:2610.14224](https://arxiv.org/abs/2610.14224)) :
 
@@ -488,7 +488,7 @@ Si vous utilisez la méthode de harnessing récursif, citez l'œuvre originale (
 
 ```bibtex
 @article{xu2026harness2,
-  title   = {uarness$^2$: Recursive Agent uarnessing for an Open World},
+  title   = {Harness$^2$: Recursive Agent Harnessing for an Open World},
   author  = {Xu, Ruiyao and Chen, Yanfei and CuiZhu, Zhongying and Dalvi Mishra, Bhavana and Ming, Yifei and Yu, uan and uan, Rujun and Lee, Chen-Yu and Pfister, Tomas},
   journal = {arXiv preprint arXiv:2610.14224},
   year    = {2026},

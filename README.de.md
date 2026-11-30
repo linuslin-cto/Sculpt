@@ -292,7 +292,7 @@ Lokales Gate: `make ci-local` · `make self-evolution` · `make check` · `make 
 
 ## Installation
 
-Vollständige Anleitung: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.de.md) · [`--dry-run`/`--seed`](docs/FAQ.de.md) · [FAQ EN](docs/FAQ.md) · Offline-zuerst: `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · Ziele: `make help` · [Makefile](Makefile).
+Vollständige Anleitung: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.de.md) · [`--dry-run`/`--seed`](docs/FAQ.de.md) · [FAQ EN](docs/FAQ.md) · Offline-zuerst: `make self-evolution` · `make check` · `make help` · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · Ziele: `make help` · [Makefile](Makefile).
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
@@ -500,7 +500,7 @@ Wenn du die rekursive Harnessing-Methode nutzt, zitiere bitte die Originalarbeit
 
 ## Mitmachen
 
-Support-Wege: [SUPPORT.md](SUPPORT.md) · Offline-zuerst: `make self-evolution` · `make check` · [FAQ](docs/FAQ.de.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · Maintainer: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Support-Wege: [SUPPORT.md](SUPPORT.md) · Offline-zuerst: `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.de.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · Maintainer: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 Wenn Sculpt deinem Agent-Stack hilft, [⭐ gib dem Repo einen Stern](https://github.com/linuslin-cto/Sculpt) öffne ein [Issue](https://github.com/linuslin-cto/Sculpt/issues) für Bugs/Ideen oder eine [Discussion](https://github.com/linuslin-cto/Sculpt/discussions) für Fragen ([SUPPORT.md](SUPPORT.md) · `make self-evolution` · `make check` · [Offline-zuerst](SUPPORT.md#offline-first)). Übersetzungen: [docs/i18n](docs/i18n/README.md). Maintainer: [MAINTAINERS.md](MAINTAINERS.md). Sicherheit: [SECURITY.md](SECURITY.md) (private Advisories — keine öffentlichen Issues).
 

@@ -219,7 +219,7 @@ flowchart LR
 
 ## 目录
 
-文档入口：[docs/README.md](docs/README.md) · [FAQ](docs/FAQ.zh-CN.md) · [论文笔记 · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [离线优先](SUPPORT.md#offline-first) · `make self-evolution` · `make check`。
+文档入口：[docs/README.md](docs/README.md) · [FAQ](docs/FAQ.zh-CN.md) · [论文笔记 · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [离线优先](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help`。
 
 - [为什么不只微调？](#为什么不只微调)
 - [为什么选 Sculpt](#为什么选-sculpt)
