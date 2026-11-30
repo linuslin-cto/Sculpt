@@ -258,7 +258,7 @@ make self-evolution
 | After one PPC step | **100%** · [EVAL](docs/EVAL.md) |
 | Δ | **+100 pt** · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
 
-Method-paper peaks on live benches (qualitative targets, not CI gates): WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first).
+Method-paper peaks on live benches (qualitative targets, not CI gates): WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ## Status
 
@@ -349,11 +349,11 @@ Every CLI supports `--help` for flags and resume semantics · [SETUP](docs/SETUP
 
 Convenience targets (GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [Local CI](scripts/README.md) · [Proof](#proof).
 
-Zero-key path: `make self-evolution` · [Proof](#proof) · [SUPPORT · Offline first](SUPPORT.md#offline-first).
+Zero-key path: `make self-evolution` · [Proof](#proof) · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ## Benchmarks
 
-Scoring + Δ: [EVAL](docs/EVAL.md) · live setup: [SETUP](docs/SETUP.md) · peaks: [Proof](#proof) · [papers](docs/papers/README.md#sculpt--harness²).
+Scoring + Δ: [EVAL](docs/EVAL.md) · live setup: [SETUP](docs/SETUP.md) · peaks: [Proof](#proof) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Focus |
 |-----------|-------|--------|
@@ -380,7 +380,7 @@ Judge and report must reuse the same bench, substrate, `--k`, modes, and seed ·
 
 ## Experiments
 
-Modes FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [Architecture](#architecture) · diagram: [Parallel explores](#parallel-explores--sequential-deepens) · [papers](docs/papers/README.md#sculpt--harness²).
+Modes FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [Architecture](#architecture) · diagram: [Parallel explores](#parallel-explores--sequential-deepens) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | Option · [Architecture](#architecture) | Behavior |
 |--------|----------|

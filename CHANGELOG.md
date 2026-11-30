@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- Suggested reading order first-hour tips · Benchmarks/Experiments/Proof zero-key → reading order (×8)
 - Architecture / Parallel map / Layout / i18n / Contributing PR blurbs → reading order (×8)
 - Why-teams Offline / Install / Package-map / Community meta+routes / EN Status+Quick start → reading order (×8)
 - Locale Contributing first-hour + ja/zh License + Disclaimer → reading order (×8)

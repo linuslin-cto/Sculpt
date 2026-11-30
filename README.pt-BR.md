@@ -261,7 +261,7 @@ make self-evolution
 | Após um passo PPC | **100%** · [EVAL](docs/EVAL.md) |
 | Δ | **+100 pt** · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
 
-Picos do paper em benches live (alvos qualitativos, não gates de CI): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — veja [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first).
+Picos do paper em benches live (alvos qualitativos, não gates de CI): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — veja [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ## Status
 
@@ -356,11 +356,11 @@ Todo CLI aceita `--help` para flags e semântica de retomada · [SETUP](docs/SET
 
 Alvos práticos (GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [Local CI](scripts/README.md) · [Prova](#prova).
 
-Caminho sem chaves: `make self-evolution` · [Prova](#prova) · [SUPPORT · Offline first](SUPPORT.md#offline-first).
+Caminho sem chaves: `make self-evolution` · [Prova](#prova) · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ## Benchmarks
 
-Scoring + Δ: [EVAL](docs/EVAL.md) · setup live: [SETUP](docs/SETUP.md) · picos: [Prova](#prova) · [papers](docs/papers/README.md#sculpt--harness²).
+Scoring + Δ: [EVAL](docs/EVAL.md) · setup live: [SETUP](docs/SETUP.md) · picos: [Prova](#prova) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Foco |
 |-----------|-------|------|

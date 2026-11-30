@@ -355,11 +355,11 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 便利ターゲット（GNU Make）: `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [Local CI](scripts/README.md) · [実証](#実証)。
 
-ゼロキー経路：`make self-evolution` · [実証](#実証) · [SUPPORT · Offline first](SUPPORT.md#offline-first)。
+ゼロキー経路：`make self-evolution` · [実証](#実証) · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [reading order](docs/papers/README.md#suggested-reading-order)。
 
 ## ベンチマーク
 
-採点と Δ: [EVAL](docs/EVAL.md) · ライブ設定: [SETUP](docs/SETUP.md) · ピーク: [実証](#実証) · [papers](docs/papers/README.md#sculpt--harness²)。
+採点と Δ: [EVAL](docs/EVAL.md) · ライブ設定: [SETUP](docs/SETUP.md) · ピーク: [実証](#実証) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order)。
 
 | ベンチマーク · [EVAL](docs/EVAL.md) | 別名 | 焦点 |
 |--------------|------|------|

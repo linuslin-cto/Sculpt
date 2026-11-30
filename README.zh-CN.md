@@ -168,7 +168,7 @@ Flag `--modes` · 命名空间 `agg` / `seq` · [FAQ · 并行和串行](docs/FA
 
 ### 包结构
 
-树 ↔ 目录：[布局](#布局) · 模块：[`go.mod`](go.mod) · 离线：`make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²)。
+树 ↔ 目录：[布局](#布局) · 模块：[`go.mod`](go.mod) · 离线：`make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 ```mermaid
 flowchart TB
@@ -310,7 +310,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
 ## 快速开始
 
-零 Key 路径：[实证](#实证) · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · 线上：[SETUP](docs/SETUP.zh-CN.md)。
+零 Key 路径：[实证](#实证) · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order) · 线上：[SETUP](docs/SETUP.zh-CN.md)。
 
 ```bash
 # 确定性 Propose–Probe–Compose（无需凭证）
@@ -349,11 +349,11 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 便捷目标（GNU Make）：`make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [本地 CI](scripts/README.md) · [实证](#实证)。
 
-零 Key 路径：`make self-evolution` · [实证](#实证) · [SUPPORT · 离线优先](SUPPORT.md#offline-first)。
+零 Key 路径：`make self-evolution` · [实证](#实证) · [SUPPORT · 离线优先](SUPPORT.md#offline-first) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 ## 基准
 
-评分与 Δ：[EVAL](docs/EVAL.zh-CN.md) · 线上配置：[SETUP](docs/SETUP.zh-CN.md) · 峰值：[实证](#实证) · [papers](docs/papers/README.md#sculpt--harness²)。
+评分与 Δ：[EVAL](docs/EVAL.zh-CN.md) · 线上配置：[SETUP](docs/SETUP.zh-CN.md) · 峰值：[实证](#实证) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 | 基准 · [EVAL](docs/EVAL.zh-CN.md) | 别名 | 侧重 |
 |------|------|------|

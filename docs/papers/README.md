@@ -8,15 +8,15 @@ Method notes for **Harness²** (Sculpt’s inspiration). Product docs: [docs hub
 | [Harness2_zh-CN.md](Harness2_zh-CN.md) | 简体中文笔记 |
 | [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) | Canonical preprint |
 | [CITATION.cff](../../CITATION.cff) | Cite this repository |
-| [Suggested reading order](#suggested-reading-order) | Map → notes → Offline proof → arXiv |
+| [Suggested reading order](#suggested-reading-order) | Map → notes → Offline proof (+ first hour) → arXiv |
 | [Related](../../README.md#related) | Upstream · releases · Local CI |
 | [SETUP](../SETUP.md) · [EVAL](../EVAL.md) · [FAQ](../FAQ.md) | Install · scoring · first-hour Q&A |
 
 ## Suggested reading order
 
-1. [Sculpt ↔ Harness²](#sculpt--harness²) — product surface for PPC, `R`/`P`, c1–c8, library, peaks · contracts: [API](../API_CONTRACT.md) · [EVAL](../EVAL.md)
+1. [Sculpt ↔ Harness²](#sculpt--harness²) — product surface for PPC, `R`/`P`, c1–c8, library, peaks · contracts: [API](../API_CONTRACT.md) · [EVAL](../EVAL.md) · [SETUP](../SETUP.md)
 2. [2610.14224_en.md](2610.14224_en.md) / [Harness2_zh-CN.md](Harness2_zh-CN.md) — method notes (PDFs are convenience copies)
-3. Offline proof — `make self-evolution` · [SUPPORT · Offline first](../../SUPPORT.md#offline-first) · [README Proof](../../README.md#proof)
+3. Offline proof — `make self-evolution` · [SUPPORT · Offline first](../../SUPPORT.md#offline-first) · [README Proof](../../README.md#proof) · first hour: [Contributing](../../README.md#contributing) · [Quick start](../../README.md#quick-start)
 4. Canonical preprint — [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · cite: [CITATION.cff](../../CITATION.cff)
 
 ## Sculpt ↔ Harness²

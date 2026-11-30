@@ -260,7 +260,7 @@ make self-evolution
 | PPC 1회 후 | **100%** · [EVAL](docs/EVAL.md) |
 | Δ | **+100 pt** · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
 
-라이브 벤치 논문 피크(정성 목표, CI 게이트 아님): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first).
+라이브 벤치 논문 피크(정성 목표, CI 게이트 아님): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ## 상태
 
@@ -355,11 +355,11 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 편의 타깃(GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [Local CI](scripts/README.md) · [실증](#실증).
 
-제로 키 경로: `make self-evolution` · [실증](#실증) · [SUPPORT · Offline first](SUPPORT.md#offline-first).
+제로 키 경로: `make self-evolution` · [실증](#실증) · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ## 벤치마크
 
-채점과 Δ: [EVAL](docs/EVAL.md) · 라이브 설정: [SETUP](docs/SETUP.md) · 피크: [실증](#실증) · [papers](docs/papers/README.md#sculpt--harness²).
+채점과 Δ: [EVAL](docs/EVAL.md) · 라이브 설정: [SETUP](docs/SETUP.md) · 피크: [실증](#실증) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | 벤치마크 · [EVAL](docs/EVAL.md) | 별칭 | 초점 |
 |----------|------|------|
