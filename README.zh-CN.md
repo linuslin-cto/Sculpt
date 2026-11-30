@@ -239,7 +239,7 @@ flowchart LR
 
 ## 实证
 
-离线复现：`make self-evolution` · [EVAL](docs/EVAL.zh-CN.md) · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · 表：[基准](#基准)。
+离线复现：`make self-evolution` · [EVAL](docs/EVAL.zh-CN.md) · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order) · 表：[基准](#基准)。
 
 评测形态对齐研究 demo · [实证](#实证) · [EVAL](docs/EVAL.zh-CN.md)：
 
@@ -278,7 +278,7 @@ make self-evolution
 | Dependabot（gomod / Actions / security updates） | ✅ 已启用 · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository（`CITATION.cff`） | ✅ 可用 · [引用](#引用) |
 | 多语言 README | ✅ 8 种语言（[i18n](docs/i18n/README.md)） |
-| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
+| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | 架构 Mermaid（×4） | ✅ PPC · modes · packages · c1–c8 · [架构](#架构) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · 安全策略 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |

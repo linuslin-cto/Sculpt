@@ -241,7 +241,7 @@ flowchart LR
 
 ## 実証
 
-オフライン再現: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · 表: [ベンチマーク](#ベンチマーク)。
+オフライン再現: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · 表: [ベンチマーク](#ベンチマーク)。
 
 研究デモ / 実験ガイドと同じ評価形 · [実証](#実証) · [EVAL](docs/EVAL.md)：
 
@@ -264,7 +264,7 @@ make self-evolution
 
 ## ステータス
 
-ローカルゲート: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · 出荷: [CHANGELOG](CHANGELOG.md)。
+ローカルゲート: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · 出荷: [CHANGELOG](CHANGELOG.md)。
 
 | 領域 · [実証](#実証) | 状態 |
 |------|------|
@@ -280,7 +280,7 @@ make self-evolution
 | Dependabot（gomod / Actions / security updates） | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository（`CITATION.cff`） | ✅ Ready · [引用](#引用) |
 | 多言語 README | ✅ 8 locales（[i18n](docs/i18n/README.md)） |
-| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
+| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | アーキテクチャ Mermaid（×4） | ✅ PPC · modes · packages · c1–c8 · [アーキテクチャ](#アーキテクチャ) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · セキュリティ方針 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
@@ -316,7 +316,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
 ## クイックスタート
 
-ゼロキー経路: [実証](#実証) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · ライブ: [SETUP](docs/SETUP.md)。
+ゼロキー経路: [実証](#実証) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · ライブ: [SETUP](docs/SETUP.md)。
 
 ```bash
 # 決定的 Propose–Probe–Compose（資格情報不要）

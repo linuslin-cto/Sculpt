@@ -242,7 +242,7 @@ Hub docs : [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · 
 
 ## Preuve
 
-Reproduire offline : `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · tableaux : [Benchmarks](#benchmarks).
+Reproduire offline : `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · tableaux : [Benchmarks](#benchmarks).
 
 Même forme d'évaluation que le demo / guide d'expériences de la recherche · [Preuve](#preuve) · [EVAL](docs/EVAL.md) :
 
@@ -265,7 +265,7 @@ Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBud
 
 ## État
 
-Gate local : `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · livré : [CHANGELOG](CHANGELOG.md).
+Gate local : `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · livré : [CHANGELOG](CHANGELOG.md).
 
 | Domaine · [Preuve](#preuve) | État |
 |---------|------|
@@ -281,7 +281,7 @@ Gate local : `make ci-local` · [scripts/README](scripts/README.md) · [Offline 
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Ready · [Citation](#citation) |
 | READMEs multilingues | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
-| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
+| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | Mermaid d'architecture (×4) | ✅ PPC · modes · packages · c1–c8 · [Architecture](#architecture) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · politique de sécurité | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
@@ -317,7 +317,7 @@ Voir [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolutio
 
 ## Démarrage rapide
 
-Chemin zéro clé : [Preuve](#preuve) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · live : [SETUP](docs/SETUP.md).
+Chemin zéro clé : [Preuve](#preuve) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · live : [SETUP](docs/SETUP.md).
 
 ```bash
 # Propose–Probe–Compose déterministe (sans credentials)

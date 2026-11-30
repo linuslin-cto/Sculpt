@@ -13,10 +13,10 @@ Method notes for **Harness²** (Sculpt’s inspiration). Product docs: [docs hub
 
 ## Suggested reading order
 
-1. [Sculpt ↔ Harness²](#sculpt--harness²) — product surface for PPC, `R`/`P`, c1–c8, library, peaks
-2. [2610.14224_en.md](2610.14224_en.md) / [Harness2_zh-CN.md](Harness2_zh-CN.md) — method notes
-3. Offline proof — `make self-evolution` · [SUPPORT · Offline first](../../SUPPORT.md#offline-first)
-4. Canonical preprint — [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
+1. [Sculpt ↔ Harness²](#sculpt--harness²) — product surface for PPC, `R`/`P`, c1–c8, library, peaks · contracts: [API](../API_CONTRACT.md) · [EVAL](../EVAL.md)
+2. [2610.14224_en.md](2610.14224_en.md) / [Harness2_zh-CN.md](Harness2_zh-CN.md) — method notes (PDFs are convenience copies)
+3. Offline proof — `make self-evolution` · [SUPPORT · Offline first](../../SUPPORT.md#offline-first) · [README Proof](../../README.md#proof)
+4. Canonical preprint — [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · cite: [CITATION.cff](../../CITATION.cff)
 
 ## Sculpt ↔ Harness²
 
