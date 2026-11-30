@@ -59,7 +59,7 @@ make ci-local
 
 ## Where are the method paper notes?
 
-In-repo index: [docs/papers/README.md](papers/README.md) — start with [Suggested reading order](papers/README.md#suggested-reading-order) (map → notes → Offline proof → arXiv) · English extract · 中文笔记 · [Sculpt ↔ Harness² map](papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224). Product docs stay on the [docs hub](README.md); Offline proof remains `make self-evolution` · `make check` · first hour: [Contributing](../CONTRIBUTING.md).
+In-repo index: [docs/papers/README.md](papers/README.md) — start with [Suggested reading order](papers/README.md#suggested-reading-order) (map → notes → Offline proof → arXiv) · English extract · 中文笔记 · [Sculpt ↔ Harness² map](papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224). Product docs stay on the [docs hub](README.md); Offline proof remains `make self-evolution` · `make check` · first hour: [Contributing](../CONTRIBUTING.md) · `make help`.
 
 ## How do I cite Sculpt / Harness²?
 
