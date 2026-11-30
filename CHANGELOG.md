@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- FAQ.zh paper notes + FAQ get-help → make help; sculpt-judge FAQ tip
 - FAQ method-paper-notes answer → make help
 - FAQ ×8 + `--dry-run`/`--seed` + `make help` discoverability across READMEs (Status/Experiments/Install/…) and docs (condensed; see git history since v0.1.0)
 #### Community & security

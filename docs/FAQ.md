@@ -6,7 +6,7 @@ Short answers for first-hour setup. Locales: [zh-CN](FAQ.zh-CN.md) · [de](FAQ.d
 
 ## Do I need API keys?
 
-**No** for the offline demo and most unit tests — [Offline first](../SUPPORT.md#offline-first) / glossary [Offline first](i18n/glossary.md):
+**No** for the offline demo and most unit tests — [Offline first](../SUPPORT.md#offline-first) / glossary [Offline first](i18n/glossary.md): · `make help`.
 
 ```bash
 make self-evolution

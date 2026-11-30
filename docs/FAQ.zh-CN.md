@@ -59,7 +59,7 @@ make ci-local
 
 ## 方法论文笔记在哪里？
 
-仓库内索引：[docs/papers/README.md](papers/README.md) — 请先看 [建议阅读顺序](papers/README.md#suggested-reading-order)（对照 → 笔记 → 离线实证 → arXiv） · 英文摘录 · 中文笔记 · [Sculpt ↔ Harness² 对照](papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)。产品文档仍走 [文档入口](README.md)；离线验证继续用 `make self-evolution` · `make check` · 第一小时：[贡献指南](../CONTRIBUTING.md)。
+仓库内索引：[docs/papers/README.md](papers/README.md) — 请先看 [建议阅读顺序](papers/README.md#suggested-reading-order)（对照 → 笔记 → 离线实证 → arXiv） · 英文摘录 · 中文笔记 · [Sculpt ↔ Harness² 对照](papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)。产品文档仍走 [文档入口](README.md)；离线验证继续用 `make self-evolution` · `make check` · 第一小时：[贡献指南](../CONTRIBUTING.md) · `make help`。
 
 ## 如何引用 Sculpt / Harness²？
 
