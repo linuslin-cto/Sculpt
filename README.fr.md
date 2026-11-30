@@ -362,7 +362,7 @@ Chemin sans clé : `make self-evolution` · [Preuve](#preuve) · [SUPPORT · Off
 
 Score + Δ : [EVAL](docs/EVAL.md) · installation live : [SETUP](docs/SETUP.md) · pics : [Preuve](#preuve) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
 
-| Banc · [EVAL](docs/EVAL.md) | Alias | Focus |
+| Banc · [EVAL](docs/EVAL.md) | Alias | Cible |
 |-----------|-------|-------|
 | Demo offline | `demo` | Ledger / PPC déterministe · `make self-evolution` · [Preuve](#preuve) · [Offline d'abord](SUPPORT.md#offline-first) |
 | JobBench | `jb` | Travail professionnel · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |

@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- locale de Stand · fr Banc table Focus→Cible
 - locale pt Estado · Benchmark/Flag table column headers
 - locale fr Bancs · de Messreihen + Mitmachen headings · i18n beat
 - locale Issue/PR template rows · Layout/Benchmarks headings+anchors (es/pt/de/fr)

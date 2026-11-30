@@ -53,7 +53,7 @@
 
 <p align="center">
   <a href="#nachweis">Nachweis</a> ·
-  <a href="#status">Status</a> ·
+  <a href="#stand">Stand</a> ·
   <a href="#installation">Installation</a> ·
   <a href="#schnellstart">Schnellstart</a> ·
   <a href="#architektur">Architektur</a> ·
@@ -226,7 +226,7 @@ Dokumentation: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers
 - [Warum Sculpt](#warum-sculpt)
 - [Architektur](#architektur)
 - [Nachweis](#nachweis)
-- [Status](#status)
+- [Stand](#stand)
 - [Installation](#installation)
 - [Schnellstart](#schnellstart)
 - [Messreihen](#messreihen)
@@ -263,7 +263,7 @@ make self-evolution
 
 Paper-Peaks auf Live-Benches (qualitative Ziele, keine CI-Gates): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — siehe [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline-zuerst](SUPPORT.md#offline-first) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
-## Status
+## Stand
 
 Lokales Gate: `make ci-local` · [scripts/README](scripts/README.md) · [Offline-zuerst](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · shipped: [CHANGELOG](CHANGELOG.md).
 
@@ -443,7 +443,7 @@ Modulwurzel: [go.mod](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum:
 
 ## Internationalisierung
 
-Locales und Übersetzungsregeln: [docs/i18n](docs/i18n/README.md) · [Glossar](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · Abdeckung: [Status](#status).
+Locales und Übersetzungsregeln: [docs/i18n](docs/i18n/README.md) · [Glossar](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · Abdeckung: [Stand](#stand).
 
 | Locale · [i18n](docs/i18n/README.md) | Einstieg |
 |--------|----------|
@@ -459,7 +459,7 @@ Locales und Übersetzungsregeln: [docs/i18n](docs/i18n/README.md) · [Glossar](d
 Guide: [docs/i18n/README.md](docs/i18n/README.md) · Glossar: [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 
 **Regel:** Befehle, Pfade, Flags und `SCULPT_*`-Namen nicht übersetzen · [i18n](docs/i18n/README.md).
-Status führt dies als **Mehrsprachige READMEs · 8 Locales** · **Architektur-Mermaid (×4)** · Offline-first (`make self-evolution`) · [Status](#status) · [Architektur](#architektur) · [Nachweis](#nachweis).
+Der Stand führt dies als **Mehrsprachige READMEs · 8 Locales** · **Architektur-Mermaid (×4)** · Offline-zuerst (`make self-evolution`) · [Stand](#stand) · [Architektur](#architektur) · [Nachweis](#nachweis).
 
 ## Verwandtes
 
