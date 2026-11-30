@@ -27,15 +27,15 @@ Go 框架的关键不变量（与递归 harnessing 方法对齐）：
 
 ## Library
 
-成功经验按 domain/mode 存储，并前缀注入同领域后续任务（不变量 4）。实现于 `core/library`。
+离线优先：`make self-evolution` · `make check` · [SUPPORT](../SUPPORT.md#offline-first)。成功经验按 domain/mode 存储，并前缀注入同领域后续任务（不变量 4）。实现于 `core/library`。
 
 ## Env
 
-部署旋钮使用 `SCULPT_*` 前缀（不变量 6），包括 `SCULPT_PHASE_WIDTH`、`SCULPT_IMPROVER_MODEL`、`SCULPT_RUNS_DIR`。见 [SETUP](SETUP.zh-CN.md)。
+离线优先：`make self-evolution` · `make check`，再配 live `SCULPT_*`。部署旋钮使用 `SCULPT_*` 前缀（不变量 6），包括 `SCULPT_PHASE_WIDTH`、`SCULPT_IMPROVER_MODEL`、`SCULPT_RUNS_DIR`。见 [SETUP](SETUP.zh-CN.md)。
 
 ## Resume（断点续跑）
 
-已完成 summary 视为**缓存命中**，除非采纳产物损坏或重新请求了 modes（不变量 5）。选择失败与 rejudge-merge 路径有树内回归测试覆盖 — 见 [EVAL](EVAL.zh-CN.md)。
+离线优先：`make self-evolution` · `make check`，再谈 live 续跑。已完成 summary 视为**缓存命中**，除非采纳产物损坏或重新请求了 modes（不变量 5）。选择失败与 rejudge-merge 路径有树内回归测试覆盖 — 见 [EVAL](EVAL.zh-CN.md)。
 ## 相关文档
 
 - [SETUP.zh-CN.md](SETUP.zh-CN.md) · [EVAL.zh-CN.md](EVAL.zh-CN.md) · [FAQ.zh-CN.md](FAQ.zh-CN.md) · [RELEASING.md](RELEASING.md) · [papers](papers/README.md#sculpt--harness²)
