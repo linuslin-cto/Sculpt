@@ -16,9 +16,9 @@ Do **not** translate commands, paths, flags, or `SCULPT_*` names in localized do
 | proposer | Model or agent that drafts harness candidates | |
 | rollout | One execution attempt counted against the `R=4k` budget | |
 | substrate | Live execution backend | `oc` = OpenCode · `cx` = Codex · after Offline first (Layout) |
-| parallel / sequential | Recursion modes | Namespaces stay `agg` / `seq` |
-| experience library | Per-domain store of adopted harness evidence | Path remains `library/` |
-| adoption | Choosing a composed harness as `H*` | |
+| parallel / sequential | Recursion modes | Namespaces stay `agg` / `seq` · Offline first: `make self-evolution` · `make check` |
+| experience library | Per-domain store of adopted harness evidence | Path remains `library/` · Offline first: `make check` |
+| adoption | Choosing a composed harness as `H*` | Offline first: `make self-evolution` · `make check` |
 | blind selection | Improver cannot see ground truth / grader | |
 | dry-run | Stream preview only | Flag `--dry-run` untranslated |
 | judge | Scoring refined + bases | CLI `sculpt-judge` |

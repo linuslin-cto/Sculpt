@@ -19,6 +19,14 @@ func main() {
 	k := flag.Int("k", 2, "task-level recursion budget")
 	mode := flag.String("mode", "both", "parallel | sequential | both")
 	seedFlag := flag.Int("seed", 0, "stream-order / namespace seed; omit for seedless namespaces")
+	flag.Usage = func() {
+		fmt.Fprintf(os.Stderr, `Offline first Propose–Probe–Compose demo (no API keys):
+  sculpt-demo --output runs/demo --k 1 --seed 7
+  # or: make demo · make self-evolution · make check
+
+`)
+		flag.PrintDefaults()
+	}
 	flag.Parse()
 	seedSet := false
 	flag.Visit(func(f *flag.Flag) {

@@ -16,9 +16,9 @@
 | proposer | proposer | |
 | rollout | rollout | |
 | substrate | substrate（执行基底） | `oc` = OpenCode，`cx` = Codex · 离线优先之后（布局） |
-| parallel / sequential | 并行 / 串行 | 命名空间仍用 `agg` / `seq` |
-| experience library | 经验库 | 路径仍为 `library/` |
-| adoption | 采纳 | |
+| parallel / sequential | 并行 / 串行 | 命名空间仍用 `agg` / `seq` · 离线优先：`make self-evolution` · `make check` |
+| experience library | 经验库 | 路径仍为 `library/` · 离线优先：`make check` |
+| adoption | 采纳 | 离线优先：`make self-evolution` · `make check` |
 | blind selection | 盲选 | 不对标准答案可见 |
 | dry-run | dry-run（空跑预览） | 标志名不译 |
 | judge | judge（评分） | CLI 名 `sculpt-judge` 不译 |
