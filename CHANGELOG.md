@@ -11,7 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
-- glossary.zh Offline-first make help; Why Offline-first / CITATION FAQ tips
+- glossary.zh Offline-first make help; Status Offline-first + CITATION FAQ tips
 - FAQ Parallel + glossary Offline-first → make help
 - API_CONTRACT Offline header → dry-run/seed; live_deepseek skip → FAQ
 - FAQ ×8 + `--dry-run`/`--seed` + `make help` discoverability (README Fine-tune/Proof/Install/…, ROADMAP, Actions FAQ, module defaults) — condensed; see git history since v0.1.0

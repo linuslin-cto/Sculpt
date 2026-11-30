@@ -116,7 +116,7 @@
 | **두 가지 재귀 모드** | 병렬(`agg`)은 더 넓게 · 순차(`seq`)는 더 깊게 · 오프라인 우선: `make check` · [아키텍처](#병렬은-넓게--순차는-깊게) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **명시적 예산** | `R=4k` rollouts · `P=3k` improver 세션 · 오프라인 우선: `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
 | **벤치 준비** | JobBench · LAB · WorkBuddy-Bench · 오프라인 demo · [벤치마크](#벤치마크) · [EVAL](docs/EVAL.md) · [실증](#실증) |
-| **오프라인 우선** | API 키 없이 **+100 pt** 입증 (`make self-evolution` · `make check`) · [실증](#실증) · [읽는 순서](docs/papers/README.md#suggested-reading-order) |
+| **오프라인 우선** | API 키 없이 **+100 pt** 입증 (`make self-evolution` · `make check`) · [FAQ](docs/FAQ.ko.md) · [실증](#실증) · [읽는 순서](docs/papers/README.md#suggested-reading-order) |
 
 ## 아키텍처
 
