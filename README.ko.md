@@ -356,7 +356,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 편의 타깃(GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [로컬 CI](scripts/README.md) · [실증](#실증).
 
-제로 키 경로: `make self-evolution` · [실증](#실증) · [SUPPORT · 오프라인 우선](SUPPORT.md#offline-first) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+제로 키 경로: `make self-evolution` · `make check` · [실증](#실증) · [SUPPORT · 오프라인 우선](SUPPORT.md#offline-first) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 ## 벤치마크
 

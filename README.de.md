@@ -357,7 +357,7 @@ Jeder CLI unterstützt `--help` für Flags und Resume-Semantik · [SETUP](docs/S
 
 Komfort-Targets (GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [Lokale CI](scripts/README.md) · [Nachweis](#nachweis).
 
-Pfad ohne Keys: `make self-evolution` · [Nachweis](#nachweis) · [SUPPORT · Offline-zuerst](SUPPORT.md#offline-first) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Pfad ohne Keys: `make self-evolution` · `make check` · [Nachweis](#nachweis) · [SUPPORT · Offline-zuerst](SUPPORT.md#offline-first) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 ## Messreihen
 

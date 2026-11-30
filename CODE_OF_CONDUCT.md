@@ -1,6 +1,6 @@
 # Contributor Covenant Code of Conduct
 
-Reports and support routes: [SUPPORT.md](SUPPORT.md) · Offline first: `make self-evolution` · security: [SECURITY.md](SECURITY.md) · docs: [docs/README.md](docs/README.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Reports and support routes: [SUPPORT.md](SUPPORT.md) · Offline first: `make self-evolution` · `make check` · security: [SECURITY.md](SECURITY.md) · docs: [docs/README.md](docs/README.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ## Our pledge
 
@@ -37,7 +37,7 @@ reported to the project maintainers listed in [MAINTAINERS.md](MAINTAINERS.md)
 (prefer private GitHub contact). For security-sensitive reports, use
 [SECURITY.md](SECURITY.md) / [private advisories](https://github.com/linuslin-cto/Sculpt/security/advisories/new)
 instead of a public issue. For product help channels, see [SUPPORT.md](SUPPORT.md)
-([Offline first](SUPPORT.md#offline-first) · `make self-evolution`).
+([Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make check`).
 All complaints will be reviewed and investigated promptly and fairly.
 
 ## Attribution

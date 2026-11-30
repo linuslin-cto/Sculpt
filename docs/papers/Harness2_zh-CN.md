@@ -1,6 +1,6 @@
 # Harness 2：面向开放世界的递归式智能体装具优化
 
-> 笔记索引：[papers/README.md](README.md) · [Sculpt ↔ Harness² 对照](README.md#sculpt--harness²) · 产品文档：[docs hub](../README.md) · 离线优先：`make self-evolution` · [阅读顺序](README.md#suggested-reading-order)
+> 笔记索引：[papers/README.md](README.md) · [Sculpt ↔ Harness² 对照](README.md#sculpt--harness²) · 产品文档：[docs hub](../README.md) · 离线优先：`make self-evolution` · `make check` · [阅读顺序](README.md#suggested-reading-order)
 
 **原文**：[arXiv:2610.14224](https://arxiv.org/abs/2610.14224)  
 **PDF**：[`2610.14224.pdf`](./2610.14224.pdf)  
