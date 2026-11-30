@@ -499,11 +499,11 @@ If Sculpt helps your agent stack, [⭐ star the repo](https://github.com/linusli
 Before a PR: `make ci-local` · guide: [CONTRIBUTING.md](CONTRIBUTING.md) · vulns: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²).
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). For translations, follow [docs/i18n/README.md](docs/i18n/README.md).
-First hour: `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²). Before a PR: `make ci-local` (or `scripts/ci-local.sh` / `.ps1`; see `make help`).
+First hour: `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order). Before a PR: `make ci-local` (or `scripts/ci-local.sh` / `.ps1`; see `make help`).
 
 ## License
 
-Terms: [LICENSE](LICENSE) · third-party: [NOTICE](NOTICE) · method notes: [papers](docs/papers/README.md#sculpt--harness²).
+Terms: [LICENSE](LICENSE) · third-party: [NOTICE](NOTICE) · method notes: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 Apache **2.0** (`Apache-2.0`) — see [LICENSE](LICENSE) · [NOTICE](NOTICE).
 

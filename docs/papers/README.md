@@ -10,6 +10,7 @@ Method notes for **Harness²** (Sculpt’s inspiration). Product docs: [docs hub
 | [CITATION.cff](../../CITATION.cff) | Cite this repository |
 | [Suggested reading order](#suggested-reading-order) | Map → notes → Offline proof → arXiv |
 | [Related](../../README.md#related) | Upstream · releases · Local CI |
+| [SETUP](../SETUP.md) · [EVAL](../EVAL.md) · [FAQ](../FAQ.md) | Install · scoring · first-hour Q&A |
 
 ## Suggested reading order
 

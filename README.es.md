@@ -509,7 +509,7 @@ Primera hora: `make self-evolution` · [Offline first](SUPPORT.md#offline-first)
 
 ## Licencia
 
-Términos: [LICENSE](LICENSE) · terceros: [NOTICE](NOTICE) · method notes: [papers](docs/papers/README.md#sculpt--harness²).
+Términos: [LICENSE](LICENSE) · terceros: [NOTICE](NOTICE) · method notes: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 Apache **2.0** (`Apache-2.0`) — ver [LICENSE](LICENSE) · [NOTICE](NOTICE).
 
