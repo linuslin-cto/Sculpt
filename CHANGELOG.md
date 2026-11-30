@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- CoC/NOTICE/i18n/dependabot/CODEOWNERS → FAQ dry-run/seed tips
 - CONTRIBUTING/SECURITY/MAINTAINERS → FAQ dry-run/seed tips
 - SUPPORT/docs hub/RELEASING Offline tips → make help / FAQ dry-run
 - SETUP Offline install comments → make help

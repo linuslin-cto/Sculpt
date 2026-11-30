@@ -65,7 +65,7 @@ FAQ stubs now cover all eight README locales (`FAQ.md` · `FAQ.zh-CN.md` · de �
 
 ## Style
 
-Keep Offline-first beats, Mermaid ×4, hero jump links, FAQ `--dry-run`/`--seed` discoverability, and localized Status/Layout/Benchmarks labels identical in intent across locales.
+Keep Offline-first beats, Mermaid ×4, hero jump links, FAQ `--dry-run`/`--seed` · `make help` discoverability, and localized Status/Layout/Benchmarks labels identical in intent across locales.
 
 - Lead with what the reader can **run in 60 seconds**.
 - Hero command strip: `make self-evolution` · `make check` · `go test …TestSelfEvolution` · `go run ./cmd/sculpt-demo --k 2` · offline / zero-keys beat.
