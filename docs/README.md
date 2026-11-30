@@ -19,13 +19,13 @@ Latest release: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.
 
 ## Start here
 
-Pick a first doc by job — overview, install, FAQ, eval contract, Offline-first, or [papers](papers/README.md) · [reading order](papers/README.md#suggested-reading-order).
+Pick a first doc by job — overview, install, FAQ, eval contract, Offline first, or [papers](papers/README.md) · [reading order](papers/README.md#suggested-reading-order).
 
 | Doc | Why |
 |-----|-----|
 | [../README.md](../README.md) | Product overview, Mermaid ×4 architecture, quick start, Offline-first (`make self-evolution`) · [reading order](papers/README.md#suggested-reading-order) |
 | [SETUP.md](SETUP.md) · [SETUP.zh-CN.md](SETUP.zh-CN.md) | Install, env, substrates · then [reading order](papers/README.md#suggested-reading-order) |
-| [FAQ.md](FAQ.md) · [FAQ.zh-CN.md](FAQ.zh-CN.md) | First-hour questions (keys, `summarize.py`, `R=4k`/`P=3k`, parallel vs sequential, CI) · Offline-first |
+| [FAQ.md](FAQ.md) · [FAQ.zh-CN.md](FAQ.zh-CN.md) | First-hour questions (keys, `summarize.py`, `R=4k`/`P=3k`, parallel vs sequential, CI) · Offline first |
 | [EVAL.md](EVAL.md) · [EVAL.zh-CN.md](EVAL.zh-CN.md) | Judge / report / +100 pt contract · peaks vs [map](papers/README.md#sculpt--harness²) |
 | [../SUPPORT.md#offline-first](../SUPPORT.md#offline-first) | Zero-key path before live benches · `make self-evolution` |
 | [papers/README.md](papers/README.md#sculpt--harness²) | Method ↔ product map (PPC, `R`/`P`, c1–c8) · [reading order](papers/README.md#suggested-reading-order) |

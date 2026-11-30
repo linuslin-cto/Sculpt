@@ -89,7 +89,7 @@ Peaks & Δ: [Nachweis](#nachweis) · Scoring-Vertrag: [EVAL](docs/EVAL.md).
 |--------|------|
 | Offline-Selbst-Evolution (deterministisch) | **base 0% → refined 100% (+100 pt)** · 100/100 · [Nachweis](#nachweis) |
 | Live-DeepSeek-Repair-Smoke | **100/100** unter demselben Δ-Vertrag · [Nachweis](#nachweis) |
-| Paper-Peaks (qualitativ) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** · [EVAL](docs/EVAL.md) |
+| Forschungsspitzen (qualitativ) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** · [EVAL](docs/EVAL.md) |
 
 ### Warum nicht nur Fine-Tuning?
 
@@ -261,7 +261,7 @@ make self-evolution
 | Nach einem PPC-Schritt | **100%** · [EVAL](docs/EVAL.md) |
 | Δ | **+100 pt** · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
 
-Paper-Peaks auf Live-Messreihen (qualitative Ziele, keine CI-Gates): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — siehe [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline-zuerst](SUPPORT.md#offline-first) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Forschungsspitzen auf Live-Messreihen (qualitative Ziele, keine CI-Tore): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — siehe [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline-zuerst](SUPPORT.md#offline-first) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 ## Stand
 
