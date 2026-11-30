@@ -435,7 +435,7 @@ Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tre
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | Local CI (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) · Offline first: `make check` |
 | Community meta | Offline first: `make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
-| [`CITATION.cff`](CITATION.cff) | GitHub “Cite this repository” · Offline first: `make check` |
+| [`CITATION.cff`](CITATION.cff) | GitHub “Cite this repository” · Offline first: `make check` · `make help` |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR templates · CODEOWNERS · Dependabot · Offline first: `make check` |
 | [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · paper notes · Offline first: `make check` |
 
@@ -471,7 +471,7 @@ Method: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notes: [docs/pap
 
 ## Citation
 
-Machine-readable: [CITATION.cff](CITATION.cff) · Offline first: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [FAQ](docs/FAQ.md) · notes: [docs/papers](docs/papers/README.md) · map: [Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · tags: [RELEASING](docs/RELEASING.md).
+Machine-readable: [CITATION.cff](CITATION.cff) · Offline first: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.md) · notes: [docs/papers](docs/papers/README.md) · map: [Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · tags: [RELEASING](docs/RELEASING.md).
 
 Paper notes in-repo: [English markdown](docs/papers/2610.14224_en.md) · [中文整理](docs/papers/Harness2_zh-CN.md).
 GitHub “Cite this repository” uses [CITATION.cff](CITATION.cff).

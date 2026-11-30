@@ -476,7 +476,7 @@ Método: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notas: [docs/pa
 
 ## Cita
 
-Legible por máquina: [CITATION.cff](CITATION.cff) · Offline primero: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [FAQ](docs/FAQ.es.md) · notas: [docs/papers](docs/papers/README.md) · orden de lectura: [orden sugerido](docs/papers/README.md#suggested-reading-order) · tags: [RELEASING](docs/RELEASING.md).
+Legible por máquina: [CITATION.cff](CITATION.cff) · Offline primero: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.es.md) · notas: [docs/papers](docs/papers/README.md) · orden de lectura: [orden sugerido](docs/papers/README.md#suggested-reading-order) · tags: [RELEASING](docs/RELEASING.md).
 
 Notas del paper: [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
 GitHub “Cite this repository” usa [CITATION.cff](CITATION.cff).
