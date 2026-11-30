@@ -1,9 +1,9 @@
-﻿# Sculpt — Offline first: make self-evolution · Local CI: make ci-local · scripts/README.md · docs/README.md · docs/papers/README.md#sculpt--harness² · docs/papers/README.md#suggested-reading-order
+# Sculpt — Offline first: make self-evolution · Local CI: make ci-local · scripts/README.md · docs/README.md · docs/papers/README.md#sculpt--harness² · docs/papers/README.md#suggested-reading-order
 .PHONY: help test demo check self-evolution fmt vet ci-local
 
 help:
 	@echo "Sculpt make targets:"
-	@echo "  make help            - this list"
+	@echo "  make help            - show this list"
 	@echo "  make test            - go test ./..."
 	@echo "  make self-evolution  - offline +100 pt contract (no API keys)"
 	@echo "  make demo            - sculpt-demo --k 1 --seed 7"

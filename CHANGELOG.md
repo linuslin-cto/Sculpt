@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- locale improver sessions blurbs · Makefile help wording
 - i18n/FAQ Offline first wording · CONTRIBUTING Offline-first demo
 - locale schedule Namespaces blurbs · SETUP Offline first · CoC reading order
 - EN Why Offline first key · scripts Offline first wording

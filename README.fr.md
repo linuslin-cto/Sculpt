@@ -113,7 +113,7 @@ Comparer : [fine-tuning](#pourquoi-pas-seulement-du-fine-tuning-) · preuve : [P
 | **Sélection aveugle** | L'improver ne voit pas le juge — pas de fuite GT · `core/selection` · [Structure](#structure) · [sélection aveugle](docs/API_CONTRACT.md#blind-selection) |
 | **Natif Go** | Seams `BenchmarkAdapter`, CLIs mono-binaire, tests en secondes · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Démarrage rapide](#démarrage-rapide) · [Structure](#structure) |
 | **Deux modes de récursion** | Parallèle (`agg`) explore · séquentiel (`seq`) approfondit · [Architecture](#le-parallèle-explore--le-séquentiel-approfondit) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
-| **Budgets explicites** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
+| **Budgets explicites** | `R=4k` rollouts · `P=3k` sessions de l'improver · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
 | **Prêt pour les bancs** | JobBench · LAB · WorkBuddy-Bench · demo offline · [Bancs](#bancs) · [EVAL](docs/EVAL.md) · [Preuve](#preuve) |
 | **Offline d'abord** | Prouve **+100 pt** sans clé API (`make self-evolution`) · [Preuve](#preuve) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) |
 
@@ -146,7 +146,7 @@ flowchart LR
   Hstar --> OUT["Livrable + summary.json"]
 ```
 
-Les budgets suivent `--k` : **R=4k** rollouts · **P=3k** improver sessions ([contrat API](docs/API_CONTRACT.md)) · vérifier hors ligne avec `make self-evolution` · [Preuve](#preuve).
+Les budgets suivent `--k` : **R=4k** rollouts · **P=3k** sessions de l'improver ([contrat API](docs/API_CONTRACT.md)) · vérifier hors ligne avec `make self-evolution` · [Preuve](#preuve).
 
 ### Le parallèle explore · le séquentiel approfondit
 
@@ -376,7 +376,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 | Option · [SETUP](docs/SETUP.md) | Signification |
 |------|---------------|
-| `--k K` | Budget de récursion (`R=4k` rollouts, `P=3k` sessions improver) · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
+| `--k K` | Budget de récursion (`R=4k` rollouts, `P=3k` sessions de l'improver) · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--modes parallel,sequential` | Espaces de noms `agg` / `seq` · [Architecture](#architecture) |
 | `--substrate oc \| cx` | OpenCode ou Codex · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | Restreindre les domaines · [Architecture](#architecture) |

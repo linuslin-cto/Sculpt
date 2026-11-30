@@ -113,7 +113,7 @@ Comparar: [fine-tuning](#por-que-não-só-fine-tuning) · prova: [Prova](#prova)
 | **Seleção cega** | O improver não vê o juiz — sem vazamento de GT · `core/selection` · [Estrutura](#estrutura) · [seleção cega](docs/API_CONTRACT.md#blind-selection) |
 | **Nativo em Go** | Seams `BenchmarkAdapter`, CLIs mono-binário, testes em segundos · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Início rápido](#início-rápido) · [Estrutura](#estrutura) |
 | **Dois modos de recursão** | Paralelo (`agg`) explora · sequencial (`seq`) aprofunda · [Arquitetura](#paralelo-explora--sequencial-aprofunda) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
-| **Orçamentos explícitos** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
+| **Orçamentos explícitos** | `R=4k` rollouts · `P=3k` sessões do improver · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
 | **Pronto para benches** | JobBench · LAB · WorkBuddy-Bench · demo offline · [Bancos](#bancos) · [EVAL](docs/EVAL.md) · [Prova](#prova) |
 | **Offline primeiro** | Prova **+100 pt** sem API keys (`make self-evolution`) · [Prova](#prova) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) |
 
@@ -146,7 +146,7 @@ flowchart LR
   Hstar --> OUT["Entregável + summary.json"]
 ```
 
-Orçamentos escalam com `--k`: **R=4k** rollouts · **P=3k** improver sessions ([contrato da API](docs/API_CONTRACT.md)) · verifique offline com `make self-evolution` · [Prova](#prova).
+Orçamentos escalam com `--k`: **R=4k** rollouts · **P=3k** sessões do improver ([contrato da API](docs/API_CONTRACT.md)) · verifique offline com `make self-evolution` · [Prova](#prova).
 
 ### Paralelo explora · sequencial aprofunda
 

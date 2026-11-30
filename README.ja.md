@@ -112,7 +112,7 @@
 | **盲目選択** | Improver は採点器を見ない — 真値リークなし · `core/selection` · [レイアウト](#レイアウト) · [ブラインド選択](docs/API_CONTRACT.md#blind-selection) |
 | **Go ネイティブ** | `BenchmarkAdapter` シーム、単一バイナリ CLI、秒単位のテスト · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [クイックスタート](#クイックスタート) · [レイアウト](#レイアウト) |
 | **2 つの再帰モード** | 並列（`agg`）は広く · 直列（`seq`）は深く · [アーキテクチャ](#並列は広く--直列は深く) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
-| **明示的予算** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
+| **明示的予算** | `R=4k` rollouts · `P=3k` improver セッション · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
 | **ベンチ対応** | JobBench · LAB · WorkBuddy-Bench · オフライン demo · [ベンチマーク](#ベンチマーク) · [EVAL](docs/EVAL.md) · [実証](#実証) |
 | **オフライン優先** | API キーなしで **+100 pt** を実証（`make self-evolution`） · [実証](#実証) · [読書順](docs/papers/README.md#suggested-reading-order) |
 
@@ -145,7 +145,7 @@ flowchart LR
   Hstar --> OUT["成果物 + summary.json"]
 ```
 
-予算は `--k` に比例：**R=4k** rollouts · **P=3k** improver sessions（[API 契約](docs/API_CONTRACT.md)）· オフライン検証：`make self-evolution` · [実証](#実証)。
+予算は `--k` に比例：**R=4k** rollouts · **P=3k** improver セッション（[API 契約](docs/API_CONTRACT.md)）· オフライン検証：`make self-evolution` · [実証](#実証)。
 
 ### 並列は広く · 直列は深く
 
@@ -375,7 +375,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 | フラグ · [SETUP](docs/SETUP.md) | 意味 |
 |--------|------|
-| `--k K` | 再帰予算（`R=4k` rollouts、`P=3k` improver sessions） · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
+| `--k K` | 再帰予算（`R=4k` rollouts、`P=3k` improver セッション） · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--modes parallel,sequential` | `agg` / `seq` 名前空間 · [アーキテクチャ](#アーキテクチャ) |
 | `--substrate oc \| cx` | OpenCode または Codex · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | ドメイン制限 · [アーキテクチャ](#アーキテクチャ) |
