@@ -35,7 +35,7 @@ Do **not** translate commands, paths, flags, or `SCULPT_*` names in localized do
 | dependencies | Third-party / dataset checkout root | `SCULPT_DEPENDENCIES` |
 | private advisory | GitHub Security Advisories form for vulnerability reports | Prefer over public issues; see [SECURITY.md](../../SECURITY.md) |
 | ci-local | Local CI matching draft Actions gates (fmt · vet · test · self-evolution · sculpt-check) | `make ci-local` · `scripts/ci-local.*` · `make help` · hero badge → [scripts/README.md](../../scripts/README.md) |
-| Offline-first | Prove the +100 pt contract without API keys before live benches | `make self-evolution` · `make check` · Layout demo/CLI · Why-teams / Status Ready / Proof beats |
+| Offline-first | Prove the +100 pt contract without API keys before live benches | `make self-evolution` · `make check` · Layout demo/CLI · Why-teams / Status Ready / Proof beats  · FAQ stubs ×8 |
 | Architecture Mermaid (×4) | Shared diagrams: E2E PPC · `--modes` · package map · c1–c8 | Status / Internationalization beat; keep Mermaid source in sync across locales |
 | paper notes / Harness² | In-repo method notes + Sculpt↔paper map · reading order | [docs/papers/README.md](../papers/README.md#sculpt--harness²) · [reading order](../papers/README.md#suggested-reading-order) · arXiv:2610.14224 · not redistributed upstream code |
 

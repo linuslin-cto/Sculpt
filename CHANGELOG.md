@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Locale Status Multilingual+FAQ ×7; glossary Offline-first FAQ×8 tip
 - FAQ locale stubs ×6 (de · fr · es · ja · ko · pt-BR) complete 8-locale set with EN/zh-CN; hub/i18n/SUPPORT/README cross-links; ROADMAP checked
 - CLI Offline flag help · SETUP substrate rows · FAQ Actions Offline prose · issue templates · Makefile Offline target comments
 - Layout CITATION · PR/MAINTAINERS · CONTRIBUTING/SECURITY · .env/RELEASING · locale make check mesh (×8)

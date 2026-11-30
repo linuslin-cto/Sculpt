@@ -280,7 +280,7 @@ make check
 | 本地 CI（`make ci-local` · sculpt-check · `scripts/ci-local.*`） | ✅ 可用 · 离线优先：`make check` · [scripts](scripts/README.md) |
 | Dependabot（gomod / Actions / 安全更新） | ✅ 已启用 · 离线优先：`make check` · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository（`CITATION.cff`） | ✅ 可用 · [引用](#引用) |
-| 多语言 README | ✅ 8 种语言 · 离线优先：`make check` · （[i18n](docs/i18n/README.md)） |
+| 多语言 README + FAQ | ✅ 8 种语言 · FAQ 概要 ×8 · 离线优先：`make check` · （[i18n](docs/i18n/README.md)） |
 | Method paper notes | ✅ 离线优先：`make check` · [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | 架构 Mermaid（×4） | ✅ PPC · modes · packages · c1–c8 · 离线优先：`make check` · [架构](#架构) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · 离线优先：`make check` |

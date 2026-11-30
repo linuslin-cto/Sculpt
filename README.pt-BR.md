@@ -283,7 +283,7 @@ Porta local: `make ci-local` · `make self-evolution` · `make check` · [script
 | CI local (`make ci-local` · sculpt-check · `scripts/ci-local.*`) | ✅ Pronto · Offline primeiro: `make check` · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / atualizações de segurança) | ✅ Ativo · Offline primeiro: `make check` · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Pronto · [Citação](#citação) |
-| READMEs multilíngues | ✅ 8 idiomas · Offline primeiro: `make check` · ([i18n](docs/i18n/README.md)) |
+| READMEs multilíngues + FAQ | ✅ 8 idiomas · FAQ resumo ×8 · Offline primeiro: `make check` · ([i18n](docs/i18n/README.md)) |
 | Method paper notes | ✅ Offline primeiro: `make check` · [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | Mermaid de arquitetura (×4) | ✅ PPC · modes · packages · c1–c8 · Offline primeiro: `make check` · [Arquitetura](#arquitetura) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · Offline primeiro: `make check` |

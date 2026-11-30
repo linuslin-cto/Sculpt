@@ -282,7 +282,7 @@ make check
 | 로컬 CI (`make ci-local` · sculpt-check · `scripts/ci-local.*`) | ✅ 준비됨 · 오프라인 우선: `make check` · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / 보안 업데이트) | ✅ 활성 · 오프라인 우선: `make check` · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ 준비됨 · [인용](#인용) |
-| 다국어 README | ✅ 8개 언어 · 오프라인 우선: `make check` · ([i18n](docs/i18n/README.md)) |
+| 다국어 README + FAQ | ✅ 8개 언어 · FAQ 요약 ×8 · 오프라인 우선: `make check` · ([i18n](docs/i18n/README.md)) |
 | Method paper notes | ✅ 오프라인 우선: `make check` · [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | 아키텍처 Mermaid (×4) | ✅ PPC · modes · packages · c1–c8 · 오프라인 우선: `make check` · [아키텍처](#아키텍처) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · 오프라인 우선: `make check` |
