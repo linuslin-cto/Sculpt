@@ -242,7 +242,7 @@ Hub de docs: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers �
 
 ## Prova
 
-Reproduzir offline: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline primeiro](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · tabelas: [Bancos](#bancos).
+Reproduzir offline: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) · [Offline primeiro](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · tabelas: [Bancos](#bancos).
 
 Mesma forma de avaliação do demo / guia de experimentos da pesquisa · [Prova](#prova) · [EVAL](docs/EVAL.md):
 

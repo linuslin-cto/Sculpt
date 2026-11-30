@@ -241,7 +241,7 @@ flowchart LR
 
 ## 実証
 
-オフライン再現: `make self-evolution` · [EVAL](docs/EVAL.md) · [オフライン優先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · 表: [ベンチマーク](#ベンチマーク)。
+オフライン再現: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) · [オフライン優先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · 表: [ベンチマーク](#ベンチマーク)。
 
 研究デモ / 実験ガイドと同じ評価形 · [実証](#実証) · [EVAL](docs/EVAL.md)：
 

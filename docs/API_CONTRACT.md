@@ -48,5 +48,5 @@ Completed summaries are **cache hits** unless adopted artifacts are corrupted or
 - Architecture Mermaid (PPC · modes · packages · c1–c8): [README](../README.md#architecture)
 - Method notes: [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order)
 - Locale guide: [i18n/README.md](i18n/README.md) · glossary: [i18n/glossary.md](i18n/glossary.md)
-- Offline first: `make self-evolution` · [SUPPORT](../SUPPORT.md#offline-first)
-- Local CI: `make ci-local` · [`scripts/ci-local.*`](../scripts/README.md) · `make help`
+- Offline first: `make self-evolution` · `make check` · [SUPPORT](../SUPPORT.md#offline-first)
+- Local CI: `make ci-local` (incl. sculpt-check) · [`scripts/ci-local.*`](../scripts/README.md) · `make help`
