@@ -152,7 +152,7 @@ Los presupuestos escalan con `--k`: **R=4k** rollouts · **P=3k** sesiones del i
 
 ### Paralelo explora · secuencial profundiza
 
-FAQ de modos: [paralelo vs secuencial](docs/FAQ.es.md#parallel-vs-sequential) · Offline primero: `make self-evolution` · `make check` · recetas: [Experimentos](#experimentos) · mapa: [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
+FAQ de modos: [paralelo vs secuencial](docs/FAQ.es.md#parallel-vs-sequential) · Offline primero: `make self-evolution` · `make check` · `make help` · recetas: [Experimentos](#experimentos) · mapa: [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB

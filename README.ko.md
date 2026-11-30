@@ -151,7 +151,7 @@ flowchart LR
 
 ### 병렬은 넓게 · 순차는 깊게
 
-모드 FAQ: [병렬 vs 순차](docs/FAQ.ko.md#parallel-vs-sequential) · 오프라인 우선: `make self-evolution` · `make check` · 레시피: [실험](#실험) · 대조: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+모드 FAQ: [병렬 vs 순차](docs/FAQ.ko.md#parallel-vs-sequential) · 오프라인 우선: `make self-evolution` · `make check` · `make help` · 레시피: [실험](#실험) · 대조: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB

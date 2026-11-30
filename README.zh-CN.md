@@ -149,7 +149,7 @@ flowchart LR
 
 ### 并行更宽 · 串行更深
 
-模式 FAQ：[并行 vs 串行](docs/FAQ.zh-CN.md#并行和串行有何区别) · 离线优先：`make self-evolution` · `make check` · 配方：[实验](#实验)。
+模式 FAQ：[并行 vs 串行](docs/FAQ.zh-CN.md#并行和串行有何区别) · 离线优先：`make self-evolution` · `make check` · `make help` · 配方：[实验](#实验)。
 
 ```mermaid
 flowchart TB

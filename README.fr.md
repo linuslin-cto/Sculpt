@@ -152,7 +152,7 @@ Les budgets suivent `--k` : **R=4k** rollouts · **P=3k** sessions de l'improver
 
 ### Le parallèle explore · le séquentiel approfondit
 
-FAQ modes : [parallèle vs séquentiel](docs/FAQ.fr.md#parallel-vs-sequential) · Offline d'abord : `make self-evolution` · `make check` · recettes : [Expériences](#expériences) · carte : [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
+FAQ modes : [parallèle vs séquentiel](docs/FAQ.fr.md#parallel-vs-sequential) · Offline d'abord : `make self-evolution` · `make check` · `make help` · recettes : [Expériences](#expériences) · carte : [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB

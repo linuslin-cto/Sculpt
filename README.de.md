@@ -152,7 +152,7 @@ Budgets skalieren mit `--k`: **R=4k** Rollouts · **P=3k** Improver-Sitzungen ([
 
 ### Parallel exploriert · sequenziell vertieft
 
-Modi-FAQ: [parallel vs sequenziell](docs/FAQ.de.md#parallel-vs-sequential) · Offline-zuerst: `make self-evolution` · `make check` · Rezepte: [Experimente](#experimente) · Karte: [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Modi-FAQ: [parallel vs sequenziell](docs/FAQ.de.md#parallel-vs-sequential) · Offline-zuerst: `make self-evolution` · `make check` · `make help` · Rezepte: [Experimente](#experimente) · Karte: [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB

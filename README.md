@@ -149,7 +149,7 @@ Budgets scale with `--k`: **R=4k** rollouts · **P=3k** improver sessions ([API 
 
 ### Parallel explores · sequential deepens
 
-Modes FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · Offline first: `make self-evolution` · `make check` · recipes: [Experiments](#experiments) · map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Modes FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · Offline first: `make self-evolution` · `make check` · `make help` · recipes: [Experiments](#experiments) · map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB

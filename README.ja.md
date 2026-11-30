@@ -151,7 +151,7 @@ flowchart LR
 
 ### 並列は広く · 直列は深く
 
-モード FAQ: [並列 vs 直列](docs/FAQ.ja.md#parallel-vs-sequential) · オフライン優先: `make self-evolution` · `make check` · レシピ: [実験](#実験) · 対照: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
+モード FAQ: [並列 vs 直列](docs/FAQ.ja.md#parallel-vs-sequential) · オフライン優先: `make self-evolution` · `make check` · `make help` · レシピ: [実験](#実験) · 対照: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 ```mermaid
 flowchart TB
