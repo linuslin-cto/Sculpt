@@ -441,7 +441,7 @@ Modulwurzel: [go.mod](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum:
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | Lokale CI (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) · Offline-zuerst: `make check` |
 | Community-Meta | Offline-zuerst: `make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
-| [`CITATION.cff`](CITATION.cff) | GitHub „Cite this repository“ · Offline-zuerst: `make check` |
+| [`CITATION.cff`](CITATION.cff) | GitHub „Cite this repository“ · Offline-zuerst: `make check` · `make help` |
 | [`.github/`](.github/CODEOWNERS) | Issue-/PR-Vorlagen · CODEOWNERS · Dependabot · Offline-zuerst: `make check` |
 | [`docs/`](docs/README.md) | Setup · Eval · [FAQ.de](docs/FAQ.de.md) · FAQ EN · Roadmap · Releasing · i18n · Paper-Notes · Offline-zuerst: `make check` |
 
