@@ -57,7 +57,7 @@
   <a href="#instalación">Instalación</a> ·
   <a href="#inicio-rápido">Inicio rápido</a> ·
   <a href="#arquitectura">Arquitectura</a> ·
-  <a href="#layout">Layout</a> ·
+  <a href="#estructura">Layout</a> ·
   <a href="#cita">Cita</a>
 </p>
 
@@ -110,16 +110,16 @@ Comparar: [fine-tuning](#por-qué-no-solo-fine-tuning) · prueba: [Prueba](#prue
 | Capacidad · [Arquitectura](#arquitectura) | Por qué importa |
 |-----------|-----------------|
 | **Pesos congelados** | Todas las ganancias vienen del sistema *alrededor* del modelo · [fine-tuning](#por-qué-no-solo-fine-tuning) |
-| **Selección ciega** | El improver no ve al juez — sin fuga de GT · `core/selection` · [Estructura](#layout) · [selección ciega](docs/API_CONTRACT.md#blind-selection) |
-| **Nativo en Go** | Seams `BenchmarkAdapter`, CLIs mono-binario, tests en segundos · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Inicio rápido](#inicio-rápido) · [Estructura](#layout) |
+| **Selección ciega** | El improver no ve al juez — sin fuga de GT · `core/selection` · [Estructura](#estructura) · [selección ciega](docs/API_CONTRACT.md#blind-selection) |
+| **Nativo en Go** | Seams `BenchmarkAdapter`, CLIs mono-binario, tests en segundos · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Inicio rápido](#inicio-rápido) · [Estructura](#estructura) |
 | **Dos modos de recursión** | Paralelo (`agg`) explora · secuencial (`seq`) profundiza · [Arquitectura](#paralelo-explora--secuencial-profundiza) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **Presupuestos explícitos** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
-| **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · demo offline · [Bancos](#benchmarks) · [EVAL](docs/EVAL.md) · [Prueba](#prueba) |
+| **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · demo offline · [Bancos](#bancos) · [EVAL](docs/EVAL.md) · [Prueba](#prueba) |
 | **Offline-first** | Demuestra **+100 pt** sin API keys (`make self-evolution`) · [Prueba](#prueba) · [orden de lectura](docs/papers/README.md#suggested-reading-order) |
 
 ## Arquitectura
 
-Contratos: [API](docs/API_CONTRACT.md) · árbol: [Estructura](#layout) · flujo: [Pipeline de extremo a extremo](#pipeline-de-extremo-a-extremo) · método: [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
+Contratos: [API](docs/API_CONTRACT.md) · árbol: [Estructura](#estructura) · flujo: [Pipeline de extremo a extremo](#pipeline-de-extremo-a-extremo) · método: [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 ### Pipeline de extremo a extremo
 
@@ -171,7 +171,7 @@ Opción `--modes` · espacios de nombres `agg` / `seq` · [FAQ · paralelo vs se
 
 ### Mapa de paquetes
 
-Árbol ↔ dirs: [Estructura](#layout) · módulo: [`go.mod`](go.mod) · Offline: `make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
+Árbol ↔ dirs: [Estructura](#estructura) · módulo: [`go.mod`](go.mod) · Offline: `make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB
@@ -190,7 +190,7 @@ flowchart TB
   DEMO --> LED
 ```
 
-Ver [Estructura](#layout) · módulo [`go.mod`](go.mod) · `demo` offline → SCH · PROP · LED.
+Ver [Estructura](#estructura) · módulo [`go.mod`](go.mod) · `demo` offline → SCH · PROP · LED.
 
 ### Ocho componentes editables
 
@@ -198,7 +198,7 @@ Alineados con el paper — la superficie que Sculpt lee, escribe y valida · [Ar
 
 | Contexto (c1–c4) · [Arquitectura](#arquitectura) | Bucle de herramientas (c5–c6) | Orquestación (c7–c8) |
 |----------|------------------------|--------------|
-| c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins · [Estructura](#layout) · [EVAL](docs/EVAL.md) |
+| c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins · [Estructura](#estructura) · [EVAL](docs/EVAL.md) |
 
 ```mermaid
 flowchart LR
@@ -216,7 +216,7 @@ flowchart LR
   C --- T --- O
 ```
 
-Implementado en `core/tree` — ver [Estructura](#layout) · superficie del método c1–c8 · [EVAL](docs/EVAL.md) · mapa: [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
+Implementado en `core/tree` — ver [Estructura](#estructura) · superficie del método c1–c8 · [EVAL](docs/EVAL.md) · mapa: [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 ## Contenidos
 
@@ -229,9 +229,9 @@ Implementado en `core/tree` — ver [Estructura](#layout) · superficie del mét
 - [Estado](#estado)
 - [Instalación](#instalación)
 - [Inicio rápido](#inicio-rápido)
-- [Bancos](#benchmarks)
+- [Bancos](#bancos)
 - [Experimentos](#experimentos)
-- [Estructura](#layout)
+- [Estructura](#estructura)
 - [Internacionalización](#internacionalización)
 - [Relacionado](#relacionado)
 - [Cita](#cita)
@@ -242,7 +242,7 @@ Implementado en `core/tree` — ver [Estructura](#layout) · superficie del mét
 
 ## Prueba
 
-Reproducir offline: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline primero](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · tablas: [Bancos](#benchmarks).
+Reproducir offline: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline primero](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · tablas: [Bancos](#bancos).
 
 Misma forma de evaluación que el demo / guía de experimentos de la investigación · [Prueba](#prueba) · [EVAL](docs/EVAL.md):
 
@@ -269,17 +269,17 @@ Puerta local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline
 
 | Área · [Prueba](#prueba) | Estado |
 |------|--------|
-| Demo offline + Propose–Probe–Compose | ✅ Listo ·  [Prueba](#prueba) |
-| Tree · ledger · recursion · selection · schedule · library · judge | ✅ Listo ·  [Estructura](#layout) |
+| Demo offline + Propose–Probe–Compose | ✅ Listo · [Prueba](#prueba) |
+| Tree · ledger · recursion · selection · schedule · library · judge | ✅ Listo · [Estructura](#estructura) |
 | Resume / selection failure / rejudge-merge | ✅ Tested · [API contract](docs/API_CONTRACT.md#resume) |
 | Eval de autoevolución (`make self-evolution` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Prueba](#prueba) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Smoke Live DeepSeek | ✅ **100/100** · [Prueba](#prueba) |
-| CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Listo ·  [Inicio rápido](#inicio-rápido) |
-| Adapters JobBench / LAB / WorkBuddy | ✅ Cableado ·  [Bancos](#benchmarks) |
+| CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Listo · [Inicio rápido](#inicio-rápido) |
+| Adapters JobBench / LAB / WorkBuddy | ✅ Cableado · [Bancos](#bancos) |
 | Live Execute vía OpenCode / Codex | ⏳ Necesita checkouts + credenciales · [SETUP](docs/SETUP.md) |
-| CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Listo ·  [scripts](scripts/README.md) |
-| Dependabot (gomod / Actions / security updates) | ✅ Activo ·  [dependabot.yml](.github/dependabot.yml) |
-| Cite this repository (`CITATION.cff`) | ✅ Listo ·  [Cita](#cita) |
+| CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Listo · [scripts](scripts/README.md) |
+| Dependabot (gomod / Actions / security updates) | ✅ Activo · [dependabot.yml](.github/dependabot.yml) |
+| Cite this repository (`CITATION.cff`) | ✅ Listo · [Cita](#cita) |
 | READMEs multilingües | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
 | Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | Mermaid de arquitectura (×4) | ✅ PPC · modes · packages · c1–c8 · [Arquitectura](#arquitectura) |
@@ -358,7 +358,7 @@ Targets de conveniencia (GNU Make): `make help` · `make test` · `make self-evo
 
 Ruta sin claves: `make self-evolution` · [Prueba](#prueba) · [SUPPORT · Offline primero](SUPPORT.md#offline-first) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
-## Benchmarks
+## Bancos
 
 Puntuación + Δ: [EVAL](docs/EVAL.md) · setup en vivo: [SETUP](docs/SETUP.md) · picos: [Prueba](#prueba) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
@@ -411,14 +411,14 @@ Lista completa y claves de proveedor:  [docs/SETUP.md](docs/SETUP.md) · plantil
 
 Repite el mismo comando para **reanudar** ([API contract](docs/API_CONTRACT.md#resume)). Usa una raíz de salida nueva al cambiar modelos o selección de tareas · [Env](docs/API_CONTRACT.md#env).
 
-## Layout
+## Estructura
 
 Raíz del módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) · árbol: [Mapa de paquetes](#mapa-de-paquetes) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 | Ruta · [Arquitectura](#arquitectura) | Rol |
 |------|-----|
 | `core/tree` | Superficie de harness c1–c8 · [Arquitectura](#arquitectura) |
-| `core/spec` | BenchSpec + seam del adapter · [Bancos](#benchmarks) |
+| `core/spec` | BenchSpec + seam del adapter · [Bancos](#bancos) |
 | `core/ledger` | Identidad `R=4k` / `P=3k` · [API contract](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | PPC paralelo + secuencial · [Arquitectura](#arquitectura) |
 | `core/selection` | Elección ciega + reflexión · [API contract](docs/API_CONTRACT.md#blind-selection) |
@@ -428,7 +428,7 @@ Raíz del módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) ·
 | `demo` | Adapter / proposer determinista · [Prueba](#prueba) |
 | `runs/` | Local output roots (gitignored — never commit) · [API contract](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Claves de proveedor + plantilla `SCULPT_*` (copiar → `.env`) |
-| `benchmarks/*` | jb · lab · wb · discovery · [Bancos](#benchmarks) |
+| `benchmarks/*` | jb · lab · wb · discovery · [Bancos](#bancos) |
 | `substrate` | Superficies OpenCode / Codex · [SETUP](docs/SETUP.md) |
 | `cmd/sculpt*` | CLIs · [SETUP](docs/SETUP.md) |
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
@@ -438,7 +438,7 @@ Raíz del módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) ·
 | [`scripts/`](scripts/README.md) | CI local (`make ci-local` · `ci-local.sh` / `.ps1`) |
 | Meta de comunidad |  [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub “Cite this repository” |
-| [`.github/`](.github/CODEOWNERS) | Issue / PR templates · CODEOWNERS · Dependabot |
+| [`.github/`](.github/CODEOWNERS) | Plantillas Issue / PR · CODEOWNERS · Dependabot |
 | [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · notas del paper |
 
 ## Internacionalización

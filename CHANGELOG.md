@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- locale Issue/PR template rows · Layout/Benchmarks headings+anchors (es/pt/de/fr)
 - locale Enabled / .env.example / Community-meta Status rows
 - locale Wired / Layout / provider-keys blurbs · de Paketkarte
 - locale Benchmarks link labels · Offline-first Status prose · Status wording (es/ko)
