@@ -220,7 +220,7 @@ Umgesetzt unter `core/tree` — siehe [Layout](#layout) · Methodenfläche c1–
 
 ## Inhalt
 
-Docs-Hub: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline first](SUPPORT.md#offline-first).
+Docs-Hub: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline first](SUPPORT.md#offline-first).
 
 - [Warum nicht nur Fine-Tuning?](#warum-nicht-nur-fine-tuning)
 - [Warum Sculpt](#warum-sculpt)

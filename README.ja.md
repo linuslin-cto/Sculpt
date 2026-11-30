@@ -219,7 +219,7 @@ flowchart LR
 
 ## 目次
 
-ドキュメント入口: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline first](SUPPORT.md#offline-first)。
+ドキュメント入口: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline first](SUPPORT.md#offline-first)。
 
 - [なぜファインチューンだけではないのか？](#なぜファインチューンだけではないのか)
 - [なぜ Sculpt か](#なぜ-sculpt-か)

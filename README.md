@@ -217,7 +217,7 @@ Implemented under `core/tree` — see [Layout](#layout) · method surface c1–c
 
 ## Contents
 
-Docs hub: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline first](SUPPORT.md#offline-first).
+Docs hub: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline first](SUPPORT.md#offline-first).
 
 - [Why not just fine-tune?](#why-not-just-fine-tune)
 - [Why teams pick Sculpt](#why-teams-pick-sculpt)
