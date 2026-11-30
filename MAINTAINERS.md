@@ -8,7 +8,7 @@ Primary contact for reviews and releases. Issues vs security: [SUPPORT.md](SUPPO
 
 ## Contact
 
-- Bugs / features: [GitHub Issues](https://github.com/linuslin-cto/Sculpt/issues) (see [SUPPORT.md](SUPPORT.md) · Offline: `make self-evolution`)
+- Bugs / features: [GitHub Issues](https://github.com/linuslin-cto/Sculpt/issues) (see [SUPPORT.md](SUPPORT.md) · Offline first: `make self-evolution`)
 - Security: [SECURITY.md](SECURITY.md) · [private advisories](https://github.com/linuslin-cto/Sculpt/security/advisories/new)
 - Conduct: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
 

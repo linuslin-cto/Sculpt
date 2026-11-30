@@ -130,7 +130,7 @@ flowchart LR
     H0["ベースハーネス H₀"] --> EXE["実行器 A"]
     EXE --> E0["参照実行 e⁰"]
     E0 --> PROP["Propose<br/>不変 + ドメイン編集"]
-    PROP --> PROBE["Probe<br/>同一タスク · GT なし"]
+    PROP --> PROBE["Probe<br/>同一タスク · 真値なし"]
     PROBE --> COMP["Compose<br/>行動差"]
     COMP --> Hstar["採用ハーネス H*"]
   end

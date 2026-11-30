@@ -31,6 +31,8 @@ See the Architecture budget line and Mermaid pipeline in [README](../README.md#a
 
 ## Parallel vs sequential?
 
+Start Offline first (make self-evolution) before live --modes runs · [reading order](papers/README.md#suggested-reading-order).
+
 | Mode | Flag | Behavior |
 |------|------|----------|
 | Parallel (`agg`) | `--modes parallel` | Wider candidate pools, then compose |
