@@ -221,7 +221,7 @@ flowchart LR
 
 ## 목차
 
-문서 허브: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [오프라인 우선](SUPPORT.md#offline-first) · `make self-evolution` · `make check`.
+문서 허브: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.ko.md) · [FAQ EN](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [오프라인 우선](SUPPORT.md#offline-first) · `make self-evolution` · `make check`.
 
 - [왜 파인튜닝만 하지 않나?](#왜-파인튜닝만-하지-않나)
 - [왜 Sculpt인가](#왜-sculpt인가)
@@ -291,7 +291,7 @@ make check
 
 ## 설치
 
-전체 가이드: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · 오프라인 우선: `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · 타깃: `make help` · [Makefile](Makefile).
+전체 가이드: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.ko.md) · [FAQ EN](docs/FAQ.md) · 오프라인 우선: `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · 타깃: `make help` · [Makefile](Makefile).
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
@@ -316,7 +316,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 - `PATH`의 Python **3.x** (demo가 **각 run harness 안**에 `scripts/summarize.py`를 생성. 저장소 루트 아님 · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy))
 - 선택적 라이브 경로: OpenCode 또는 Codex, 데이터셋, `SCULPT_*` / 프로바이더 키 · [SETUP](docs/SETUP.md)
 
-[docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · `make check` · [오프라인 우선](SUPPORT.md#offline-first) · [읽는 순서](docs/papers/README.md#suggested-reading-order) 참고. [`.env.example`](.env.example) → `.env` 로 복사 — 비밀은 커밋하지 마세요.
+[docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.ko.md) · [FAQ EN](docs/FAQ.md) · `make self-evolution` · `make check` · [오프라인 우선](SUPPORT.md#offline-first) · [읽는 순서](docs/papers/README.md#suggested-reading-order) 참고. [`.env.example`](.env.example) → `.env` 로 복사 — 비밀은 커밋하지 마세요.
 
 ## 빠른 시작
 
@@ -442,7 +442,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | 커뮤니티 메타 | 오프라인 우선: `make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub 「Cite this repository」 · 오프라인 우선: `make check` |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR 템플릿 · CODEOWNERS · Dependabot · 오프라인 우선: `make check` |
-| [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · 논문 노트 · 오프라인 우선: `make check` |
+| [`docs/`](docs/README.md) | Setup · eval · [FAQ.ko](docs/FAQ.ko.md) · FAQ EN · roadmap · releasing · i18n · 논문 노트 · 오프라인 우선: `make check` |
 
 ## 국제화
 
@@ -471,7 +471,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 - 오프라인 우선:  [SUPPORT · 오프라인 우선](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make ci-local` · [읽는 순서](docs/papers/README.md#suggested-reading-order)
 - 방법 연구: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
-- 문서: [docs 색인](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API 계약](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [메인터너](MAINTAINERS.md) · [로컬 CI](scripts/README.md)
+- 문서: [docs 색인](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API 계약](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.ko.md) · [FAQ EN](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [메인터너](MAINTAINERS.md) · [로컬 CI](scripts/README.md)
 
 ## 인용
 
