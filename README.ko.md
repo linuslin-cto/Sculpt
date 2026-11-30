@@ -267,7 +267,7 @@ make check
 
 ## 상태
 
-로컬 게이트: `make ci-local` · `make check` · [scripts/README](scripts/README.md) · [오프라인 우선](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · 출시: [CHANGELOG](CHANGELOG.md).
+로컬 게이트: `make ci-local` · `make self-evolution` · `make check` · [scripts/README](scripts/README.md) · [오프라인 우선](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · 출시: [CHANGELOG](CHANGELOG.md).
 
 | 영역 · [실증](#실증) | 상태 |
 |------|------|
@@ -386,7 +386,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `--max-tasks N` | 도메인당 상한 · [아키텍처](#아키텍처) |
 | `--dry-run` | 스트림 미리보기만 · [SETUP](docs/SETUP.md) |
 
-judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용해야 합니다 · [EVAL](docs/EVAL.md).
+judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용해야 합니다 · 오프라인 우선: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md).
 
 ## 실험
 

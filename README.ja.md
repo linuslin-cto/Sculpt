@@ -267,7 +267,7 @@ make check
 
 ## ステータス
 
-ローカルゲート: `make ci-local` · `make check` · [scripts/README](scripts/README.md) · [オフライン優先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · 出荷: [CHANGELOG](CHANGELOG.md)。
+ローカルゲート: `make ci-local` · `make self-evolution` · `make check` · [scripts/README](scripts/README.md) · [オフライン優先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · 出荷: [CHANGELOG](CHANGELOG.md)。
 
 | 領域 · [実証](#実証) | 状態 |
 |------|------|
@@ -386,7 +386,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `--max-tasks N` | ドメインあたり上限 · [アーキテクチャ](#アーキテクチャ) |
 | `--dry-run` | ストリームプレビューのみ · [SETUP](docs/SETUP.md) |
 
-judge / report は同じ bench、substrate、`--k`、modes、seed を再利用してください · [EVAL](docs/EVAL.md)。
+judge / report は同じ bench、substrate、`--k`、modes、seed を再利用してください · オフライン優先: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md)。
 
 ## 実験
 

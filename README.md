@@ -266,7 +266,7 @@ Method-paper peaks on live benches (qualitative targets, not CI gates): WorkBudd
 
 ## Status
 
-Local gate: `make ci-local` · `make check` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · shipped: [CHANGELOG](CHANGELOG.md).
+Local gate: `make ci-local` · `make self-evolution` · `make check` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · shipped: [CHANGELOG](CHANGELOG.md).
 
 | Area · [Proof](#proof) | State |
 |------|--------|
@@ -381,7 +381,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `--max-tasks N` | Cap per domain · [Architecture](#architecture) |
 | `--dry-run` | Stream preview only · [SETUP](docs/SETUP.md) |
 
-Judge and report must reuse the same bench, substrate, `--k`, modes, and seed · [EVAL](docs/EVAL.md).
+Judge and report must reuse the same bench, substrate, `--k`, modes, and seed · Offline first: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md).
 
 ## Experiments
 

@@ -268,7 +268,7 @@ Picos del paper en bancos en vivo (objetivos cualitativos, no puertas de CI): Wo
 
 ## Estado
 
-Puerta local: `make ci-local` · `make check` · [scripts/README](scripts/README.md) · [Offline primero](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · shipped: [CHANGELOG](CHANGELOG.md).
+Puerta local: `make ci-local` · `make self-evolution` · `make check` · [scripts/README](scripts/README.md) · [Offline primero](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · shipped: [CHANGELOG](CHANGELOG.md).
 
 | Área · [Prueba](#prueba) | Estado |
 |------|--------|
@@ -387,7 +387,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `--max-tasks N` | Tope por dominio · [Arquitectura](#arquitectura) |
 | `--dry-run` | Solo vista previa del stream · [SETUP](docs/SETUP.md) |
 
-Judge y report deben reutilizar el mismo bench, substrate, `--k`, modes y seed · [EVAL](docs/EVAL.md).
+Judge y report deben reutilizar el mismo bench, substrate, `--k`, modes y seed · Offline primero: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md).
 
 ## Experimentos
 

@@ -268,7 +268,7 @@ Forschungsspitzen auf Live-Messreihen (qualitative Ziele, keine CI-Tore): WorkBu
 
 ## Stand
 
-Lokales Gate: `make ci-local` · `make check` · [scripts/README](scripts/README.md) · [Offline-zuerst](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · shipped: [CHANGELOG](CHANGELOG.md).
+Lokales Gate: `make ci-local` · `make self-evolution` · `make check` · [scripts/README](scripts/README.md) · [Offline-zuerst](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · shipped: [CHANGELOG](CHANGELOG.md).
 
 | Bereich · [Nachweis](#nachweis) | Zustand |
 |---------|---------|
@@ -387,7 +387,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `--max-tasks N` | Cap pro Domain · [Architektur](#architektur) |
 | `--dry-run` | Nur Stream-Vorschau · [SETUP](docs/SETUP.md) |
 
-Judge und Report müssen denselben Bench, Substrate, `--k`, Modes und Seed wiederverwenden · [EVAL](docs/EVAL.md).
+Judge und Report müssen denselben Bench, Substrate, `--k`, Modes und Seed wiederverwenden · Offline-zuerst: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md).
 
 ## Experimente
 

@@ -265,7 +265,7 @@ make check
 
 ## 状态
 
-本地门禁：`make ci-local` · `make check` · [scripts/README](scripts/README.md) · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · 已发布：[CHANGELOG](CHANGELOG.md)。
+本地门禁：`make ci-local` · `make self-evolution` · `make check` · [scripts/README](scripts/README.md) · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · 已发布：[CHANGELOG](CHANGELOG.md)。
 
 | 能力 · [实证](#实证) | 状态 |
 |------|------|
@@ -380,7 +380,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `--max-tasks N` | 每领域上限 · [架构](#架构) |
 | `--dry-run` | 仅预览任务流 · [SETUP](docs/SETUP.zh-CN.md) |
 
-评判与报告必须复用同一 bench、substrate、`--k`、modes 与 seed · [EVAL](docs/EVAL.zh-CN.md)。
+评判与报告必须复用同一 bench、substrate、`--k`、modes 与 seed · 离线优先：`make self-evolution` · `make check` · [EVAL](docs/EVAL.zh-CN.md)。
 
 ## 实验
 
