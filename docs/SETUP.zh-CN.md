@@ -24,7 +24,7 @@
 git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt
 make help
-make self-evolution   # 离线 +100 pt · 无需 API Key
+make self-evolution   # 离线 +100 pt · 无需 API Key · also: make help
 make demo             # sculpt-demo --k 1 --seed 7
 make check            # sculpt-check demo bench
 # 另有：make test · make fmt · make vet · make ci-local

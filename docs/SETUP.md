@@ -25,8 +25,8 @@ Never commit `.env` or API keys.
 git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt
 make help
-make self-evolution   # offline +100 pt · no API keys
-make demo             # sculpt-demo --k 1 --seed 7
+make self-evolution   # offline +100 pt · no API keys · also: make help · make check
+make demo             # sculpt-demo --k 1 --seed 7 · FAQ dry-run/seed
 make check            # sculpt-check demo bench
 # also: make test · make fmt · make vet · make ci-local
 # or without Make:
