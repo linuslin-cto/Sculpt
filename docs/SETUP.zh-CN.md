@@ -98,7 +98,7 @@ go run ./cmd/sculpt-check --bench wb --substrate oc
 | `lab` | LAB | 适配器所需数据集 / 工具链 |
 | `wb` | WorkBuddy-Bench | 数据集 / Docker 或 runner |
 
-适配器已接线；完整 live Execute 仍需可用的 substrate checkout 与凭证。在此之前，请优先使用 `sculpt --dry-run` 与离线 `sculpt-demo`。
+适配器已接线；完整 live Execute 仍需可用的 substrate checkout 与凭证。离线优先：`make self-evolution` · `make check`。在此之前，请优先使用 `sculpt --dry-run` 与离线 `sculpt-demo`。
 
 ```bash
 go run ./cmd/sculpt --bench demo --output runs/demo --k 1 --seed 7 --dry-run

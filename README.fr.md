@@ -274,17 +274,17 @@ Porte locale : `make ci-local` · `make self-evolution` · `make check` · [scri
 |---------|------|
 | Demo offline + Propose–Probe–Compose | ✅ Prêt · [Preuve](#preuve) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Prêt · Offline d'abord : `make check` · [Structure](#structure) |
-| Resume / échec de sélection / rejudge-merge | ✅ Testé · [contrat API](docs/API_CONTRACT.md#resume) |
+| Resume / échec de sélection / rejudge-merge | ✅ Testé · Offline d'abord : `make check` · [contrat API](docs/API_CONTRACT.md#resume) |
 | Eval d'auto-évolution (`make self-evolution` · `make check` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Preuve](#preuve) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Smoke Live DeepSeek | ✅ **100/100** · [Preuve](#preuve) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Prêt · Offline d'abord : `make check` · [Démarrage rapide](#démarrage-rapide) |
 | Adapters JobBench / LAB / WorkBuddy | ✅ Branché · après Offline : `make check` · [Bancs](#bancs) |
 | Live Execute via OpenCode / Codex | ⏳ Checkouts + credentials requis · [SETUP](docs/SETUP.md) |
-| CI local (`make ci-local` · sculpt-check · `scripts/ci-local.*`) | ✅ Prêt · [scripts](scripts/README.md) |
+| CI local (`make ci-local` · sculpt-check · `scripts/ci-local.*`) | ✅ Prêt · Offline d'abord : `make check` · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / mises à jour de sécurité) | ✅ Actif · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Prêt · [Citation](#citation) |
-| READMEs multilingues | ✅ 8 langues ([i18n](docs/i18n/README.md)) |
-| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
+| READMEs multilingues | ✅ 8 langues · Offline d'abord : `make check` · ([i18n](docs/i18n/README.md)) |
+| Method paper notes | ✅ Offline d'abord : `make check` · [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | Mermaid d'architecture (×4) | ✅ PPC · modes · packages · c1–c8 · Offline d'abord : `make check` · [Architecture](#architecture) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · politique de sécurité | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |

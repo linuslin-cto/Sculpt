@@ -273,17 +273,17 @@ make check
 |------|------|
 | 오프라인 demo + Propose–Probe–Compose | ✅ 준비됨 · [실증](#실증) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ 준비됨 · 오프라인 우선: `make check` · [레이아웃](#레이아웃) |
-| Resume / 선택 실패 / rejudge-merge | ✅ 검증됨 ·  [API 계약](docs/API_CONTRACT.md#resume) |
+| Resume / 선택 실패 / rejudge-merge | ✅ 검증됨 · 오프라인 우선: `make check` · [API 계약](docs/API_CONTRACT.md#resume) |
 | 자기 진화 평가(`make self-evolution` · `make check` · `TestSelfEvolution*`) | ✅ 오프라인 **+100 pt** · [실증](#실증) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Live DeepSeek 수리 스모크 | ✅ **100/100** · [실증](#실증) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 준비됨 · 오프라인 우선: `make check` · [빠른 시작](#빠른-시작) |
 | JobBench / LAB / WorkBuddy 어댑터 | ✅ 연결됨 · 오프라인 후: `make check` · [벤치마크](#벤치마크) |
 | OpenCode / Codex Live Execute | ⏳ checkout + 자격 증명 필요 · [SETUP](docs/SETUP.md) |
-| 로컬 CI (`make ci-local` · sculpt-check · `scripts/ci-local.*`) | ✅ 준비됨 · [scripts](scripts/README.md) |
+| 로컬 CI (`make ci-local` · sculpt-check · `scripts/ci-local.*`) | ✅ 준비됨 · 오프라인 우선: `make check` · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / 보안 업데이트) | ✅ 활성 · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ 준비됨 · [인용](#인용) |
-| 다국어 README | ✅ 8개 언어 ([i18n](docs/i18n/README.md)) |
-| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
+| 다국어 README | ✅ 8개 언어 · 오프라인 우선: `make check` · ([i18n](docs/i18n/README.md)) |
+| Method paper notes | ✅ 오프라인 우선: `make check` · [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | 아키텍처 Mermaid (×4) | ✅ PPC · modes · packages · c1–c8 · 오프라인 우선: `make check` · [아키텍처](#아키텍처) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · 보안 정책 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |

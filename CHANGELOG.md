@@ -11,14 +11,9 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
-- Status Tree/CLI/adapters/Mermaid Offline make check (×8)
-- Remaining flags/SCULPT models · SETUP Substrates · EVAL Live peaks Offline
-- Flag k/modes/cx · SCULPT_* · runs/benchmarks Offline tips (×8)
-- API Budget/Blind + papers map + Layout spec/schedule/modes Offline (×8)
-- Layout core/* + FAQ R=4k Offline tips; flags/CLI/benches Offline mesh (×8)
-- Architecture/E2E · Headline · fine-tune/Why-teams · Status/judge Offline (×8)
-- Contents · Mermaid · Proof/hero/install · Before-PR/API Library·Env·Resume Offline
-- Package-map / ROADMAP·SUPPORT · FAQ/CONTRIBUTING · Citation/License/Disclaimer
+- Status Resume/CI/i18n/papers · Tree/CLI/adapters/Mermaid Offline make check (×8)
+- Flags/SCULPT/env/runs · Layout core·spec·schedule·modes · API Budget/Blind Offline mesh
+- SETUP Substrates/adapters · EVAL Live peaks · FAQ R=4k · papers map Offline tips
 - Prior Offline first / make check / locale discoverability pass (condensed; see git history since v0.1.0)
 
 
