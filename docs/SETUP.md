@@ -3,7 +3,7 @@
 [English](SETUP.md) · [简体中文](SETUP.zh-CN.md)
 
 How to get Sculpt running locally — [offline first](../SUPPORT.md#offline-first), then optional live benches.
-Docs index: [README.md](README.md) · common questions: [FAQ.md](FAQ.md) · [papers · Sculpt ↔ Harness²](papers/README.md#sculpt--harness²). Local gate: `make ci-local` · [scripts](../scripts/README.md).
+Docs index: [README.md](README.md) · common questions: [FAQ.md](FAQ.md) · [papers · Sculpt ↔ Harness²](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order). Local gate: `make ci-local` · [scripts](../scripts/README.md).
 
 ## Requirements
 
@@ -124,6 +124,6 @@ Expected offline Δ: **base 0% → refined 100% (+100 pt)**. See [EVAL.md](EVAL.
 - [RELEASING.md](RELEASING.md) — cut a tagged release
 - [API_CONTRACT.md](API_CONTRACT.md) — runtime invariants
 - [EVAL.md](EVAL.md) — judge / report pipeline
-- [papers/README.md](papers/README.md) — method notes · [Sculpt ↔ Harness² map](papers/README.md#sculpt--harness²)
+- [papers/README.md](papers/README.md#sculpt--harness²) — method notes · map · [reading order](papers/README.md#suggested-reading-order)
 - [i18n/README.md](i18n/README.md) — documentation locales
 - [SUPPORT · Offline first](../SUPPORT.md#offline-first) — zero-key +100 pt
