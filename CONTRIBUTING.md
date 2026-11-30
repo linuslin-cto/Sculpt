@@ -32,7 +32,7 @@ before live substrates. Do not commit `.env`, API keys, or run artifacts under
    token scope — see [docs/ROADMAP.md](docs/ROADMAP.md)):
 
    ```bash
-   make ci-local
+   make ci-local   # fmt · vet · test · self-evolution · sculpt-check
    # or: bash scripts/ci-local.sh
    # Windows: powershell -File scripts/ci-local.ps1
    # also: make help

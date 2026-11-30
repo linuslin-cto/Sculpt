@@ -14,7 +14,7 @@ contact_links:
     about: Privately report vulnerabilities — do not file a public issue
   - name: Local CI
     url: https://github.com/linuslin-cto/Sculpt/blob/main/scripts/README.md
-    about: Prefer make ci-local before filing — same gates as draft Actions
+    about: Prefer make ci-local before filing — fmt · vet · test · self-evolution · sculpt-check
   - name: Method paper notes
     url: https://github.com/linuslin-cto/Sculpt/blob/main/docs/papers/README.md#sculpt--harness²
     about: Sculpt ↔ Harness² map · reading order · arXiv:2610.14224 · EN / zh notes

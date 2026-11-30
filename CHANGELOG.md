@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- FAQ/CONTRIBUTING/issue Local CI contact: sculpt-check gate
 - glossary/Status/FAQ/ROADMAP/PR: ci-local includes sculpt-check
 - Benchmarks Offline demo make check (×8) · ci-local sculpt-check gate
 - Status Local gate make check (×8) · docs hub ops
