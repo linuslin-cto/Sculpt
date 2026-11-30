@@ -418,12 +418,12 @@ Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tre
 | `core/schedule` | Namespaces · streams · domains · [Architecture](#architecture) |
 | `core/library` | Per-domain experience store · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Scores and Δ · [EVAL](docs/EVAL.md) |
-| `demo` | Deterministic adapter / proposer · [Proof](#proof) |
+| `demo` | Deterministic adapter / proposer · Offline first · [Proof](#proof) |
 | `runs/` | Local output roots (gitignored — never commit) · [API contract](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) |
 | `benchmarks/*` | jb · lab · wb · discovery · [Benchmarks](#benchmarks) |
-| `substrate` | OpenCode / Codex surfaces · [SETUP](docs/SETUP.md) |
-| `cmd/sculpt*` | CLIs · [SETUP](docs/SETUP.md) |
+| `substrate` | OpenCode / Codex surfaces (live; after Offline first) · [SETUP](docs/SETUP.md) |
+| `cmd/sculpt*` | CLIs (default `--bench demo` = Offline first) · [SETUP](docs/SETUP.md) |
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |

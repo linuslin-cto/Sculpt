@@ -1,4 +1,4 @@
-﻿Sculpt
+Sculpt
 Copyright 2025–2026 the Sculpt contributors
 
 This product includes software developed for the Sculpt project
@@ -14,4 +14,4 @@ The recursive agent harnessing method is described in:
 Upstream method code, benchmarks, and third-party runners retain their
 own licenses and are not redistributed as Sculpt's product surface.
 
-License terms: LICENSE · product docs: README.md · Related: README.md#related · Citation: CITATION.cff · paper notes: docs/papers/README.md#sculpt--harness² · reading order: docs/papers/README.md#suggested-reading-order.
+License terms: LICENSE · product docs: README.md · Offline first: SUPPORT.md#offline-first · Related: README.md#related · Citation: CITATION.cff · paper notes: docs/papers/README.md#sculpt--harness² · reading order: docs/papers/README.md#suggested-reading-order.

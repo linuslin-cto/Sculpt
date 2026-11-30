@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- EN Layout Offline first blurbs · NOTICE Offline first pointer
 - sculpt/sculpt-report/sculpt-judge Offline first CLI help · papers Discoverability sync
 - benchmarks (jobbench/lab/workbuddy/tasks) offline first godoc
 - preflight/runnerenv offline first godoc · sculpt-check Offline first UX
