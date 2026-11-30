@@ -115,7 +115,7 @@ Comparar: [fine-tuning](#por-que-não-só-fine-tuning) · prova: [Prova](#prova)
 | **Dois modos de recursão** | Paralelo (`agg`) explora · sequencial (`seq`) aprofunda · [Arquitetura](#paralelo-explora--sequencial-aprofunda) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **Orçamentos explícitos** | `R=4k` rollouts · `P=3k` sessões do improver · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
 | **Pronto para benches** | JobBench · LAB · WorkBuddy-Bench · demo offline · [Bancos](#bancos) · [EVAL](docs/EVAL.md) · [Prova](#prova) |
-| **Offline primeiro** | Prova **+100 pt** sem API keys (`make self-evolution`) · [Prova](#prova) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) |
+| **Offline primeiro** | Prova **+100 pt** sem API keys (`make self-evolution` · `make check`) · [Prova](#prova) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) |
 
 ## Arquitetura
 

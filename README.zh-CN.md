@@ -112,7 +112,7 @@
 | **双递归模式** | 并行（`agg`）更宽探索 · 串行（`seq`）更深精炼 · [架构](#并行更宽--串行更深) · [FAQ](docs/FAQ.zh-CN.md#并行和串行有何区别) |
 | **显式预算** | `R=4k` rollout · `P=3k` 改进会话 · [FAQ](docs/FAQ.zh-CN.md) · [预算恒等](docs/API_CONTRACT.zh-CN.md#预算恒等) |
 | **基准就绪** | JobBench · LAB · WorkBuddy-Bench · 离线 demo · [基准](#基准) · [EVAL](docs/EVAL.zh-CN.md) · [实证](#实证) |
-| **离线优先** | 零 API Key 证明 **+100 pt**（`make self-evolution`） · [实证](#实证) · [阅读顺序](docs/papers/README.md#suggested-reading-order) |
+| **离线优先** | 零 API Key 证明 **+100 pt**（`make self-evolution` · `make check`） · [实证](#实证) · [阅读顺序](docs/papers/README.md#suggested-reading-order) |
 
 ## 架构
 
