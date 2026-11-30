@@ -103,11 +103,11 @@ Pesos congelados — adapta el harness · [Prueba](#prueba) · [Library](docs/AP
 | Solo prompts | No | Bajo — frágil, sin memoria · [Library](docs/API_CONTRACT.md#library) |
 | **Sculpt (nivel harness)** | **No** | **Recicla evidencia en una library de dominio** · [Prueba](#prueba) · [Library](docs/API_CONTRACT.md#library) |
 
-Columna harnessing, offline: [Prueba](#prueba) · **+100 pt** sin tocar pesos.
+Columna harnessing, offline: [Prueba](#prueba) · `make self-evolution` · `make check` · **+100 pt** sin tocar pesos.
 
 ## Por qué Sculpt
 
-Comparar: [fine-tuning](#por-qué-no-solo-fine-tuning) · prueba: [Prueba](#prueba) · puntuación: [EVAL](docs/EVAL.md) · método: [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
+Comparar: [fine-tuning](#por-qué-no-solo-fine-tuning) · prueba: [Prueba](#prueba) · `make self-evolution` · `make check` · puntuación: [EVAL](docs/EVAL.md) · método: [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 | Capacidad · [Arquitectura](#arquitectura) | Por qué importa |
 |-----------|-----------------|

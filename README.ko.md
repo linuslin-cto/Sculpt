@@ -102,11 +102,11 @@
 | Prompt만 | 아니오 | 낮음 — 취약, 기억 없음 · [Library](docs/API_CONTRACT.md#library) |
 | **Sculpt 하네싱** | **아니오** | **증거를 도메인 library에 재사용** · [실증](#실증) · [Library](docs/API_CONTRACT.md#library) |
 
-하네싱 열은 오프라인으로 검증: [실증](#실증) · 가중치 없이 **+100 pt**.
+하네싱 열은 오프라인으로 검증: [실증](#실증) · `make self-evolution` · `make check` · 가중치 없이 **+100 pt**.
 
 ## 왜 Sculpt인가
 
-비교: [파인튜닝](#왜-파인튜닝만-하지-않나) · 실증: [실증](#실증) · 채점: [EVAL](docs/EVAL.md) · 방법: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+비교: [파인튜닝](#왜-파인튜닝만-하지-않나) · 실증: [실증](#실증) · `make self-evolution` · `make check` · 채점: [EVAL](docs/EVAL.md) · 방법: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 | 역량 · [아키텍처](#아키텍처) | 왜 중요한가 |
 |------|-------------|

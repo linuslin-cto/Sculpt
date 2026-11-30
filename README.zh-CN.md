@@ -100,11 +100,11 @@
 | 只改 Prompt | 否 | 低 — 但脆弱、无记忆 · [Library](docs/API_CONTRACT.zh-CN.md#library) |
 | **Sculpt 装具化** | **否** | **把证据折进领域 library 复用** · [实证](#实证) · [Library](docs/API_CONTRACT.zh-CN.md#library) |
 
-装具化一列可离线验证：[实证](#实证) · 不动权重即可 **+100 pt**。
+装具化一列可离线验证：[实证](#实证) · `make self-evolution` · `make check` · 不动权重即可 **+100 pt**。
 
 ## 为什么选 Sculpt
 
-对比路径：[微调对比](#为什么不只微调) · 离线证明：[实证](#实证) · 评分：[EVAL](docs/EVAL.zh-CN.md) · 方法：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+对比路径：[微调对比](#为什么不只微调) · 离线证明：[实证](#实证) · `make self-evolution` · `make check` · 评分：[EVAL](docs/EVAL.zh-CN.md) · 方法：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 | 能力 · [架构](#架构) | 为什么重要 |
 |------|------------|

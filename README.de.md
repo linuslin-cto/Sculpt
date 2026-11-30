@@ -103,11 +103,11 @@ Gewichte bleiben eingefroren — den Harness anpassen · [Nachweis](#nachweis) �
 | Nur Prompts | Nein | Niedrig — spröde, kein Memory · [Library](docs/API_CONTRACT.md#library) |
 | **Sculpt (Harnessing-Stufe)** | **Nein** | **Evidenz in Domain-Library wiederverwenden** · [Nachweis](#nachweis) · [Library](docs/API_CONTRACT.md#library) |
 
-Harnessing-Spalte offline: [Nachweis](#nachweis) · **+100 pt** ohne Gewichtsanpassung.
+Harnessing-Spalte offline: [Nachweis](#nachweis) · `make self-evolution` · `make check` · **+100 pt** ohne Gewichtsanpassung.
 
 ## Warum Sculpt
 
-Vergleich: [Fine-Tuning](#warum-nicht-nur-fine-tuning) · Nachweis: [Nachweis](#nachweis) · Bewertung: [EVAL](docs/EVAL.md) · Methode: [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Vergleich: [Fine-Tuning](#warum-nicht-nur-fine-tuning) · Nachweis: [Nachweis](#nachweis) · `make self-evolution` · `make check` · Bewertung: [EVAL](docs/EVAL.md) · Methode: [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 | Fähigkeit · [Architektur](#architektur) | Warum es zählt |
 |-----------|----------------|

@@ -103,11 +103,11 @@ Poids figés — adapter le harness · [Preuve](#preuve) · [Library](docs/API_C
 | Prompts seuls | Non | Faible — fragile, sans mémoire · [Library](docs/API_CONTRACT.md#library) |
 | **Sculpt (niveau harness)** | **Non** | **Recycle l'évidence dans une library de domaine** · [Preuve](#preuve) · [Library](docs/API_CONTRACT.md#library) |
 
-Colonne harnessing, offline : [Preuve](#preuve) · **+100 pt** sans toucher les poids.
+Colonne harnessing, offline : [Preuve](#preuve) · `make self-evolution` · `make check` · **+100 pt** sans toucher les poids.
 
 ## Pourquoi Sculpt
 
-Comparer : [fine-tuning](#pourquoi-pas-seulement-du-fine-tuning-) · preuve : [Preuve](#preuve) · notation : [EVAL](docs/EVAL.md) · méthode : [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
+Comparer : [fine-tuning](#pourquoi-pas-seulement-du-fine-tuning-) · preuve : [Preuve](#preuve) · `make self-evolution` · `make check` · notation : [EVAL](docs/EVAL.md) · méthode : [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
 
 | Capacité · [Architecture](#architecture) | Pourquoi ça compte |
 |----------|--------------------|

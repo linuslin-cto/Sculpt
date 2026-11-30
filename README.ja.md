@@ -102,11 +102,11 @@
 | Prompt のみ | いいえ | 低 — 脆く、記憶なし · [Library](docs/API_CONTRACT.md#library) |
 | **Sculpt ハーネス化** | **いいえ** | **証拠をドメイン library に再利用** · [実証](#実証) · [Library](docs/API_CONTRACT.md#library) |
 
-ハーネス化の列はオフラインで検証可：[実証](#実証) · 重みに触れず **+100 pt**。
+ハーネス化の列はオフラインで検証可：[実証](#実証) · `make self-evolution` · `make check` · 重みに触れず **+100 pt**。
 
 ## なぜ Sculpt か
 
-比較: [ファインチューン](#なぜファインチューンだけではないのか) · 実証: [実証](#実証) · 採点: [EVAL](docs/EVAL.md) · 手法: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
+比較: [ファインチューン](#なぜファインチューンだけではないのか) · 実証: [実証](#実証) · `make self-evolution` · `make check` · 採点: [EVAL](docs/EVAL.md) · 手法: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 | 能力 · [アーキテクチャ](#アーキテクチャ) | なぜ重要か |
 |------|------------|

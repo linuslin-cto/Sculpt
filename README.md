@@ -100,11 +100,11 @@ Weights stay frozen — adapt the harness instead · [Proof](#proof) · [Library
 | Prompt-only edits | No | Low — but brittle, no memory · [Library](docs/API_CONTRACT.md#library) |
 | **Sculpt harnessing** | **No** | **Recycle evidence into a domain library** · [Proof](#proof) · [Library](docs/API_CONTRACT.md#library) |
 
-Harnessing column, offline: [Proof](#proof) · **+100 pt** without touching weights.
+Harnessing column, offline: [Proof](#proof) · `make self-evolution` · `make check` · **+100 pt** without touching weights.
 
 ## Why teams pick Sculpt
 
-Compare approaches: [fine-tune](#why-not-just-fine-tune) · prove offline: [Proof](#proof) · scoring: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Compare approaches: [fine-tune](#why-not-just-fine-tune) · prove offline: [Proof](#proof) · `make self-evolution` · `make check` · scoring: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | Capability · [Architecture](#architecture) | Why it matters |
 |------------|----------------|
