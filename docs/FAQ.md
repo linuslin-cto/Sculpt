@@ -66,7 +66,7 @@ In-repo index: [docs/papers/README.md](papers/README.md) — start with [Suggest
 
 ## How do I cite Sculpt / Harness²?
 
-Use GitHub **Cite this repository** ([CITATION.cff](../CITATION.cff) · Offline first: `make self-evolution` · `make check` · [paper notes](papers/README.md) · [map](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order)) and the BibTeX block in the README Citation section for the method paper ([arXiv:2610.14224](https://arxiv.org/abs/2610.14224)).
+Use GitHub **Cite this repository** ([CITATION.cff](../CITATION.cff) · Offline first: `make self-evolution` · `make check` · `make help` · [paper notes](papers/README.md) · [map](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order)) and the BibTeX block in the README Citation section for the method paper ([arXiv:2610.14224](https://arxiv.org/abs/2610.14224)).
 
 ## Where should I ask for help?
 
