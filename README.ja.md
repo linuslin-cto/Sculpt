@@ -279,7 +279,7 @@ make check
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 準備完了 · オフライン優先: `make check` · [クイックスタート](#クイックスタート) |
 | JobBench / LAB / WorkBuddy アダプタ | ✅ 接続済 · オフライン後: `make check` · [ベンチマーク](#ベンチマーク) |
 | OpenCode / Codex による Live Execute | ⏳ checkout + 資格情報が必要 · オフライン後: `make check` · [SETUP](docs/SETUP.md) |
-| ローカル CI（`make ci-local` · sculpt-check · `scripts/ci-local.*`） | ✅ 準備完了 · オフライン優先: `make check` · [scripts](scripts/README.md) |
+| ローカル CI（`make ci-local` · sculpt-check · `scripts/ci-local.*`） | ✅ 準備完了 · オフライン優先: `make check` · [scripts](scripts/README.md)  · [FAQ](docs/FAQ.ja.md) |
 | Dependabot（gomod / Actions / セキュリティ更新） | ✅ 有効 · オフライン優先: `make check` · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository（`CITATION.cff`） | ✅ 準備完了 · [引用](#引用) |
 | 多言語 README + FAQ | ✅ 8 言語 · FAQ 概要 ×8 · オフライン優先: `make check` · （[i18n](docs/i18n/README.md)） |
@@ -395,8 +395,8 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | オプション · [アーキテクチャ](#アーキテクチャ) | 挙動 |
 |------------|------|
 | `--k 1` | 1 回の Propose–Probe–Compose · オフライン優先: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
-| `--k K --modes parallel` | より広い候補を探り、合成 · オフライン優先: `make self-evolution` · `make check` · [アーキテクチャ](#アーキテクチャ) |
-| `--k K --modes sequential` | `K` 連続ステップでより深く精錬 · オフライン優先: `make self-evolution` · `make check` · [アーキテクチャ](#アーキテクチャ) |
+| `--k K --modes parallel` | より広い候補を探り、合成 · オフライン優先: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ja.md) · [アーキテクチャ](#アーキテクチャ) |
+| `--k K --modes sequential` | `K` 連続ステップでより深く精錬 · オフライン優先: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ja.md) · [アーキテクチャ](#アーキテクチャ) |
 | `--substrate cx` | Codex を使用 · オフライン後: `make check` · [SETUP](docs/SETUP.md) |
 
 図 + FAQ：[アーキテクチャ · モード](#並列は広く--直列は深く) · [並列 vs 直列](docs/FAQ.md#parallel-vs-sequential)。

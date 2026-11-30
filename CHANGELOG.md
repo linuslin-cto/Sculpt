@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Status Local CI + locale `--k` modes rows → FAQ
 - FAQ ×8 + `--dry-run`/`--seed` + `make help` discoverability; locale Experiments `--modes` → FAQ (condensed; see git history since v0.1.0)
 #### Community & security
 

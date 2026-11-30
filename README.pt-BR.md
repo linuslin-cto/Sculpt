@@ -280,7 +280,7 @@ Porta local: `make ci-local` · `make self-evolution` · `make check` · [script
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Pronto · Offline primeiro: `make check` · [Início rápido](#início-rápido) |
 | Adapters JobBench / LAB / WorkBuddy | ✅ Conectado · após Offline: `make check` · [Bancos](#bancos) |
 | Live Execute via OpenCode / Codex | ⏳ Precisa de checkouts + credenciais · após Offline: `make check` · [SETUP](docs/SETUP.md) |
-| CI local (`make ci-local` · sculpt-check · `scripts/ci-local.*`) | ✅ Pronto · Offline primeiro: `make check` · [scripts](scripts/README.md) |
+| CI local (`make ci-local` · sculpt-check · `scripts/ci-local.*`) | ✅ Pronto · Offline primeiro: `make check` · [scripts](scripts/README.md)  · [FAQ](docs/FAQ.pt-BR.md) |
 | Dependabot (gomod / Actions / atualizações de segurança) | ✅ Ativo · Offline primeiro: `make check` · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Pronto · [Citação](#citação) |
 | READMEs multilíngues + FAQ | ✅ 8 idiomas · FAQ resumo ×8 · Offline primeiro: `make check` · ([i18n](docs/i18n/README.md)) |
@@ -396,8 +396,8 @@ FAQ de modos: [paralelo vs sequencial](docs/FAQ.md#parallel-vs-sequential) · Of
 | Opção · [Arquitetura](#arquitetura) | Comportamento |
 |-------|---------------|
 | `--k 1` | Um passo Propose–Probe–Compose · Offline primeiro: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
-| `--k K --modes parallel` | Explora pools mais largos, depois compõe · Offline primeiro: `make self-evolution` · `make check` · [Arquitetura](#arquitetura) |
-| `--k K --modes sequential` | Refina mais fundo em `K` passos sucessivos · Offline primeiro: `make self-evolution` · `make check` · [Arquitetura](#arquitetura) |
+| `--k K --modes parallel` | Explora pools mais largos, depois compõe · Offline primeiro: `make self-evolution` · `make check` · [FAQ](docs/FAQ.pt-BR.md) · [Arquitetura](#arquitetura) |
+| `--k K --modes sequential` | Refina mais fundo em `K` passos sucessivos · Offline primeiro: `make self-evolution` · `make check` · [FAQ](docs/FAQ.pt-BR.md) · [Arquitetura](#arquitetura) |
 | `--substrate cx` | Codex em vez de OpenCode · após Offline: `make check` · [SETUP](docs/SETUP.md) |
 
 Diagrama + FAQ: [Arquitetura · modos](#paralelo-explora--sequencial-aprofunda) · [paralelo vs sequencial](docs/FAQ.md#parallel-vs-sequential).

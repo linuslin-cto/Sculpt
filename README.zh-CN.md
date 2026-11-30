@@ -277,7 +277,7 @@ make check
 | CLI：`sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 可用 · 离线优先：`make check` · [快速开始](#快速开始) |
 | JobBench / LAB / WorkBuddy 适配器 | ✅ 已接线 · 离线后：`make check` · [基准](#基准) |
 | OpenCode / Codex 在线 Execute | ⏳ 需 checkout + 凭证 · 离线后：`make check` · [SETUP](docs/SETUP.zh-CN.md) |
-| 本地 CI（`make ci-local` · sculpt-check · `scripts/ci-local.*`） | ✅ 可用 · 离线优先：`make check` · [scripts](scripts/README.md) |
+| 本地 CI（`make ci-local` · sculpt-check · `scripts/ci-local.*`） | ✅ 可用 · 离线优先：`make check` · [scripts](scripts/README.md)  · [FAQ](docs/FAQ.zh-CN.md) |
 | Dependabot（gomod / Actions / 安全更新） | ✅ 已启用 · 离线优先：`make check` · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository（`CITATION.cff`） | ✅ 可用 · [引用](#引用) |
 | 多语言 README + FAQ | ✅ 8 种语言 · FAQ 概要 ×8 · 离线优先：`make check` · （[i18n](docs/i18n/README.md)） |
@@ -389,8 +389,8 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | 选项 · [架构](#架构) | 行为 |
 |------|------|
 | `--k 1` | 一次 Propose–Probe–Compose · 离线优先：`make self-evolution` · `make check` · [FAQ](docs/FAQ.zh-CN.md#r4k--p3k-是什么意思) |
-| `--k K --modes parallel` | 更宽的候选探测，再组合 · 离线优先：`make self-evolution` · `make check` · [架构](#架构) |
-| `--k K --modes sequential` | 连续 `K` 步更深精炼 · 离线优先：`make self-evolution` · `make check` · [架构](#架构) |
+| `--k K --modes parallel` | 更宽的候选探测，再组合 · 离线优先：`make self-evolution` · `make check` · [FAQ](docs/FAQ.zh-CN.md) · [架构](#架构) |
+| `--k K --modes sequential` | 连续 `K` 步更深精炼 · 离线优先：`make self-evolution` · `make check` · [FAQ](docs/FAQ.zh-CN.md) · [架构](#架构) |
 | `--substrate cx` | 使用 Codex · 离线后：`make check` · [SETUP](docs/SETUP.zh-CN.md) |
 
 示意图 + FAQ：[架构 · 模式](#并行更宽--串行更深) · [并行和串行](docs/FAQ.zh-CN.md#并行和串行有何区别)。

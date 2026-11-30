@@ -278,7 +278,7 @@ Local gate: `make ci-local` · `make self-evolution` · `make check` · [scripts
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready · Offline first: `make check` · [Quick start](#quick-start) |
 | JobBench / LAB / WorkBuddy adapters | ✅ Wired · after Offline: `make check` · [Benchmarks](#benchmarks) |
 | Live Execute via OpenCode / Codex | ⏳ Needs checkouts + credentials · after Offline: `make check` · [SETUP](docs/SETUP.md) |
-| Local CI (`make ci-local` · sculpt-check · `scripts/ci-local.*`) | ✅ Ready · Offline first: `make check` · [scripts](scripts/README.md) |
+| Local CI (`make ci-local` · sculpt-check · `scripts/ci-local.*`) | ✅ Ready · Offline first: `make check` · [scripts](scripts/README.md)  · [FAQ](docs/FAQ.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · Offline first: `make check` · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Ready · [Citation](#citation) |
 | Multilingual READMEs + FAQ | ✅ 8 locales · FAQ stubs ×8 · Offline first: `make check` · ([i18n](docs/i18n/README.md)) |

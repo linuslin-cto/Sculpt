@@ -279,7 +279,7 @@ make check
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 준비됨 · 오프라인 우선: `make check` · [빠른 시작](#빠른-시작) |
 | JobBench / LAB / WorkBuddy 어댑터 | ✅ 연결됨 · 오프라인 후: `make check` · [벤치마크](#벤치마크) |
 | OpenCode / Codex Live Execute | ⏳ checkout + 자격 증명 필요 · 오프라인 후: `make check` · [SETUP](docs/SETUP.md) |
-| 로컬 CI (`make ci-local` · sculpt-check · `scripts/ci-local.*`) | ✅ 준비됨 · 오프라인 우선: `make check` · [scripts](scripts/README.md) |
+| 로컬 CI (`make ci-local` · sculpt-check · `scripts/ci-local.*`) | ✅ 준비됨 · 오프라인 우선: `make check` · [scripts](scripts/README.md)  · [FAQ](docs/FAQ.ko.md) |
 | Dependabot (gomod / Actions / 보안 업데이트) | ✅ 활성 · 오프라인 우선: `make check` · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ 준비됨 · [인용](#인용) |
 | 다국어 README + FAQ | ✅ 8개 언어 · FAQ 요약 ×8 · 오프라인 우선: `make check` · ([i18n](docs/i18n/README.md)) |
@@ -395,8 +395,8 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | 옵션 · [아키텍처](#아키텍처) | 동작 |
 |------|------|
 | `--k 1` | Propose–Probe–Compose 1회 · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
-| `--k K --modes parallel` | 더 넓은 후보를 탐침한 뒤 합성 · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) |
-| `--k K --modes sequential` | `K`번 연속으로 더 깊게 정제 · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) |
+| `--k K --modes parallel` | 더 넓은 후보를 탐침한 뒤 합성 · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ko.md) · [아키텍처](#아키텍처) |
+| `--k K --modes sequential` | `K`번 연속으로 더 깊게 정제 · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ko.md) · [아키텍처](#아키텍처) |
 | `--substrate cx` | Codex 사용 · 오프라인 후: `make check` · [SETUP](docs/SETUP.md) |
 
 다이어그램 + FAQ: [아키텍처 · 모드](#병렬은-넓게--순차는-깊게) · [병렬 vs 순차](docs/FAQ.md#parallel-vs-sequential).
