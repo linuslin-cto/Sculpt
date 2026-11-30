@@ -145,7 +145,7 @@ flowchart LR
   Hstar --> OUT["산출물 + summary.json"]
 ```
 
-예산은 `--k`에 비례: **R=4k** rollouts · **P=3k** improver sessions ([API contract](docs/API_CONTRACT.md)) · 오프라인 검증: `make self-evolution` · [실증](#실증).
+예산은 `--k`에 비례: **R=4k** rollouts · **P=3k** improver sessions ([API 계약](docs/API_CONTRACT.md)) · 오프라인 검증: `make self-evolution` · [실증](#실증).
 
 ### 병렬은 넓게 · 순차는 깊게
 
@@ -276,7 +276,7 @@ make self-evolution
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 준비됨 · [빠른 시작](#빠른-시작) |
 | JobBench / LAB / WorkBuddy 어댑터 | ✅ 연결됨 · [벤치마크](#벤치마크) |
 | OpenCode / Codex Live Execute | ⏳ checkout + 자격 증명 필요 · [SETUP](docs/SETUP.md) |
-| Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ 준비됨 · [scripts](scripts/README.md) |
+| 로컬 CI (`make ci-local` · `scripts/ci-local.*`) | ✅ 준비됨 · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / 보안 업데이트) | ✅ 활성 · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ 준비됨 · [인용](#인용) |
 | 다국어 README | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
@@ -434,7 +434,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
-| [`scripts/`](scripts/README.md) | Local CI (`make ci-local` · `ci-local.sh` / `.ps1`) |
+| [`scripts/`](scripts/README.md) | 로컬 CI (`make ci-local` · `ci-local.sh` / `.ps1`) |
 | 커뮤니티 메타 |  [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub 「Cite this repository」 |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR 템플릿 · CODEOWNERS · Dependabot |
@@ -467,7 +467,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 - 오프라인 우선:  [SUPPORT · 오프라인 우선](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [읽는 순서](docs/papers/README.md#suggested-reading-order)
 - 방법 연구: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
-- 문서: [docs index](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API contract](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [Local CI](scripts/README.md)
+- 문서: [docs 색인](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API 계약](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [Local CI](scripts/README.md)
 
 ## 인용
 

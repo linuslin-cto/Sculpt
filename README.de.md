@@ -146,7 +146,7 @@ flowchart LR
   Hstar --> OUT["Deliverable + summary.json"]
 ```
 
-Budgets skalieren mit `--k`: **R=4k** Rollouts · **P=3k** Improver-Sessions ([API contract](docs/API_CONTRACT.md)) · offline prüfen mit `make self-evolution` · [Nachweis](#nachweis).
+Budgets skalieren mit `--k`: **R=4k** Rollouts · **P=3k** Improver-Sessions ([API-Vertrag](docs/API_CONTRACT.md)) · offline prüfen mit `make self-evolution` · [Nachweis](#nachweis).
 
 ### Parallel exploriert · sequenziell vertieft
 
@@ -277,7 +277,7 @@ Lokales Gate: `make ci-local` · [scripts/README](scripts/README.md) · [Offline
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Bereit · [Schnellstart](#schnellstart) |
 | JobBench- / LAB- / WorkBuddy-Adapter | ✅ Angebunden · [Messreihen](#messreihen) |
 | Live Execute via OpenCode / Codex | ⏳ Braucht Checkouts + Credentials · [SETUP](docs/SETUP.md) |
-| Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Bereit · [scripts](scripts/README.md) |
+| Lokale CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Bereit · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / Sicherheitsupdates) | ✅ Aktiv · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Bereit · [Zitation](#zitation) |
 | Mehrsprachige READMEs | ✅ 8 Locales ([i18n](docs/i18n/README.md)) |
@@ -435,7 +435,7 @@ Modulwurzel: [go.mod](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum:
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
-| [`scripts/`](scripts/README.md) | Local CI (`make ci-local` · `ci-local.sh` / `.ps1`) |
+| [`scripts/`](scripts/README.md) | Lokale CI (`make ci-local` · `ci-local.sh` / `.ps1`) |
 | Community-Meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub „Cite this repository“ |
 | [`.github/`](.github/CODEOWNERS) | Issue-/PR-Vorlagen · CODEOWNERS · Dependabot |
@@ -468,7 +468,7 @@ Methode: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · Notizen: [docs/
 - Offline-zuerst: [SUPPORT · Offline-zuerst](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order)
 - Methoden-Forschung: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
-- Docs: [docs index](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API contract](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [Local CI](scripts/README.md)
+- Docs: [Docs-Index](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API-Vertrag](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [Local CI](scripts/README.md)
 
 ## Zitation
 

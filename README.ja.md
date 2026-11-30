@@ -145,7 +145,7 @@ flowchart LR
   Hstar --> OUT["成果物 + summary.json"]
 ```
 
-予算は `--k` に比例：**R=4k** rollouts · **P=3k** improver sessions（[API contract](docs/API_CONTRACT.md)）· オフライン検証：`make self-evolution` · [実証](#実証)。
+予算は `--k` に比例：**R=4k** rollouts · **P=3k** improver sessions（[API 契約](docs/API_CONTRACT.md)）· オフライン検証：`make self-evolution` · [実証](#実証)。
 
 ### 並列は広く · 直列は深く
 
@@ -276,7 +276,7 @@ make self-evolution
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 準備完了 · [クイックスタート](#クイックスタート) |
 | JobBench / LAB / WorkBuddy アダプタ | ✅ 接続済 · [ベンチマーク](#ベンチマーク) |
 | OpenCode / Codex による Live Execute | ⏳ checkout + 資格情報が必要 · [SETUP](docs/SETUP.md) |
-| Local CI（`make ci-local` · `scripts/ci-local.*`） | ✅ 準備完了 · [scripts](scripts/README.md) |
+| ローカル CI（`make ci-local` · `scripts/ci-local.*`） | ✅ 準備完了 · [scripts](scripts/README.md) |
 | Dependabot（gomod / Actions / セキュリティ更新） | ✅ 有効 · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository（`CITATION.cff`） | ✅ 準備完了 · [引用](#引用) |
 | 多言語 README | ✅ 8 locales（[i18n](docs/i18n/README.md)） |
@@ -434,7 +434,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
-| [`scripts/`](scripts/README.md) | Local CI (`make ci-local` · `ci-local.sh` / `.ps1`) |
+| [`scripts/`](scripts/README.md) | ローカル CI (`make ci-local` · `ci-local.sh` / `.ps1`) |
 | コミュニティ関連 |  [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub「Cite this repository」 |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR テンプレート · CODEOWNERS · Dependabot |
@@ -467,7 +467,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 - オフライン優先:  [SUPPORT · オフライン優先](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [読書順](docs/papers/README.md#suggested-reading-order)
 - 手法研究: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
-- ドキュメント: [docs index](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API contract](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [Local CI](scripts/README.md)
+- ドキュメント: [docs 索引](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API 契約](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [Local CI](scripts/README.md)
 
 ## 引用
 
