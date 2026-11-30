@@ -1,4 +1,4 @@
-blank_issues_enabled: true
+﻿blank_issues_enabled: true
 contact_links:
   - name: Ask a question
     url: https://github.com/linuslin-cto/Sculpt/discussions
@@ -16,5 +16,5 @@ contact_links:
     url: https://github.com/linuslin-cto/Sculpt/blob/main/scripts/README.md
     about: Prefer make ci-local before filing — same gates as draft Actions
   - name: Method paper notes
-    url: https://github.com/linuslin-cto/Sculpt/blob/main/docs/papers/README.md
-    about: Harness² notes · arXiv:2610.14224 · in-repo EN / zh extracts
+    url: https://github.com/linuslin-cto/Sculpt/blob/main/docs/papers/README.md#sculpt--harness²
+    about: Sculpt ↔ Harness² map · reading order · arXiv:2610.14224 · EN / zh notes
