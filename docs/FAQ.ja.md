@@ -41,6 +41,9 @@ make ci-local
 ## Parallel vs sequential？
 
 `parallel` (agg) は広く探索、`sequential` (seq) は深く洗練。オフライン優先: `make self-evolution` · `make check` · `make help`。詳細: [FAQ.md](FAQ.md#parallel-vs-sequential) (EN)。
+## 方法論文のノートはどこ？
+
+リポジトリ内: [docs/papers/README.md](papers/README.md) — [読書順](papers/README.md#suggested-reading-order)（地図 → ノート → Offline 証明 → arXiv）· [Sculpt ↔ Harness²](papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)。オフライン優先: `make self-evolution` · `make check` · `make help`。
 ## Sculpt / Harness² の引用方法は？
 
 GitHub **Cite this repository**（[CITATION.cff](../CITATION.cff)）· オフライン優先: `make self-evolution` · `make check` · `make help` · [notes](papers/README.md) · [map](papers/README.md#sculpt--harness²) · [読書順](papers/README.md#suggested-reading-order)。BibTeX は README Citation · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)。

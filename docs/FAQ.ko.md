@@ -41,6 +41,9 @@ make ci-local
 ## Parallel vs sequential?
 
 `parallel` (agg)는 넓게 탐색, `sequential` (seq)는 깊게 정제. 오프라인 우선: `make self-evolution` · `make check` · `make help`. 상세: [FAQ.md](FAQ.md#parallel-vs-sequential) (EN).
+## 방법 논문 노트는 어디에 있나요?
+
+저장소 안: [docs/papers/README.md](papers/README.md) — [읽는 순서](papers/README.md#suggested-reading-order)(지도 → 노트 → Offline 증명 → arXiv) · [Sculpt ↔ Harness²](papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224). 오프라인 우선: `make self-evolution` · `make check` · `make help`.
 ## Sculpt / Harness²는 어떻게 인용하나요?
 
 GitHub **Cite this repository**([CITATION.cff](../CITATION.cff)) · 오프라인 우선: `make self-evolution` · `make check` · `make help` · [notes](papers/README.md) · [map](papers/README.md#sculpt--harness²) · [읽는 순서](papers/README.md#suggested-reading-order). BibTeX는 README Citation · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224).

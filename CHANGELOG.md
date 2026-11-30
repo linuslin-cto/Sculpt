@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
+- FAQ locale method-paper-notes sections · reading order / Offline proof.
 - FAQ locale cite sections (CITATION.cff · reading order) before ask-for-help.
 - FAQ Actions CI local-gate comments · `make help` (EN + locales).
 - FAQ ×8: section reorder · R=4k/parallel · HTML anchors; locale READMEs retarget local FAQ hashes (incl. dry-run).
