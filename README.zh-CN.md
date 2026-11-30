@@ -414,14 +414,14 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 | 路径 · [架构](#架构) | 职责 |
 |------|------|
-| `core/tree` | c1–c8 装具表面 · [架构](#架构) |
+| `core/tree` | c1–c8 装具表面 · 离线优先：`make self-evolution` · `make check` · [架构](#架构) |
 | `core/spec` | BenchSpec + 适配器缝合面 · [基准](#基准) |
-| `core/ledger` | `R=4k` / `P=3k` 预算恒等式 · [API 契约](docs/API_CONTRACT.zh-CN.md#预算恒等) |
-| `core/recursion` | 并行 + 串行 PPC · [架构](#架构) |
-| `core/selection` | 盲选 + 反思 · [API 契约](docs/API_CONTRACT.zh-CN.md#盲选择) |
+| `core/ledger` | `R=4k` / `P=3k` 预算恒等式 · 离线优先：`make self-evolution` · `make check` · [API 契约](docs/API_CONTRACT.zh-CN.md#预算恒等) |
+| `core/recursion` | 并行 + 串行 PPC · 离线优先：`make self-evolution` · `make check` · [架构](#架构) |
+| `core/selection` | 盲选 + 反思 · 离线优先：`make self-evolution` · `make check` · [API 契约](docs/API_CONTRACT.zh-CN.md#盲选择) |
 | `core/schedule` | 命名空间 · 任务流 · 领域 · [架构](#架构) |
 | `core/library` | 按领域的经验库 · 离线优先：`make self-evolution` · `make check` · [API 契约](docs/API_CONTRACT.zh-CN.md#library) |
-| `core/judge` · `eval` · `report` | 打分与 Δ · [EVAL](docs/EVAL.zh-CN.md) |
+| `core/judge` · `eval` · `report` | 打分与 Δ · 离线优先：`make self-evolution` · `make check` · [EVAL](docs/EVAL.zh-CN.md) |
 | `demo` | 确定性适配器 / 提出器 · 离线优先（`make self-evolution` · `make check`）· [实证](#实证) |
 | `runs/` | 本地输出目录（已 gitignore — 勿提交） · [API 契约](docs/API_CONTRACT.zh-CN.md#env) |
 | [`.env.example`](.env.example) | 提供商密钥 + `SCULPT_*` 模板（复制为 `.env`） · 离线后：`make check` |

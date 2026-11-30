@@ -421,14 +421,14 @@ Modulwurzel: [go.mod](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum:
 
 | Pfad · [Architektur](#architektur) | Rolle |
 |------|-------|
-| `core/tree` | c1–c8 Harness-Oberfläche · [Architektur](#architektur) |
+| `core/tree` | c1–c8 Harness-Oberfläche · Offline-zuerst: `make self-evolution` · `make check` · [Architektur](#architektur) |
 | `core/spec` | BenchSpec + Adapter-Seam · [Messreihen](#messreihen) |
-| `core/ledger` | `R=4k` / `P=3k`-Identität · [API-Vertrag](docs/API_CONTRACT.md#budget-identity) |
-| `core/recursion` | Paralleles + sequenzielles PPC · [Architektur](#architektur) |
-| `core/selection` | Blinde Wahl + Reflexion · [API-Vertrag](docs/API_CONTRACT.md#blind-selection) |
+| `core/ledger` | `R=4k` / `P=3k`-Identität · Offline-zuerst: `make self-evolution` · `make check` · [API-Vertrag](docs/API_CONTRACT.md#budget-identity) |
+| `core/recursion` | Paralleles + sequenzielles PPC · Offline-zuerst: `make self-evolution` · `make check` · [Architektur](#architektur) |
+| `core/selection` | Blinde Wahl + Reflexion · Offline-zuerst: `make self-evolution` · `make check` · [API-Vertrag](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | Namensräume · Streams · Domänen ·  [Architektur](#architektur) |
 | `core/library` | Domainweiser Erfahrungs-Store · Offline-zuerst: `make self-evolution` · `make check` · [API-Vertrag](docs/API_CONTRACT.md#library) |
-| `core/judge` · `eval` · `report` | Punktzahlen und Δ · [EVAL](docs/EVAL.md) |
+| `core/judge` · `eval` · `report` | Punktzahlen und Δ · Offline-zuerst: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) |
 | `demo` | Deterministischer Adapter / Proposer · Offline-zuerst (`make self-evolution` · `make check`) · [Nachweis](#nachweis) |
 | `runs/` | Lokale Ausgabe-Roots (gitignored — nie committen) · [API-Vertrag](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Anbieter-Keys + `SCULPT_*`-Vorlage (kopieren → `.env`) · nach Offline: `make check` |

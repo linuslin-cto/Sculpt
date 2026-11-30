@@ -421,14 +421,14 @@ Raiz do módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) · �
 
 | Caminho · [Arquitetura](#arquitetura) | Papel |
 |---------|-------|
-| `core/tree` | Superfície de harness c1–c8 · [Arquitetura](#arquitetura) |
+| `core/tree` | Superfície de harness c1–c8 · Offline primeiro: `make self-evolution` · `make check` · [Arquitetura](#arquitetura) |
 | `core/spec` | BenchSpec + seam do adapter · [Bancos](#bancos) |
-| `core/ledger` | Identidade `R=4k` / `P=3k` · [contrato da API](docs/API_CONTRACT.md#budget-identity) |
-| `core/recursion` | PPC paralelo + sequencial · [Arquitetura](#arquitetura) |
-| `core/selection` | Escolha cega + reflexão · [contrato da API](docs/API_CONTRACT.md#blind-selection) |
+| `core/ledger` | Identidade `R=4k` / `P=3k` · Offline primeiro: `make self-evolution` · `make check` · [contrato da API](docs/API_CONTRACT.md#budget-identity) |
+| `core/recursion` | PPC paralelo + sequencial · Offline primeiro: `make self-evolution` · `make check` · [Arquitetura](#arquitetura) |
+| `core/selection` | Escolha cega + reflexão · Offline primeiro: `make self-evolution` · `make check` · [contrato da API](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | Espaços de nomes · streams · domínios ·  [Arquitetura](#arquitetura) |
 | `core/library` | Armazém de experiência por domínio · Offline primeiro: `make self-evolution` · `make check` · [contrato da API](docs/API_CONTRACT.md#library) |
-| `core/judge` · `eval` · `report` | Pontuações e Δ · [EVAL](docs/EVAL.md) |
+| `core/judge` · `eval` · `report` | Pontuações e Δ · Offline primeiro: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) |
 | `demo` | Adapter / proposer determinístico · Offline primeiro (`make self-evolution` · `make check`) · [Prova](#prova) |
 | `runs/` | Raízes de saída local (gitignored — nunca faça commit) · [contrato da API](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Chaves de provedor + modelo `SCULPT_*` (copiar → `.env`) · após Offline: `make check` |

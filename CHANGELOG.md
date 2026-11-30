@@ -11,16 +11,11 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
-- Flags/Layout dry-run·substrate·k1·library·env Offline tips (×8)
-- CLI map + live benches Offline make check (×8)
-- Contributing Before-PR make check (×8); API Library/Env/Resume Offline tips
-- Architecture/E2E Offline make check intros (×8)
-- Headline results Offline make check (×8)
-- Fine-tune/Why-teams · Status/judge · Benchmarks/Experiments Offline make check (×8)
-- Contents · Mermaid captions · Proof/hero/install/E2E Offline mesh (×8)
-- Package-map / Layout / ROADMAP·SUPPORT · FAQ/CONTRIBUTING · Citation/License/Disclaimer
-- Locale Layout/zero-key/Proof/Status · core godocs · ci-local sculpt-check gate
-- Prior Offline first / make check / Layout / locale discoverability pass (condensed; see git history since v0.1.0)
+- Layout core/* + FAQ R=4k Offline tips; flags/CLI/benches Offline mesh (×8)
+- Architecture/E2E · Headline · fine-tune/Why-teams · Status/judge Offline (×8)
+- Contents · Mermaid · Proof/hero/install · Before-PR/API Library·Env·Resume Offline
+- Package-map / ROADMAP·SUPPORT · FAQ/CONTRIBUTING · Citation/License/Disclaimer
+- Prior Offline first / make check / locale discoverability pass (condensed; see git history since v0.1.0)
 
 
 #### Community & security

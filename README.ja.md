@@ -420,14 +420,14 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 | パス · [アーキテクチャ](#アーキテクチャ) | 役割 |
 |------|------|
-| `core/tree` | c1–c8 ハーネス面 · [アーキテクチャ](#アーキテクチャ) |
+| `core/tree` | c1–c8 ハーネス面 · オフライン優先: `make self-evolution` · `make check` · [アーキテクチャ](#アーキテクチャ) |
 | `core/spec` | BenchSpec + アダプタシーム · [ベンチマーク](#ベンチマーク) |
-| `core/ledger` | `R=4k` / `P=3k` 恒等式 · [API 契約](docs/API_CONTRACT.md#budget-identity) |
-| `core/recursion` | 並列 + 直列 PPC · [アーキテクチャ](#アーキテクチャ) |
-| `core/selection` | 盲目選択 + 反省 · [API 契約](docs/API_CONTRACT.md#blind-selection) |
+| `core/ledger` | `R=4k` / `P=3k` 恒等式 · オフライン優先: `make self-evolution` · `make check` · [API 契約](docs/API_CONTRACT.md#budget-identity) |
+| `core/recursion` | 並列 + 直列 PPC · オフライン優先: `make self-evolution` · `make check` · [アーキテクチャ](#アーキテクチャ) |
+| `core/selection` | 盲目選択 + 反省 · オフライン優先: `make self-evolution` · `make check` · [API 契約](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | 名前空間 · ストリーム · ドメイン · [アーキテクチャ](#アーキテクチャ) |
 | `core/library` | ドメイン別経験ストア · オフライン優先: `make self-evolution` · `make check` · [API 契約](docs/API_CONTRACT.md#library) |
-| `core/judge` · `eval` · `report` | スコアと Δ · [EVAL](docs/EVAL.md) |
+| `core/judge` · `eval` · `report` | スコアと Δ · オフライン優先: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) |
 | `demo` | 決定的アダプタ / proposer · オフライン優先（`make self-evolution` · `make check`）· [実証](#実証) |
 | `runs/` | ローカル出力ルート（gitignored — コミット禁止） · [API 契約](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | プロバイダーキー + `SCULPT_*` 雛形（コピー → `.env`） · オフライン後: `make check` |

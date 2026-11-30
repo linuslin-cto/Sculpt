@@ -421,14 +421,14 @@ Racine du module : [go.mod](go.mod) · contrats : [API](docs/API_CONTRACT.md) ·
 
 | Chemin · [Architecture](#architecture) | Rôle |
 |--------|------|
-| `core/tree` | Surface harness c1–c8 · [Architecture](#architecture) |
+| `core/tree` | Surface harness c1–c8 · Offline d'abord : `make self-evolution` · `make check` · [Architecture](#architecture) |
 | `core/spec` | BenchSpec + seam adapter · [Bancs](#bancs) |
-| `core/ledger` | Identité `R=4k` / `P=3k` · [contrat API](docs/API_CONTRACT.md#budget-identity) |
-| `core/recursion` | PPC parallèle + séquentielle · [Architecture](#architecture) |
-| `core/selection` | Choix aveugle + réflexion · [contrat API](docs/API_CONTRACT.md#blind-selection) |
+| `core/ledger` | Identité `R=4k` / `P=3k` · Offline d'abord : `make self-evolution` · `make check` · [contrat API](docs/API_CONTRACT.md#budget-identity) |
+| `core/recursion` | PPC parallèle + séquentielle · Offline d'abord : `make self-evolution` · `make check` · [Architecture](#architecture) |
+| `core/selection` | Choix aveugle + réflexion · Offline d'abord : `make self-evolution` · `make check` · [contrat API](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | Espaces de noms · flux · domaines ·  [Architecture](#architecture) |
 | `core/library` | Magasin d'expérience par domaine · Offline d'abord : `make self-evolution` · `make check` · [contrat API](docs/API_CONTRACT.md#library) |
-| `core/judge` · `eval` · `report` | Notes et Δ · [EVAL](docs/EVAL.md) |
+| `core/judge` · `eval` · `report` | Notes et Δ · Offline d'abord : `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) |
 | `demo` | Adapter / proposer déterministe · Offline d'abord (`make self-evolution` · `make check`) · [Preuve](#preuve) |
 | `runs/` | Racines de sortie locales (gitignored — jamais commit) · [contrat API](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Clés fournisseur + modèle `SCULPT_*` (copier → `.env`) · après Offline : `make check` |

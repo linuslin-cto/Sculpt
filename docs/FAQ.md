@@ -27,7 +27,7 @@ It is **not** at the repo root. The offline demo materializes it under each run�
 
 ## What does `R=4k` / `P=3k` mean?
 
-Budgets scale with `--k`: roughly **4k** rollouts and **3k** improver sessions for recursion depth `k`. Use `--k 1` for a single Propose–Probe–Compose step.
+Budgets scale with `--k`: roughly **4k** rollouts and **3k** improver sessions for recursion depth `k`. Use `--k 1` for a single Propose–Probe–Compose step. Offline first: `make self-evolution` · `make check`.
 See the Architecture budget line and Mermaid pipeline in [README](../README.md#architecture) · [API contract](API_CONTRACT.md).
 
 ## Parallel vs sequential?

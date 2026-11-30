@@ -415,14 +415,14 @@ Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tre
 
 | Path · [Architecture](#architecture) | Role |
 |------|------|
-| `core/tree` | c1–c8 harness surface · [Architecture](#architecture) |
+| `core/tree` | c1–c8 harness surface · Offline first: `make self-evolution` · `make check` · [Architecture](#architecture) |
 | `core/spec` | BenchSpec + adapter seam · [Benchmarks](#benchmarks) |
-| `core/ledger` | `R=4k` / `P=3k` identity · [API contract](docs/API_CONTRACT.md#budget-identity) |
-| `core/recursion` | parallel + sequential PPC · [Architecture](#architecture) |
-| `core/selection` | Blind choice + reflection · [API contract](docs/API_CONTRACT.md#blind-selection) |
+| `core/ledger` | `R=4k` / `P=3k` identity · Offline first: `make self-evolution` · `make check` · [API contract](docs/API_CONTRACT.md#budget-identity) |
+| `core/recursion` | parallel + sequential PPC · Offline first: `make self-evolution` · `make check` · [Architecture](#architecture) |
+| `core/selection` | Blind choice + reflection · Offline first: `make self-evolution` · `make check` · [API contract](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | Namespaces · streams · domains · [Architecture](#architecture) |
 | `core/library` | Per-domain experience store · Offline first: `make self-evolution` · `make check` · [API contract](docs/API_CONTRACT.md#library) |
-| `core/judge` · `eval` · `report` | Scores and Δ · [EVAL](docs/EVAL.md) |
+| `core/judge` · `eval` · `report` | Scores and Δ · Offline first: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) |
 | `demo` | Deterministic adapter / proposer · Offline first (`make self-evolution` · `make check`) · [Proof](#proof) |
 | `runs/` | Local output roots (gitignored — never commit) · [API contract](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) · after Offline: `make check` |
