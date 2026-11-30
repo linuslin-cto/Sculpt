@@ -120,7 +120,7 @@
 
 ## アーキテクチャ
 
-契約: [API](docs/API_CONTRACT.md) · パッケージ: [レイアウト](#レイアウト) · オフライン優先: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ja.md) · 流れ: [エンドツーエンド・パイプライン](#エンドツーエンドパイプライン) · 手法: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
+契約: [API](docs/API_CONTRACT.md) · パッケージ: [レイアウト](#レイアウト) · オフライン優先: `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.ja.md) · 流れ: [エンドツーエンド・パイプライン](#エンドツーエンドパイプライン) · 手法: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 ### エンドツーエンド・パイプライン
 
@@ -390,11 +390,11 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## 実験
 
-モード FAQ: [並列 vs 直列](docs/FAQ.ja.md#parallel-vs-sequential) · オフライン優先: `make self-evolution` · `make check` · [アーキテクチャ](#アーキテクチャ) · 図: [並列は広く · 直列は深く](#並列は広く--直列は深く) · [papers](docs/papers/README.md#sculpt--harness²)。
+モード FAQ: [並列 vs 直列](docs/FAQ.ja.md#parallel-vs-sequential) · オフライン優先: `make self-evolution` · `make check` · `make help` · [アーキテクチャ](#アーキテクチャ) · 図: [並列は広く · 直列は深く](#並列は広く--直列は深く) · [papers](docs/papers/README.md#sculpt--harness²)。
 
 | オプション · [アーキテクチャ](#アーキテクチャ) | 挙動 |
 |------------|------|
-| `--k 1` | 1 回の Propose–Probe–Compose · オフライン優先: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ja.md#what-does-r4k--p3k-mean) |
+| `--k 1` | 1 回の Propose–Probe–Compose · オフライン優先: `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.ja.md#what-does-r4k--p3k-mean) |
 | `--k K --modes parallel` | より広い候補を探り、合成 · オフライン優先: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ja.md) · [アーキテクチャ](#アーキテクチャ) |
 | `--k K --modes sequential` | `K` 連続ステップでより深く精錬 · オフライン優先: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ja.md) · [アーキテクチャ](#アーキテクチャ) |
 | `--substrate cx` | Codex を使用 · オフライン後: `make check` · [SETUP](docs/SETUP.md) |

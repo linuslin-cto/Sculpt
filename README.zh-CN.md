@@ -118,11 +118,11 @@
 
 ## 架构
 
-约定：[API](docs/API_CONTRACT.zh-CN.md) · 包树：[布局](#布局) · 离线优先：`make self-evolution` · `make check` · [FAQ](docs/FAQ.zh-CN.md) · 流程：[端到端流水线](#端到端流水线) · 方法：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+约定：[API](docs/API_CONTRACT.zh-CN.md) · 包树：[布局](#布局) · 离线优先：`make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.zh-CN.md) · 流程：[端到端流水线](#端到端流水线) · 方法：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 ### 端到端流水线
 
-Propose→Probe→Compose 流程：[架构](#架构) · 离线优先：`make self-evolution` · `make check` · 契约：[API](docs/API_CONTRACT.md) · 方法对照：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+Propose→Probe→Compose 流程：[架构](#架构) · 离线优先：`make self-evolution` · `make check` · `make help` · 契约：[API](docs/API_CONTRACT.md) · 方法对照：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 ```mermaid
 flowchart LR
@@ -384,11 +384,11 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 实验
 
-模式 FAQ：[并行和串行](docs/FAQ.zh-CN.md#并行和串行有何区别) · 离线优先：`make self-evolution` · `make check` · [架构](#架构) · 图示：[并行更宽 · 串行更深](#并行更宽--串行更深) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+模式 FAQ：[并行和串行](docs/FAQ.zh-CN.md#并行和串行有何区别) · 离线优先：`make self-evolution` · `make check` · `make help` · [架构](#架构) · 图示：[并行更宽 · 串行更深](#并行更宽--串行更深) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 | 选项 · [架构](#架构) | 行为 |
 |------|------|
-| `--k 1` | 一次 Propose–Probe–Compose · 离线优先：`make self-evolution` · `make check` · [FAQ](docs/FAQ.zh-CN.md#r4k--p3k-是什么意思) |
+| `--k 1` | 一次 Propose–Probe–Compose · 离线优先：`make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.zh-CN.md#r4k--p3k-是什么意思) |
 | `--k K --modes parallel` | 更宽的候选探测，再组合 · 离线优先：`make self-evolution` · `make check` · [FAQ](docs/FAQ.zh-CN.md) · [架构](#架构) |
 | `--k K --modes sequential` | 连续 `K` 步更深精炼 · 离线优先：`make self-evolution` · `make check` · [FAQ](docs/FAQ.zh-CN.md) · [架构](#架构) |
 | `--substrate cx` | 使用 Codex · 离线后：`make check` · [SETUP](docs/SETUP.zh-CN.md) |

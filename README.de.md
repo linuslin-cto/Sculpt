@@ -121,7 +121,7 @@ Vergleich: [Fine-Tuning](#warum-nicht-nur-fine-tuning) · Nachweis: [Nachweis](#
 
 ## Architektur
 
-Verträge: [API](docs/API_CONTRACT.md) · Paketbaum: [Struktur](#struktur) · Offline-zuerst: `make self-evolution` · `make check` · [FAQ](docs/FAQ.de.md) · Ablauf: [End-to-end-Pipeline](#end-to-end-pipeline) · Methode: [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Verträge: [API](docs/API_CONTRACT.md) · Paketbaum: [Struktur](#struktur) · Offline-zuerst: `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.de.md) · Ablauf: [End-to-end-Pipeline](#end-to-end-pipeline) · Methode: [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 ### End-to-end-Pipeline
 
@@ -391,7 +391,7 @@ Judge und Report müssen denselben Bench, Substrate, `--k`, Modes und Seed wiede
 
 ## Experimente
 
-Modi-FAQ: [parallel vs sequenziell](docs/FAQ.de.md#parallel-vs-sequential) · Offline-zuerst: `make self-evolution` · `make check` · [Architektur](#architektur) · Diagramm: [Parallel exploriert](#parallel-exploriert--sequenziell-vertieft) · [papers](docs/papers/README.md#sculpt--harness²).
+Modi-FAQ: [parallel vs sequenziell](docs/FAQ.de.md#parallel-vs-sequential) · Offline-zuerst: `make self-evolution` · `make check` · `make help` · [Architektur](#architektur) · Diagramm: [Parallel exploriert](#parallel-exploriert--sequenziell-vertieft) · [papers](docs/papers/README.md#sculpt--harness²).
 
 | Option · [Architektur](#architektur) | Verhalten |
 |--------|-----------|

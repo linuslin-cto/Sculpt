@@ -121,7 +121,7 @@ Comparer : [fine-tuning](#pourquoi-pas-seulement-du-fine-tuning-) · preuve : [P
 
 ## Architecture
 
-Contrats : [API](docs/API_CONTRACT.md) · arbre : [Structure](#structure) · Offline d'abord : `make self-evolution` · `make check` · [FAQ](docs/FAQ.fr.md) · flux : [Pipeline de bout en bout](#pipeline-de-bout-en-bout) · méthode : [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
+Contrats : [API](docs/API_CONTRACT.md) · arbre : [Structure](#structure) · Offline d'abord : `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.fr.md) · flux : [Pipeline de bout en bout](#pipeline-de-bout-en-bout) · méthode : [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
 
 ### Pipeline de bout en bout
 
@@ -391,7 +391,7 @@ Judge et report doivent réutiliser le même bench, substrate, `--k`, modes et s
 
 ## Expériences
 
-FAQ modes : [parallèle vs séquentiel](docs/FAQ.fr.md#parallel-vs-sequential) · Offline d'abord : `make self-evolution` · `make check` · [Architecture](#architecture) · schéma : [Le parallèle explore](#le-parallèle-explore--le-séquentiel-approfondit) · [papers](docs/papers/README.md#sculpt--harness²).
+FAQ modes : [parallèle vs séquentiel](docs/FAQ.fr.md#parallel-vs-sequential) · Offline d'abord : `make self-evolution` · `make check` · `make help` · [Architecture](#architecture) · schéma : [Le parallèle explore](#le-parallèle-explore--le-séquentiel-approfondit) · [papers](docs/papers/README.md#sculpt--harness²).
 
 | Option · [Architecture](#architecture) | Comportement |
 |--------|--------------|

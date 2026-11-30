@@ -118,7 +118,7 @@ Compare approaches: [fine-tune](#why-not-just-fine-tune) · prove offline: [Proo
 
 ## Architecture
 
-Contracts: [API](docs/API_CONTRACT.md) · package tree: [Layout](#layout) · Offline first: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md) · flow: [End-to-end pipeline](#end-to-end-pipeline) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Contracts: [API](docs/API_CONTRACT.md) · package tree: [Layout](#layout) · Offline first: `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.md) · flow: [End-to-end pipeline](#end-to-end-pipeline) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ### End-to-end pipeline
 
@@ -385,7 +385,7 @@ Judge and report must reuse the same bench, substrate, `--k`, modes, and seed ·
 
 ## Experiments
 
-Modes FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · Offline first: `make self-evolution` · `make check` · [Architecture](#architecture) · diagram: [Parallel explores](#parallel-explores--sequential-deepens) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Modes FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · Offline first: `make self-evolution` · `make check` · `make help` · [Architecture](#architecture) · diagram: [Parallel explores](#parallel-explores--sequential-deepens) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | Option · [Architecture](#architecture) | Behavior |
 |--------|----------|

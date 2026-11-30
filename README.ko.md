@@ -120,11 +120,11 @@
 
 ## 아키텍처
 
-계약: [API](docs/API_CONTRACT.md) · 패키지 트리: [레이아웃](#레이아웃) · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ko.md) · 흐름: [엔드투엔드 파이프라인](#엔드투엔드-파이프라인) · 방법: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+계약: [API](docs/API_CONTRACT.md) · 패키지 트리: [레이아웃](#레이아웃) · 오프라인 우선: `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.ko.md) · 흐름: [엔드투엔드 파이프라인](#엔드투엔드-파이프라인) · 방법: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 ### 엔드투엔드 파이프라인
 
-Propose→Probe→Compose 흐름: [아키텍처](#아키텍처) · 오프라인 우선: `make self-evolution` · `make check` · 계약: [API](docs/API_CONTRACT.md) · 방법 맵: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+Propose→Probe→Compose 흐름: [아키텍처](#아키텍처) · 오프라인 우선: `make self-evolution` · `make check` · `make help` · 계약: [API](docs/API_CONTRACT.md) · 방법 맵: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart LR
@@ -390,11 +390,11 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 실험
 
-모드 FAQ: [병렬 vs 순차](docs/FAQ.ko.md#parallel-vs-sequential) · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) · 다이어그램: [병렬은 넓게 · 순차는 깊게](#병렬은-넓게--순차는-깊게) · [papers](docs/papers/README.md#sculpt--harness²).
+모드 FAQ: [병렬 vs 순차](docs/FAQ.ko.md#parallel-vs-sequential) · 오프라인 우선: `make self-evolution` · `make check` · `make help` · [아키텍처](#아키텍처) · 다이어그램: [병렬은 넓게 · 순차는 깊게](#병렬은-넓게--순차는-깊게) · [papers](docs/papers/README.md#sculpt--harness²).
 
 | 옵션 · [아키텍처](#아키텍처) | 동작 |
 |------|------|
-| `--k 1` | Propose–Probe–Compose 1회 · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ko.md#what-does-r4k--p3k-mean) |
+| `--k 1` | Propose–Probe–Compose 1회 · 오프라인 우선: `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.ko.md#what-does-r4k--p3k-mean) |
 | `--k K --modes parallel` | 더 넓은 후보를 탐침한 뒤 합성 · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ko.md) · [아키텍처](#아키텍처) |
 | `--k K --modes sequential` | `K`번 연속으로 더 깊게 정제 · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ko.md) · [아키텍처](#아키텍처) |
 | `--substrate cx` | Codex 사용 · 오프라인 후: `make check` · [SETUP](docs/SETUP.md) |
