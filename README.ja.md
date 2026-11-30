@@ -384,7 +384,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `--substrate oc \| cx` | OpenCode または Codex · オフライン後: `make check` · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | ドメイン制限 · オフライン優先: `make self-evolution` · `make check` · [アーキテクチャ](#アーキテクチャ) |
 | `--max-tasks N` | ドメインあたり上限 · オフライン優先: `make self-evolution` · `make check` · [アーキテクチャ](#アーキテクチャ) |
-| `--dry-run` | ストリームプレビューのみ · オフライン優先: `make self-evolution` · `make check` · [SETUP](docs/SETUP.md) |
+| `--dry-run` | ストリームプレビューのみ · オフライン優先: `make self-evolution` · `make check` · [SETUP](docs/SETUP.md) · [FAQ](docs/FAQ.ja.md) |
 
 judge / report は同じ bench、substrate、`--k`、modes、seed を再利用してください · オフライン優先: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md)。
 

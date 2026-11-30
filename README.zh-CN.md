@@ -378,7 +378,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `--substrate oc \| cx` | OpenCode 或 Codex · 离线后：`make check` · [SETUP](docs/SETUP.zh-CN.md) |
 | `--only-domains …` | 限制领域 · 离线优先：`make self-evolution` · `make check` · [架构](#架构) |
 | `--max-tasks N` | 每领域上限 · 离线优先：`make self-evolution` · `make check` · [架构](#架构) |
-| `--dry-run` | 仅预览任务流 · 离线优先：`make self-evolution` · `make check` · [SETUP](docs/SETUP.zh-CN.md) |
+| `--dry-run` | 仅预览任务流 · 离线优先：`make self-evolution` · `make check` · [SETUP](docs/SETUP.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md) |
 
 评判与报告必须复用同一 bench、substrate、`--k`、modes 与 seed · 离线优先：`make self-evolution` · `make check` · [EVAL](docs/EVAL.zh-CN.md)。
 

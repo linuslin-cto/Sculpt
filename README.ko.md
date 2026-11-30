@@ -384,7 +384,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `--substrate oc \| cx` | OpenCode 또는 Codex · 오프라인 후: `make check` · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | 도메인 제한 · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) |
 | `--max-tasks N` | 도메인당 상한 · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) |
-| `--dry-run` | 스트림 미리보기만 · 오프라인 우선: `make self-evolution` · `make check` · [SETUP](docs/SETUP.md) |
+| `--dry-run` | 스트림 미리보기만 · 오프라인 우선: `make self-evolution` · `make check` · [SETUP](docs/SETUP.md) · [FAQ](docs/FAQ.ko.md) |
 
 judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용해야 합니다 · 오프라인 우선: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md).
 

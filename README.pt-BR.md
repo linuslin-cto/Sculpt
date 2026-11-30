@@ -385,7 +385,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `--substrate oc \| cx` | OpenCode ou Codex · após Offline: `make check` · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | Restringir domínios · Offline primeiro: `make self-evolution` · `make check` · [Arquitetura](#arquitetura) |
 | `--max-tasks N` | Teto por domínio · Offline primeiro: `make self-evolution` · `make check` · [Arquitetura](#arquitetura) |
-| `--dry-run` | Só prévia do stream · Offline primeiro: `make self-evolution` · `make check` · [SETUP](docs/SETUP.md) |
+| `--dry-run` | Só prévia do stream · Offline primeiro: `make self-evolution` · `make check` · [SETUP](docs/SETUP.md) · [FAQ](docs/FAQ.pt-BR.md) |
 
 Judge e report devem reutilizar o mesmo bench, substrate, `--k`, modes e seed · Offline primeiro: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md).
 
