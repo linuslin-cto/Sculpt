@@ -1,4 +1,4 @@
-# FAQ (Français) — aperçu
+# FAQ (Français) — aperçu · anchors: dry-run / R=4k / parallel / paper-notes / cite
 
 Reponses completes (EN) : [FAQ.md](FAQ.md) · 中文 : [FAQ.zh-CN.md](FAQ.zh-CN.md) · Deutsch : [FAQ.de.md](FAQ.de.md) · Espanol : [FAQ.es.md](FAQ.es.md) · 日本語 : [FAQ.ja.md](FAQ.ja.md) · 한국어 : [FAQ.ko.md](FAQ.ko.md) · pt-BR : [FAQ.pt-BR.md](FAQ.pt-BR.md) · Hub : [docs/README.md](README.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order).
 
