@@ -4,7 +4,7 @@
 // Package eval compares base-harness and refined-harness grades the way the
 // upstream experiment guide describes: judge selections into judged.json,
 // judge reference executions into base_judged.json, then report the delta.
-// Offline first: make self-evolution · make check asserts a +100 pt delta without API keys.
+// Offline first: make self-evolution · make check asserts a +100 pt delta without API keys. See docs/FAQ.md.
 package eval
 
 import (

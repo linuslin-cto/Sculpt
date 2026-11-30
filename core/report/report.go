@@ -2,7 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package report turns judged selections into the figures each benchmark reports.
-// Offline first self-evolution (`make self-evolution` · `make check`) prints the same figures without live keys.
+// Offline first self-evolution (`make self-evolution` · `make check`) prints the same figures without live keys. See docs/FAQ.md.
 // Ungraded rows are excluded from the denominator rather than counted as failures.
 package report
 

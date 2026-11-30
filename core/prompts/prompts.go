@@ -2,7 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package prompts builds Propose–Probe–Compose mission text.
-// Offline first demos exercise these prompts via make self-evolution · make check.
+// Offline first demos exercise these prompts via make self-evolution · make check. See docs/FAQ.md.
 // PPC text used Offline first by the deterministic demo improver path.
 package prompts
 
