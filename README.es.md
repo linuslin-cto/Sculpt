@@ -281,7 +281,7 @@ Gate local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline f
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Ready · [Cita](#cita) |
 | READMEs multilingües | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
-| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
+| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · [map](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | Mermaid de arquitectura (×4) | ✅ PPC · modes · packages · c1–c8 · [Arquitectura](#arquitectura) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · política de seguridad | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
@@ -463,7 +463,7 @@ Status lo registra como **READMEs multilingües · 8 locales** · **Mermaid de a
 
 ## Relacionado
 
-Método: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notas: [docs/papers](docs/papers/README.md) · docs: [docs/README.md](docs/README.md) · plan: [ROADMAP](docs/ROADMAP.md).
+Método: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notas: [docs/papers](docs/papers/README.md) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · docs: [docs/README.md](docs/README.md) · plan: [ROADMAP](docs/ROADMAP.md).
 
 - Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local`
 - Investigación del método: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
@@ -472,7 +472,7 @@ Método: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notas: [docs/pa
 
 ## Cita
 
-Legible por máquina: [CITATION.cff](CITATION.cff) · notas: [docs/papers](docs/papers/README.md) · tags: [RELEASING](docs/RELEASING.md).
+Legible por máquina: [CITATION.cff](CITATION.cff) · notas: [docs/papers](docs/papers/README.md) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · tags: [RELEASING](docs/RELEASING.md).
 
 Notas del paper: [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
 GitHub “Cite this repository” usa [CITATION.cff](CITATION.cff).

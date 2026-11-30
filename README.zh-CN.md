@@ -278,7 +278,7 @@ make self-evolution
 | Dependabot（gomod / Actions / security updates） | ✅ 已启用 · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository（`CITATION.cff`） | ✅ 可用 · [引用](#引用) |
 | 多语言 README | ✅ 8 种语言（[i18n](docs/i18n/README.md)） |
-| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
+| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · [map](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | 架构 Mermaid（×4） | ✅ PPC · modes · packages · c1–c8 · [架构](#架构) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · 安全策略 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
@@ -456,7 +456,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 相关链接
 
-方法：[arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · 笔记：[docs/papers](docs/papers/README.md) · 文档入口：[docs/README.md](docs/README.md) · 规划：[ROADMAP](docs/ROADMAP.md)。
+方法：[arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · 笔记：[docs/papers](docs/papers/README.md) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · 文档入口：[docs/README.md](docs/README.md) · 规划：[ROADMAP](docs/ROADMAP.md)。
 
 - 离线优先：[SUPPORT · 离线优先](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local`
 - 方法研究：[Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
@@ -466,7 +466,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 引用
 
-机器可读：[CITATION.cff](CITATION.cff) · 笔记：[docs/papers](docs/papers/README.md) · 发版：[RELEASING](docs/RELEASING.md)。
+机器可读：[CITATION.cff](CITATION.cff) · 笔记：[docs/papers](docs/papers/README.md) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · 发版：[RELEASING](docs/RELEASING.md)。
 
 仓库内论文笔记：[英文 Markdown](docs/papers/2610.14224_en.md) · [中文整理](docs/papers/Harness2_zh-CN.md)。
 GitHub「Cite this repository」见 [CITATION.cff](CITATION.cff)。

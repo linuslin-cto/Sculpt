@@ -12,7 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
-- .env/go.mod/FAQ/RELEASING → reading order`r`n- SETUP/bug/CODEOWNERS → reading order`r`n- EVAL/PR/feature/Makefile → reading order`r`n- .env/go.mod/FAQ/RELEASING → reading order`r`n- SETUP/bug/CODEOWNERS → reading order`r`n- EVAL/PR/feature/Makefile → reading order`r`n- SUPPORT/SECURITY/MAINTAINERS/scripts/i18n → reading order`r`n- Package-map Offline tip + Disclaimer → map (×8) · API Related reading-order · dependabot papers tip
+- Related/Citation + editorconfig/gitattributes → reading order`r`n- .env/go.mod/FAQ/RELEASING → reading order`r`n- SETUP/bug/CODEOWNERS → reading order`r`n- EVAL/PR/feature/Makefile → reading order`r`n- Related/Citation + editorconfig/gitattributes → reading order`r`n- .env/go.mod/FAQ/RELEASING → reading order`r`n- SETUP/bug/CODEOWNERS → reading order`r`n- EVAL/PR/feature/Makefile → reading order`r`n- SUPPORT/SECURITY/MAINTAINERS/scripts/i18n → reading order`r`n- Package-map Offline tip + Disclaimer → map (×8) · API Related reading-order · dependabot papers tip
 - docs/papers Sculpt ↔ Harness² map + Suggested reading order · deep-links across READMEs/ops · dedupe Contents papers+map · Offline/CI map rows · fix Status Method paper notes row · E2E/c1–c8 captions · glossary paper notes
 - Contributing / License / SUPPORT Offline · papers discoverability
 - Why-teams / Benchmarks / Experiments / Community / Quick start · Status papers row · SUPPORT / feature template

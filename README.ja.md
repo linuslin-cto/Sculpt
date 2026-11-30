@@ -280,7 +280,7 @@ make self-evolution
 | Dependabot（gomod / Actions / security updates） | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository（`CITATION.cff`） | ✅ Ready · [引用](#引用) |
 | 多言語 README | ✅ 8 locales（[i18n](docs/i18n/README.md)） |
-| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
+| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · [map](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | アーキテクチャ Mermaid（×4） | ✅ PPC · modes · packages · c1–c8 · [アーキテクチャ](#アーキテクチャ) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · セキュリティ方針 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
@@ -462,7 +462,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## 関連
 
-手法: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · ノート: [docs/papers](docs/papers/README.md) · docs: [docs/README.md](docs/README.md) · 計画: [ROADMAP](docs/ROADMAP.md)。
+手法: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · ノート: [docs/papers](docs/papers/README.md) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · docs: [docs/README.md](docs/README.md) · 計画: [ROADMAP](docs/ROADMAP.md)。
 
 - Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local`
 - 手法研究: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
@@ -471,7 +471,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## 引用
 
-機械可読: [CITATION.cff](CITATION.cff) · ノート: [docs/papers](docs/papers/README.md) · タグ: [RELEASING](docs/RELEASING.md)。
+機械可読: [CITATION.cff](CITATION.cff) · ノート: [docs/papers](docs/papers/README.md) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · タグ: [RELEASING](docs/RELEASING.md)。
 
 論文ノート：[English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md)。
 GitHub「Cite this repository」は [CITATION.cff](CITATION.cff)。
