@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Benchmarks Offline demo make check (×8) · ci-local sculpt-check gate
 - Status Local gate make check (×8) · docs hub ops
 - Install Offline first intros (×8) · papers header make check
 - Makefile Offline first header/help · demo/check target notes

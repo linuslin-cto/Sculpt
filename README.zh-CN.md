@@ -358,7 +358,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 | 基准 · [EVAL](docs/EVAL.zh-CN.md) | 别名 | 侧重 |
 |------|------|------|
-| 离线 demo | `demo` | 确定性账本 / PPC · `make self-evolution` · [实证](#实证) · [离线优先](SUPPORT.md#offline-first) |
+| 离线 demo | `demo` | 确定性账本 / PPC · `make self-evolution` · `make check` · [实证](#实证) · [离线优先](SUPPORT.md#offline-first) |
 | JobBench | `jb` | 专业工作 · [SETUP](docs/SETUP.zh-CN.md) · [EVAL](docs/EVAL.zh-CN.md) |
 | LAB | `lab` | 法律工作 · [SETUP](docs/SETUP.zh-CN.md) · [EVAL](docs/EVAL.zh-CN.md) |
 | WorkBuddy-Bench | `wb` | 办公 · Web · 代码 · [SETUP](docs/SETUP.zh-CN.md) · [EVAL](docs/EVAL.zh-CN.md) |

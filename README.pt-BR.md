@@ -365,7 +365,7 @@ Pontuação + Δ: [EVAL](docs/EVAL.md) · setup ao vivo: [SETUP](docs/SETUP.md) 
 
 | Banco · [EVAL](docs/EVAL.md) | Apelido | Foco |
 |-----------|-------|------|
-| Demo offline | `demo` | Ledger / PPC determinístico · `make self-evolution` · [Prova](#prova) · [Offline primeiro](SUPPORT.md#offline-first) |
+| Demo offline | `demo` | Ledger / PPC determinístico · `make self-evolution` · `make check` · [Prova](#prova) · [Offline primeiro](SUPPORT.md#offline-first) |
 | JobBench | `jb` | Trabalho profissional · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
 | LAB | `lab` | Trabalho jurídico · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
 | WorkBuddy-Bench | `wb` | Office · web · code · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |

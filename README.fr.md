@@ -365,7 +365,7 @@ Score + Δ : [EVAL](docs/EVAL.md) · installation live : [SETUP](docs/SETUP.md) 
 
 | Banc · [EVAL](docs/EVAL.md) | Alias | Cible |
 |-----------|-------|-------|
-| Demo offline | `demo` | Ledger / PPC déterministe · `make self-evolution` · [Preuve](#preuve) · [Offline d'abord](SUPPORT.md#offline-first) |
+| Demo offline | `demo` | Ledger / PPC déterministe · `make self-evolution` · `make check` · [Preuve](#preuve) · [Offline d'abord](SUPPORT.md#offline-first) |
 | JobBench | `jb` | Travail professionnel · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
 | LAB | `lab` | Travail juridique · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
 | WorkBuddy-Bench | `wb` | Office · web · code · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |

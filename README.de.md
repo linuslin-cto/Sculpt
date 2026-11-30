@@ -365,7 +365,7 @@ Bewertung + Δ: [EVAL](docs/EVAL.md) · Live-Setup: [SETUP](docs/SETUP.md) · Pe
 
 | Messreihe · [EVAL](docs/EVAL.md) | Alias | Fokus |
 |-----------|-------|-------|
-| Offline-Demo | `demo` | Deterministisches Ledger / PPC · `make self-evolution` · [Nachweis](#nachweis) · [Offline-zuerst](SUPPORT.md#offline-first) |
+| Offline-Demo | `demo` | Deterministisches Ledger / PPC · `make self-evolution` · `make check` · [Nachweis](#nachweis) · [Offline-zuerst](SUPPORT.md#offline-first) |
 | JobBench | `jb` | Professionelle Arbeit · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
 | LAB | `lab` | Juristische Arbeit · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
 | WorkBuddy-Bench | `wb` | Office · web · code · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |

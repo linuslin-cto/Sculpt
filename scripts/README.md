@@ -9,7 +9,7 @@ Helper scripts that are **not** part of the demo harness tree
 
 Run the same gates offline that the draft Actions workflow intends.
 
-Same gates as the draft GitHub Actions workflow (fmt check · vet · test · self-evolution). After green: [reading order](../docs/papers/README.md#suggested-reading-order) for method context.
+Same gates as the draft GitHub Actions workflow (fmt check · vet · test · self-evolution · sculpt-check demo). After green: [reading order](../docs/papers/README.md#suggested-reading-order) for method context.
 
 | Entry | When to use |
 |-------|-------------|

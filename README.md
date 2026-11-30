@@ -358,7 +358,7 @@ Scoring + Δ: [EVAL](docs/EVAL.md) · live setup: [SETUP](docs/SETUP.md) · peak
 
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Focus |
 |-----------|-------|--------|
-| Offline demo | `demo` | Deterministic ledger / PPC · `make self-evolution` · [Proof](#proof) · [Offline first](SUPPORT.md#offline-first) |
+| Offline demo | `demo` | Deterministic ledger / PPC · `make self-evolution` · `make check` · [Proof](#proof) · [Offline first](SUPPORT.md#offline-first) |
 | JobBench | `jb` | Professional work · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
 | LAB | `lab` | Legal work · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
 | WorkBuddy-Bench | `wb` | Office · web · code · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
