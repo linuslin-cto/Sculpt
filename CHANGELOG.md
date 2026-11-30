@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- EVAL/.env/ROADMAP Offline first CLI defaults
 - MAINTAINERS/RELEASING/scripts Offline first CLI defaults
 - SETUP.zh/FAQ/SUPPORT Offline first CLI defaults
 - demo Offline first test godoc · SETUP CLI defaults note
