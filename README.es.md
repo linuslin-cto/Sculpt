@@ -360,7 +360,7 @@ Ruta sin claves: `make self-evolution` · [Prueba](#prueba) · [SUPPORT · Offli
 
 ## Benchmarks
 
-Scoring + Δ: [EVAL](docs/EVAL.md) · setup live: [SETUP](docs/SETUP.md) · picos: [Prueba](#prueba) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Puntuación + Δ: [EVAL](docs/EVAL.md) · setup en vivo: [SETUP](docs/SETUP.md) · picos: [Prueba](#prueba) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Enfoque |
 |-----------|-------|---------|

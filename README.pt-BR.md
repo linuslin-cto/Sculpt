@@ -360,7 +360,7 @@ Caminho sem chaves: `make self-evolution` · [Prova](#prova) · [SUPPORT · Offl
 
 ## Benchmarks
 
-Scoring + Δ: [EVAL](docs/EVAL.md) · setup live: [SETUP](docs/SETUP.md) · picos: [Prova](#prova) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Pontuação + Δ: [EVAL](docs/EVAL.md) · setup ao vivo: [SETUP](docs/SETUP.md) · picos: [Prova](#prova) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Foco |
 |-----------|-------|------|

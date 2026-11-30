@@ -360,7 +360,7 @@ Null-Key-Pfad: `make self-evolution` · [Nachweis](#nachweis) · [SUPPORT · Off
 
 ## Benchmarks
 
-Scoring + Δ: [EVAL](docs/EVAL.md) · Live-Setup: [SETUP](docs/SETUP.md) · Peaks: [Nachweis](#nachweis) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Bewertung + Δ: [EVAL](docs/EVAL.md) · Live-Setup: [SETUP](docs/SETUP.md) · Peaks: [Nachweis](#nachweis) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Fokus |
 |-----------|-------|-------|
