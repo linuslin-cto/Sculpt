@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Locale Citation → FAQ; EVAL.zh dry-run/seed tip
 - Papers reading-order Offline proof → FAQ dry-run/seed; EVAL contract tip
 - License/Disclaimer Offline+FAQ tips ×8; CITATION faq keyword; FAQ.fr démo
 - FAQ mesh: stubs ×8 · dry-run/seed · README i18n/Related/Community · docs hub · core/bench package tips (condensed; see git history)

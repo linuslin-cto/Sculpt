@@ -470,7 +470,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 引用
 
-机器可读：[CITATION.cff](CITATION.cff) · 离线优先：[SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · 笔记：[docs/papers](docs/papers/README.md) · 阅读顺序：[建议阅读顺序](docs/papers/README.md#suggested-reading-order) · 发版：[RELEASING](docs/RELEASING.md)。
+机器可读：[CITATION.cff](CITATION.cff) · 离线优先：[SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [FAQ](docs/FAQ.zh-CN.md) · 笔记：[docs/papers](docs/papers/README.md) · 阅读顺序：[建议阅读顺序](docs/papers/README.md#suggested-reading-order) · 发版：[RELEASING](docs/RELEASING.md)。
 
 仓库内论文笔记：[英文 Markdown](docs/papers/2610.14224_en.md) · [中文整理](docs/papers/Harness2_zh-CN.md)。
 GitHub「Cite this repository」见 [CITATION.cff](CITATION.cff)。
