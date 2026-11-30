@@ -270,19 +270,19 @@ make check
 | 能力 · [实证](#实证) | 状态 |
 |------|------|
 | 离线 demo + Propose–Probe–Compose | ✅ 可用 · [实证](#实证) |
-| tree · ledger · recursion · selection · schedule · library · judge | ✅ 可用 · [布局](#布局) |
+| tree · ledger · recursion · selection · schedule · library · judge | ✅ 可用 · 离线优先：`make check` · [布局](#布局) |
 | 断点续跑 / 选择失败 / rejudge-merge | ✅ 有测试 · [API 契约](docs/API_CONTRACT.zh-CN.md#resume断点续跑) |
 | 自进化评测（`make self-evolution` · `make check` · `TestSelfEvolution*`） | ✅ 离线 **+100 pt** · [实证](#实证) · [Adoption](docs/API_CONTRACT.zh-CN.md#adoption) |
 | Live DeepSeek 修复冒烟 | ✅ **100/100** · [实证](#实证) |
-| CLI：`sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 可用 · [快速开始](#快速开始) |
-| JobBench / LAB / WorkBuddy 适配器 | ✅ 已接线 · [基准](#基准) |
+| CLI：`sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 可用 · 离线优先：`make check` · [快速开始](#快速开始) |
+| JobBench / LAB / WorkBuddy 适配器 | ✅ 已接线 · 离线后：`make check` · [基准](#基准) |
 | OpenCode / Codex 在线 Execute | ⏳ 需 checkout + 凭证 · [SETUP](docs/SETUP.zh-CN.md) |
 | 本地 CI（`make ci-local` · sculpt-check · `scripts/ci-local.*`） | ✅ 可用 · [scripts](scripts/README.md) |
 | Dependabot（gomod / Actions / 安全更新） | ✅ 已启用 · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository（`CITATION.cff`） | ✅ 可用 · [引用](#引用) |
 | 多语言 README | ✅ 8 种语言（[i18n](docs/i18n/README.md)） |
 | Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
-| 架构 Mermaid（×4） | ✅ PPC · modes · packages · c1–c8 · [架构](#架构) |
+| 架构 Mermaid（×4） | ✅ PPC · modes · packages · c1–c8 · 离线优先：`make check` · [架构](#架构) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · 安全策略 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
 | GitHub Actions workflow | ⏳ 等待 token `workflow` 权限 · [FAQ](docs/FAQ.zh-CN.md#为什么我-fork-上的-actions-ci-不跑) · 本地：`make ci-local` |

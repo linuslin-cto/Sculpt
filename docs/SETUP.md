@@ -100,7 +100,7 @@ go run ./cmd/sculpt-check --bench wb --substrate oc
 | `lab` | LAB | Dataset / toolchain as required by adapter |
 | `wb` | WorkBuddy-Bench | Dataset / Docker or runner as required |
 
-Adapters are wired; full live Execute still needs working substrate checkouts and credentials. Until then, prefer `--dry-run` on `sculpt` and the offline `sculpt-demo` path.
+Adapters are wired; full live Execute still needs working substrate checkouts and credentials. Offline first: `make self-evolution` · `make check`. Until then, prefer `--dry-run` on `sculpt` and the offline `sculpt-demo` path.
 
 ```bash
 go run ./cmd/sculpt --bench demo --output runs/demo --k 1 --seed 7 --dry-run

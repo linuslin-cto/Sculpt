@@ -273,19 +273,19 @@ Porta local: `make ci-local` · `make self-evolution` · `make check` · [script
 | Área · [Prova](#prova) | Estado |
 |------|--------|
 | Demo offline + Propose–Probe–Compose | ✅ Pronto · [Prova](#prova) |
-| Tree · ledger · recursion · selection · schedule · library · judge | ✅ Pronto · [Estrutura](#estrutura) |
+| Tree · ledger · recursion · selection · schedule · library · judge | ✅ Pronto · Offline primeiro: `make check` · [Estrutura](#estrutura) |
 | Resume / falha de seleção / rejudge-merge | ✅ Testado · [contrato da API](docs/API_CONTRACT.md#resume) |
 | Eval de autoevolução (make self-evolution · make check · TestSelfEvolution*) | ✅ Offline **+100 pt** · [Prova](#prova) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Smoke Live DeepSeek | ✅ **100/100** · [Prova](#prova) |
-| CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Pronto · [Início rápido](#início-rápido) |
-| Adapters JobBench / LAB / WorkBuddy | ✅ Conectado · [Bancos](#bancos) |
+| CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Pronto · Offline primeiro: `make check` · [Início rápido](#início-rápido) |
+| Adapters JobBench / LAB / WorkBuddy | ✅ Conectado · após Offline: `make check` · [Bancos](#bancos) |
 | Live Execute via OpenCode / Codex | ⏳ Precisa de checkouts + credenciais · [SETUP](docs/SETUP.md) |
 | CI local (`make ci-local` · sculpt-check · `scripts/ci-local.*`) | ✅ Pronto · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / atualizações de segurança) | ✅ Ativo · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Pronto · [Citação](#citação) |
 | READMEs multilíngues | ✅ 8 idiomas ([i18n](docs/i18n/README.md)) |
 | Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
-| Mermaid de arquitetura (×4) | ✅ PPC · modes · packages · c1–c8 · [Arquitetura](#arquitetura) |
+| Mermaid de arquitetura (×4) | ✅ PPC · modes · packages · c1–c8 · Offline primeiro: `make check` · [Arquitetura](#arquitetura) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · política de segurança | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
 | GitHub Actions workflow | ⏳ Aguarda escopo `workflow` do token · [FAQ](docs/FAQ.md#why-wont-ci-run-on-my-forks-actions) · Local: `make ci-local` |

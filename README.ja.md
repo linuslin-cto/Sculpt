@@ -272,19 +272,19 @@ make check
 | 領域 · [実証](#実証) | 状態 |
 |------|------|
 | オフライン demo + Propose–Probe–Compose | ✅ 準備完了 · [実証](#実証) |
-| Tree · ledger · recursion · selection · schedule · library · judge | ✅ 準備完了 · [レイアウト](#レイアウト) |
+| Tree · ledger · recursion · selection · schedule · library · judge | ✅ 準備完了 · オフライン優先: `make check` · [レイアウト](#レイアウト) |
 | Resume / 選択失敗 / rejudge-merge | ✅ 検証済 ·  [API 契約](docs/API_CONTRACT.md#resume) |
 | 自己進化評価（`make self-evolution` · `make check` · `TestSelfEvolution*`） | ✅ オフライン **+100 pt** · [実証](#実証) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Live DeepSeek 修復スモーク | ✅ **100/100** · [実証](#実証) |
-| CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 準備完了 · [クイックスタート](#クイックスタート) |
-| JobBench / LAB / WorkBuddy アダプタ | ✅ 接続済 · [ベンチマーク](#ベンチマーク) |
+| CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 準備完了 · オフライン優先: `make check` · [クイックスタート](#クイックスタート) |
+| JobBench / LAB / WorkBuddy アダプタ | ✅ 接続済 · オフライン後: `make check` · [ベンチマーク](#ベンチマーク) |
 | OpenCode / Codex による Live Execute | ⏳ checkout + 資格情報が必要 · [SETUP](docs/SETUP.md) |
 | ローカル CI（`make ci-local` · sculpt-check · `scripts/ci-local.*`） | ✅ 準備完了 · [scripts](scripts/README.md) |
 | Dependabot（gomod / Actions / セキュリティ更新） | ✅ 有効 · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository（`CITATION.cff`） | ✅ 準備完了 · [引用](#引用) |
 | 多言語 README | ✅ 8 言語（[i18n](docs/i18n/README.md)） |
 | Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
-| アーキテクチャ Mermaid（×4） | ✅ PPC · modes · packages · c1–c8 · [アーキテクチャ](#アーキテクチャ) |
+| アーキテクチャ Mermaid（×4） | ✅ PPC · modes · packages · c1–c8 · オフライン優先: `make check` · [アーキテクチャ](#アーキテクチャ) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · セキュリティ方針 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
 | GitHub Actions workflow | ⏳ token の `workflow` scope 待ち · [FAQ](docs/FAQ.md#why-wont-ci-run-on-my-forks-actions) · ローカル：`make ci-local` |

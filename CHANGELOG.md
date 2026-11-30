@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Status Tree/CLI/adapters/Mermaid Offline make check (×8)
 - Remaining flags/SCULPT models · SETUP Substrates · EVAL Live peaks Offline
 - Flag k/modes/cx · SCULPT_* · runs/benchmarks Offline tips (×8)
 - API Budget/Blind + papers map + Layout spec/schedule/modes Offline (×8)
