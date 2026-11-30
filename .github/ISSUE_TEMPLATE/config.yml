@@ -2,19 +2,19 @@ blank_issues_enabled: true
 contact_links:
   - name: Ask a question
     url: https://github.com/linuslin-cto/Sculpt/discussions
-    about: Use GitHub Discussions for Q&A and show-and-tell · Offline first: make self-evolution · make check
+    about: Use GitHub Discussions for Q&A and show-and-tell · Offline first: make self-evolution · make check · make help
   - name: Setup & docs
     url: https://github.com/linuslin-cto/Sculpt/blob/main/SUPPORT.md
-    about: Where to get help before opening an issue · Offline: make self-evolution · make check
+    about: Where to get help before opening an issue · Offline: make self-evolution · make check · make help
   - name: Offline first (+100 pt)
     url: https://github.com/linuslin-cto/Sculpt/blob/main/SUPPORT.md#offline-first
-    about: Zero-key path — make self-evolution · make check before live substrates
+    about: Zero-key path — make self-evolution · make check · make help before live substrates
   - name: Security report
     url: https://github.com/linuslin-cto/Sculpt/security/advisories/new
     about: Privately report vulnerabilities — do not file a public issue
   - name: FAQ (8 locales)
     url: https://github.com/linuslin-cto/Sculpt/blob/main/docs/FAQ.md
-    about: First-hour Q&A · stubs de/fr/es/ja/ko/pt-BR/zh-CN · Offline: make check
+    about: First-hour Q&A · stubs de/fr/es/ja/ko/pt-BR/zh-CN · Offline: make check · make help
   - name: Local CI
     url: https://github.com/linuslin-cto/Sculpt/blob/main/scripts/README.md
     about: Prefer make ci-local before filing — fmt · vet · test · self-evolution · sculpt-check
@@ -24,4 +24,4 @@ contact_links:
 
   - name: Suggested reading order
     url: https://github.com/linuslin-cto/Sculpt/blob/main/docs/papers/README.md#suggested-reading-order
-    about: Map → notes → Offline proof (make self-evolution · make check) → arXiv
+    about: Map → notes → Offline proof (make self-evolution · make check · make help) → arXiv
