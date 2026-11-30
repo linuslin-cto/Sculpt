@@ -7,13 +7,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
-- FAQ ×8 HTML anchors for method-paper-notes and cite sections.
-- Fix README.fr Harness/GitHub/Hub/Mermaid typos (`H` corruptions).
-- FAQ locale method-paper-notes sections · reading order / Offline proof.
-- FAQ locale cite sections (CITATION.cff · reading order) before ask-for-help.
-- FAQ Actions CI local-gate comments · `make help` (EN + locales).
-- FAQ ×8: section reorder · R=4k/parallel · HTML anchors; locale READMEs retarget local FAQ hashes (incl. dry-run).
-- `make help` discoverability: packages/CLIs/docs hub/papers/scripts · core/bench Offline comments.
+- FAQ ×8: paper-notes/cite sections + HTML anchors; README Citation/Related retargets; Actions CI tips; SUPPORT/ROADMAP Offline tips.
+- README Offline `make help` mesh (Proof/QS/Layout/Status/Community/…); fix README.fr Harness/GitHub/Mermaid typos.
+- `make help` discoverability across packages/CLIs/docs/community (see history since v0.1.0).
 
 ### Added
 
