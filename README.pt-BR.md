@@ -407,7 +407,7 @@ Diagrama + FAQ: [Arquitetura · modos](#paralelo-explora--sequencial-aprofunda) 
 | `SCULPT_JUDGE_MODEL` | Id do modelo judge live · [SETUP](docs/SETUP.md) |
 | `SCULPT_RUNS_DIR` | Sobrescreve a raiz de runs · [API contract](docs/API_CONTRACT.md#env) |
 
-Lista completa e chaves de provedor:  [docs/SETUP.md](docs/SETUP.md) · modelo [`.env.example`](.env.example). Chaves live só após `make self-evolution` · [Offline primeiro](SUPPORT.md#offline-first).
+Lista completa e chaves de provedor: [docs/SETUP.md](docs/SETUP.md) · modelo [`.env.example`](.env.example). Chaves live só após `make self-evolution` · [Offline primeiro](SUPPORT.md#offline-first).
 
 Repita o mesmo comando para **retomar** ([API contract](docs/API_CONTRACT.md#resume)). Use uma nova raiz de saída ao mudar modelos ou seleção de tarefas · [Env](docs/API_CONTRACT.md#env).
 

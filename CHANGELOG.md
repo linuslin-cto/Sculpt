@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- FAQ.zh Offline wording · EVAL offline+reading-order · README whitespace
 - locale Dependabot security-update blurbs · de Aufgabe Why-key
 - locale Bench-ready / Offline-first Why-teams labels · de Top-Ergebnisse · zh Offline prose
 - locale de Stand · fr Banc table Focus→Cible

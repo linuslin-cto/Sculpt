@@ -32,7 +32,7 @@ Full local gates: `make ci-local` (see `make help`).
 
 The base harness’s positive-only `scripts/summarize.py` lives under the run
 harness tree (not the repo root). See [FAQ.md](FAQ.md) ·
-[SUPPORT · Offline first](../SUPPORT.md#offline-first).
+[SUPPORT · Offline first](../SUPPORT.md#offline-first) · [reading order](papers/README.md#suggested-reading-order).
 
 ## Live paper reference peaks
 
