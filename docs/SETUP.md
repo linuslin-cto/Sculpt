@@ -3,7 +3,7 @@
 [English](SETUP.md) · [简体中文](SETUP.zh-CN.md)
 
 How to get Sculpt running locally — [Offline first](../SUPPORT.md#offline-first), then optional live benches.
-Docs index: [README.md](README.md) · common questions: [FAQ.md](FAQ.md) · [papers · Sculpt ↔ Harness²](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order). Local gate: `make ci-local` · [scripts](../scripts/README.md).
+Docs index: [README.md](README.md) · common questions: [FAQ.md](FAQ.md#where-are-the-method-paper-notes) · [papers · Sculpt ↔ Harness²](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order). Local gate: `make ci-local` · [scripts](../scripts/README.md).
 
 ## Requirements
 
