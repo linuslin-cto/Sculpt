@@ -1,7 +1,7 @@
 # Local CI equivalent (same gates as the draft GitHub Actions workflow):
 # gofmt check · go vet · go test ./... · TestSelfEvolution (+100 pt offline) · sculpt-check demo
 # Prefer: make ci-local · make help · make self-evolution · make check
-# Docs: scripts/README.md · SUPPORT.md#offline-first · CONTRIBUTING.md · docs/FAQ.md · docs/papers/README.md#sculpt--harness² · docs/papers/README.md#suggested-reading-order
+# Docs: scripts/README.md · SUPPORT.md#offline-first · CONTRIBUTING.md · docs/FAQ.md (dry-run/seed) · docs/papers/README.md#sculpt--harness² · docs/papers/README.md#suggested-reading-order
 $ErrorActionPreference = "Stop"
 Set-Location (Split-Path $PSScriptRoot -Parent)
 

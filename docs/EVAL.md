@@ -49,7 +49,7 @@ bench name matches.
 
 ## Related
 
-- [FAQ.md](FAQ.md) — offline keys, harness-local `summarize.py`, budgets
+- [FAQ.md](FAQ.md) — offline keys, harness-local `summarize.py`, budgets, [`--dry-run`/`--seed`](FAQ.md#what-is---dry-run-----seed)
 - [SETUP.md](SETUP.md) — install and env
 - [API_CONTRACT.md](API_CONTRACT.md) — budget / resume invariants
 - [papers/README.md](papers/README.md) — method notes · [Sculpt ↔ Harness² map](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order)

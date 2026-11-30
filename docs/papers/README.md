@@ -32,7 +32,7 @@ How the Go product surfaces the method (weights stay frozen):
 | Experience / library | `core/library` · [API · Library](../API_CONTRACT.md#library) |
 | Live benches (qualitative peaks) | JobBench · LAB · WorkBuddy · [EVAL](../EVAL.md) · not CI gates |
 | Offline proof / local CI | `make self-evolution` · `make check` · `make ci-local` (incl. sculpt-check) · [SUPPORT · Offline first](../../SUPPORT.md#offline-first) |
-| Discoverability | Offline first mesh (Layout · CLI · Proof · Status · i18n · License · Citation · Disclaimer · make check) · [docs hub](../README.md) · FAQ [paper notes](../FAQ.md#where-are-the-method-paper-notes) · [reading order](#suggested-reading-order) |
+| Discoverability | Offline first mesh (Layout · CLI · Proof · Status · i18n · License · Citation · Disclaimer · make check) · [docs hub](../README.md) · FAQ [paper notes](../FAQ.md#where-are-the-method-paper-notes) · [`--dry-run`/`--seed`](../FAQ.md#what-is---dry-run-----seed) · [reading order](#suggested-reading-order) |
 
 PDFs under this folder are convenience copies; prefer arXiv for the authoritative text.
 Upstream method code is **not** redistributed as Sculpt’s product surface · [NOTICE](../../NOTICE).

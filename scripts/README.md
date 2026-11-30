@@ -29,5 +29,5 @@ Exit `0` only when all gates pass; non-zero on gofmt drift, vet/test failures, a
 Self-evolution gate proves the offline **+100 pt** contract — see [SUPPORT · Offline first](../SUPPORT.md#offline-first) · [README Proof](../README.md#proof). CLIs default to `--bench demo` (Offline first).
 Also: `make help` · `make self-evolution` · `make check` · `make ci-local`.
 
-See [CONTRIBUTING.md](../CONTRIBUTING.md) · [docs/FAQ.md](../docs/FAQ.md) · method: [papers reading order](../docs/papers/README.md#suggested-reading-order).
+See [CONTRIBUTING.md](../CONTRIBUTING.md) · [docs/FAQ.md](../docs/FAQ.md) · [`--dry-run`/`--seed`](../docs/FAQ.md#what-is---dry-run-----seed) · method: [papers reading order](../docs/papers/README.md#suggested-reading-order).
 Actions publish still needs a token with `workflow` scope ([docs/ROADMAP.md](../docs/ROADMAP.md)).
