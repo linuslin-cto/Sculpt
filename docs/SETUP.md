@@ -100,7 +100,7 @@ go run ./cmd/sculpt-check --bench wb --substrate oc
 | `lab` | LAB | Dataset / toolchain as required by adapter |
 | `wb` | WorkBuddy-Bench | Dataset / Docker or runner as required |
 
-Adapters are wired; full live Execute still needs working substrate checkouts and credentials. Offline first: `make self-evolution` · `make check`. Until then, prefer `--dry-run` on `sculpt` and the offline `sculpt-demo` path ([FAQ · dry-run/seed](FAQ.md#what-is---dry-run-----seed)).
+Adapters are wired; full live Execute still needs working substrate checkouts and credentials. Offline first: `make self-evolution` · `make check` · `make help`. Until then, prefer `--dry-run` on `sculpt` and the offline `sculpt-demo` path ([FAQ · dry-run/seed](FAQ.md#what-is---dry-run-----seed)).
 
 ```bash
 go run ./cmd/sculpt --bench demo --output runs/demo --k 1 --seed 7 --dry-run
@@ -121,7 +121,7 @@ Expected offline Δ: **base 0% → refined 100% (+100 pt)**. See [EVAL.md](EVAL.
 
 ## Related
 
-- [FAQ.md](FAQ.md) — first-hour questions
+- [FAQ.md](FAQ.md) — first-hour questions · locale stubs [de](FAQ.de.md) · [fr](FAQ.fr.md) · [es](FAQ.es.md) · [ja](FAQ.ja.md) · [ko](FAQ.ko.md) · [pt-BR](FAQ.pt-BR.md) · [zh-CN](FAQ.zh-CN.md) (anchors: dry-run / R=4k / parallel)
 - [ROADMAP.md](ROADMAP.md) — near-term priorities
 - [RELEASING.md](RELEASING.md) — cut a tagged release
 - [API_CONTRACT.md](API_CONTRACT.md) — runtime invariants

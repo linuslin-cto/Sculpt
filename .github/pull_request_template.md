@@ -1,4 +1,4 @@
-Before opening: Offline `make self-evolution` · `make check` · gate `make ci-local` · guide [CONTRIBUTING.md](../CONTRIBUTING.md) · [FAQ dry-run/seed](../docs/FAQ.md#what-is---dry-run-----seed) · method [papers](../docs/papers/README.md#sculpt--harness²) · [reading order](../docs/papers/README.md#suggested-reading-order).
+Before opening: Offline `make self-evolution` · `make check` · `make help` · gate `make ci-local` · guide [CONTRIBUTING.md](../CONTRIBUTING.md) · [FAQ dry-run/seed](../docs/FAQ.md#what-is---dry-run-----seed) · method [papers](../docs/papers/README.md#sculpt--harness²) · [reading order](../docs/papers/README.md#suggested-reading-order).
 
 ## Summary
 
