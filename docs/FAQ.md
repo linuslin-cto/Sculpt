@@ -53,7 +53,7 @@ make ci-local
 
 ## Where are the method paper notes?
 
-In-repo index: [docs/papers/README.md](papers/README.md) — start with [Suggested reading order](papers/README.md#suggested-reading-order) (map → notes → Offline proof → arXiv) · English extract · 中文笔记 · [Sculpt ↔ Harness² map](papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224). Product docs stay on the [docs hub](README.md); Offline proof remains `make self-evolution` · first hour: [Contributing](../CONTRIBUTING.md).
+In-repo index: [docs/papers/README.md](papers/README.md) — start with [Suggested reading order](papers/README.md#suggested-reading-order) (map → notes → Offline proof → arXiv) · English extract · 中文笔记 · [Sculpt ↔ Harness² map](papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224). Product docs stay on the [docs hub](README.md); Offline proof remains `make self-evolution` · `make check` · first hour: [Contributing](../CONTRIBUTING.md).
 
 ## How do I cite Sculpt / Harness²?
 
@@ -62,7 +62,7 @@ Use GitHub **Cite this repository** ([CITATION.cff](../CITATION.cff) · [paper n
 ## Where should I ask for help?
 
 See [SUPPORT.md](../SUPPORT.md) (includes a pre-issue checklist: Go / OS / Python /
-`make self-evolution` · `make ci-local`). Prefer [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) for open questions and [Issues](https://github.com/linuslin-cto/Sculpt/issues) for bugs/features.
+`make self-evolution` · `make check` · `make ci-local`). Prefer [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) for open questions and [Issues](https://github.com/linuslin-cto/Sculpt/issues) for bugs/features.
 Security issues go to [SECURITY.md](../SECURITY.md) or a
 [private advisory](https://github.com/linuslin-cto/Sculpt/security/advisories/new),
 not public issues.

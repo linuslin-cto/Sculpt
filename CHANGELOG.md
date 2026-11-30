@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- Related Offline first make check (×8) · FAQ paper/help notes
 - MAINTAINERS/SECURITY/NOTICE/editorconfig/RELEASING make check
 - docs hub/SETUP/.env/glossary make check Offline first
 - SUPPORT/FAQ/scripts/CONTRIBUTING make check beside Offline first
