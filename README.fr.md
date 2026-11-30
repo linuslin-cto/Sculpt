@@ -97,7 +97,7 @@ Poids figés — adapter le harness · [Preuve](#preuve) · [Library](docs/API_C
 
 | Approche · [Preuve](#preuve) | Touche les poids ? | Coût d'adapter un nouveau domaine |
 |----------|--------------------|------------------------------------|
-| Fine-tuning / RL | Oui | Élevé — data, GPUs, redeploy · [Preuve](#preuve) |
+| Fine-tuning / RL | Oui | Élevé — données, GPUs, redéploiement · [Preuve](#preuve) |
 | Prompts seuls | Non | Faible — fragile, sans mémoire · [Library](docs/API_CONTRACT.md#library) |
 | **Sculpt harnessing** | **Non** | **Recycle l'évidence dans une library de domaine** · [Preuve](#preuve) · [Library](docs/API_CONTRACT.md#library) |
 
@@ -105,7 +105,7 @@ Colonne harnessing, offline : [Preuve](#preuve) · **+100 pt** sans toucher les 
 
 ## Pourquoi Sculpt
 
-Comparer : [fine-tuning](#pourquoi-pas-seulement-du-fine-tuning-) · preuve : [Preuve](#preuve) · scoring : [EVAL](docs/EVAL.md) · méthode : [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
+Comparer : [fine-tuning](#pourquoi-pas-seulement-du-fine-tuning-) · preuve : [Preuve](#preuve) · notation : [EVAL](docs/EVAL.md) · méthode : [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
 
 | Capacité · [Architecture](#architecture) | Pourquoi ça compte |
 |----------|--------------------|
