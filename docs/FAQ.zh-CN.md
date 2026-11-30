@@ -63,7 +63,7 @@ make ci-local
 
 ## 如何引用 Sculpt / Harness²？
 
-用 GitHub **Cite this repository**（[CITATION.cff](../CITATION.cff) · 离线优先：`make self-evolution` · `make check` · [论文笔记](papers/README.md) · [对照](papers/README.md#sculpt--harness²) · [阅读顺序](papers/README.md#suggested-reading-order)），方法论文 BibTeX 见 README 引用区（[arXiv:2610.14224](https://arxiv.org/abs/2610.14224)）。
+用 GitHub **Cite this repository**（[CITATION.cff](../CITATION.cff) · 离线优先：`make self-evolution` · `make check` · [论文笔记](papers/README.md) · [对照](papers/README.md#sculpt--harness²) · [阅读顺序](papers/README.md#suggested-reading-order)），方法论文 BibTeX 见 README 引用区（[arXiv:2610.14224](https://arxiv.org/abs/2610.14224)） · `make help`。
 
 ## 去哪里求助？
 

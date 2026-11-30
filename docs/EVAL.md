@@ -18,7 +18,7 @@ Ungraded judge failures are excluded from the denominator (never forced to zero)
 
 ## Offline demo contract
 
-The deterministic ledger demo is exact-match graded (`n_passed` / `n_criteria`):
+The deterministic ledger demo is exact-match graded (`n_passed` / `n_criteria`): · `make help`.
 
 | Stage | Expected |
 |-------|----------|
