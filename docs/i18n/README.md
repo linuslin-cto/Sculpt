@@ -65,7 +65,7 @@ Supporting docs for other locales may fall back to English until translated.
 
 ## Style
 
-Keep Offline-first beats, Mermaid ×4, and hero jump links identical across locales.
+Keep Offline-first beats, Mermaid ×4, hero jump links, and localized Status/Layout/Benchmarks labels identical in intent across locales.
 
 - Lead with what the reader can **run in 60 seconds**.
 - Hero command strip: `make self-evolution` · `go test …TestSelfEvolution` · `go run ./cmd/sculpt-demo --k 2` · offline / zero-keys beat.
