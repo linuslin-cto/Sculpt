@@ -90,7 +90,7 @@ Picos y Δ: [Prueba](#prueba) · Offline primero: `make self-evolution` · `make
 | Señal | Valor |
 |-------|-------|
 | Autoevolución offline (determinista) | **base 0% → refined 100% (+100 pt)** · 100/100 · [Prueba](#prueba) |
-| Smoke Live DeepSeek | **100/100** con el mismo contrato Δ · [Prueba](#prueba) |
+| Smoke Live DeepSeek | **100/100** con el mismo contrato Δ · Offline primero: `make check` · [Prueba](#prueba) |
 | Picos del paper (cualitativos) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** · Offline primero: `make check` · [EVAL](docs/EVAL.md) |
 
 ### ¿Por qué no solo fine-tuning?

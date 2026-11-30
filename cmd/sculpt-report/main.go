@@ -80,7 +80,7 @@ func main() {
 			fatal(err)
 		}
 		if len(got) == 0 {
-			fmt.Printf("  ! no judged rows at %s — run judge for k=%d first (Offline: make self-evolution)\n", judged, k)
+			fmt.Printf("  ! no judged rows at %s — run judge for k=%d first (Offline: make self-evolution · make check)\n", judged, k)
 			continue
 		}
 		for _, r := range got {

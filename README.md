@@ -87,7 +87,7 @@ Peaks & Δ: [Proof](#proof) · Offline first: `make self-evolution` · `make che
 | Signal | Value |
 |--------|-------|
 | Offline self-evolution (deterministic) | **base 0% → refined 100% (+100 pt)** · 100/100 · [Proof](#proof) |
-| Live DeepSeek repair smoke | **100/100** on the same Δ contract · [Proof](#proof) |
+| Live DeepSeek repair smoke | **100/100** on the same Δ contract · Offline first: `make check` · [Proof](#proof) |
 | Method paper peaks (qualitative) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** · Offline first: `make check` · [EVAL](docs/EVAL.md) |
 
 ### Why not just fine-tune?
@@ -446,13 +446,13 @@ Locales and translation rules: [docs/i18n](docs/i18n/README.md) · [glossary](do
 | Locale · [i18n](docs/i18n/README.md) | Entry |
 |--------|--------|
 | English | Offline first: `make check` · [README.md](README.md) |
-| 简体中文 | [README.zh-CN.md](README.zh-CN.md) |
-| 日本語 | [README.ja.md](README.ja.md) |
-| 한국어 | [README.ko.md](README.ko.md) |
-| Español | [README.es.md](README.es.md) |
-| Français | [README.fr.md](README.fr.md) |
-| Deutsch | [README.de.md](README.de.md) |
-| Português (BR) | [README.pt-BR.md](README.pt-BR.md) |
+| 简体中文 | Offline first: `make check` · [README.zh-CN.md](README.zh-CN.md) |
+| 日本語 | Offline first: `make check` · [README.ja.md](README.ja.md) |
+| 한국어 | Offline first: `make check` · [README.ko.md](README.ko.md) |
+| Español | Offline first: `make check` · [README.es.md](README.es.md) |
+| Français | Offline first: `make check` · [README.fr.md](README.fr.md) |
+| Deutsch | Offline first: `make check` · [README.de.md](README.de.md) |
+| Português (BR) | Offline first: `make check` · [README.pt-BR.md](README.pt-BR.md) |
 
 Contributor guide: [docs/i18n/README.md](docs/i18n/README.md) · glossary: [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 

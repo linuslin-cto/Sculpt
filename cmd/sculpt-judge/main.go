@@ -106,7 +106,7 @@ func main() {
 	}
 	fmt.Printf("judged.json: %d row(s), %d graded, %d ungraded (judge failure or no pick — NOT zeros)\n",
 		len(merged), graded, len(merged)-graded)
-	fmt.Printf("wrote %s (Offline first bench=demo · make self-evolution)\n", outPath)
+	fmt.Printf("wrote %s (Offline first bench=demo · make self-evolution · make check)\n", outPath)
 
 	allGraded := len(rows) > 0
 	for _, r := range rows {

@@ -90,7 +90,7 @@ Pics et Δ : [Preuve](#preuve) · Offline d'abord : `make self-evolution` · `ma
 | Signal | Valeur |
 |--------|--------|
 | Auto-évolution offline (déterministe) | **base 0% → refined 100% (+100 pt)** · 100/100 · [Preuve](#preuve) |
-| Smoke Live DeepSeek | **100/100** sur le même contrat Δ · [Preuve](#preuve) |
+| Smoke Live DeepSeek | **100/100** sur le même contrat Δ · Offline d'abord : `make check` · [Preuve](#preuve) |
 | Pics du paper (qualitatifs) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** · Offline d'abord : `make check` · [EVAL](docs/EVAL.md) |
 
 ### Pourquoi pas seulement du fine-tuning ?
