@@ -377,8 +377,8 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `--k K` | Recursion budget (`R=4k` rollouts, `P=3k` improver sessions) · Offline first: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--modes parallel,sequential` | `agg` / `seq` namespaces · Offline first: `make self-evolution` · `make check` · [Architecture](#architecture) |
 | `--substrate oc \| cx` | OpenCode or Codex · after Offline: `make check` · [SETUP](docs/SETUP.md) |
-| `--only-domains …` | Restrict domains · [Architecture](#architecture) |
-| `--max-tasks N` | Cap per domain · [Architecture](#architecture) |
+| `--only-domains …` | Restrict domains · Offline first: `make self-evolution` · `make check` · [Architecture](#architecture) |
+| `--max-tasks N` | Cap per domain · Offline first: `make self-evolution` · `make check` · [Architecture](#architecture) |
 | `--dry-run` | Stream preview only · Offline first: `make self-evolution` · `make check` · [SETUP](docs/SETUP.md) |
 
 Judge and report must reuse the same bench, substrate, `--k`, modes, and seed · Offline first: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md).
@@ -399,10 +399,10 @@ Diagram + FAQ: [Architecture · modes](#parallel-explores--sequential-deepens) �
 | Env · [API](docs/API_CONTRACT.md#env) | Role |
 |-----|------|
 | `SCULPT_PHASE_WIDTH` | Propose/rollout concurrency (default `2`) · after Offline: `make check` · [API contract](docs/API_CONTRACT.md#env) |
-| `SCULPT_TRANSPORT_ATTEMPTS` | Transport retries (default `2`) · [SETUP](docs/SETUP.md) |
-| `SCULPT_IMPROVER_MODEL` | Improver model id (provider-prefixed for OpenCode) · [SETUP](docs/SETUP.md) |
-| `SCULPT_SOLVER_MODEL` | Solver model for live execute · [SETUP](docs/SETUP.md) |
-| `SCULPT_JUDGE_MODEL` | Live judge model id · [SETUP](docs/SETUP.md) |
+| `SCULPT_TRANSPORT_ATTEMPTS` | Transport retries (default `2`) · after Offline: `make check` · [SETUP](docs/SETUP.md) |
+| `SCULPT_IMPROVER_MODEL` | Improver model id (provider-prefixed for OpenCode) · after Offline: `make check` · [SETUP](docs/SETUP.md) |
+| `SCULPT_SOLVER_MODEL` | Solver model for live execute · after Offline: `make check` · [SETUP](docs/SETUP.md) |
+| `SCULPT_JUDGE_MODEL` | Live judge model id · after Offline: `make check` · [SETUP](docs/SETUP.md) |
 | `SCULPT_RUNS_DIR` | Override runs root · Offline first: `make self-evolution` · `make check` · [API contract](docs/API_CONTRACT.md#env) |
 
 Full list + provider keys: [docs/SETUP.md](docs/SETUP.md) · starter [`.env.example`](.env.example). Live keys only after `make self-evolution` · `make check` · [Offline first](SUPPORT.md#offline-first).

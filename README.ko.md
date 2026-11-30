@@ -382,8 +382,8 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `--k K` | 재귀 예산 (`R=4k` rollouts, `P=3k` improver 세션) · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--modes parallel,sequential` | `agg` / `seq` 네임스페이스 · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) |
 | `--substrate oc \| cx` | OpenCode 또는 Codex · 오프라인 후: `make check` · [SETUP](docs/SETUP.md) |
-| `--only-domains …` | 도메인 제한 · [아키텍처](#아키텍처) |
-| `--max-tasks N` | 도메인당 상한 · [아키텍처](#아키텍처) |
+| `--only-domains …` | 도메인 제한 · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) |
+| `--max-tasks N` | 도메인당 상한 · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) |
 | `--dry-run` | 스트림 미리보기만 · 오프라인 우선: `make self-evolution` · `make check` · [SETUP](docs/SETUP.md) |
 
 judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용해야 합니다 · 오프라인 우선: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md).
@@ -404,10 +404,10 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | 환경 변수 · [API](docs/API_CONTRACT.md#env) | 역할 |
 |-----------|------|
 | `SCULPT_PHASE_WIDTH` | Propose/rollout 동시성 (기본 `2`) · 오프라인 후: `make check` · [API 계약](docs/API_CONTRACT.md#env) |
-| `SCULPT_TRANSPORT_ATTEMPTS` | 전송 재시도 (기본 `2`) · [SETUP](docs/SETUP.md) |
-| `SCULPT_IMPROVER_MODEL` | 개선기 모델 id (OpenCode는 provider 접두사) · [SETUP](docs/SETUP.md) |
-| `SCULPT_SOLVER_MODEL` | 라이브 실행 솔버 모델 · [SETUP](docs/SETUP.md) |
-| `SCULPT_JUDGE_MODEL` | Live judge 모델 id · [SETUP](docs/SETUP.md) |
+| `SCULPT_TRANSPORT_ATTEMPTS` | 전송 재시도 (기본 `2`) · 오프라인 후: `make check` · [SETUP](docs/SETUP.md) |
+| `SCULPT_IMPROVER_MODEL` | 개선기 모델 id (OpenCode는 provider 접두사) · 오프라인 후: `make check` · [SETUP](docs/SETUP.md) |
+| `SCULPT_SOLVER_MODEL` | 라이브 실행 솔버 모델 · 오프라인 후: `make check` · [SETUP](docs/SETUP.md) |
+| `SCULPT_JUDGE_MODEL` | Live judge 모델 id · 오프라인 후: `make check` · [SETUP](docs/SETUP.md) |
 | `SCULPT_RUNS_DIR` | runs 루트 재정의 · 오프라인 우선: `make self-evolution` · `make check` · [API 계약](docs/API_CONTRACT.md#env) |
 
 전체 목록과 프로바이더 키:  [docs/SETUP.md](docs/SETUP.md) · 템플릿 [`.env.example`](.env.example). 라이브 키는 `make self-evolution` · `make check` · [오프라인 우선](SUPPORT.md#offline-first) 이후.

@@ -383,8 +383,8 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `--k K` | Presupuesto de recursión (`R=4k` rollouts, `P=3k` sesiones del improver) · Offline primero: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--modes parallel,sequential` | Espacios de nombres `agg` / `seq` · Offline primero: `make self-evolution` · `make check` · [Arquitectura](#arquitectura) |
 | `--substrate oc \| cx` | OpenCode o Codex · tras Offline: `make check` · [SETUP](docs/SETUP.md) |
-| `--only-domains …` | Restringir dominios · [Arquitectura](#arquitectura) |
-| `--max-tasks N` | Tope por dominio · [Arquitectura](#arquitectura) |
+| `--only-domains …` | Restringir dominios · Offline primero: `make self-evolution` · `make check` · [Arquitectura](#arquitectura) |
+| `--max-tasks N` | Tope por dominio · Offline primero: `make self-evolution` · `make check` · [Arquitectura](#arquitectura) |
 | `--dry-run` | Solo vista previa del stream · Offline primero: `make self-evolution` · `make check` · [SETUP](docs/SETUP.md) |
 
 Judge y report deben reutilizar el mismo bench, substrate, `--k`, modes y seed · Offline primero: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md).
@@ -405,10 +405,10 @@ Diagrama + FAQ: [Arquitectura · modos](#paralelo-explora--secuencial-profundiza
 | Env · [API](docs/API_CONTRACT.md#env) | Rol |
 |-----|-----|
 | `SCULPT_PHASE_WIDTH` | Concurrencia Propose/rollout (por defecto `2`) · tras Offline: `make check` · [contrato API](docs/API_CONTRACT.md#env) |
-| `SCULPT_TRANSPORT_ATTEMPTS` | Reintentos de transporte (por defecto `2`) · [SETUP](docs/SETUP.md) |
-| `SCULPT_IMPROVER_MODEL` | Id del modelo improver (prefijo provider para OpenCode) · [SETUP](docs/SETUP.md) |
-| `SCULPT_SOLVER_MODEL` | Modelo solver para execute live · [SETUP](docs/SETUP.md) |
-| `SCULPT_JUDGE_MODEL` | Id del modelo judge live · [SETUP](docs/SETUP.md) |
+| `SCULPT_TRANSPORT_ATTEMPTS` | Reintentos de transporte (por defecto `2`) · tras Offline: `make check` · [SETUP](docs/SETUP.md) |
+| `SCULPT_IMPROVER_MODEL` | Id del modelo improver (prefijo provider para OpenCode) · tras Offline: `make check` · [SETUP](docs/SETUP.md) |
+| `SCULPT_SOLVER_MODEL` | Modelo solver para execute live · tras Offline: `make check` · [SETUP](docs/SETUP.md) |
+| `SCULPT_JUDGE_MODEL` | Id del modelo judge live · tras Offline: `make check` · [SETUP](docs/SETUP.md) |
 | `SCULPT_RUNS_DIR` | Sobrescribe la raíz de runs · Offline primero: `make self-evolution` · `make check` · [contrato API](docs/API_CONTRACT.md#env) |
 
 Lista completa y claves de proveedor: [docs/SETUP.md](docs/SETUP.md) · plantilla [`.env.example`](.env.example). Claves live solo tras `make self-evolution` · `make check` · [Offline primero](SUPPORT.md#offline-first).

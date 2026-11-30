@@ -376,8 +376,8 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `--k K` | 递归预算（`R=4k` 次 rollout，`P=3k` 次改进会话） · 离线优先：`make self-evolution` · `make check` · [FAQ](docs/FAQ.zh-CN.md#r4k--p3k-是什么意思) |
 | `--modes parallel,sequential` | `agg` / `seq` 命名空间 · 离线优先：`make self-evolution` · `make check` · [架构](#架构) |
 | `--substrate oc \| cx` | OpenCode 或 Codex · 离线后：`make check` · [SETUP](docs/SETUP.zh-CN.md) |
-| `--only-domains …` | 限制领域 · [架构](#架构) |
-| `--max-tasks N` | 每领域上限 · [架构](#架构) |
+| `--only-domains …` | 限制领域 · 离线优先：`make self-evolution` · `make check` · [架构](#架构) |
+| `--max-tasks N` | 每领域上限 · 离线优先：`make self-evolution` · `make check` · [架构](#架构) |
 | `--dry-run` | 仅预览任务流 · 离线优先：`make self-evolution` · `make check` · [SETUP](docs/SETUP.zh-CN.md) |
 
 评判与报告必须复用同一 bench、substrate、`--k`、modes 与 seed · 离线优先：`make self-evolution` · `make check` · [EVAL](docs/EVAL.zh-CN.md)。
@@ -398,10 +398,10 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | 环境变量 · [API](docs/API_CONTRACT.zh-CN.md#env) | 作用 |
 |----------|------|
 | `SCULPT_PHASE_WIDTH` | 提出/rollout 并发（默认 `2`） · 离线后：`make check` · [API 契约](docs/API_CONTRACT.zh-CN.md#env) |
-| `SCULPT_TRANSPORT_ATTEMPTS` | 传输重试（默认 `2`） · [SETUP](docs/SETUP.zh-CN.md) |
-| `SCULPT_IMPROVER_MODEL` | 改进器模型 id（OpenCode 需带 provider 前缀） · [SETUP](docs/SETUP.zh-CN.md) |
-| `SCULPT_SOLVER_MODEL` | 在线执行求解模型 · [SETUP](docs/SETUP.zh-CN.md) |
-| `SCULPT_JUDGE_MODEL` | Live judge 模型 id · [SETUP](docs/SETUP.zh-CN.md) |
+| `SCULPT_TRANSPORT_ATTEMPTS` | 传输重试（默认 `2`） · 离线后：`make check` · [SETUP](docs/SETUP.zh-CN.md) |
+| `SCULPT_IMPROVER_MODEL` | 改进器模型 id（OpenCode 需带 provider 前缀） · 离线后：`make check` · [SETUP](docs/SETUP.zh-CN.md) |
+| `SCULPT_SOLVER_MODEL` | 在线执行求解模型 · 离线后：`make check` · [SETUP](docs/SETUP.zh-CN.md) |
+| `SCULPT_JUDGE_MODEL` | Live judge 模型 id · 离线后：`make check` · [SETUP](docs/SETUP.zh-CN.md) |
 | `SCULPT_RUNS_DIR` | 覆盖 runs 根目录 · 离线优先：`make self-evolution` · `make check` · [API 契约](docs/API_CONTRACT.zh-CN.md#env) |
 
 完整列表与 提供商密钥：[docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · 模板 [`.env.example`](.env.example)。线上密钥请先走 `make self-evolution` · `make check` · [离线优先](SUPPORT.md#offline-first)。

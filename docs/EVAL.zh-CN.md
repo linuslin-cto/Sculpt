@@ -32,7 +32,7 @@ Sculpt 对齐上游实验管线：
 
 ## 论文线上峰值（参考）
 
-方法论文报告的峰值（定性目标，不是 CI 门槛）· 对照：[Sculpt ↔ Harness²](papers/README.md#sculpt--harness²) · [阅读顺序](papers/README.md#suggested-reading-order)：
+方法论文报告的峰值（定性目标，不是 CI 门槛）· 离线优先：`make self-evolution` · `make check` · 对照：[Sculpt ↔ Harness²](papers/README.md#sculpt--harness²) · [阅读顺序](papers/README.md#suggested-reading-order)：
 
 | Bench | 相对 base 的峰值增益 |
 |-------|----------------------|

@@ -382,8 +382,8 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `--k K` | 再帰予算（`R=4k` rollouts、`P=3k` improver セッション） · オフライン優先: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--modes parallel,sequential` | `agg` / `seq` 名前空間 · オフライン優先: `make self-evolution` · `make check` · [アーキテクチャ](#アーキテクチャ) |
 | `--substrate oc \| cx` | OpenCode または Codex · オフライン後: `make check` · [SETUP](docs/SETUP.md) |
-| `--only-domains …` | ドメイン制限 · [アーキテクチャ](#アーキテクチャ) |
-| `--max-tasks N` | ドメインあたり上限 · [アーキテクチャ](#アーキテクチャ) |
+| `--only-domains …` | ドメイン制限 · オフライン優先: `make self-evolution` · `make check` · [アーキテクチャ](#アーキテクチャ) |
+| `--max-tasks N` | ドメインあたり上限 · オフライン優先: `make self-evolution` · `make check` · [アーキテクチャ](#アーキテクチャ) |
 | `--dry-run` | ストリームプレビューのみ · オフライン優先: `make self-evolution` · `make check` · [SETUP](docs/SETUP.md) |
 
 judge / report は同じ bench、substrate、`--k`、modes、seed を再利用してください · オフライン優先: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md)。
@@ -404,10 +404,10 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | 環境変数 · [API](docs/API_CONTRACT.md#env) | 役割 |
 |----------|------|
 | `SCULPT_PHASE_WIDTH` | Propose/rollout 並列度（既定 `2`） · オフライン後: `make check` · [API 契約](docs/API_CONTRACT.md#env) |
-| `SCULPT_TRANSPORT_ATTEMPTS` | 転送リトライ（既定 `2`） · [SETUP](docs/SETUP.md) |
-| `SCULPT_IMPROVER_MODEL` | 改善器モデル id（OpenCode は provider 接頭辞） · [SETUP](docs/SETUP.md) |
-| `SCULPT_SOLVER_MODEL` | ライブ実行のソルバモデル · [SETUP](docs/SETUP.md) |
-| `SCULPT_JUDGE_MODEL` | Live judge モデル id · [SETUP](docs/SETUP.md) |
+| `SCULPT_TRANSPORT_ATTEMPTS` | 転送リトライ（既定 `2`） · オフライン後: `make check` · [SETUP](docs/SETUP.md) |
+| `SCULPT_IMPROVER_MODEL` | 改善器モデル id（OpenCode は provider 接頭辞） · オフライン後: `make check` · [SETUP](docs/SETUP.md) |
+| `SCULPT_SOLVER_MODEL` | ライブ実行のソルバモデル · オフライン後: `make check` · [SETUP](docs/SETUP.md) |
+| `SCULPT_JUDGE_MODEL` | Live judge モデル id · オフライン後: `make check` · [SETUP](docs/SETUP.md) |
 | `SCULPT_RUNS_DIR` | runs ルートの上書き · オフライン優先: `make self-evolution` · `make check` · [API 契約](docs/API_CONTRACT.md#env) |
 
 一覧と プロバイダーキー：[docs/SETUP.md](docs/SETUP.md) · 雛形 [`.env.example`](.env.example)。ライブキーは `make self-evolution` · `make check` · [オフライン優先](SUPPORT.md#offline-first) の後で。

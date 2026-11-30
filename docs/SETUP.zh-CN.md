@@ -73,6 +73,8 @@ Shell 中已导出的变量优先于文件。Provider 密钥仅用于**线上**�
 
 ## Substrate
 
+离线优先：`make self-evolution` · `make check`，再开 live `--substrate` · [SUPPORT](../SUPPORT.md#offline-first)。
+
 | 参数 | 名称 | 说明 |
 |------|------|------|
 | `--substrate oc` | OpenCode | 默认 |

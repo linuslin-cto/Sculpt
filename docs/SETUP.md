@@ -75,6 +75,8 @@ finish `make self-evolution` · `make check` / [Offline first](../SUPPORT.md#off
 
 ## Substrates
 
+Offline first: `make self-evolution` · `make check` before live `--substrate` · [SUPPORT](../SUPPORT.md#offline-first).
+
 | Flag | Name | Notes |
 |------|------|--------|
 | `--substrate oc` | OpenCode | Default |

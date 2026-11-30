@@ -36,7 +36,7 @@ harness tree (not the repo root). See [FAQ.md](FAQ.md) ·
 
 ## Live paper reference peaks
 
-Qualitative targets from the method paper's reported peaks (not CI gates) · map: [Sculpt ↔ Harness²](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order):
+Qualitative targets from the method paper's reported peaks (not CI gates) · Offline first: `make self-evolution` · `make check` · map: [Sculpt ↔ Harness²](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order):
 
 | Bench | Peak gain over base |
 |-------|---------------------|
