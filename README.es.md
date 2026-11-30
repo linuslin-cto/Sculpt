@@ -190,7 +190,7 @@ flowchart TB
   DEMO --> LED
 ```
 
-Ver [Estructura](#estructura) · módulo [`go.mod`](go.mod) · `demo` offline → SCH · PROP · LED.
+Ver [Estructura](#estructura) · módulo [`go.mod`](go.mod) · Offline primero `demo` → SCH · PROP · LED · [Prueba](#prueba).
 
 ### Ocho componentes editables
 

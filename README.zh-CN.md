@@ -187,7 +187,7 @@ flowchart TB
   DEMO --> LED
 ```
 
-见 [布局](#布局) · 模块 [`go.mod`](go.mod) · 离线 `demo` → SCH · PROP · LED。
+见 [布局](#布局) · 模块 [`go.mod`](go.mod) · 离线优先 `demo` → SCH · PROP · LED · [实证](#实证)。
 
 ### 八个可编辑组件
 
