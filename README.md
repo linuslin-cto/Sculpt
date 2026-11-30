@@ -290,7 +290,7 @@ Local gate: `make ci-local` · `make self-evolution` · `make check` · [scripts
 
 ## Install
 
-Full guide: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · Offline first: `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · targets: `make help` · [Makefile](Makefile).
+Full guide: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · [`--dry-run`/`--seed`](docs/FAQ.md#what-is---dry-run-----seed) · Offline first: `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · targets: `make help` · [Makefile](Makefile).
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git

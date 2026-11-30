@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Install Full-guide lines → FAQ dry-run/seed (EN + locales)
 - FAQ dry-run sections → `make help` (EN/zh + stubs)
 - Locale Architecture contracts lines → FAQ; FAQ dry-run → make help
 - Architecture/Experiments modes → FAQ; CHANGELOG FAQ mesh condense

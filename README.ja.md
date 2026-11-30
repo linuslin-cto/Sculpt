@@ -291,7 +291,7 @@ make check
 
 ## インストール
 
-詳細: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.ja.md) · [FAQ EN](docs/FAQ.md) · オフライン優先: `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · ターゲット: `make help` · [Makefile](Makefile)。
+詳細: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.ja.md) · [`--dry-run`/`--seed`](docs/FAQ.ja.md) · [FAQ EN](docs/FAQ.md) · オフライン優先: `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · ターゲット: `make help` · [Makefile](Makefile)。
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git

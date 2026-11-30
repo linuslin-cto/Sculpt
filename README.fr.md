@@ -292,7 +292,7 @@ Porte locale : `make ci-local` · `make self-evolution` · `make check` · [scri
 
 ## Installation
 
-Guide complet : [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.fr.md) · [FAQ EN](docs/FAQ.md) · Offline d'abord : `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · cibles : `make help` · [Makefile](Makefile).
+Guide complet : [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.fr.md) · [`--dry-run`/`--seed`](docs/FAQ.fr.md) · [FAQ EN](docs/FAQ.md) · Offline d'abord : `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · cibles : `make help` · [Makefile](Makefile).
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
