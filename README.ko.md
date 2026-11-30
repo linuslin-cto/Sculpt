@@ -279,7 +279,7 @@ make self-evolution
 | 로컬 CI (`make ci-local` · `scripts/ci-local.*`) | ✅ 준비됨 · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / 보안 업데이트) | ✅ 활성 · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ 준비됨 · [인용](#인용) |
-| 다국어 README | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
+| 다국어 README | ✅ 8개 언어 ([i18n](docs/i18n/README.md)) |
 | Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | 아키텍처 Mermaid (×4) | ✅ PPC · modes · packages · c1–c8 · [아키텍처](#아키텍처) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
@@ -458,7 +458,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 가이드: [docs/i18n/README.md](docs/i18n/README.md) · 용어집: [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 
 **규칙:** 명령, 경로, 플래그, `SCULPT_*` 이름은 번역하지 마세요 · [i18n](docs/i18n/README.md).
-상태는 **다국어 README · 8 locales** · **아키텍처 Mermaid (×4)** · 오프라인 우선(`make self-evolution`) 로 추적합니다 · [상태](#상태) · [아키텍처](#아키텍처) · [실증](#실증).
+상태는 **다국어 README · 8개 언어** · **아키텍처 Mermaid (×4)** · 오프라인 우선(`make self-evolution`) 로 추적합니다 · [상태](#상태) · [아키텍처](#아키텍처) · [실증](#실증).
 
 ## 관련
 

@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- locale 8 idiomas/Sprachen/言語 Status coverage · fr Offline backticks
 - EVAL.zh Proof→实证 anchor · Mermaid badge alts
 - locale Mermaid Probe GT labels · CITATION reading-order keyword
 - locale ground-truth / GT blurbs · es improver session consistency

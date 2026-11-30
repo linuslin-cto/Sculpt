@@ -280,7 +280,7 @@ Lokales Gate: `make ci-local` · [scripts/README](scripts/README.md) · [Offline
 | Lokale CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Bereit · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / Sicherheitsupdates) | ✅ Aktiv · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Bereit · [Zitation](#zitation) |
-| Mehrsprachige READMEs | ✅ 8 Locales ([i18n](docs/i18n/README.md)) |
+| Mehrsprachige READMEs | ✅ 8 Sprachen ([i18n](docs/i18n/README.md)) |
 | Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | Architektur-Mermaid (×4) | ✅ PPC · modes · packages · c1–c8 · [Architektur](#architektur) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
@@ -459,7 +459,7 @@ Locales und Übersetzungsregeln: [docs/i18n](docs/i18n/README.md) · [Glossar](d
 Guide: [docs/i18n/README.md](docs/i18n/README.md) · Glossar: [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 
 **Regel:** Befehle, Pfade, Flags und `SCULPT_*`-Namen nicht übersetzen · [i18n](docs/i18n/README.md).
-Der Stand führt dies als **Mehrsprachige READMEs · 8 Locales** · **Architektur-Mermaid (×4)** · Offline-zuerst (`make self-evolution`) · [Stand](#stand) · [Architektur](#architektur) · [Nachweis](#nachweis).
+Der Stand führt dies als **Mehrsprachige READMEs · 8 Sprachen** · **Architektur-Mermaid (×4)** · Offline-zuerst (`make self-evolution`) · [Stand](#stand) · [Architektur](#architektur) · [Nachweis](#nachweis).
 
 ## Verwandtes
 
