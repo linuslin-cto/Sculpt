@@ -2,6 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package proposer defines improver session types and the Proposer interface.
+// Offline first uses the deterministic demo improver; live paths need a substrate Proposer.
 package proposer
 
 import (
