@@ -2,7 +2,7 @@
 
 [English](API_CONTRACT.md) · [简体中文](API_CONTRACT.zh-CN.md)
 
-Runtime invariants (`R=4k`/`P=3k`, resume, library). Offline-first proof: `make self-evolution` · `make check` · CLIs default `--bench demo` · [EVAL](EVAL.md) · [FAQ](FAQ.md) · [papers · Sculpt ↔ Harness²](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order) · preview [`--dry-run`/`--seed`](FAQ.md#what-is---dry-run-----seed).
+Runtime invariants (`R=4k`/`P=3k`, resume, library). Offline-first proof: `make self-evolution` · `make check` · `make help` · CLIs default `--bench demo` · [EVAL](EVAL.md) · [FAQ](FAQ.md) · [papers · Sculpt ↔ Harness²](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order) · preview [`--dry-run`/`--seed`](FAQ.md#what-is---dry-run-----seed).
 
 Critical invariants for the Go framework (aligned with the recursive harnessing method):
 

@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
+- API_CONTRACT + README Offline-first rows · `make help` (locales).
 - CLI Usages (check/demo/judge/report) · `make help`; CITATION Offline abstract tip.
 - CoC / MAINTAINERS Offline tips · `make help` + FAQ link.
 - FAQ.fr/es/pt-BR ask-for-help sections with `make help` checklist.

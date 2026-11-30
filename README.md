@@ -114,7 +114,7 @@ Compare approaches: [fine-tune](#why-not-just-fine-tune) · prove offline: [Proo
 | **Two recursion modes** | Parallel (`agg`) explores wider · sequential (`seq`) refines deeper · Offline first: `make check` · [Architecture](#parallel-explores--sequential-deepens) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **Explicit budgets** | `R=4k` rollouts · `P=3k` improver sessions · Offline first: `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
 | **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · offline demo · [Benchmarks](#benchmarks) · [EVAL](docs/EVAL.md) · [Proof](#proof) |
-| **Offline first** | Prove **+100 pt** with zero API keys (`make self-evolution` · `make check`) · [Proof](#proof) · [FAQ](docs/FAQ.md) · [reading order](docs/papers/README.md#suggested-reading-order) |
+| **Offline first** | Prove **+100 pt** with zero API keys (`make self-evolution` · `make check` · `make help`) · [Proof](#proof) · [FAQ](docs/FAQ.md) · [reading order](docs/papers/README.md#suggested-reading-order) |
 
 ## Architecture
 

@@ -116,7 +116,7 @@
 | **2 つの再帰モード** | 並列（`agg`）は広く · 直列（`seq`）は深く · オフライン優先: `make check` · [アーキテクチャ](#並列は広く--直列は深く) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **明示的予算** | `R=4k` rollouts · `P=3k` improver セッション · オフライン優先: `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
 | **ベンチ対応** | JobBench · LAB · WorkBuddy-Bench · オフライン demo · [ベンチマーク](#ベンチマーク) · [EVAL](docs/EVAL.md) · [実証](#実証) |
-| **オフライン優先** | API キーなしで **+100 pt** を実証（`make self-evolution` · `make check`） · [FAQ](docs/FAQ.ja.md) · [実証](#実証) · [読書順](docs/papers/README.md#suggested-reading-order) |
+| **オフライン優先** | API キーなしで **+100 pt** を実証（`make self-evolution` · `make check` · `make help`） · [FAQ](docs/FAQ.ja.md) · [実証](#実証) · [読書順](docs/papers/README.md#suggested-reading-order) |
 
 ## アーキテクチャ
 

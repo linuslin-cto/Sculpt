@@ -117,7 +117,7 @@ Vergleich: [Fine-Tuning](#warum-nicht-nur-fine-tuning) · Nachweis: [Nachweis](#
 | **Zwei Rekursionsmodi** | Parallel (`agg`) exploriert · sequenziell (`seq`) vertieft · Offline-zuerst: `make check` · [Architektur](#parallel-exploriert--sequenziell-vertieft) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **Explizite Budgets** | `R=4k` Rollouts · `P=3k` Improver-Sitzungen · Offline-zuerst: `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
 | **Bench-bereit** | JobBench · LAB · WorkBuddy-Bench · Offline-Demo · [Messreihen](#messreihen) · [EVAL](docs/EVAL.md) · [Nachweis](#nachweis) |
-| **Offline-zuerst** | Beweist **+100 pt** ohne API-Keys (`make self-evolution` · `make check`) · [FAQ](docs/FAQ.de.md) · [Nachweis](#nachweis) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) |
+| **Offline-zuerst** | Beweist **+100 pt** ohne API-Keys (`make self-evolution` · `make check` · `make help`) · [FAQ](docs/FAQ.de.md) · [Nachweis](#nachweis) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) |
 
 ## Architektur
 
