@@ -82,7 +82,7 @@
 
 ### 头条结果
 
-峰值与 Δ：[实证](#实证) · 评分约定：[EVAL](docs/EVAL.md)。
+峰值与 Δ：[实证](#实证) · 离线优先：`make self-evolution` · `make check` · 评分约定：[EVAL](docs/EVAL.md)。
 
 | 信号 | 数值 |
 |------|------|

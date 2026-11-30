@@ -84,7 +84,7 @@
 
 ### ヘッドライン結果
 
-ピークと Δ: [実証](#実証) · 採点契約: [EVAL](docs/EVAL.md)。
+ピークと Δ: [実証](#実証) · オフライン優先: `make self-evolution` · `make check` · 採点契約: [EVAL](docs/EVAL.md)。
 
 | シグナル | 値 |
 |----------|-----|

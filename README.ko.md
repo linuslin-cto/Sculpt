@@ -84,7 +84,7 @@
 
 ### 헤드라인 결과
 
-피크와 Δ: [실증](#실증) · 채점 계약: [EVAL](docs/EVAL.md).
+피크와 Δ: [실증](#실증) · 오프라인 우선: `make self-evolution` · `make check` · 채점 계약: [EVAL](docs/EVAL.md).
 
 | 신호 | 값 |
 |------|-----|

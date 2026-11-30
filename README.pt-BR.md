@@ -85,7 +85,7 @@ e melhora o harness com dois loops aninhados — o mesmo método de
 
 ### Resultados em destaque
 
-Picos e Δ: [Prova](#prova) · contrato de scoring: [EVAL](docs/EVAL.md).
+Picos e Δ: [Prova](#prova) · Offline primeiro: `make self-evolution` · `make check` · contrato de scoring: [EVAL](docs/EVAL.md).
 
 | Sinal | Valor |
 |-------|-------|

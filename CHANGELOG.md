@@ -11,12 +11,11 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
-- Fine-tune/Why-teams Offline make check (×8)
-- Status Local gate self-evolution · judge/report Offline make check (×8)
-- Benchmarks/Experiments Offline make check intros (×8)
-- Contents · c1–c8 · Parallel Mermaid · Proof/hero/install/E2E Offline mesh (×8)
+- Headline results Offline make check (×8)
+- Fine-tune/Why-teams · Status/judge · Benchmarks/Experiments Offline make check (×8)
+- Contents · Mermaid captions · Proof/hero/install/E2E Offline mesh (×8)
 - Package-map / Layout / ROADMAP·SUPPORT · FAQ/CONTRIBUTING · Citation/License/Disclaimer
-- Locale Layout/zero-key/Proof/Status Offline make check · core godocs · ci-local sculpt-check
+- Locale Layout/zero-key/Proof/Status · core godocs · ci-local sculpt-check gate
 - Prior Offline first / make check / Layout / locale discoverability pass (condensed; see git history since v0.1.0)
 
 

@@ -82,7 +82,7 @@ typed seams, fast tests, resume-safe CLIs, and a measurable base → refined **�
 
 ### Headline results
 
-Peaks & Δ: [Proof](#proof) · scoring contract: [EVAL](docs/EVAL.md).
+Peaks & Δ: [Proof](#proof) · Offline first: `make self-evolution` · `make check` · scoring contract: [EVAL](docs/EVAL.md).
 
 | Signal | Value |
 |--------|-------|

@@ -85,7 +85,7 @@ fix; zwei verschachtelte Schleifen verbessern das Harness — dieselbe Methode w
 
 ### Top-Ergebnisse
 
-Peaks & Δ: [Nachweis](#nachweis) · Scoring-Vertrag: [EVAL](docs/EVAL.md).
+Peaks & Δ: [Nachweis](#nachweis) · Offline-zuerst: `make self-evolution` · `make check` · Scoring-Vertrag: [EVAL](docs/EVAL.md).
 
 | Signal | Wert |
 |--------|------|
