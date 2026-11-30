@@ -274,7 +274,7 @@ make self-evolution
 | 자기 진화 평가(`make self-evolution` · `TestSelfEvolution*`) | ✅ 오프라인 **+100 pt** · [실증](#실증) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Live DeepSeek 수리 스모크 | ✅ **100/100** · [실증](#실증) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 준비됨 ·  [빠른 시작](#빠른-시작) |
-| JobBench / LAB / WorkBuddy 어댑터 | ✅ Wired · [벤치마크](#벤치마크) |
+| JobBench / LAB / WorkBuddy 어댑터 | ✅ 연결됨 ·  [벤치마크](#벤치마크) |
 | OpenCode / Codex Live Execute | ⏳ checkout + 자격 증명 필요 · [SETUP](docs/SETUP.md) |
 | Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ 준비됨 ·  [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
@@ -406,7 +406,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | `SCULPT_JUDGE_MODEL` | Live judge 모델 id · [SETUP](docs/SETUP.md) |
 | `SCULPT_RUNS_DIR` | runs 루트 재정의 · [API contract](docs/API_CONTRACT.md#env) |
 
-전체 목록과 provider keys: [docs/SETUP.md](docs/SETUP.md) · 템플릿 [`.env.example`](.env.example). 라이브 키는 `make self-evolution` · [오프라인 우선](SUPPORT.md#offline-first) 이후.
+전체 목록과 프로바이더 키:  [docs/SETUP.md](docs/SETUP.md) · 템플릿 [`.env.example`](.env.example). 라이브 키는 `make self-evolution` · [오프라인 우선](SUPPORT.md#offline-first) 이후.
 
 같은 명령을 반복하면 **재개**됩니다 ([API contract](docs/API_CONTRACT.md#resume)). 모델이나 과제 선택을 바꿀 때는 새 출력 루트를 쓰세요 · [Env](docs/API_CONTRACT.md#env).
 

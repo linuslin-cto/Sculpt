@@ -110,8 +110,8 @@ Vergleich: [Fine-Tuning](#warum-nicht-nur-fine-tuning) · Nachweis: [Nachweis](#
 | Fähigkeit · [Architektur](#architektur) | Warum es zählt |
 |-----------|----------------|
 | **Gewichte eingefroren** | Alle Gewinne kommen vom System *um* das Modell · [Fine-Tuning](#warum-nicht-nur-fine-tuning) |
-| **Blinde Auswahl** | Improver sieht den Judge nicht — kein GT-Leak · `core/selection` · [Layout](#layout) · [Blindauswahl](docs/API_CONTRACT.md#blind-selection) |
-| **Go-nativ** | `BenchmarkAdapter`-Seams, Single-Binary-CLIs, Tests in Sekunden · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Schnellstart](#schnellstart) · [Layout](#layout) |
+| **Blinde Auswahl** | Improver sieht den Judge nicht — kein GT-Leak · `core/selection` · [Struktur](#layout) · [Blindauswahl](docs/API_CONTRACT.md#blind-selection) |
+| **Go-nativ** | `BenchmarkAdapter`-Seams, Single-Binary-CLIs, Tests in Sekunden · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Schnellstart](#schnellstart) · [Struktur](#layout) |
 | **Zwei Rekursionsmodi** | Parallel (`agg`) exploriert · sequenziell (`seq`) vertieft · [Architektur](#parallel-exploriert--sequenziell-vertieft) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **Explizite Budgets** | `R=4k` Rollouts · `P=3k` Improver-Sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
 | **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · Offline-Demo · [Benchmarks](#benchmarks) · [EVAL](docs/EVAL.md) · [Nachweis](#nachweis) |
@@ -119,7 +119,7 @@ Vergleich: [Fine-Tuning](#warum-nicht-nur-fine-tuning) · Nachweis: [Nachweis](#
 
 ## Architektur
 
-Verträge: [API](docs/API_CONTRACT.md) · Paketbaum: [Layout](#layout) · Ablauf: [End-to-end-Pipeline](#end-to-end-pipeline) · Methode: [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Verträge: [API](docs/API_CONTRACT.md) · Paketbaum: [Struktur](#layout) · Ablauf: [End-to-end-Pipeline](#end-to-end-pipeline) · Methode: [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 ### End-to-end-Pipeline
 
@@ -169,9 +169,9 @@ flowchart TB
 
 Schalter `--modes` · Namensräume `agg` / `seq` · [FAQ · parallel vs sequenziell](docs/FAQ.md#parallel-vs-sequential) · [API-Vertrag](docs/API_CONTRACT.md).
 
-### Package-Map
+### Paketkarte
 
-Baum ↔ Verzeichnisse: [Layout](#layout) · Modul: [`go.mod`](go.mod) · Offline: `make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Baum ↔ Verzeichnisse: [Struktur](#layout) · Modul: [`go.mod`](go.mod) · Offline: `make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB
@@ -190,7 +190,7 @@ flowchart TB
   DEMO --> LED
 ```
 
-Siehe [Layout](#layout) · Modul [`go.mod`](go.mod) · Offline-`demo` → SCH · PROP · LED.
+Siehe [Struktur](#layout) · Modul [`go.mod`](go.mod) · Offline-`demo` → SCH · PROP · LED.
 
 ### Acht editierbare Komponenten
 
@@ -198,7 +198,7 @@ Am Methodenpaper ausgerichtet — die Oberfläche, die Sculpt liest, schreibt un
 
 | Kontext (c1–c4) · [Architektur](#architektur) | Tool-Loop (c5–c6) | Orchestrierung (c7–c8) |
 |---------|-----------|----------------|
-| c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins · [Layout](#layout) · [EVAL](docs/EVAL.md) |
+| c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins · [Struktur](#layout) · [EVAL](docs/EVAL.md) |
 
 ```mermaid
 flowchart LR
@@ -216,7 +216,7 @@ flowchart LR
   C --- T --- O
 ```
 
-Umgesetzt unter `core/tree` — siehe [Layout](#layout) · Methodenfläche c1–c8 · [EVAL](docs/EVAL.md) · Karte: [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Umgesetzt unter `core/tree` — siehe [Struktur](#layout) · Methodenfläche c1–c8 · [EVAL](docs/EVAL.md) · Karte: [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 ## Inhalt
 
@@ -231,7 +231,7 @@ Dokumentation: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers
 - [Schnellstart](#schnellstart)
 - [Benchmarks](#benchmarks)
 - [Experimente](#experimente)
-- [Layout](#layout)
+- [Struktur](#layout)
 - [Internationalisierung](#internationalisierung)
 - [Verwandtes](#verwandtes)
 - [Zitation](#zitation)
@@ -270,12 +270,12 @@ Lokales Gate: `make ci-local` · [scripts/README](scripts/README.md) · [Offline
 | Bereich · [Nachweis](#nachweis) | Zustand |
 |---------|---------|
 | Offline-Demo + Propose–Probe–Compose | ✅ Bereit ·  [Nachweis](#nachweis) |
-| Tree · ledger · recursion · selection · schedule · library · judge | ✅ Bereit ·  [Layout](#layout) |
+| Tree · ledger · recursion · selection · schedule · library · judge | ✅ Bereit ·  [Struktur](#layout) |
 | Resume / selection failure / rejudge-merge | ✅ Tested · [API contract](docs/API_CONTRACT.md#resume) |
 | Selbst-Evolution-Eval (`make self-evolution` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Nachweis](#nachweis) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Live-DeepSeek-Repair-Smoke | ✅ **100/100** · [Nachweis](#nachweis) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Bereit ·  [Schnellstart](#schnellstart) |
-| JobBench- / LAB- / WorkBuddy-Adapter | ✅ Wired · [Benchmarks](#benchmarks) |
+| JobBench- / LAB- / WorkBuddy-Adapter | ✅ Angebunden ·  [Benchmarks](#benchmarks) |
 | Live Execute via OpenCode / Codex | ⏳ Braucht Checkouts + Credentials · [SETUP](docs/SETUP.md) |
 | Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Bereit ·  [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
@@ -311,7 +311,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
 - Go **1.22+**
 - Python **3.x** auf `PATH` (Demo materialisiert `scripts/summarize.py` **im Harness jedes Runs**, nicht im Repo-Root · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy))
-- Optionaler Live-Pfad: OpenCode oder Codex, Datasets, `SCULPT_*` / Provider-Keys · [SETUP](docs/SETUP.md)
+- Optionaler Live-Pfad: OpenCode oder Codex, Datasets, `SCULPT_*` / Anbieter-Keys · [SETUP](docs/SETUP.md)
 
 Siehe [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [Offline-zuerst](SUPPORT.md#offline-first) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order). Kopiere [`.env.example`](.env.example) → `.env` — niemals Secrets committen.
 
@@ -407,13 +407,13 @@ Diagramm + FAQ: [Architektur · Modi](#parallel-exploriert--sequenziell-vertieft
 | `SCULPT_JUDGE_MODEL` | Live-Judge-Modell-ID · [SETUP](docs/SETUP.md) |
 | `SCULPT_RUNS_DIR` | Überschreibt Runs-Root · [API contract](docs/API_CONTRACT.md#env) |
 
-Volle Liste + Provider-Keys: [docs/SETUP.md](docs/SETUP.md) · Vorlage [`.env.example`](.env.example). Live-Schlüssel erst nach   `make self-evolution` · [Offline-zuerst](SUPPORT.md#offline-first).
+Volle Liste + Anbieter-Keys: [docs/SETUP.md](docs/SETUP.md) · Vorlage [`.env.example`](.env.example). Live-Schlüssel erst nach   `make self-evolution` · [Offline-zuerst](SUPPORT.md#offline-first).
 
 Denselben Befehl wiederholen zum **Fortsetzen** ([API contract](docs/API_CONTRACT.md#resume)). Bei Modell- oder Task-Änderungen neue Ausgabe-Root nutzen · [Env](docs/API_CONTRACT.md#env).
 
 ## Layout
 
-Modulwurzel: [go.mod](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum: [Package-Map](#package-map) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Modulwurzel: [go.mod](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum: [Paketkarte](#paketkarte) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 | Pfad · [Architektur](#architektur) | Rolle |
 |------|-------|

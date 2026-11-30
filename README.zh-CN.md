@@ -400,7 +400,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `SCULPT_JUDGE_MODEL` | Live judge 模型 id · [SETUP](docs/SETUP.zh-CN.md) |
 | `SCULPT_RUNS_DIR` | 覆盖 runs 根目录 · [API 契约](docs/API_CONTRACT.zh-CN.md#env) |
 
-完整列表与 provider keys：[docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · 模板 [`.env.example`](.env.example)。线上密钥请先走 `make self-evolution` · [离线优先](SUPPORT.md#offline-first)。
+完整列表与 提供商密钥：[docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · 模板 [`.env.example`](.env.example)。线上密钥请先走 `make self-evolution` · [离线优先](SUPPORT.md#offline-first)。
 
 重复同一命令即可 **续跑**（[API 契约](docs/API_CONTRACT.zh-CN.md#resume断点续跑)）。更换模型或任务选择时请换新的输出目录 · [Env](docs/API_CONTRACT.zh-CN.md#env)。
 

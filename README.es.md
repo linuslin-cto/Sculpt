@@ -110,8 +110,8 @@ Comparar: [fine-tuning](#por-qué-no-solo-fine-tuning) · prueba: [Prueba](#prue
 | Capacidad · [Arquitectura](#arquitectura) | Por qué importa |
 |-----------|-----------------|
 | **Pesos congelados** | Todas las ganancias vienen del sistema *alrededor* del modelo · [fine-tuning](#por-qué-no-solo-fine-tuning) |
-| **Selección ciega** | El improver no ve al juez — sin fuga de GT · `core/selection` · [Layout](#layout) · [selección ciega](docs/API_CONTRACT.md#blind-selection) |
-| **Nativo en Go** | Seams `BenchmarkAdapter`, CLIs mono-binario, tests en segundos · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Inicio rápido](#inicio-rápido) · [Layout](#layout) |
+| **Selección ciega** | El improver no ve al juez — sin fuga de GT · `core/selection` · [Estructura](#layout) · [selección ciega](docs/API_CONTRACT.md#blind-selection) |
+| **Nativo en Go** | Seams `BenchmarkAdapter`, CLIs mono-binario, tests en segundos · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Inicio rápido](#inicio-rápido) · [Estructura](#layout) |
 | **Dos modos de recursión** | Paralelo (`agg`) explora · secuencial (`seq`) profundiza · [Arquitectura](#paralelo-explora--secuencial-profundiza) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **Presupuestos explícitos** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
 | **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · demo offline · [Bancos](#benchmarks) · [EVAL](docs/EVAL.md) · [Prueba](#prueba) |
@@ -119,7 +119,7 @@ Comparar: [fine-tuning](#por-qué-no-solo-fine-tuning) · prueba: [Prueba](#prue
 
 ## Arquitectura
 
-Contratos: [API](docs/API_CONTRACT.md) · árbol: [Layout](#layout) · flujo: [Pipeline de extremo a extremo](#pipeline-de-extremo-a-extremo) · método: [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
+Contratos: [API](docs/API_CONTRACT.md) · árbol: [Estructura](#layout) · flujo: [Pipeline de extremo a extremo](#pipeline-de-extremo-a-extremo) · método: [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 ### Pipeline de extremo a extremo
 
@@ -171,7 +171,7 @@ Opción `--modes` · espacios de nombres `agg` / `seq` · [FAQ · paralelo vs se
 
 ### Mapa de paquetes
 
-Árbol ↔ dirs: [Layout](#layout) · módulo: [`go.mod`](go.mod) · Offline: `make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
+Árbol ↔ dirs: [Estructura](#layout) · módulo: [`go.mod`](go.mod) · Offline: `make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB
@@ -190,7 +190,7 @@ flowchart TB
   DEMO --> LED
 ```
 
-Ver [Layout](#layout) · módulo [`go.mod`](go.mod) · `demo` offline → SCH · PROP · LED.
+Ver [Estructura](#layout) · módulo [`go.mod`](go.mod) · `demo` offline → SCH · PROP · LED.
 
 ### Ocho componentes editables
 
@@ -198,7 +198,7 @@ Alineados con el paper — la superficie que Sculpt lee, escribe y valida · [Ar
 
 | Contexto (c1–c4) · [Arquitectura](#arquitectura) | Bucle de herramientas (c5–c6) | Orquestación (c7–c8) |
 |----------|------------------------|--------------|
-| c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins · [Layout](#layout) · [EVAL](docs/EVAL.md) |
+| c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins · [Estructura](#layout) · [EVAL](docs/EVAL.md) |
 
 ```mermaid
 flowchart LR
@@ -216,7 +216,7 @@ flowchart LR
   C --- T --- O
 ```
 
-Implementado en `core/tree` — ver [Layout](#layout) · superficie del método c1–c8 · [EVAL](docs/EVAL.md) · mapa: [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
+Implementado en `core/tree` — ver [Estructura](#layout) · superficie del método c1–c8 · [EVAL](docs/EVAL.md) · mapa: [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 ## Contenidos
 
@@ -231,7 +231,7 @@ Implementado en `core/tree` — ver [Layout](#layout) · superficie del método 
 - [Inicio rápido](#inicio-rápido)
 - [Bancos](#benchmarks)
 - [Experimentos](#experimentos)
-- [Layout](#layout)
+- [Estructura](#layout)
 - [Internacionalización](#internacionalización)
 - [Relacionado](#relacionado)
 - [Cita](#cita)
@@ -270,12 +270,12 @@ Puerta local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline
 | Área · [Prueba](#prueba) | Estado |
 |------|--------|
 | Demo offline + Propose–Probe–Compose | ✅ Listo ·  [Prueba](#prueba) |
-| Tree · ledger · recursion · selection · schedule · library · judge | ✅ Listo ·  [Layout](#layout) |
+| Tree · ledger · recursion · selection · schedule · library · judge | ✅ Listo ·  [Estructura](#layout) |
 | Resume / selection failure / rejudge-merge | ✅ Tested · [API contract](docs/API_CONTRACT.md#resume) |
 | Eval de autoevolución (`make self-evolution` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Prueba](#prueba) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Smoke Live DeepSeek | ✅ **100/100** · [Prueba](#prueba) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Listo ·  [Inicio rápido](#inicio-rápido) |
-| Adapters JobBench / LAB / WorkBuddy | ✅ Wired · [Bancos](#benchmarks) |
+| Adapters JobBench / LAB / WorkBuddy | ✅ Cableado ·  [Bancos](#benchmarks) |
 | Live Execute vía OpenCode / Codex | ⏳ Necesita checkouts + credenciales · [SETUP](docs/SETUP.md) |
 | CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Listo ·  [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
@@ -407,7 +407,7 @@ Diagrama + FAQ: [Arquitectura · modos](#paralelo-explora--secuencial-profundiza
 | `SCULPT_JUDGE_MODEL` | Id del modelo judge live · [SETUP](docs/SETUP.md) |
 | `SCULPT_RUNS_DIR` | Sobrescribe la raíz de runs · [API contract](docs/API_CONTRACT.md#env) |
 
-Lista completa y provider keys: [docs/SETUP.md](docs/SETUP.md) · plantilla [`.env.example`](.env.example). Claves live solo tras `make self-evolution` · [Offline primero](SUPPORT.md#offline-first).
+Lista completa y claves de proveedor:  [docs/SETUP.md](docs/SETUP.md) · plantilla [`.env.example`](.env.example). Claves live solo tras `make self-evolution` · [Offline primero](SUPPORT.md#offline-first).
 
 Repite el mismo comando para **reanudar** ([API contract](docs/API_CONTRACT.md#resume)). Usa una raíz de salida nueva al cambiar modelos o selección de tareas · [Env](docs/API_CONTRACT.md#env).
 

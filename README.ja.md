@@ -274,7 +274,7 @@ make self-evolution
 | 自己進化評価（`make self-evolution` · `TestSelfEvolution*`） | ✅ オフライン **+100 pt** · [実証](#実証) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Live DeepSeek 修復スモーク | ✅ **100/100** · [実証](#実証) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 準備完了 ·  [クイックスタート](#クイックスタート) |
-| JobBench / LAB / WorkBuddy アダプタ | ✅ Wired · [ベンチマーク](#ベンチマーク) |
+| JobBench / LAB / WorkBuddy アダプタ | ✅ 接続済 ·  [ベンチマーク](#ベンチマーク) |
 | OpenCode / Codex による Live Execute | ⏳ checkout + 資格情報が必要 · [SETUP](docs/SETUP.md) |
 | Local CI（`make ci-local` · `scripts/ci-local.*`） | ✅ 準備完了 ·  [scripts](scripts/README.md) |
 | Dependabot（gomod / Actions / security updates） | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
@@ -406,7 +406,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `SCULPT_JUDGE_MODEL` | Live judge モデル id · [SETUP](docs/SETUP.md) |
 | `SCULPT_RUNS_DIR` | runs ルートの上書き · [API contract](docs/API_CONTRACT.md#env) |
 
-一覧と provider keys：[docs/SETUP.md](docs/SETUP.md) · 雛形 [`.env.example`](.env.example)。ライブキーは `make self-evolution` · [オフライン優先](SUPPORT.md#offline-first) の後で。
+一覧と プロバイダーキー：[docs/SETUP.md](docs/SETUP.md) · 雛形 [`.env.example`](.env.example)。ライブキーは `make self-evolution` · [オフライン優先](SUPPORT.md#offline-first) の後で。
 
 同じコマンドを繰り返すと **再開** します（[API contract](docs/API_CONTRACT.md#resume)）。モデルやタスク選択を変えるときは新しい出力ルートを使ってください · [Env](docs/API_CONTRACT.md#env)。
 

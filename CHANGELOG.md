@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- locale Wired / Layout / provider-keys blurbs · de Paketkarte
 - locale Benchmarks link labels · Offline-first Status prose · Status wording (es/ko)
 - locale Status ✅ Ready labels · de Docs/Null-Key/Live-Keys · pt zero-key
 - locale Blind selection / Offline-first / Gate-local link labels
