@@ -92,7 +92,7 @@
 
 ### 왜 파인튜닝만 하지 않나?
 
-가중치는 동결 — 하네스를 적응 · [실증](#실증) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md#sculpt--harness²).
+가중치는 동결 — 하네스를 적응 · [실증](#실증) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | 접근 · [실증](#실증) | 가중치 변경? | 새 도메인 적응 비용 |
 |------|--------------|---------------------|
@@ -104,7 +104,7 @@
 
 ## 왜 Sculpt인가
 
-비교: [파인튜닝](#왜-파인튜닝만-하지-않나) · 실증: [실증](#실증) · 채점: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md#sculpt--harness²).
+비교: [파인튜닝](#왜-파인튜닝만-하지-않나) · 실증: [실증](#실증) · 채점: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | 역량 · [아키텍처](#아키텍처) | 왜 중요한가 |
 |------|-------------|
@@ -118,11 +118,11 @@
 
 ## 아키텍처
 
-계약: [API](docs/API_CONTRACT.md) · 패키지 트리: [레이아웃](#레이아웃) · 흐름: [엔드투엔드 파이프라인](#엔드투엔드-파이프라인) · method: [papers](docs/papers/README.md#sculpt--harness²).
+계약: [API](docs/API_CONTRACT.md) · 패키지 트리: [레이아웃](#레이아웃) · 흐름: [엔드투엔드 파이프라인](#엔드투엔드-파이프라인) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ### 엔드투엔드 파이프라인
 
-Propose→Probe→Compose 흐름: [아키텍처](#아키텍처) · 계약: [API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²).
+Propose→Probe→Compose 흐름: [아키텍처](#아키텍처) · 계약: [API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart LR
@@ -149,7 +149,7 @@ flowchart LR
 
 ### 병렬은 넓게 · 순차는 깊게
 
-모드 FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · 레시피: [실험](#실험) · map: [papers](docs/papers/README.md#sculpt--harness²).
+모드 FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · 레시피: [실험](#실험) · map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB
@@ -215,7 +215,7 @@ flowchart LR
   C --- T --- O
 ```
 
-구현은 `core/tree` — [레이아웃](#레이아웃) · 방법 표면 c1–c8 · [EVAL](docs/EVAL.md) · map: [papers](docs/papers/README.md#sculpt--harness²).
+구현은 `core/tree` — [레이아웃](#레이아웃) · 방법 표면 c1–c8 · [EVAL](docs/EVAL.md) · map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ## 목차
 
@@ -412,7 +412,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 레이아웃
 
-모듈 루트: [`go.mod`](go.mod) · 계약: [API](docs/API_CONTRACT.md) · 트리: [패키지 맵](#패키지-맵) · [papers](docs/papers/README.md#sculpt--harness²).
+모듈 루트: [go.mod](go.mod) · 계약: [API](docs/API_CONTRACT.md) · 트리: [패키지 맵](#패키지-맵) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | 경로 · [아키텍처](#아키텍처) | 역할 |
 |------|------|
@@ -501,7 +501,7 @@ Sculpt가 도움이 되었다면 [⭐ Star](https://github.com/linuslin-cto/Scul
 
 ## 기여
 
-PR 전: `make ci-local` · 가이드: [CONTRIBUTING.md](CONTRIBUTING.md) · 취약점: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²).
+PR 전: `make ci-local` · 가이드: [CONTRIBUTING.md](CONTRIBUTING.md) · 취약점: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 [CONTRIBUTING.md](CONTRIBUTING.md) 참고. 번역은 [docs/i18n/README.md](docs/i18n/README.md).
 첫 시간: `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order). PR 전: `make ci-local` (또는 `scripts/ci-local.sh` / `.ps1`; `make help` 참고).

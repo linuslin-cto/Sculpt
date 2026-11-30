@@ -93,7 +93,7 @@ Pics et Δ : [Preuve](#preuve) · contrat de scoring : [EVAL](docs/EVAL.md).
 
 ### Pourquoi pas seulement du fine-tuning ?
 
-Poids figés — adapter le harness · [Preuve](#preuve) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md#sculpt--harness²).
+Poids figés — adapter le harness · [Preuve](#preuve) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | Approche · [Preuve](#preuve) | Touche les poids ? | Coût d'adapter un nouveau domaine |
 |----------|--------------------|------------------------------------|
@@ -105,7 +105,7 @@ Colonne harnessing, offline : [Preuve](#preuve) · **+100 pt** sans toucher les 
 
 ## Pourquoi Sculpt
 
-Comparer : [fine-tuning](#pourquoi-pas-seulement-du-fine-tuning-) · preuve : [Preuve](#preuve) · scoring : [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md#sculpt--harness²).
+Comparer : [fine-tuning](#pourquoi-pas-seulement-du-fine-tuning-) · preuve : [Preuve](#preuve) · scoring : [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | Capacité · [Architecture](#architecture) | Pourquoi ça compte |
 |----------|--------------------|
@@ -119,11 +119,11 @@ Comparer : [fine-tuning](#pourquoi-pas-seulement-du-fine-tuning-) · preuve : [P
 
 ## Architecture
 
-Contrats : [API](docs/API_CONTRACT.md) · arbre : [Layout](#layout) · flux : [Pipeline de bout en bout](#pipeline-de-bout-en-bout) · method: [papers](docs/papers/README.md#sculpt--harness²).
+Contrats : [API](docs/API_CONTRACT.md) · arbre : [Layout](#layout) · flux : [Pipeline de bout en bout](#pipeline-de-bout-en-bout) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ### Pipeline de bout en bout
 
-Flux Propose→Probe→Compose : [Architecture](#architecture) · contrats : [API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²).
+Flux Propose→Probe→Compose : [Architecture](#architecture) · contrats : [API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart LR
@@ -150,7 +150,7 @@ Les budgets suivent `--k` : **R=4k** rollouts · **P=3k** improver sessions ([AP
 
 ### Le parallèle explore · le séquentiel approfondit
 
-FAQ modes : [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · recettes : [Expériences](#expériences) · map: [papers](docs/papers/README.md#sculpt--harness²).
+FAQ modes : [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · recettes : [Expériences](#expériences) · map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB
@@ -216,7 +216,7 @@ flowchart LR
   C --- T --- O
 ```
 
-Implémenté sous `core/tree` — voir [Layout](#layout) · surface méthode c1–c8 · [EVAL](docs/EVAL.md) · map: [papers](docs/papers/README.md#sculpt--harness²).
+Implémenté sous `core/tree` — voir [Layout](#layout) · surface méthode c1–c8 · [EVAL](docs/EVAL.md) · map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ## Sommaire
 
@@ -413,7 +413,7 @@ Répétez la même commande pour **reprendre** ([API contract](docs/API_CONTRACT
 
 ## Layout
 
-Racine du module : [`go.mod`](go.mod) · contrats : [API](docs/API_CONTRACT.md) · arbre : [Carte des packages](#carte-des-packages) · [papers](docs/papers/README.md#sculpt--harness²).
+Racine du module : [go.mod](go.mod) · contrats : [API](docs/API_CONTRACT.md) · arbre : [Carte des packages](#carte-des-packages) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | Chemin · [Architecture](#architecture) | Rôle |
 |--------|------|
@@ -443,7 +443,7 @@ Racine du module : [`go.mod`](go.mod) · contrats : [API](docs/API_CONTRACT.md) 
 
 ## Internationalisation
 
-Locales et règles de traduction : [docs/i18n](docs/i18n/README.md) · [glossaire](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · couverture : [État](#état).
+Locales et règles de traduction : [docs/i18n](docs/i18n/README.md) · [glossaire](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · couverture : [État](#état).
 
 | Locale · [i18n](docs/i18n/README.md) | Entrée |
 |--------|--------|
@@ -502,7 +502,7 @@ Si Sculpt aide votre stack d'agents, [⭐ mettez une étoile](https://github.com
 
 ## Contribuer
 
-Avant une PR : `make ci-local` · guide : [CONTRIBUTING.md](CONTRIBUTING.md) · vulns : [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²).
+Avant une PR : `make ci-local` · guide : [CONTRIBUTING.md](CONTRIBUTING.md) · vulns : [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 Voir [CONTRIBUTING.md](CONTRIBUTING.md). Traductions : [docs/i18n/README.md](docs/i18n/README.md).
 Première heure : `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order). Avant une PR : `make ci-local` (ou `scripts/ci-local.sh` / `.ps1` ; voir `make help`).

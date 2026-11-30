@@ -92,7 +92,7 @@
 
 ### なぜファインチューンだけではないのか？
 
-重みは凍結のまま——ハーネスを適応 · [実証](#実証) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md#sculpt--harness²)。
+重みは凍結のまま——ハーネスを適応 · [実証](#実証) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order)。
 
 | 手法 · [実証](#実証) | 重みを触る？ | 新ドメイン適応コスト |
 |------|--------------|----------------------|
@@ -104,7 +104,7 @@
 
 ## なぜ Sculpt か
 
-比較: [ファインチューン](#なぜファインチューンだけではないのか) · 実証: [実証](#実証) · 採点: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md#sculpt--harness²)。
+比較: [ファインチューン](#なぜファインチューンだけではないのか) · 実証: [実証](#実証) · 採点: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order)。
 
 | 能力 · [アーキテクチャ](#アーキテクチャ) | なぜ重要か |
 |------|------------|
@@ -118,11 +118,11 @@
 
 ## アーキテクチャ
 
-契約: [API](docs/API_CONTRACT.md) · パッケージ: [レイアウト](#レイアウト) · 流れ: [エンドツーエンド・パイプライン](#エンドツーエンドパイプライン) · method: [papers](docs/papers/README.md#sculpt--harness²)。
+契約: [API](docs/API_CONTRACT.md) · パッケージ: [レイアウト](#レイアウト) · 流れ: [エンドツーエンド・パイプライン](#エンドツーエンドパイプライン) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order)。
 
 ### エンドツーエンド・パイプライン
 
-Propose→Probe→Compose の流れ: [アーキテクチャ](#アーキテクチャ) · 契約: [API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²)。
+Propose→Probe→Compose の流れ: [アーキテクチャ](#アーキテクチャ) · 契約: [API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order)。
 
 ```mermaid
 flowchart LR
@@ -149,7 +149,7 @@ flowchart LR
 
 ### 並列は広く · 直列は深く
 
-モード FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · レシピ: [実験](#実験) · map: [papers](docs/papers/README.md#sculpt--harness²)。
+モード FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · レシピ: [実験](#実験) · map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order)。
 
 ```mermaid
 flowchart TB
@@ -215,7 +215,7 @@ flowchart LR
   C --- T --- O
 ```
 
-実装は `core/tree` — [レイアウト](#レイアウト) · 手法面 c1–c8 · [EVAL](docs/EVAL.md) · map: [papers](docs/papers/README.md#sculpt--harness²)。
+実装は `core/tree` — [レイアウト](#レイアウト) · 手法面 c1–c8 · [EVAL](docs/EVAL.md) · map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order)。
 
 ## 目次
 
@@ -412,7 +412,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## レイアウト
 
-モジュール根: [`go.mod`](go.mod) · 契約: [API](docs/API_CONTRACT.md) · ツリー: [パッケージマップ](#パッケージマップ) · [papers](docs/papers/README.md#sculpt--harness²)。
+モジュール根: [go.mod](go.mod) · 契約: [API](docs/API_CONTRACT.md) · ツリー: [パッケージマップ](#パッケージマップ) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order)。
 
 | パス · [アーキテクチャ](#アーキテクチャ) | 役割 |
 |------|------|
@@ -442,7 +442,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## 国際化
 
-ロケールと翻訳ルール: [docs/i18n](docs/i18n/README.md) · [用語集](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · カバレッジ: [ステータス](#ステータス)。
+ロケールと翻訳ルール: [docs/i18n](docs/i18n/README.md) · [用語集](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · カバレッジ: [ステータス](#ステータス)。
 
 | ロケール · [i18n](docs/i18n/README.md) | 入口 |
 |----------|------|
@@ -501,7 +501,7 @@ Sculpt が役に立ったら [⭐ Star](https://github.com/linuslin-cto/Sculpt) 
 
 ## 貢献
 
-PR 前: `make ci-local` · ガイド: [CONTRIBUTING.md](CONTRIBUTING.md) · 脆弱性: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²)。
+PR 前: `make ci-local` · ガイド: [CONTRIBUTING.md](CONTRIBUTING.md) · 脆弱性: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order)。
 
 [CONTRIBUTING.md](CONTRIBUTING.md) を参照。翻訳は [docs/i18n/README.md](docs/i18n/README.md)。
 最初の 1 時間: `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order)。PR 前: `make ci-local`（または `scripts/ci-local.sh` / `.ps1`；`make help` 参照）。

@@ -90,7 +90,7 @@ Peaks & Δ: [Proof](#proof) · scoring contract: [EVAL](docs/EVAL.md).
 
 ### Why not just fine-tune?
 
-Weights stay frozen — adapt the harness instead · [Proof](#proof) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md#sculpt--harness²).
+Weights stay frozen — adapt the harness instead · [Proof](#proof) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | Approach · [Proof](#proof) | Touches weights? | Cost to adapt to a new domain |
 |----------|------------------|-------------------------------|
@@ -102,7 +102,7 @@ Harnessing column, offline: [Proof](#proof) · **+100 pt** without touching weig
 
 ## Why teams pick Sculpt
 
-Compare approaches: [fine-tune](#why-not-just-fine-tune) · prove offline: [Proof](#proof) · scoring: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md#sculpt--harness²).
+Compare approaches: [fine-tune](#why-not-just-fine-tune) · prove offline: [Proof](#proof) · scoring: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | Capability · [Architecture](#architecture) | Why it matters |
 |------------|----------------|
@@ -116,11 +116,11 @@ Compare approaches: [fine-tune](#why-not-just-fine-tune) · prove offline: [Proo
 
 ## Architecture
 
-Contracts: [API](docs/API_CONTRACT.md) · package tree: [Layout](#layout) · flow: [End-to-end pipeline](#end-to-end-pipeline) · method: [papers](docs/papers/README.md#sculpt--harness²).
+Contracts: [API](docs/API_CONTRACT.md) · package tree: [Layout](#layout) · flow: [End-to-end pipeline](#end-to-end-pipeline) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ### End-to-end pipeline
 
-Propose→Probe→Compose flow: [Architecture](#architecture) · contracts: [API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²).
+Propose→Probe→Compose flow: [Architecture](#architecture) · contracts: [API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart LR
@@ -147,7 +147,7 @@ Budgets scale with `--k`: **R=4k** rollouts · **P=3k** improver sessions ([API 
 
 ### Parallel explores · sequential deepens
 
-Modes FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · recipes: [Experiments](#experiments) · map: [papers](docs/papers/README.md#sculpt--harness²).
+Modes FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · recipes: [Experiments](#experiments) · map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB
@@ -213,7 +213,7 @@ flowchart LR
   C --- T --- O
 ```
 
-Implemented under `core/tree` — see [Layout](#layout) · method surface c1–c8 · [EVAL](docs/EVAL.md) · map: [papers](docs/papers/README.md#sculpt--harness²).
+Implemented under `core/tree` — see [Layout](#layout) · method surface c1–c8 · [EVAL](docs/EVAL.md) · map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ## Contents
 
@@ -406,7 +406,7 @@ Repeat the same command to **resume** ([API contract](docs/API_CONTRACT.md#resum
 
 ## Layout
 
-Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tree: [Package map](#package-map) · [papers](docs/papers/README.md#sculpt--harness²).
+Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tree: [Package map](#package-map) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | Path · [Architecture](#architecture) | Role |
 |------|------|
@@ -436,7 +436,7 @@ Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tre
 
 ## Internationalization
 
-Locales and translation rules: [docs/i18n](docs/i18n/README.md) · [glossary](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · coverage: [Status](#status).
+Locales and translation rules: [docs/i18n](docs/i18n/README.md) · [glossary](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · coverage: [Status](#status).
 
 | Locale · [i18n](docs/i18n/README.md) | Entry |
 |--------|--------|
@@ -496,7 +496,7 @@ If Sculpt helps your agent stack, [⭐ star the repo](https://github.com/linusli
 
 ## Contributing
 
-Before a PR: `make ci-local` · guide: [CONTRIBUTING.md](CONTRIBUTING.md) · vulns: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²).
+Before a PR: `make ci-local` · guide: [CONTRIBUTING.md](CONTRIBUTING.md) · vulns: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). For translations, follow [docs/i18n/README.md](docs/i18n/README.md).
 First hour: `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order). Before a PR: `make ci-local` (or `scripts/ci-local.sh` / `.ps1`; see `make help`).

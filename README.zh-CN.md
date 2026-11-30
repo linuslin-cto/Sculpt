@@ -90,7 +90,7 @@
 
 ### 为什么不只微调？
 
-权重保持冻结——改装具而非模型 · [实证](#实证) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md#sculpt--harness²)。
+权重保持冻结——改装具而非模型 · [实证](#实证) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 | 路径 · [实证](#实证) | 动权重？ | 适配新领域的成本 |
 |------|----------|------------------|
@@ -102,7 +102,7 @@
 
 ## 为什么选 Sculpt
 
-对比路径：[微调对比](#为什么不只微调) · 离线证明：[实证](#实证) · 评分：[EVAL](docs/EVAL.zh-CN.md) · method: [papers](docs/papers/README.md#sculpt--harness²)。
+对比路径：[微调对比](#为什么不只微调) · 离线证明：[实证](#实证) · 评分：[EVAL](docs/EVAL.zh-CN.md) · method: [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 | 能力 · [架构](#架构) | 为什么重要 |
 |------|------------|
@@ -116,11 +116,11 @@
 
 ## 架构
 
-约定：[API](docs/API_CONTRACT.zh-CN.md) · 包树：[布局](#布局) · 流程：[端到端流水线](#端到端流水线) · method: [papers](docs/papers/README.md#sculpt--harness²)。
+约定：[API](docs/API_CONTRACT.zh-CN.md) · 包树：[布局](#布局) · 流程：[端到端流水线](#端到端流水线) · method: [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 ### 端到端流水线
 
-Propose→Probe→Compose 流程：[架构](#架构) · 契约：[API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²)。
+Propose→Probe→Compose 流程：[架构](#架构) · 契约：[API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 ```mermaid
 flowchart LR
@@ -213,7 +213,7 @@ flowchart LR
   C --- T --- O
 ```
 
-实现位于 `core/tree` — 见 [布局](#布局) · 方法面 c1–c8 · [EVAL](docs/EVAL.md) · map: [papers](docs/papers/README.md#sculpt--harness²)。
+实现位于 `core/tree` — 见 [布局](#布局) · 方法面 c1–c8 · [EVAL](docs/EVAL.md) · map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order)。
 
 ## 目录
 
@@ -380,7 +380,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 实验
 
-模式 FAQ：[并行和串行](docs/FAQ.zh-CN.md#并行和串行有何区别) · [架构](#架构) · 图示：[并行更宽 · 串行更深](#并行更宽--串行更深) · [papers](docs/papers/README.md#sculpt--harness²)。
+模式 FAQ：[并行和串行](docs/FAQ.zh-CN.md#并行和串行有何区别) · [架构](#架构) · 图示：[并行更宽 · 串行更深](#并行更宽--串行更深) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 | 选项 · [架构](#架构) | 行为 |
 |------|------|
@@ -406,7 +406,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 布局
 
-模块根：[`go.mod`](go.mod) · 约定：[API](docs/API_CONTRACT.zh-CN.md) · 树：[包结构](#包结构) · [papers](docs/papers/README.md#sculpt--harness²)。
+模块根：[go.mod](go.mod) · 约定：[API](docs/API_CONTRACT.zh-CN.md) · 树：[包结构](#包结构) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 | 路径 · [架构](#架构) | 职责 |
 |------|------|
@@ -496,7 +496,7 @@ GitHub「Cite this repository」见 [CITATION.cff](CITATION.cff)。
 
 ## 贡献
 
-提 PR 前：`make ci-local` · 指南：[CONTRIBUTING.md](CONTRIBUTING.md) · 漏洞：[SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²)。
+提 PR 前：`make ci-local` · 指南：[CONTRIBUTING.md](CONTRIBUTING.md) · 漏洞：[SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 见 [CONTRIBUTING.md](CONTRIBUTING.md)。文档翻译请遵循 [docs/i18n/README.md](docs/i18n/README.md)。
 第一小时：`make self-evolution` · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。提 PR 前：`make ci-local`（或 `scripts/ci-local.sh` / `.ps1`；见 `make help`）。
