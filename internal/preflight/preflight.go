@@ -2,7 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package preflight checks runtime readiness before adaptation runs.
-// Offline first: demo path needs no provider keys; --live checks binaries only after self-evolution.
+// Offline first: demo path needs no provider keys (make check / sculpt-check --bench demo); --live checks binaries only after self-evolution.
 package preflight
 
 import (

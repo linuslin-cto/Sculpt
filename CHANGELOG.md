@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- SETUP/glossary/i18n + preflight godoc Offline make check
 - CONTRIBUTING/FAQ/SUPPORT/scripts/ROADMAP · sculpt-check Ready tip
 - EVAL/SECURITY/MAINTAINERS/papers-map Offline make check
 - Locale zero-key seconds · API/papers/CoC/CITATION make check

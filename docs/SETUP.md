@@ -54,7 +54,7 @@ Module path: `github.com/linuslin-cto/Sculpt`. CLI defaults use `--bench demo` (
 
 Create a local `.env` in the repo root (gitignored). Start from [`.env.example`](../.env.example).
 Shell-exported values win over the file. Provider keys are for **live** benches only —
-finish `make self-evolution` / [Offline first](../SUPPORT.md#offline-first) before enabling them.
+finish `make self-evolution` · `make check` / [Offline first](../SUPPORT.md#offline-first) before enabling them.
 
 | Variable | Purpose |
 |----------|---------|
@@ -126,4 +126,4 @@ Expected offline Δ: **base 0% → refined 100% (+100 pt)**. See [EVAL.md](EVAL.
 - [EVAL.md](EVAL.md) — judge / report pipeline
 - [papers/README.md](papers/README.md#sculpt--harness²) — method notes · map · [reading order](papers/README.md#suggested-reading-order)
 - [i18n/README.md](i18n/README.md) — documentation locales
-- [SUPPORT · Offline first](../SUPPORT.md#offline-first) — zero-key +100 pt
+- [SUPPORT · Offline first](../SUPPORT.md#offline-first) — zero-key +100 pt · `make self-evolution` · `make check`

@@ -52,7 +52,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 ## 环境变量
 
 在仓库根目录创建本地 `.env`（已被 gitignore）。可从 [`.env.example`](../.env.example) 复制。
-Shell 中已导出的变量优先于文件。Provider 密钥仅用于**线上**基准——启用前请先完成 `make self-evolution` / [离线优先](../SUPPORT.md#offline-first)。
+Shell 中已导出的变量优先于文件。Provider 密钥仅用于**线上**基准——启用前请先完成 `make self-evolution` · `make check` / [离线优先](../SUPPORT.md#offline-first)。
 
 | 变量 | 作用 |
 |------|------|
@@ -124,4 +124,4 @@ go run ./cmd/sculpt-report --bench demo --output runs/demo --k 1
 - [EVAL.zh-CN.md](EVAL.zh-CN.md) — judge / report 管线
 - [papers/README.md](papers/README.md#sculpt--harness²) — 方法笔记 · 对照 · [阅读顺序](papers/README.md#suggested-reading-order)
 - [i18n/README.md](i18n/README.md) — 文档多语言
-- [SUPPORT · 离线优先](../SUPPORT.md#offline-first) — 零 Key +100 pt
+- [SUPPORT · 离线优先](../SUPPORT.md#offline-first) — 零 Key +100 pt · `make self-evolution` · `make check`
