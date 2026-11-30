@@ -265,7 +265,7 @@ make self-evolution
 
 ## 상태
 
-로컬 게이트: `make ci-local` · [scripts/README](scripts/README.md) · [오프라인 우선](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · 출시: [CHANGELOG](CHANGELOG.md).
+로컬 게이트: `make ci-local` · `make check` · [scripts/README](scripts/README.md) · [오프라인 우선](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · 출시: [CHANGELOG](CHANGELOG.md).
 
 | 영역 · [실증](#실증) | 상태 |
 |------|------|

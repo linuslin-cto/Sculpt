@@ -266,7 +266,7 @@ Picos del paper en bancos en vivo (objetivos cualitativos, no puertas de CI): Wo
 
 ## Estado
 
-Puerta local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline primero](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · shipped: [CHANGELOG](CHANGELOG.md).
+Puerta local: `make ci-local` · `make check` · [scripts/README](scripts/README.md) · [Offline primero](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · shipped: [CHANGELOG](CHANGELOG.md).
 
 | Área · [Prueba](#prueba) | Estado |
 |------|--------|

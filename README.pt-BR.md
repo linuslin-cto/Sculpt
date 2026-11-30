@@ -266,7 +266,7 @@ Picos do paper em bancos ao vivo (alvos qualitativos, não portas de CI): WorkBu
 
 ## Estado
 
-Porta local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline primeiro](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · shipped: [CHANGELOG](CHANGELOG.md).
+Porta local: `make ci-local` · `make check` · [scripts/README](scripts/README.md) · [Offline primeiro](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · shipped: [CHANGELOG](CHANGELOG.md).
 
 | Área · [Prova](#prova) | Estado |
 |------|--------|

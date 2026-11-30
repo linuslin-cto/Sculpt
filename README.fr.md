@@ -266,7 +266,7 @@ Pics du paper sur bancs live (cibles qualitatives, pas des portes CI) : WorkBudd
 
 ## État
 
-Porte locale : `make ci-local` · [scripts/README](scripts/README.md) · [Offline d'abord](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · livré : [CHANGELOG](CHANGELOG.md).
+Porte locale : `make ci-local` · `make check` · [scripts/README](scripts/README.md) · [Offline d'abord](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · livré : [CHANGELOG](CHANGELOG.md).
 
 | Domaine · [Preuve](#preuve) | État |
 |---------|------|

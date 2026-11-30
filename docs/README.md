@@ -43,7 +43,7 @@ Contracts, locales, paper notes — after the Offline path works.
 
 ## Project ops
 
-Ship / support / security surfaces. Local gate: `make ci-local` · [scripts](../scripts/README.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order).
+Ship / support / security surfaces. Local gate: `make ci-local` · `make check` · [scripts](../scripts/README.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order).
 
 | Doc | Why |
 |-----|-----|
