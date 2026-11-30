@@ -32,6 +32,12 @@ make ci-local
 `--dry-run` はライブ substrate なしで予定ストリームを表示します。`--seed` は RNG を固定（例 `--seed 7`）。デフォルトはオフライン優先：`--bench demo`。詳細：[FAQ.md](FAQ.md#what-is---dry-run-----seed)（EN）· [SETUP](SETUP.md) · `make help`。
 ## その他
 
-キー、`summarize.py`、`R=4k`/`P=3k`、`--dry-run`/`--seed`、parallel vs sequential、引用 → [FAQ.md](FAQ.md)（EN）。## どこで助けを求めるべきですか？
+キー、`summarize.py`、`R=4k`/`P=3k`、`--dry-run`/`--seed`、parallel vs sequential、引用 → [FAQ.md](FAQ.md)（EN）。
+
+## `R=4k` / `P=3k` とは？
+
+予算は `--k` に比例：深さ `k` でおおよそ **4k** ロールアウトと **3k** improver セッション。`--k 1` は 1 回の Propose–Probe–Compose。オフライン優先: `make self-evolution` · `make check` · `make help`。詳細: [FAQ.md](FAQ.md#what-does-r4k--p3k-mean) (EN)。
+
+## どこで助けを求めるべきですか？
 
 [SUPPORT.md](../SUPPORT.md) を参照（Issue 前チェック: Go / OS / Python / `make self-evolution` · `make check` · `make ci-local` · `make help`）。質問は [Discussions](https://github.com/linuslin-cto/Sculpt/discussions)、不具合・機能は [Issues](https://github.com/linuslin-cto/Sculpt/issues)。セキュリティは [SECURITY.md](../SECURITY.md)。

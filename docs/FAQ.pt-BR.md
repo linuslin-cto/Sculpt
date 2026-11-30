@@ -32,6 +32,12 @@ make ci-local
 `--dry-run` mostra o fluxo planejado sem substrate ao vivo. `--seed` fixa o RNG (ex. `--seed 7`). Padrão Offline primeiro: `--bench demo`. Detalhe: [FAQ.md](FAQ.md#what-is---dry-run-----seed) (EN) · [SETUP](SETUP.md) · `make help`.
 ## Mais perguntas
 
-Chaves, `summarize.py`, `R=4k`/`P=3k`, `--dry-run`/`--seed`, parallel vs sequential, citação → [FAQ.md](FAQ.md) (EN). ## Onde pedir ajuda?
+Chaves, `summarize.py`, `R=4k`/`P=3k`, `--dry-run`/`--seed`, parallel vs sequential, citação → [FAQ.md](FAQ.md) (EN).
+
+## O que significam `R=4k` / `P=3k`?
+
+Orçamentos escalam com `--k`: cerca de **4k** rollouts e **3k** sessões improver na profundidade `k`. `--k 1` = um passo Propose–Probe–Compose. Offline primeiro: `make self-evolution` · `make check` · `make help`. Detalhe: [FAQ.md](FAQ.md#what-does-r4k--p3k-mean) (EN).
+
+## Onde pedir ajuda?
 
 Veja [SUPPORT.md](../SUPPORT.md) (checklist antes de issues: Go / OS / Python / `make self-evolution` · `make check` · `make ci-local` · `make help`). Perguntas → [Discussions](https://github.com/linuslin-cto/Sculpt/discussions); bugs/features → [Issues](https://github.com/linuslin-cto/Sculpt/issues). Segurança: [SECURITY.md](../SECURITY.md).

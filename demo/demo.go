@@ -2,7 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package demo provides a deterministic local adapter for the adaptation workflow.
-// Offline first: make self-evolution · make check (TestSelfEvolution, +100 pt, no API keys). See docs/FAQ.md.
+// Offline first: make self-evolution · make check · make help (TestSelfEvolution, +100 pt, no API keys). See docs/FAQ.md.
 package demo
 
 import (
