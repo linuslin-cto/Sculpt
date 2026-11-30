@@ -1,11 +1,11 @@
-﻿# Sculpt documentation
+# Sculpt documentation
 
 Suggested reading order for newcomers · method path: [papers reading order](papers/README.md#suggested-reading-order).
 Language switchers on the root READMEs link here as **Docs**.
 
 ## 60-second start
 
-Clone → Offline proof (`make self-evolution`) → then [SETUP](SETUP.md) / [FAQ](FAQ.md).
+Clone → Offline proof (`make self-evolution`) → then [SETUP](SETUP.md) / [FAQ](FAQ.md) · method: [reading order](papers/README.md#suggested-reading-order).
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git && cd Sculpt
@@ -19,11 +19,11 @@ Latest release: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.
 
 ## Start here
 
-Pick a first doc by job — overview, install, FAQ, eval contract, Offline-first, or [papers](papers/README.md).
+Pick a first doc by job — overview, install, FAQ, eval contract, Offline-first, or [papers](papers/README.md) · [reading order](papers/README.md#suggested-reading-order).
 
 | Doc | Why |
 |-----|-----|
-| [../README.md](../README.md) | Product overview, Mermaid ×4 architecture, quick start, Offline-first (`make self-evolution`) |
+| [../README.md](../README.md) | Product overview, Mermaid ×4 architecture, quick start, Offline-first (`make self-evolution`) · [reading order](papers/README.md#suggested-reading-order) |
 | [SETUP.md](SETUP.md) · [SETUP.zh-CN.md](SETUP.zh-CN.md) | Install, env, substrates |
 | [FAQ.md](FAQ.md) · [FAQ.zh-CN.md](FAQ.zh-CN.md) | First-hour questions (keys, `summarize.py`, `R=4k`/`P=3k`, parallel vs sequential, CI) · Offline-first |
 | [EVAL.md](EVAL.md) · [EVAL.zh-CN.md](EVAL.zh-CN.md) | Judge / report / +100 pt contract |
@@ -42,7 +42,7 @@ Contracts, locales, paper notes — after the Offline path works.
 
 ## Project ops
 
-Ship / support / security surfaces. Local gate: `make ci-local` · [scripts](../scripts/README.md) · [papers](papers/README.md).
+Ship / support / security surfaces. Local gate: `make ci-local` · [scripts](../scripts/README.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order).
 
 | Doc | Why |
 |-----|-----|

@@ -306,7 +306,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
 **Requirements:** Go **1.22+** · Python **3.x** on `PATH` (demo materializes `scripts/summarize.py` **inside each run harness**, not at repo root · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)) · optional live path: OpenCode / Codex + `SCULPT_*` / provider keys · [SETUP](docs/SETUP.md).
 
-See [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first). Copy [`.env.example`](.env.example) → `.env` — never commit secrets.
+See [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [reading order](docs/papers/README.md#suggested-reading-order). Copy [`.env.example`](.env.example) → `.env` — never commit secrets.
 
 ## Quick start
 
@@ -458,7 +458,7 @@ Status tracks this as **Multilingual READMEs · 8 locales** · **Architecture Me
 
 Method: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notes: [docs/papers](docs/papers/README.md) · map: [Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · docs hub: [docs/README.md](docs/README.md) · plan: [ROADMAP](docs/ROADMAP.md).
 
-- Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local`
+- Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [reading order](docs/papers/README.md#suggested-reading-order)
 - Method research: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
 - Go docs: [pkg.go.dev/github.com/linuslin-cto/Sculpt](https://pkg.go.dev/github.com/linuslin-cto/Sculpt)

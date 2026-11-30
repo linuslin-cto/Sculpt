@@ -1,4 +1,4 @@
-﻿# 常见问题（FAQ）
+# 常见问题（FAQ）
 
 [English](FAQ.md) · [简体中文](FAQ.zh-CN.md)
 
@@ -16,7 +16,7 @@ make demo
 # also: make help · make ci-local
 ```
 
-线上基准（`--substrate oc|cx`、付费模型）需要在 `.env` 配置提供商密钥——从 [`.env.example`](../.env.example) 复制。
+线上基准（`--substrate oc|cx`、付费模型）需要在 `.env` 配置提供商密钥——从 [`.env.example`](../.env.example) 复制，且须在 Offline 实证之后 · [阅读顺序](papers/README.md#suggested-reading-order)。
 
 安装 CLI：`go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0`（以及同方式的 `sculpt`、`sculpt-judge`、`sculpt-report`、`sculpt-check`；也可用 `@latest`）。
 
@@ -36,7 +36,7 @@ make demo
 | 并行（`agg`） | `--modes parallel` | 候选池更宽，再合成 |
 | 串行（`seq`） | `--modes sequential` | 跨 `K` 步更深精炼 |
 
-示意图：[README · 并行更宽 · 串行更深](../README.zh-CN.md#并行更宽--串行更深)。
+示意图：[README · 并行更宽 · 串行更深](../README.zh-CN.md#并行更宽--串行更深) · 方法对照：[Sculpt ↔ Harness²](papers/README.md#sculpt--harness²) · [阅读顺序](papers/README.md#suggested-reading-order)。
 
 ## 为什么我 fork 上的 Actions CI 不跑？
 
@@ -51,7 +51,7 @@ make ci-local
 
 ## 方法论文笔记在哪里？
 
-仓库内索引：[docs/papers/README.md](papers/README.md) — [阅读顺序](papers/README.md#suggested-reading-order) · 英文摘录 · 中文笔记 · [Sculpt ↔ Harness² 对照](papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)。产品文档仍走 [文档入口](README.md)；离线验证继续用 `make self-evolution`。
+仓库内索引：[docs/papers/README.md](papers/README.md) — 请先看 [建议阅读顺序](papers/README.md#suggested-reading-order)（对照 → 笔记 → 离线实证 → arXiv） · 英文摘录 · 中文笔记 · [Sculpt ↔ Harness² 对照](papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)。产品文档仍走 [文档入口](README.md)；离线验证继续用 `make self-evolution` · 第一小时：[贡献指南](../CONTRIBUTING.md)。
 
 ## 如何引用 Sculpt / Harness²？
 

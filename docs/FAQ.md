@@ -1,4 +1,4 @@
-﻿# FAQ
+# FAQ
 
 [English](FAQ.md) · [简体中文](FAQ.zh-CN.md)
 
@@ -16,7 +16,7 @@ make demo
 # also: make help · make ci-local
 ```
 
-Live benches (`--substrate oc|cx`, paid models) need provider keys in `.env` — start from [`.env.example`](../.env.example).
+Live benches (`--substrate oc|cx`, paid models) need provider keys in `.env` — start from [`.env.example`](../.env.example) only after Offline proof · [reading order](papers/README.md#suggested-reading-order).
 
 Install CLIs with `go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0` (and `sculpt`, `sculpt-judge`, `sculpt-report`, `sculpt-check` the same way — or use `@latest`).
 
@@ -36,7 +36,7 @@ See the Architecture budget line and Mermaid pipeline in [README](../README.md#a
 | Parallel (`agg`) | `--modes parallel` | Wider candidate pools, then compose |
 | Sequential (`seq`) | `--modes sequential` | Deeper refine across `K` steps |
 
-Diagram: [README · Parallel explores · sequential deepens](../README.md#parallel-explores--sequential-deepens).
+Diagram: [README · Parallel explores · sequential deepens](../README.md#parallel-explores--sequential-deepens) · method map: [Sculpt ↔ Harness²](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order).
 
 ## Why won’t CI run on my fork’s Actions?
 
@@ -51,7 +51,7 @@ make ci-local
 
 ## Where are the method paper notes?
 
-In-repo index: [docs/papers/README.md](papers/README.md) — [reading order](papers/README.md#suggested-reading-order) · English extract · 中文笔记 · [Sculpt ↔ Harness² map](papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224). Product docs stay on the [docs hub](README.md); Offline proof remains `make self-evolution`.
+In-repo index: [docs/papers/README.md](papers/README.md) — start with [Suggested reading order](papers/README.md#suggested-reading-order) (map → notes → Offline proof → arXiv) · English extract · 中文笔记 · [Sculpt ↔ Harness² map](papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224). Product docs stay on the [docs hub](README.md); Offline proof remains `make self-evolution` · first hour: [Contributing](../CONTRIBUTING.md).
 
 ## How do I cite Sculpt / Harness²?
 

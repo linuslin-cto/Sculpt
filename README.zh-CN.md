@@ -306,7 +306,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
 **依赖：** Go **1.22+** · `PATH` 上的 Python **3.x**（demo 会在**每次 run 的 harness 内**生成 `scripts/summarize.py`，不在仓库根目录 · [FAQ](docs/FAQ.zh-CN.md#scriptssummarizepy-在哪里)） · 可选在线路径：OpenCode / Codex + `SCULPT_*` / 供应商密钥 · [SETUP](docs/SETUP.zh-CN.md)。
 
-详见 [docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md) · `make self-evolution` · [离线优先](SUPPORT.md#offline-first)。复制 [`.env.example`](.env.example) → `.env` —— 切勿提交密钥。
+详见 [docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md) · `make self-evolution` · [离线优先](SUPPORT.md#offline-first) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。复制 [`.env.example`](.env.example) → `.env` —— 切勿提交密钥。
 
 ## 快速开始
 
@@ -458,7 +458,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 方法：[arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · 笔记：[docs/papers](docs/papers/README.md) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · 文档入口：[docs/README.md](docs/README.md) · 规划：[ROADMAP](docs/ROADMAP.md)。
 
-- 离线优先：[SUPPORT · 离线优先](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local`
+- 离线优先：[SUPPORT · 离线优先](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [阅读顺序](docs/papers/README.md#suggested-reading-order)
 - 方法研究：[Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - 发布：[v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [全部 releases](https://github.com/linuslin-cto/Sculpt/releases)
 - Go 文档：[pkg.go.dev/github.com/linuslin-cto/Sculpt](https://pkg.go.dev/github.com/linuslin-cto/Sculpt)
