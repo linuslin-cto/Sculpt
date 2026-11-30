@@ -514,13 +514,13 @@ PR 前: `make ci-local` · `make check` · [FAQ](docs/FAQ.ja.md) · ガイド: [
 
 条件: [LICENSE](LICENSE) · サードパーティ: [NOTICE](NOTICE) · オフライン優先: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · 手法ノート: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
-Apache **2.0**（`Apache-2.0`）— [LICENSE](LICENSE) · [NOTICE](NOTICE)。
+Apache **2.0**（`Apache-2.0`）— [LICENSE](LICENSE) · [NOTICE](NOTICE)。オフライン優先: `make check` · [FAQ](docs/FAQ.ja.md)。
 
 上流の手法・ベンチ・サードパーティ runner は各自のライセンスを保持します · [NOTICE](NOTICE) · [関連](#関連)。
 [harness2](https://github.com/google-research/harness2) 研究ツリーは Sculpt の製品面として再配布しません · [関連](#関連) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)。
 
 ## 免責
 
-Sculpt は公開研究に着想を得た独立のオープンソースプロジェクトです · オフライン優先: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [関連](#関連) · [引用](#引用) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
+Sculpt は公開研究に着想を得た独立のオープンソースプロジェクトです · オフライン優先: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [FAQ](docs/FAQ.ja.md) · [関連](#関連) · [引用](#引用) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 Google の公式製品ではなく、Google Research との提携もありません · [引用](#引用)。
 [NOTICE](NOTICE) と [LICENSE](LICENSE)（`Apache-2.0`）を参照。

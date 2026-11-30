@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- License/Disclaimer Offline+FAQ tips ×8; CITATION faq keyword; FAQ.fr démo
 - FAQ mesh: stubs ×8 · dry-run/seed · README i18n/Related/Community · docs hub · core/bench package tips (condensed; see git history)
 - CLI Offline flag help · SETUP substrate rows · FAQ Actions Offline prose · issue templates · Makefile Offline target comments
 - Layout CITATION · PR/MAINTAINERS · CONTRIBUTING/SECURITY · .env/RELEASING · locale make check mesh (×8)

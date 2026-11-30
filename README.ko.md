@@ -514,13 +514,13 @@ PR 전: `make ci-local` · `make check` · [FAQ](docs/FAQ.ko.md) · 가이드: [
 
 조건: [LICENSE](LICENSE) · 서드파티: [NOTICE](NOTICE) · 오프라인 우선: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · 방법 노트: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
-Apache **2.0** (`Apache-2.0`) — [LICENSE](LICENSE) · [NOTICE](NOTICE).
+Apache **2.0** (`Apache-2.0`) — [LICENSE](LICENSE) · [NOTICE](NOTICE). 오프라인 우선: `make check` · [FAQ](docs/FAQ.ko.md).
 
 업스트림 방법·벤치·서드파티 runner는 각자의 라이선스를 유지합니다 · [NOTICE](NOTICE) · [관련](#관련).
 [harness2](https://github.com/google-research/harness2) 연구 트리는 Sculpt 제품 면으로 재배포하지 않습니다 · [관련](#관련) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224).
 
 ## 면책
 
-Sculpt는 공개 연구에서 영감을 받은 독립 오픈소스 프로젝트입니다 · 오프라인 우선: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [관련](#관련) · [인용](#인용) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+Sculpt는 공개 연구에서 영감을 받은 독립 오픈소스 프로젝트입니다 · 오프라인 우선: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [FAQ](docs/FAQ.ko.md) · [관련](#관련) · [인용](#인용) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 Google 공식 제품이 아니며 Google Research와 제휴 관계도 없습니다 · [인용](#인용).
 [NOTICE](NOTICE) 및 [LICENSE](LICENSE)(`Apache-2.0`)를 참고하세요.

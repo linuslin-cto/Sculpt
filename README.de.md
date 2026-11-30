@@ -515,13 +515,13 @@ Erste Stunde: `make self-evolution` · `make check` · [Offline-zuerst](SUPPORT.
 
 Bedingungen: [LICENSE](LICENSE) · Drittanbieter: [NOTICE](NOTICE) · Offline-zuerst: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · Methodnotiz: [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
-Apache **2.0** (`Apache-2.0`) — siehe [LICENSE](LICENSE) · [NOTICE](NOTICE).
+Apache **2.0** (`Apache-2.0`) — siehe [LICENSE](LICENSE) · [NOTICE](NOTICE). Offline-zuerst: `make check` · [FAQ](docs/FAQ.de.md).
 
 Upstream-Methode, Benches und Third-Party-Runner behalten eigene Lizenzen · [NOTICE](NOTICE) · [Verwandtes](#verwandtes).
 Der [harness2](https://github.com/google-research/harness2)-Forschungsbaum wird **nicht** als Sculpt-Produktfläche redistribuiert · [Verwandtes](#verwandtes) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224).
 
 ## Haftungsausschluss
 
-Sculpt ist ein unabhängiges Open-Source-Projekt, inspiriert von veröffentlichter Forschung · Offline-zuerst: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [Verwandtes](#verwandtes) · [Zitation](#zitation) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Sculpt ist ein unabhängiges Open-Source-Projekt, inspiriert von veröffentlichter Forschung · Offline-zuerst: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [FAQ](docs/FAQ.de.md) · [Verwandtes](#verwandtes) · [Zitation](#zitation) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 Es ist **kein** offizielles Google-Produkt und nicht mit Google Research affiliert · [Zitation](#zitation).
 Siehe [NOTICE](NOTICE) und [LICENSE](LICENSE) (`Apache-2.0`).

@@ -509,13 +509,13 @@ GitHub「Cite this repository」见 [CITATION.cff](CITATION.cff)。
 
 条款：[LICENSE](LICENSE) · 第三方：[NOTICE](NOTICE) · 离线优先：[SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · 方法笔记：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
-Apache **2.0**（`Apache-2.0`）—— 见 [LICENSE](LICENSE) · [NOTICE](NOTICE)。
+Apache **2.0**（`Apache-2.0`）—— 见 [LICENSE](LICENSE) · [NOTICE](NOTICE)。离线优先：`make check` · [FAQ](docs/FAQ.zh-CN.md)。
 
 上游方法、基准与第三方 runner 保留各自许可证 · [NOTICE](NOTICE) · [相关链接](#相关链接)。
 [harness2](https://github.com/google-research/harness2) 研究代码**不**作为 Sculpt 产品表面再分发 · [相关链接](#相关链接) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)。
 
 ## 免责声明
 
-Sculpt 是受已发表研究启发的独立开源项目 · 离线优先：[SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [相关链接](#相关链接) · [引用](#引用) · [论文笔记](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+Sculpt 是受已发表研究启发的独立开源项目 · 离线优先：[SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [FAQ](docs/FAQ.zh-CN.md) · [相关链接](#相关链接) · [引用](#引用) · [论文笔记](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 它**不是** Google 官方产品，亦与 Google Research 无隶属关系 · [引用](#引用)。
 见 [NOTICE](NOTICE) 与 [LICENSE](LICENSE)（`Apache-2.0`）。

@@ -515,13 +515,13 @@ Primeira hora: `make self-evolution` · `make check` · [Offline primeiro](SUPPO
 
 Termos: [LICENSE](LICENSE) · terceiros: [NOTICE](NOTICE) · Offline primeiro: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · notas do método: [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
 
-Apache **2.0** (`Apache-2.0`) — veja [LICENSE](LICENSE) · [NOTICE](NOTICE).
+Apache **2.0** (`Apache-2.0`) — veja [LICENSE](LICENSE) · [NOTICE](NOTICE). Offline primeiro: `make check` · [FAQ](docs/FAQ.pt-BR.md).
 
 Método upstream, benches e runners de terceiros mantêm as próprias licenças · [NOTICE](NOTICE) · [Relacionado](#relacionado).
 A árvore de pesquisa [harness2](https://github.com/google-research/harness2) **não** é redistribuída como superfície de produto do Sculpt · [Relacionado](#relacionado) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224).
 
 ## Aviso
 
-Sculpt é um projeto open-source independente inspirado em pesquisa publicada · Offline primeiro: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [Relacionado](#relacionado) · [Citação](#citação) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
+Sculpt é um projeto open-source independente inspirado em pesquisa publicada · Offline primeiro: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [FAQ](docs/FAQ.pt-BR.md) · [Relacionado](#relacionado) · [Citação](#citação) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
 **Não** é um produto oficial do Google e não é afiliado ao Google Research · [Citação](#citação).
 Veja [NOTICE](NOTICE) e [LICENSE](LICENSE) (`Apache-2.0`).

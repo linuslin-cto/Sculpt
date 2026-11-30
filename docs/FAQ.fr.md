@@ -6,7 +6,7 @@ Reponses completes (EN) : [FAQ.md](FAQ.md) · 中文 : [FAQ.zh-CN.md](FAQ.zh-CN.
 
 ## Ai-je besoin de clés API ?
 
-**Non** pour la demo hors ligne et la plupart des tests unitaires. Préférer les repros Offline :
+**Non** pour la démo hors ligne et la plupart des tests unitaires. Préférer les repros Offline :
 
 ```bash
 make self-evolution
