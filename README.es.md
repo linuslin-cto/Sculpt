@@ -271,7 +271,7 @@ Puerta local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline
 |------|--------|
 | Demo offline + Propose–Probe–Compose | ✅ Listo · [Prueba](#prueba) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Listo · [Estructura](#estructura) |
-| Resume / fallo de selección / rejudge-merge | ✅ Probado ·  [contrato API](docs/API_CONTRACT.md#resume) |
+| Resume / fallo de selección / rejudge-merge | ✅ Probado · [contrato API](docs/API_CONTRACT.md#resume) |
 | Eval de autoevolución (`make self-evolution` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Prueba](#prueba) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Smoke Live DeepSeek | ✅ **100/100** · [Prueba](#prueba) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Listo · [Inicio rápido](#inicio-rápido) |
@@ -424,7 +424,7 @@ Raíz del módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) ·
 | `core/selection` | Elección ciega + reflexión · [contrato API](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | Namespaces · streams · dominios · [Arquitectura](#arquitectura) |
 | `core/library` | Store de experiencia por dominio · [contrato API](docs/API_CONTRACT.md#library) |
-| `core/judge` · `eval` · `report` | Puntuaciones y Δ ·  [EVAL](docs/EVAL.md) |
+| `core/judge` · `eval` · `report` | Puntuaciones y Δ · [EVAL](docs/EVAL.md) |
 | `demo` | Adapter / proposer determinista · [Prueba](#prueba) |
 | `runs/` | Raíces de salida local (gitignored — nunca hacer commit) · [contrato API](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Claves de proveedor + plantilla `SCULPT_*` (copiar → `.env`) |
