@@ -275,7 +275,7 @@ make self-evolution
 | JobBench / LAB / WorkBuddy 适配器 | ✅ 已接线 · [基准](#基准) |
 | OpenCode / Codex 在线 Execute | ⏳ 需 checkout + 凭证 · [SETUP](docs/SETUP.zh-CN.md) |
 | 本地 CI（`make ci-local` · `scripts/ci-local.*`） | ✅ 可用 · [scripts](scripts/README.md) |
-| Dependabot（gomod / Actions / security updates） | ✅ 已启用 · [dependabot.yml](.github/dependabot.yml) |
+| Dependabot（gomod / Actions / 安全更新） | ✅ 已启用 · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository（`CITATION.cff`） | ✅ 可用 · [引用](#引用) |
 | 多语言 README | ✅ 8 种语言（[i18n](docs/i18n/README.md)） |
 | Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |

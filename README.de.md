@@ -78,7 +78,7 @@ fix; zwei verschachtelte Schleifen verbessern das Harness — dieselbe Methode w
 
 | Ebene · [Architektur](#architektur) | Was passiert |
 |-------|--------------|
-| **Task** | Kontrastives **Propose → Probe → Compose** auf derselben Aufgabe — **kein Ground-Truth-Feedback** im Improver · [Architektur](#architektur) · [Blindauswahl](docs/API_CONTRACT.md#blind-selection) |
+| **Aufgabe** | Kontrastives **Propose → Probe → Compose** auf derselben Aufgabe — **kein Ground-Truth-Feedback** im Improver · [Architektur](#architektur) · [Blindauswahl](docs/API_CONTRACT.md#blind-selection) |
 | **Harnessing** | Speichert adoptiertes Harness + evidenzgestützte Lessons in einer domainweisen **library** · [Library](docs/API_CONTRACT.md#library) |
 
 ### Top-Ergebnisse
@@ -278,7 +278,7 @@ Lokales Gate: `make ci-local` · [scripts/README](scripts/README.md) · [Offline
 | JobBench- / LAB- / WorkBuddy-Adapter | ✅ Angebunden · [Messreihen](#messreihen) |
 | Live Execute via OpenCode / Codex | ⏳ Braucht Checkouts + Credentials · [SETUP](docs/SETUP.md) |
 | Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Bereit · [scripts](scripts/README.md) |
-| Dependabot (gomod / Actions / security updates) | ✅ Aktiv · [dependabot.yml](.github/dependabot.yml) |
+| Dependabot (gomod / Actions / Sicherheitsupdates) | ✅ Aktiv · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Bereit · [Zitation](#zitation) |
 | Mehrsprachige READMEs | ✅ 8 Locales ([i18n](docs/i18n/README.md)) |
 | Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |

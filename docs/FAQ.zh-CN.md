@@ -6,7 +6,7 @@
 
 ## 需要 API Key 吗？
 
-离线 demo 与多数单测 **不需要** — [离线优先](../SUPPORT.md#offline-first) / 术语 [Offline-first](i18n/glossary.zh-CN.md)：
+离线 demo 与多数单测 **不需要** — [离线优先](../SUPPORT.md#offline-first) / 术语 [离线优先](i18n/glossary.zh-CN.md)：
 
 ```bash
 make self-evolution

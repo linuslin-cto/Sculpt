@@ -277,7 +277,7 @@ make self-evolution
 | JobBench / LAB / WorkBuddy 어댑터 | ✅ 연결됨 · [벤치마크](#벤치마크) |
 | OpenCode / Codex Live Execute | ⏳ checkout + 자격 증명 필요 · [SETUP](docs/SETUP.md) |
 | Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ 준비됨 · [scripts](scripts/README.md) |
-| Dependabot (gomod / Actions / security updates) | ✅ 활성 · [dependabot.yml](.github/dependabot.yml) |
+| Dependabot (gomod / Actions / 보안 업데이트) | ✅ 활성 · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ 준비됨 · [인용](#인용) |
 | 다국어 README | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
 | Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |

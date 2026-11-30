@@ -278,7 +278,7 @@ Porta local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline 
 | Adapters JobBench / LAB / WorkBuddy | ✅ Conectado · [Bancos](#bancos) |
 | Live Execute via OpenCode / Codex | ⏳ Precisa de checkouts + credenciais · [SETUP](docs/SETUP.md) |
 | CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Pronto · [scripts](scripts/README.md) |
-| Dependabot (gomod / Actions / security updates) | ✅ Ativo · [dependabot.yml](.github/dependabot.yml) |
+| Dependabot (gomod / Actions / atualizações de segurança) | ✅ Ativo · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Pronto · [Citação](#citação) |
 | READMEs multilíngues | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
 | Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
