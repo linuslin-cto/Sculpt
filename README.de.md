@@ -171,7 +171,7 @@ Schalter `--modes` · Namensräume `agg` / `seq` · [FAQ · parallel vs sequenzi
 
 ### Paketkarte
 
-Baum ↔ Verzeichnisse: [Struktur](#struktur) · Modul: [`go.mod`](go.mod) · Offline-zuerst: `make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Baum ↔ Verzeichnisse: [Struktur](#struktur) · Modul: [`go.mod`](go.mod) · Offline-zuerst: `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB
