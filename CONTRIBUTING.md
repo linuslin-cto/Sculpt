@@ -54,7 +54,7 @@ before live substrates. Do not commit `.env`, API keys, or run artifacts under
 ## Documentation & translations
 
 - `README.md` is the source of truth (English). Keep Offline first beats (`make self-evolution` · `make check`) in every locale · `make help`.
-- Localized READMEs: `README.<locale>.md` (e.g. `README.zh-CN.md`). FAQ stubs: `docs/FAQ.<locale>.md` (de · fr · es · ja · ko · pt-BR; anchors: dry-run / R=4k / parallel / paper-notes / cite) · [`--dry-run`/`--seed`](docs/FAQ.md#what-is---dry-run-----seed) · Offline: `make check` · `make help`.
+- Localized READMEs: `README.<locale>.md` (e.g. `README.zh-CN.md`). FAQ stubs: `docs/FAQ.<locale>.md` (de · fr · es · ja · ko · pt-BR; anchors: dry-run / R=4k / parallel / paper-notes / cite / ask-for-help) · [`--dry-run`/`--seed`](docs/FAQ.md#what-is---dry-run-----seed) · Offline: `make check` · `make help`.
 - Keep section order aligned across languages.
 - Do **not** translate commands, paths, flag names, or `SCULPT_*` variables.
 - Architecture Mermaid ×4 (E2E · modes · packages · c1–c8) and their captions must stay in sync across locales — see [docs/i18n/README.md](docs/i18n/README.md).

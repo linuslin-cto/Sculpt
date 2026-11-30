@@ -26,7 +26,7 @@ Pick a first doc by job — overview, install, FAQ, eval contract, Offline first
 |-----|-----|
 | [../README.md](../README.md) | Product overview, Mermaid ×4 architecture, quick start, Offline-first (`make self-evolution` · `make check`) · [reading order](papers/README.md#suggested-reading-order) |
 | [SETUP.md](SETUP.md) · [SETUP.zh-CN.md](SETUP.zh-CN.md) | Install, env, substrates · Offline: `make check` · then [reading order](papers/README.md#suggested-reading-order) |
-| [FAQ.md](FAQ.md) · [FAQ.zh-CN.md](FAQ.zh-CN.md) · [FAQ.de.md](FAQ.de.md) · [FAQ.fr.md](FAQ.fr.md) · [FAQ.es.md](FAQ.es.md) · [FAQ.ja.md](FAQ.ja.md) · [FAQ.ko.md](FAQ.ko.md) · [FAQ.pt-BR.md](FAQ.pt-BR.md) | First-hour questions (keys, `summarize.py`, `R=4k`/`P=3k`, `--dry-run`/`--seed`, parallel vs sequential, CI; shared HTML anchors incl. paper-notes/cite) · Offline first: `make check` · `make help` |
+| [FAQ.md](FAQ.md) · [FAQ.zh-CN.md](FAQ.zh-CN.md) · [FAQ.de.md](FAQ.de.md) · [FAQ.fr.md](FAQ.fr.md) · [FAQ.es.md](FAQ.es.md) · [FAQ.ja.md](FAQ.ja.md) · [FAQ.ko.md](FAQ.ko.md) · [FAQ.pt-BR.md](FAQ.pt-BR.md) | First-hour questions (keys, `summarize.py`, `R=4k`/`P=3k`, `--dry-run`/`--seed`, parallel vs sequential, CI; shared HTML anchors incl. paper-notes/cite/ask-for-help) · Offline first: `make check` · `make help` |
 | [EVAL.md](EVAL.md) · [EVAL.zh-CN.md](EVAL.zh-CN.md) | Judge / report / +100 pt contract · peaks vs [map](papers/README.md#sculpt--harness²) |
 | [../SUPPORT.md#offline-first](../SUPPORT.md#offline-first) | Zero-key path before live benches · `make self-evolution` · `make check` |
 | [papers/README.md](papers/README.md#sculpt--harness²) | Method ↔ product map (PPC, `R`/`P`, c1–c8) · [reading order](papers/README.md#suggested-reading-order) |
