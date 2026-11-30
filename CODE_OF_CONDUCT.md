@@ -1,6 +1,6 @@
 # Contributor Covenant Code of Conduct
 
-Reports and support routes: [SUPPORT.md](SUPPORT.md) · Offline first: `make self-evolution` · `make check` · FAQ stubs ×8 · dry-run/seed ([i18n](docs/i18n/README.md)) · security: [SECURITY.md](SECURITY.md) · docs: [docs/README.md](docs/README.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Reports and support routes: [SUPPORT.md](SUPPORT.md) · Offline first: `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.md) stubs ×8 · dry-run/seed ([i18n](docs/i18n/README.md)) · security: [SECURITY.md](SECURITY.md) · docs: [docs/README.md](docs/README.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ## Our pledge
 
