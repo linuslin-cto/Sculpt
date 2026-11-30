@@ -321,7 +321,7 @@ Voir [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.fr.md) · [FAQ EN](docs/FA
 
 ## Démarrage rapide
 
-Chemin zéro clé : `make self-evolution` · `make check` · [Preuve](#preuve) · [Offline d'abord](SUPPORT.md#offline-first) · [FAQ dry-run/seed](docs/FAQ.fr.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · live : [SETUP](docs/SETUP.md).
+Chemin zéro clé : `make self-evolution` · `make check` · `make help` · [Preuve](#preuve) · [Offline d'abord](SUPPORT.md#offline-first) · [FAQ dry-run/seed](docs/FAQ.fr.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · live : [SETUP](docs/SETUP.md).
 
 ```bash
 # Propose–Probe–Compose déterministe (Offline d'abord; défaut --bench demo)

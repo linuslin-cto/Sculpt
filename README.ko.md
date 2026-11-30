@@ -320,7 +320,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
 ## 빠른 시작
 
-제로 키 경로: `make self-evolution` · `make check` · [FAQ dry-run/seed](docs/FAQ.ko.md) · [실증](#실증) · [오프라인 우선](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · 라이브: [SETUP](docs/SETUP.md).
+제로 키 경로: `make self-evolution` · `make check` · `make help` · [FAQ dry-run/seed](docs/FAQ.ko.md) · [실증](#실증) · [오프라인 우선](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · 라이브: [SETUP](docs/SETUP.md).
 
 ```bash
 # 결정적 Propose–Probe–Compose (오프라인 우선; 기본 --bench demo)

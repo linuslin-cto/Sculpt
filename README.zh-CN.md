@@ -314,7 +314,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
 ## 快速开始
 
-零 Key 路径：`make self-evolution` · `make check` · [实证](#实证) · [离线优先](SUPPORT.md#offline-first) · [FAQ dry-run/seed](docs/FAQ.zh-CN.md) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order) · 线上：[SETUP](docs/SETUP.zh-CN.md)。
+零 Key 路径：`make self-evolution` · `make check` · `make help` · [实证](#实证) · [离线优先](SUPPORT.md#offline-first) · [FAQ dry-run/seed](docs/FAQ.zh-CN.md) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order) · 线上：[SETUP](docs/SETUP.zh-CN.md)。
 
 ```bash
 # 确定性 Propose–Probe–Compose（离线优先；默认 --bench demo）
