@@ -1,4 +1,4 @@
-# Review Dependabot PRs with: make ci-local (or make help).
+﻿# Review Dependabot PRs with: make ci-local (or make help) · Offline: make self-evolution · docs/papers/README.md#sculpt--harness²
 version: 2
 updates:
   - package-ecosystem: gomod

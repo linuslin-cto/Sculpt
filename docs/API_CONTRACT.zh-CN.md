@@ -2,7 +2,7 @@
 
 [English](API_CONTRACT.md) · [简体中文](API_CONTRACT.zh-CN.md)
 
-运行时不变量（`R=4k`/`P=3k`、resume、library）。离线验证：`make self-evolution` · [EVAL](EVAL.zh-CN.md) · [FAQ](FAQ.zh-CN.md) · [论文笔记](papers/README.md) · [Sculpt ↔ Harness²](papers/README.md#sculpt--harness²)。
+运行时不变量（`R=4k`/`P=3k`、resume、library）。离线验证：`make self-evolution` · [EVAL](EVAL.zh-CN.md) · [FAQ](FAQ.zh-CN.md) · [论文笔记 · Sculpt ↔ Harness²](papers/README.md#sculpt--harness²)。
 
 Go 框架的关键不变量（与递归 harnessing 方法对齐）：
 
@@ -40,6 +40,7 @@ Go 框架的关键不变量（与递归 harnessing 方法对齐）：
 
 - [SETUP.zh-CN.md](SETUP.zh-CN.md) · [EVAL.zh-CN.md](EVAL.zh-CN.md) · [FAQ.zh-CN.md](FAQ.zh-CN.md) · [RELEASING.md](RELEASING.md) · [papers](papers/README.md#sculpt--harness²)
 - 架构 Mermaid（PPC · modes · packages · c1–c8）：[README](../README.zh-CN.md#架构)
+- 方法笔记：[papers](papers/README.md#sculpt--harness²) · [阅读顺序](papers/README.md#suggested-reading-order)
 - 多语言指南：[i18n/README.md](i18n/README.md) · 术语表：[i18n/glossary.zh-CN.md](i18n/glossary.zh-CN.md)
 - 离线优先：`make self-evolution` · [SUPPORT](../SUPPORT.md#offline-first)
 - 本地 CI：`make ci-local` · [`scripts/ci-local.*`](../scripts/README.md) · `make help`

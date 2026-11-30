@@ -171,7 +171,7 @@ Flag `--modes` · namespaces `agg` / `seq` · [FAQ · Parallel vs sequential](do
 
 ### Mapa de pacotes
 
-Árvore ↔ dirs: [Layout](#layout) · módulo: [`go.mod`](go.mod) · [papers](docs/papers/README.md#sculpt--harness²).
+Árvore ↔ dirs: [Layout](#layout) · módulo: [`go.mod`](go.mod) · Offline: `make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²).
 
 ```mermaid
 flowchart TB
@@ -518,6 +518,6 @@ A árvore de pesquisa [harness2](https://github.com/google-research/harness2) **
 
 ## Aviso
 
-Sculpt é um projeto open-source independente inspirado em pesquisa publicada · [Relacionado](#relacionado) · [Citação](#citação).
+Sculpt é um projeto open-source independente inspirado em pesquisa publicada · [Relacionado](#relacionado) · [Citação](#citação) · [papers](docs/papers/README.md#sculpt--harness²).
 **Não** é um produto oficial do Google e não é afiliado ao Google Research · [Citação](#citação).
 Veja [NOTICE](NOTICE) e [LICENSE](LICENSE) (`Apache-2.0`).

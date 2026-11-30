@@ -168,7 +168,7 @@ Flag `--modes` · 命名空间 `agg` / `seq` · [FAQ · 并行和串行](docs/FA
 
 ### 包结构
 
-树 ↔ 目录：[布局](#布局) · 模块：[`go.mod`](go.mod) · [papers](docs/papers/README.md#sculpt--harness²)。
+树 ↔ 目录：[布局](#布局) · 模块：[`go.mod`](go.mod) · 离线：`make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²)。
 
 ```mermaid
 flowchart TB
@@ -512,6 +512,6 @@ Apache **2.0**（`Apache-2.0`）—— 见 [LICENSE](LICENSE) · [NOTICE](NOTICE
 
 ## 免责声明
 
-Sculpt 是受已发表研究启发的独立开源项目 · [相关链接](#相关链接) · [引用](#引用)。
+Sculpt 是受已发表研究启发的独立开源项目 · [相关链接](#相关链接) · [引用](#引用) · [论文笔记](docs/papers/README.md#sculpt--harness²)。
 它**不是** Google 官方产品，亦与 Google Research 无隶属关系 · [引用](#引用)。
 见 [NOTICE](NOTICE) 与 [LICENSE](LICENSE)（`Apache-2.0`）。

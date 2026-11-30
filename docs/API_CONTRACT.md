@@ -2,7 +2,7 @@
 
 [English](API_CONTRACT.md) · [简体中文](API_CONTRACT.zh-CN.md)
 
-Runtime invariants (`R=4k`/`P=3k`, resume, library). Offline proof: `make self-evolution` · [EVAL](EVAL.md) · [FAQ](FAQ.md) · [papers](papers/README.md) · [Sculpt ↔ Harness²](papers/README.md#sculpt--harness²).
+Runtime invariants (`R=4k`/`P=3k`, resume, library). Offline proof: `make self-evolution` · [EVAL](EVAL.md) · [FAQ](FAQ.md) · [papers · Sculpt ↔ Harness²](papers/README.md#sculpt--harness²).
 
 Critical invariants for the Go framework (aligned with the recursive harnessing method):
 
@@ -46,6 +46,7 @@ Completed summaries are **cache hits** unless adopted artifacts are corrupted or
 
 - [SETUP.md](SETUP.md) · [EVAL.md](EVAL.md) · [FAQ.md](FAQ.md) · [RELEASING.md](RELEASING.md)
 - Architecture Mermaid (PPC · modes · packages · c1–c8): [README](../README.md#architecture)
+- Method notes: [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order)
 - Locale guide: [i18n/README.md](i18n/README.md) · glossary: [i18n/glossary.md](i18n/glossary.md)
 - Offline first: `make self-evolution` · [SUPPORT](../SUPPORT.md#offline-first)
 - Local CI: `make ci-local` · [`scripts/ci-local.*`](../scripts/README.md) · `make help`
