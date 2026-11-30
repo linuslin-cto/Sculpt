@@ -1,4 +1,4 @@
-﻿# Evaluation and self-evolution scoring
+# Evaluation and self-evolution scoring
 
 [English](EVAL.md) · [简体中文](EVAL.zh-CN.md)
 
@@ -36,7 +36,7 @@ harness tree (not the repo root). See [FAQ.md](FAQ.md) ·
 
 ## Live paper reference peaks
 
-Qualitative targets from the method paper's reported peaks (not CI gates) · map: [Sculpt ↔ Harness²](papers/README.md#sculpt--harness²):
+Qualitative targets from the method paper's reported peaks (not CI gates) · map: [Sculpt ↔ Harness²](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order):
 
 | Bench | Peak gain over base |
 |-------|---------------------|
@@ -52,6 +52,6 @@ bench name matches.
 - [FAQ.md](FAQ.md) — offline keys, harness-local `summarize.py`, budgets
 - [SETUP.md](SETUP.md) — install and env
 - [API_CONTRACT.md](API_CONTRACT.md) — budget / resume invariants
-- [papers/README.md](papers/README.md) — method notes · [Sculpt ↔ Harness² map](papers/README.md#sculpt--harness²)
+- [papers/README.md](papers/README.md) — method notes · [Sculpt ↔ Harness² map](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order)
 - [SUPPORT · Offline first](../SUPPORT.md#offline-first) — zero-key +100 pt path
 - Architecture Mermaid: [README](../README.md#architecture)
