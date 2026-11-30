@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- FAQ.es stub + hub/i18n/SUPPORT/README.es locale cross-links
 - FAQ.fr stub + hub/i18n/SUPPORT/FAQ locale cross-links
 - FAQ.de stub + hub/i18n/README.de/FAQ locale cross-links; Makefile Offline target comments
 - CLI flag Offline make check tips; SETUP substrate rows; issue config Offline about

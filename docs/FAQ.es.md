@@ -1,0 +1,32 @@
+# FAQ (Espanol) — resumen
+
+Respuestas completas (EN): [FAQ.md](FAQ.md) · 中文: [FAQ.zh-CN.md](FAQ.zh-CN.md) · Deutsch: [FAQ.de.md](FAQ.de.md) · Francais: [FAQ.fr.md](FAQ.fr.md) · Hub: [docs/README.md](README.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order).
+
+**Offline primero** (sin claves API): `make self-evolution` · `make check` · [SUPPORT · Offline first](../SUPPORT.md#offline-first).
+
+## Necesito claves API?
+
+**No** para la demo offline y la mayoria de tests unitarios. Prefiera repros Offline:
+
+```bash
+make self-evolution
+make check
+# o: go test ./demo -run TestSelfEvolution -count=1
+# tambien: make help · make ci-local
+```
+
+Los benches live (`--substrate oc|cx`) requieren claves en `.env` — solo despues de la prueba Offline · [.env.example](../.env.example).
+
+## Por que no corre Actions CI en mi fork?
+
+`.github/workflows/` puede quedar local hasta que el token tenga scope `workflow` ([ROADMAP](ROADMAP.md)). En local:
+
+```bash
+make ci-local
+# tambien: make check · make self-evolution
+# Windows: powershell -File scripts/ci-local.ps1
+```
+
+## Mas preguntas
+
+Claves, `summarize.py`, `R=4k`/`P=3k`, parallel vs sequential, cita → [FAQ.md](FAQ.md) (EN). Ayuda: [SUPPORT](../SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions).

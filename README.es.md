@@ -222,7 +222,7 @@ Implementado en `core/tree` — ver [Estructura](#estructura) · Offline primero
 
 ## Contenidos
 
-Índice de docs: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline primero](SUPPORT.md#offline-first) · `make self-evolution` · `make check`.
+Índice de docs: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.es.md) · [FAQ EN](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline primero](SUPPORT.md#offline-first) · `make self-evolution` · `make check`.
 
 - [¿Por qué no solo fine-tuning?](#por-qué-no-solo-fine-tuning)
 - [Por qué Sculpt](#por-qué-sculpt)
@@ -292,7 +292,7 @@ Puerta local: `make ci-local` · `make self-evolution` · `make check` · [scrip
 
 ## Instalación
 
-Guía completa: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · Offline primero: `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · targets: `make help` · [Makefile](Makefile).
+Guía completa: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.es.md) · [FAQ EN](docs/FAQ.md) · Offline primero: `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · targets: `make help` · [Makefile](Makefile).
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
@@ -317,7 +317,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 - Python **3.x** en `PATH` (el demo materializa `scripts/summarize.py` **dentro del harness de cada run**, no en la raíz del repo · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy))
 - Ruta live opcional: OpenCode o Codex, datasets, `SCULPT_*` / keys de proveedor · [SETUP](docs/SETUP.md)
 
-Ver [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · `make check` · [Offline primero](SUPPORT.md#offline-first) · [orden de lectura](docs/papers/README.md#suggested-reading-order). Copia [`.env.example`](.env.example) → `.env` — nunca commits de secretos.
+Ver [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.es.md) · [FAQ EN](docs/FAQ.md) · `make self-evolution` · `make check` · [Offline primero](SUPPORT.md#offline-first) · [orden de lectura](docs/papers/README.md#suggested-reading-order). Copia [`.env.example`](.env.example) → `.env` — nunca commits de secretos.
 
 ## Inicio rápido
 
@@ -443,7 +443,7 @@ Raíz del módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) ·
 | Meta de comunidad | Offline primero: `make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub “Cite this repository” · Offline primero: `make check` |
 | [`.github/`](.github/CODEOWNERS) | Plantillas Issue / PR · CODEOWNERS · Dependabot · Offline primero: `make check` |
-| [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · notas del paper · Offline primero: `make check` |
+| [`docs/`](docs/README.md) | Setup · eval · [FAQ.es](docs/FAQ.es.md) · FAQ EN · roadmap · releasing · i18n · notas del paper · Offline primero: `make check` |
 
 ## Internacionalización
 
@@ -472,7 +472,7 @@ Método: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notas: [docs/pa
 - Offline primero: [SUPPORT · Offline primero](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make ci-local` · [orden de lectura](docs/papers/README.md#suggested-reading-order)
 - Investigación del método: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
-- Documentación: [índice de docs](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [contrato API](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Mantenedores](MAINTAINERS.md) · [CI local](scripts/README.md)
+- Documentación: [índice de docs](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [contrato API](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.es.md) · [FAQ EN](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Mantenedores](MAINTAINERS.md) · [CI local](scripts/README.md)
 
 ## Cita
 

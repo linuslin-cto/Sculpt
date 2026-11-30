@@ -28,7 +28,7 @@ Canonical READMEs + dual-language supporting docs. New locale? see [How to add a
 | Setup | [SETUP.md](../SETUP.md) | [SETUP.zh-CN.md](../SETUP.zh-CN.md) |
 | Evaluation | [EVAL.md](../EVAL.md) | [EVAL.zh-CN.md](../EVAL.zh-CN.md) |
 | API contract | [API_CONTRACT.md](../API_CONTRACT.md) | [API_CONTRACT.zh-CN.md](../API_CONTRACT.zh-CN.md) |
-| FAQ | [FAQ.md](../FAQ.md) | [FAQ.zh-CN.md](../FAQ.zh-CN.md) · [FAQ.de.md](../FAQ.de.md) · [FAQ.fr.md](../FAQ.fr.md) (apercu) |
+| FAQ | [FAQ.md](../FAQ.md) | [FAQ.zh-CN.md](../FAQ.zh-CN.md) · [FAQ.de.md](../FAQ.de.md) · [FAQ.fr.md](../FAQ.fr.md) · [FAQ.es.md](../FAQ.es.md) |
 | Roadmap | [ROADMAP.md](../ROADMAP.md) | — (English) |
 | Releasing | [RELEASING.md](../RELEASING.md) | — (English) |
 | Glossary | [glossary.md](glossary.md) | [glossary.zh-CN.md](glossary.zh-CN.md) |
