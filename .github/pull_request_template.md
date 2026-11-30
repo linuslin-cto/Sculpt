@@ -1,4 +1,4 @@
-﻿Before opening: Offline `make self-evolution` · gate `make ci-local` · guide [CONTRIBUTING.md](../CONTRIBUTING.md) · method [papers](../docs/papers/README.md#sculpt--harness²) · [reading order](../docs/papers/README.md#suggested-reading-order).
+Before opening: Offline `make self-evolution` · `make check` · gate `make ci-local` · guide [CONTRIBUTING.md](../CONTRIBUTING.md) · method [papers](../docs/papers/README.md#sculpt--harness²) · [reading order](../docs/papers/README.md#suggested-reading-order).
 
 ## Summary
 
@@ -9,7 +9,7 @@
 ## Test plan
 
 - [ ] `go test ./...`
-- [ ] `go test ./demo -run TestSelfEvolution -count=1` ([Offline first](../SUPPORT.md#offline-first))
+- [ ] `go test ./demo -run TestSelfEvolution -count=1` ([Offline first](../SUPPORT.md#offline-first)) · optional: `make check`
 - [ ] Local CI: `make ci-local` (or `scripts/ci-local.sh` / `.ps1`; see `make help`)
 - [ ] Docs updated (English first; locales if user-facing; keep Mermaid ×4 in sync)
 - [ ] [CHANGELOG.md](../CHANGELOG.md) **Unreleased** note if user-visible

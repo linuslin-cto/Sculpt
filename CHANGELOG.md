@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- PR template/i18n package-map caption/EN License/Dependabot Offline tips
 - package-map Offline first caption (×8) · issues/ROADMAP Offline tips
 - locale Community/Contributing make check (zh/ja/ko/es/fr/de/pt)
 - zh Arch + EN Community/Contributing + glossary self-evolution make check
