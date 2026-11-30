@@ -49,6 +49,7 @@ make ci-local
 ## Sculpt / Harness² の引用方法は？
 
 GitHub **Cite this repository**（[CITATION.cff](../CITATION.cff)）· オフライン優先: `make self-evolution` · `make check` · `make help` · [notes](papers/README.md) · [map](papers/README.md#sculpt--harness²) · [読書順](papers/README.md#suggested-reading-order)。BibTeX は README Citation · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)。
+<a id="where-should-i-ask-for-help"></a>
 ## どこで助けを求めるべきですか？
 
 [SUPPORT.md](../SUPPORT.md) を参照（Issue 前チェック: Go / OS / Python / `make self-evolution` · `make check` · `make ci-local` · `make help`）。質問は [Discussions](https://github.com/linuslin-cto/Sculpt/discussions)、不具合・機能は [Issues](https://github.com/linuslin-cto/Sculpt/issues)。セキュリティは [SECURITY.md](../SECURITY.md)。

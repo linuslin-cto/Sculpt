@@ -49,6 +49,7 @@ In-Repo: [docs/papers/README.md](papers/README.md) — [Lesereihenfolge](papers/
 ## Wie zitiere ich Sculpt / Harness²?
 
 GitHub **Cite this repository** ([CITATION.cff](../CITATION.cff)) · Offline first: `make self-evolution` · `make check` · `make help` · [paper notes](papers/README.md) · [map](papers/README.md#sculpt--harness²) · [Lesereihenfolge](papers/README.md#suggested-reading-order). BibTeX: README Citation · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224).
+<a id="where-should-i-ask-for-help"></a>
 ## Wo finde ich Hilfe?
 
 Siehe [SUPPORT.md](../SUPPORT.md) (Checkliste vor Issues: Go / OS / Python / `make self-evolution` · `make check` · `make ci-local` · `make help`). Fragen in [Discussions](https://github.com/linuslin-cto/Sculpt/discussions), Bugs/Features in [Issues](https://github.com/linuslin-cto/Sculpt/issues). Sicherheit: [SECURITY.md](../SECURITY.md).

@@ -70,6 +70,7 @@ In-repo index: [docs/papers/README.md](papers/README.md) — start with [Suggest
 
 Use GitHub **Cite this repository** ([CITATION.cff](../CITATION.cff) · Offline first: `make self-evolution` · `make check` · `make help` · [paper notes](papers/README.md) · [map](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order)) and the BibTeX block in the README Citation section for the method paper ([arXiv:2610.14224](https://arxiv.org/abs/2610.14224)).
 
+<a id="where-should-i-ask-for-help"></a>
 ## Where should I ask for help?
 
 See [SUPPORT.md](../SUPPORT.md) (includes a pre-issue checklist: Go / OS / Python /
