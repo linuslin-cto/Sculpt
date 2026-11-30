@@ -121,7 +121,7 @@ Comparer : [fine-tuning](#pourquoi-pas-seulement-du-fine-tuning-) · preuve : [P
 
 ## Architecture
 
-Contrats : [API](docs/API_CONTRACT.md) · arbre : [Structure](#structure) · Offline d'abord : `make self-evolution` · `make check` · flux : [Pipeline de bout en bout](#pipeline-de-bout-en-bout) · méthode : [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
+Contrats : [API](docs/API_CONTRACT.md) · arbre : [Structure](#structure) · Offline d'abord : `make self-evolution` · `make check` · [FAQ](docs/FAQ.fr.md) · flux : [Pipeline de bout en bout](#pipeline-de-bout-en-bout) · méthode : [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
 
 ### Pipeline de bout en bout
 

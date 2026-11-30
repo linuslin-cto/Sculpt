@@ -109,7 +109,7 @@
 | 能力 · [架构](#架构) | 为什么重要 |
 |------|------------|
 | **权重冻结** | 增益全部来自模型*外围*系统 · 离线优先：`make check` · [微调对比](#为什么不只微调) |
-| **盲选** | 改进器不见阅卷器 —— 无真值泄漏 · `core/selection` · 离线优先：`make check` · [布局](#布局) · [盲选择](docs/API_CONTRACT.zh-CN.md#盲选择) |
+| **盲选** | 改进器不见阅卷器 —— 无真值泄漏 · `core/selection` · 离线优先：`make check` · [FAQ](docs/FAQ.zh-CN.md) · [布局](#布局) · [盲选择](docs/API_CONTRACT.zh-CN.md#盲选择) |
 | **Go 原生** | `BenchmarkAdapter` 缝合面、单二进制 CLI、秒级测试 · 离线优先：`make check` · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [快速开始](#快速开始) · [布局](#布局) |
 | **双递归模式** | 并行（`agg`）更宽探索 · 串行（`seq`）更深精炼 · 离线优先：`make check` · [架构](#并行更宽--串行更深) · [FAQ](docs/FAQ.zh-CN.md#并行和串行有何区别) |
 | **显式预算** | `R=4k` rollout · `P=3k` 改进会话 · 离线优先：`make check` · [FAQ](docs/FAQ.zh-CN.md) · [预算恒等](docs/API_CONTRACT.zh-CN.md#预算恒等) |

@@ -118,7 +118,7 @@ Compare approaches: [fine-tune](#why-not-just-fine-tune) · prove offline: [Proo
 
 ## Architecture
 
-Contracts: [API](docs/API_CONTRACT.md) · package tree: [Layout](#layout) · Offline first: `make self-evolution` · `make check` · flow: [End-to-end pipeline](#end-to-end-pipeline) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Contracts: [API](docs/API_CONTRACT.md) · package tree: [Layout](#layout) · Offline first: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md) · flow: [End-to-end pipeline](#end-to-end-pipeline) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ### End-to-end pipeline
 
@@ -375,7 +375,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | Flag · [SETUP](docs/SETUP.md) | Meaning |
 |------|---------|
 | `--k K` | Recursion budget (`R=4k` rollouts, `P=3k` improver sessions) · Offline first: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
-| `--modes parallel,sequential` | `agg` / `seq` namespaces · Offline first: `make self-evolution` · `make check` · [Architecture](#architecture) |
+| `--modes parallel,sequential` | `agg` / `seq` namespaces · Offline first: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md) · [Architecture](#architecture) |
 | `--substrate oc \| cx` | OpenCode or Codex · after Offline: `make check` · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | Restrict domains · Offline first: `make self-evolution` · `make check` · [Architecture](#architecture) |
 | `--max-tasks N` | Cap per domain · Offline first: `make self-evolution` · `make check` · [Architecture](#architecture) |
@@ -390,7 +390,7 @@ Modes FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · Offli
 | Option · [Architecture](#architecture) | Behavior |
 |--------|----------|
 | `--k 1` | One Propose–Probe–Compose step · Offline first: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
-| `--k K --modes parallel` | Explore wider candidate pools, then compose · Offline first: `make self-evolution` · `make check` · [Architecture](#architecture) |
+| `--k K --modes parallel` | Explore wider candidate pools, then compose · Offline first: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md) · [Architecture](#architecture) |
 | `--k K --modes sequential` | Refine deeper across `K` successive steps · Offline first: `make self-evolution` · `make check` · [Architecture](#architecture) |
 | `--substrate cx` | Codex instead of OpenCode · after Offline: `make check` · [SETUP](docs/SETUP.md) |
 

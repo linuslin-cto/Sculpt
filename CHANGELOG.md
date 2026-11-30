@@ -11,13 +11,8 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
-- Locale Layout/Benchmarks Offline lines → FAQ
-- Locale Proof/Nachweis/Preuve… zero-key lines → FAQ dry-run/seed
-- EN Proof/Layout/Benchmarks/Why Task + peaks → FAQ dry-run/Offline tips
-- Quick start ja/ko/pt-BR + API.zh dry-run/seed tips
-- Quick start zero-key lines → FAQ dry-run/seed (EN/zh + de/fr/es)
-- FAQ ×8 mesh + `--dry-run`/`--seed` deepen/cross-links across README sections, EVAL/papers, License/Disclaimer, core packages (condensed; see git history since v0.1.0)
-- CLI Offline flag help · SETUP/issue templates · Makefile · Layout/PR/MAINTAINERS mesh (condensed)
+- Architecture/Experiments modes → FAQ; CHANGELOG FAQ mesh condense
+- FAQ ×8 + `--dry-run`/`--seed` discoverability across README (Proof/Layout/Bench/Quick start/License/…), EVAL/papers, CLIs, core packages (condensed; see git history since v0.1.0)
 #### Community & security
 
 - SECURITY private advisories linked from templates / SUPPORT / CoC / MAINTAINERS / CONTRIBUTING / FAQ / Community / hero

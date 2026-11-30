@@ -121,7 +121,7 @@ Vergleich: [Fine-Tuning](#warum-nicht-nur-fine-tuning) · Nachweis: [Nachweis](#
 
 ## Architektur
 
-Verträge: [API](docs/API_CONTRACT.md) · Paketbaum: [Struktur](#struktur) · Offline-zuerst: `make self-evolution` · `make check` · Ablauf: [End-to-end-Pipeline](#end-to-end-pipeline) · Methode: [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Verträge: [API](docs/API_CONTRACT.md) · Paketbaum: [Struktur](#struktur) · Offline-zuerst: `make self-evolution` · `make check` · [FAQ](docs/FAQ.de.md) · Ablauf: [End-to-end-Pipeline](#end-to-end-pipeline) · Methode: [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 ### End-to-end-Pipeline
 
