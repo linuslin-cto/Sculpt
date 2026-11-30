@@ -11,7 +11,7 @@ help:
 	@echo "  make fmt             - go fmt ./... (run before make ci-local)"
 	@echo "  make vet             - go vet ./... (run before make ci-local)"
 	@echo "  make ci-local        - fmt · vet · test · self-evolution · sculpt-check (bash; Windows: scripts/ci-local.ps1)"
-	@echo "Offline first: SUPPORT.md#offline-first · CLIs --bench demo · docs/FAQ.md (stubs ×8 · dry-run/R=4k/parallel anchors) · docs/papers/README.md#sculpt--harness² · docs/papers/README.md#suggested-reading-order · make self-evolution · make check · make help"
+	@echo "Offline first: SUPPORT.md#offline-first · CLIs --bench demo · docs/FAQ.md (stubs ×8 · dry-run/R=4k/parallel/paper-notes/cite anchors) · docs/papers/README.md#sculpt--harness² · docs/papers/README.md#suggested-reading-order · make self-evolution · make check · make help"
 
 test:  # Offline first sibling of make check · docs/FAQ.md
 	go test ./...
