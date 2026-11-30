@@ -1,0 +1,32 @@
+# FAQ (Deutsch) — Kurzübersicht
+
+Vollständige Antworten (EN): [FAQ.md](FAQ.md) · 中文：[FAQ.zh-CN.md](FAQ.zh-CN.md) · Hub: [docs/README.md](README.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order).
+
+**Offline first** (keine API-Keys): `make self-evolution` · `make check` · [SUPPORT · Offline first](../SUPPORT.md#offline-first).
+
+## Brauche ich API-Keys?
+
+**Nein** für die Offline-Demo und die meisten Unit-Tests. Bevorzugen Sie Offline-Repros:
+
+```bash
+make self-evolution
+make check
+# oder: go test ./demo -run TestSelfEvolution -count=1
+# auch: make help · make ci-local
+```
+
+Live-Benchmarks (`--substrate oc|cx`) brauchen Provider-Keys in `.env` — erst nach Offline-Proof · [.env.example](../.env.example).
+
+## Warum läuft Actions CI auf meinem Fork nicht?
+
+`.github/workflows/` kann lokal bleiben, bis das Token `workflow`-Scope hat ([ROADMAP](ROADMAP.md)). Lokal:
+
+```bash
+make ci-local
+# auch: make check · make self-evolution
+# Windows: powershell -File scripts/ci-local.ps1
+```
+
+## Weitere Fragen
+
+Keys, `summarize.py`, `R=4k`/`P=3k`, Parallel vs Sequential, Zitation → englische [FAQ.md](FAQ.md). Hilfe: [SUPPORT](../SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions).

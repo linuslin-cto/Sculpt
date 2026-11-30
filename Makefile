@@ -13,10 +13,10 @@ help:
 	@echo "  make ci-local        - fmt · vet · test · self-evolution · sculpt-check (bash; Windows: scripts/ci-local.ps1)"
 	@echo "Offline first: SUPPORT.md#offline-first · CLIs --bench demo · docs/FAQ.md · docs/papers/README.md#sculpt--harness² · docs/papers/README.md#suggested-reading-order · make self-evolution · make check"
 
-test:
+test:  # Offline first sibling of make check
 	go test ./...
 
-self-evolution:
+self-evolution:  # Offline +100 pt (no API keys); sibling: make check
 	go test ./demo -run TestSelfEvolution -count=1
 
 demo:  # Offline first local adapter
