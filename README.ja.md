@@ -521,6 +521,6 @@ Apache **2.0**（`Apache-2.0`）— [LICENSE](LICENSE) · [NOTICE](NOTICE)。オ
 
 ## 免責
 
-Sculpt は公開研究に着想を得た独立のオープンソースプロジェクトです · オフライン優先: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [FAQ](docs/FAQ.ja.md) · [関連](#関連) · [引用](#引用) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
+Sculpt は公開研究に着想を得た独立のオープンソースプロジェクトです · オフライン優先: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.ja.md) · [関連](#関連) · [引用](#引用) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 Google の公式製品ではなく、Google Research との提携もありません · [引用](#引用)。
 [NOTICE](NOTICE) と [LICENSE](LICENSE)（`Apache-2.0`）を参照。
