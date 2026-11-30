@@ -7,7 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
-- FAQ ×8: paper-notes/cite sections + HTML anchors; README Citation/Related retargets; Actions CI tips; SUPPORT/ROADMAP Offline tips.
+- FAQ ×8: paper-notes/cite sections + HTML anchors; README Citation/Related retargets; Actions CI tips; SUPPORT/ROADMAP Offline tips; issue templates + scripts FAQ cite anchors.
 - README Offline `make help` mesh (Proof/QS/Layout/Status/Community/…); fix README.fr Harness/GitHub/Mermaid typos.
 - `make help` discoverability across packages/CLIs/docs/community (see history since v0.1.0).
 
