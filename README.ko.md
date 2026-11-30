@@ -270,7 +270,7 @@ make self-evolution
 |------|------|
 | 오프라인 demo + Propose–Probe–Compose | ✅ 준비됨 · [실증](#실증) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ 준비됨 · [레이아웃](#레이아웃) |
-| Resume / selection failure / rejudge-merge | ✅ Tested · [API contract](docs/API_CONTRACT.md#resume) |
+| Resume / 선택 실패 / rejudge-merge | ✅ 검증됨 ·  [API 계약](docs/API_CONTRACT.md#resume) |
 | 자기 진화 평가(`make self-evolution` · `TestSelfEvolution*`) | ✅ 오프라인 **+100 pt** · [실증](#실증) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Live DeepSeek 수리 스모크 | ✅ **100/100** · [실증](#실증) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 준비됨 · [빠른 시작](#빠른-시작) |
@@ -408,7 +408,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 전체 목록과 프로바이더 키:  [docs/SETUP.md](docs/SETUP.md) · 템플릿 [`.env.example`](.env.example). 라이브 키는 `make self-evolution` · [오프라인 우선](SUPPORT.md#offline-first) 이후.
 
-같은 명령을 반복하면 **재개**됩니다 ([API contract](docs/API_CONTRACT.md#resume)). 모델이나 과제 선택을 바꿀 때는 새 출력 루트를 쓰세요 · [Env](docs/API_CONTRACT.md#env).
+같은 명령을 반복하면 **재개**됩니다 ([API 계약](docs/API_CONTRACT.md#resume)). 모델이나 과제 선택을 바꿀 때는 새 출력 루트를 쓰세요 · [Env](docs/API_CONTRACT.md#env).
 
 ## 레이아웃
 

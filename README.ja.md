@@ -270,7 +270,7 @@ make self-evolution
 |------|------|
 | オフライン demo + Propose–Probe–Compose | ✅ 準備完了 · [実証](#実証) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ 準備完了 · [レイアウト](#レイアウト) |
-| Resume / selection failure / rejudge-merge | ✅ Tested · [API contract](docs/API_CONTRACT.md#resume) |
+| Resume / 選択失敗 / rejudge-merge | ✅ 検証済 ·  [API 契約](docs/API_CONTRACT.md#resume) |
 | 自己進化評価（`make self-evolution` · `TestSelfEvolution*`） | ✅ オフライン **+100 pt** · [実証](#実証) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Live DeepSeek 修復スモーク | ✅ **100/100** · [実証](#実証) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 準備完了 · [クイックスタート](#クイックスタート) |
@@ -408,7 +408,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 一覧と プロバイダーキー：[docs/SETUP.md](docs/SETUP.md) · 雛形 [`.env.example`](.env.example)。ライブキーは `make self-evolution` · [オフライン優先](SUPPORT.md#offline-first) の後で。
 
-同じコマンドを繰り返すと **再開** します（[API contract](docs/API_CONTRACT.md#resume)）。モデルやタスク選択を変えるときは新しい出力ルートを使ってください · [Env](docs/API_CONTRACT.md#env)。
+同じコマンドを繰り返すと **再開** します（[API 契約](docs/API_CONTRACT.md#resume)）。モデルやタスク選択を変えるときは新しい出力ルートを使ってください · [Env](docs/API_CONTRACT.md#env)。
 
 ## レイアウト
 

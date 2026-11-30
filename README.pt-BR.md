@@ -99,7 +99,7 @@ Pesos congelados — adapte o harness · [Prova](#prova) · [Library](docs/API_C
 |-----------|-----------------|----------------------------------|
 | Fine-tuning / RL | Sim | Alto — dados, GPUs, reimplantação · [Prova](#prova) |
 | Só prompts | Não | Baixo — frágil, sem memória · [Library](docs/API_CONTRACT.md#library) |
-| **Sculpt harnessing** | **Não** | **Recicla evidência numa library de domínio** · [Prova](#prova) · [Library](docs/API_CONTRACT.md#library) |
+| **Sculpt (nível harness)** | **Não** | **Recicla evidência numa library de domínio** · [Prova](#prova) · [Library](docs/API_CONTRACT.md#library) |
 
 Coluna harnessing, offline: [Prova](#prova) · **+100 pt** sem tocar nos pesos.
 
@@ -271,7 +271,7 @@ Porta local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline 
 |------|--------|
 | Demo offline + Propose–Probe–Compose | ✅ Pronto · [Prova](#prova) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Pronto · [Estrutura](#estrutura) |
-| Resume / selection failure / rejudge-merge | ✅ Tested · [API contract](docs/API_CONTRACT.md#resume) |
+| Resume / falha de seleção / rejudge-merge | ✅ Testado ·  [contrato da API](docs/API_CONTRACT.md#resume) |
 | Eval de autoevolução (make self-evolution · TestSelfEvolution*) | ✅ Offline **+100 pt** · [Prova](#prova) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Smoke Live DeepSeek | ✅ **100/100** · [Prova](#prova) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Pronto · [Início rápido](#início-rápido) |
@@ -409,7 +409,7 @@ Diagrama + FAQ: [Arquitetura · modos](#paralelo-explora--sequencial-aprofunda) 
 
 Lista completa e chaves de provedor: [docs/SETUP.md](docs/SETUP.md) · modelo [`.env.example`](.env.example). Chaves live só após `make self-evolution` · [Offline primeiro](SUPPORT.md#offline-first).
 
-Repita o mesmo comando para **retomar** ([API contract](docs/API_CONTRACT.md#resume)). Use uma nova raiz de saída ao mudar modelos ou seleção de tarefas · [Env](docs/API_CONTRACT.md#env).
+Repita o mesmo comando para **retomar** ([contrato da API](docs/API_CONTRACT.md#resume)). Use uma nova raiz de saída ao mudar modelos ou seleção de tarefas · [Env](docs/API_CONTRACT.md#env).
 
 ## Estrutura
 

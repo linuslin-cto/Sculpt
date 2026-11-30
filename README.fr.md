@@ -99,7 +99,7 @@ Poids figés — adapter le harness · [Preuve](#preuve) · [Library](docs/API_C
 |----------|--------------------|------------------------------------|
 | Fine-tuning / RL | Oui | Élevé — données, GPUs, redéploiement · [Preuve](#preuve) |
 | Prompts seuls | Non | Faible — fragile, sans mémoire · [Library](docs/API_CONTRACT.md#library) |
-| **Sculpt harnessing** | **Non** | **Recycle l'évidence dans une library de domaine** · [Preuve](#preuve) · [Library](docs/API_CONTRACT.md#library) |
+| **Sculpt (niveau harness)** | **Non** | **Recycle l'évidence dans une library de domaine** · [Preuve](#preuve) · [Library](docs/API_CONTRACT.md#library) |
 
 Colonne harnessing, offline : [Preuve](#preuve) · **+100 pt** sans toucher les poids.
 
@@ -271,7 +271,7 @@ Porte locale : `make ci-local` · [scripts/README](scripts/README.md) · [Offlin
 |---------|------|
 | Demo offline + Propose–Probe–Compose | ✅ Prêt · [Preuve](#preuve) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Prêt · [Structure](#structure) |
-| Resume / selection failure / rejudge-merge | ✅ Tested · [API contract](docs/API_CONTRACT.md#resume) |
+| Resume / échec de sélection / rejudge-merge | ✅ Testé ·  [contrat API](docs/API_CONTRACT.md#resume) |
 | Eval d'auto-évolution (`make self-evolution` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Preuve](#preuve) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Smoke Live DeepSeek | ✅ **100/100** · [Preuve](#preuve) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Prêt · [Démarrage rapide](#démarrage-rapide) |
@@ -409,7 +409,7 @@ Diagramme + FAQ : [Architecture · modes](#le-parallèle-explore--le-séquentiel
 
 Liste complète et clés fournisseur : [docs/SETUP.md](docs/SETUP.md) · modèle [`.env.example`](.env.example). Clés live seulement après `make self-evolution` · [Offline d'abord](SUPPORT.md#offline-first).
 
-Répétez la même commande pour **reprendre** ([API contract](docs/API_CONTRACT.md#resume)). Utilisez une nouvelle racine de sortie si vous changez modèles ou sélection de tâches · [Env](docs/API_CONTRACT.md#env).
+Répétez la même commande pour **reprendre** ([contrat API](docs/API_CONTRACT.md#resume)). Utilisez une nouvelle racine de sortie si vous changez modèles ou sélection de tâches · [Env](docs/API_CONTRACT.md#env).
 
 ## Structure
 

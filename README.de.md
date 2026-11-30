@@ -99,7 +99,7 @@ Gewichte bleiben eingefroren — den Harness anpassen · [Nachweis](#nachweis) �
 |--------|--------------------|------------------------|
 | Fine-Tuning / RL | Ja | Hoch — Daten, GPUs, Neu-Deploy · [Nachweis](#nachweis) |
 | Nur Prompts | Nein | Niedrig — spröde, kein Memory · [Library](docs/API_CONTRACT.md#library) |
-| **Sculpt-Harnessing** | **Nein** | **Evidenz in Domain-Library wiederverwenden** · [Nachweis](#nachweis) · [Library](docs/API_CONTRACT.md#library) |
+| **Sculpt (Harnessing-Stufe)** | **Nein** | **Evidenz in Domain-Library wiederverwenden** · [Nachweis](#nachweis) · [Library](docs/API_CONTRACT.md#library) |
 
 Harnessing-Spalte offline: [Nachweis](#nachweis) · **+100 pt** ohne Gewichtsanpassung.
 
@@ -271,7 +271,7 @@ Lokales Gate: `make ci-local` · [scripts/README](scripts/README.md) · [Offline
 |---------|---------|
 | Offline-Demo + Propose–Probe–Compose | ✅ Bereit · [Nachweis](#nachweis) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Bereit · [Struktur](#struktur) |
-| Resume / selection failure / rejudge-merge | ✅ Tested · [API contract](docs/API_CONTRACT.md#resume) |
+| Resume / Selection-Fehler / rejudge-merge | ✅ Getestet ·  [API-Vertrag](docs/API_CONTRACT.md#resume) |
 | Selbst-Evolution-Eval (`make self-evolution` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Nachweis](#nachweis) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Live-DeepSeek-Repair-Smoke | ✅ **100/100** · [Nachweis](#nachweis) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Bereit · [Schnellstart](#schnellstart) |
@@ -409,7 +409,7 @@ Diagramm + FAQ: [Architektur · Modi](#parallel-exploriert--sequenziell-vertieft
 
 Volle Liste + Anbieter-Keys: [docs/SETUP.md](docs/SETUP.md) · Vorlage [`.env.example`](.env.example). Live-Schlüssel erst nach `make self-evolution` · [Offline-zuerst](SUPPORT.md#offline-first).
 
-Denselben Befehl wiederholen zum **Fortsetzen** ([API contract](docs/API_CONTRACT.md#resume)). Bei Modell- oder Task-Änderungen neue Ausgabe-Root nutzen · [Env](docs/API_CONTRACT.md#env).
+Denselben Befehl wiederholen zum **Fortsetzen** ([API-Vertrag](docs/API_CONTRACT.md#resume)). Bei Modell- oder Task-Änderungen neue Ausgabe-Root nutzen · [Env](docs/API_CONTRACT.md#env).
 
 ## Struktur
 
