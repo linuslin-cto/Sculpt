@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Experiments Offline make check intros (×8)
 - Contents Offline make check intros (×7)
 - c1–c8 Mermaid captions + Contents Offline make check (×8)
 - Parallel Mermaid captions Offline make check (×8); CHANGELOG header Offline tip

@@ -391,7 +391,7 @@ Judge und Report müssen denselben Bench, Substrate, `--k`, Modes und Seed wiede
 
 ## Experimente
 
-Modi-FAQ: [parallel vs sequenziell](docs/FAQ.md#parallel-vs-sequential) · [Architektur](#architektur) · Diagramm: [Parallel exploriert](#parallel-exploriert--sequenziell-vertieft) · [papers](docs/papers/README.md#sculpt--harness²).
+Modi-FAQ: [parallel vs sequenziell](docs/FAQ.md#parallel-vs-sequential) · Offline-zuerst: `make self-evolution` · `make check` · [Architektur](#architektur) · Diagramm: [Parallel exploriert](#parallel-exploriert--sequenziell-vertieft) · [papers](docs/papers/README.md#sculpt--harness²).
 
 | Option · [Architektur](#architektur) | Verhalten |
 |--------|-----------|

@@ -384,7 +384,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 实验
 
-模式 FAQ：[并行和串行](docs/FAQ.zh-CN.md#并行和串行有何区别) · [架构](#架构) · 图示：[并行更宽 · 串行更深](#并行更宽--串行更深) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+模式 FAQ：[并行和串行](docs/FAQ.zh-CN.md#并行和串行有何区别) · 离线优先：`make self-evolution` · `make check` · [架构](#架构) · 图示：[并行更宽 · 串行更深](#并行更宽--串行更深) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 | 选项 · [架构](#架构) | 行为 |
 |------|------|

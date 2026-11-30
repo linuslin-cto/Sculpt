@@ -385,7 +385,7 @@ Judge and report must reuse the same bench, substrate, `--k`, modes, and seed ·
 
 ## Experiments
 
-Modes FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [Architecture](#architecture) · diagram: [Parallel explores](#parallel-explores--sequential-deepens) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Modes FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · Offline first: `make self-evolution` · `make check` · [Architecture](#architecture) · diagram: [Parallel explores](#parallel-explores--sequential-deepens) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | Option · [Architecture](#architecture) | Behavior |
 |--------|----------|

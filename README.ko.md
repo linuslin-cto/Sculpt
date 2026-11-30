@@ -390,7 +390,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 실험
 
-모드 FAQ: [병렬 vs 순차](docs/FAQ.md#parallel-vs-sequential) · [아키텍처](#아키텍처) · 다이어그램: [병렬은 넓게 · 순차는 깊게](#병렬은-넓게--순차는-깊게) · [papers](docs/papers/README.md#sculpt--harness²).
+모드 FAQ: [병렬 vs 순차](docs/FAQ.md#parallel-vs-sequential) · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) · 다이어그램: [병렬은 넓게 · 순차는 깊게](#병렬은-넓게--순차는-깊게) · [papers](docs/papers/README.md#sculpt--harness²).
 
 | 옵션 · [아키텍처](#아키텍처) | 동작 |
 |------|------|
