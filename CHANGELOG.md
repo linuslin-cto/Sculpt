@@ -1,6 +1,6 @@
 # Changelog
 
-Release how-to: [RELEASING.md](docs/RELEASING.md) · Offline first: `make self-evolution` · `make check` · cite: [CITATION.cff](CITATION.cff) · docs hub: [docs/README.md](docs/README.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Release how-to: [RELEASING.md](docs/RELEASING.md) · Offline first: `make self-evolution` · `make check` · `make help` · cite: [CITATION.cff](CITATION.cff) · docs hub: [docs/README.md](docs/README.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
