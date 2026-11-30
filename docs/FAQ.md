@@ -51,7 +51,7 @@ Workflows under `.github/workflows/` may be local-only until the publishing toke
 
 ```bash
 make ci-local
-# also: make check · make self-evolution
+# also: make check · make self-evolution · FAQ dry-run/seed
 # or: bash scripts/ci-local.sh
 # Windows: powershell -File scripts/ci-local.ps1
 # also: make help

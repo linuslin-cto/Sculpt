@@ -23,7 +23,7 @@ Benches live (`--substrate oc|cx`) precisam de chaves em `.env` — so depois da
 
 ```bash
 make ci-local
-# também: make check · make self-evolution
+# também: make check · make self-evolution · FAQ dry-run/seed
 # Windows: powershell -File scripts/ci-local.ps1
 ```
 
