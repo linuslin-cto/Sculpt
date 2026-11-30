@@ -18,7 +18,7 @@ make demo
 
 Live benches (`--substrate oc|cx`, paid models) need provider keys in `.env` — start from [`.env.example`](../.env.example) only after Offline proof · [reading order](papers/README.md#suggested-reading-order).
 
-Install CLIs with `go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0` (and `sculpt`, `sculpt-judge`, `sculpt-report`, `sculpt-check` the same way — or use `@latest`).
+Install CLIs with `go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0` (and `sculpt`, `sculpt-judge`, `sculpt-report`, `sculpt-check` the same way — or use `@latest`). Defaults use `--bench demo` (Offline first).
 
 ## Where is `scripts/summarize.py`?
 

@@ -1,4 +1,4 @@
-﻿# 安装与配置
+# 安装与配置
 
 [English](SETUP.md) · [简体中文](SETUP.zh-CN.md)
 
@@ -46,7 +46,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 # powershell -File scripts/ci-local.ps1
 ```
 
-模块路径：`github.com/linuslin-cto/Sculpt`。确定性 demo **不需要** 云登录
+模块路径：`github.com/linuslin-cto/Sculpt`。CLI 默认 `--bench demo`（离线优先）。确定性 demo **不需要** 云登录
 （[离线优先](../SUPPORT.md#offline-first)）。
 
 ## 环境变量

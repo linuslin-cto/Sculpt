@@ -41,4 +41,4 @@ make demo
 # also: make help · make ci-local
 ```
 
-See [README.md](README.md#proof) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · glossary term [Offline-first](docs/i18n/glossary.md).
+CLI defaults (`sculpt* --bench demo`) stay Offline first. See [README.md](README.md#proof) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · glossary term [Offline-first](docs/i18n/glossary.md).

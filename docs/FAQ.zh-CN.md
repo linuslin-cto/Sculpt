@@ -18,7 +18,7 @@ make demo
 
 线上基准（`--substrate oc|cx`、付费模型）需要在 `.env` 配置提供商密钥——从 [`.env.example`](../.env.example) 复制，且须在 离线实证之后 · [阅读顺序](papers/README.md#suggested-reading-order)。
 
-安装 CLI：`go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0`（以及同方式的 `sculpt`、`sculpt-judge`、`sculpt-report`、`sculpt-check`；也可用 `@latest`）。
+安装 CLI：`go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0`（以及同方式的 `sculpt`、`sculpt-judge`、`sculpt-report`、`sculpt-check`；也可用 `@latest`）。默认 `--bench demo`（离线优先）。
 
 ## `scripts/summarize.py` 在哪里？
 
