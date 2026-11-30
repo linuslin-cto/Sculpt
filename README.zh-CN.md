@@ -313,7 +313,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 零 Key 路径：[实证](#实证) · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order) · 线上：[SETUP](docs/SETUP.zh-CN.md)。
 
 ```bash
-# 确定性 Propose–Probe–Compose（无需凭证）
+# 确定性 Propose–Probe–Compose（离线优先；默认 --bench demo）
 go run ./cmd/sculpt-demo --output runs/demo --k 2
 go run ./cmd/sculpt-demo --output runs/demo-s7 --k 1 --seed 7
 # or: make demo   # --k 1 --seed 7

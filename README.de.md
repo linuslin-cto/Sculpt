@@ -320,7 +320,7 @@ Siehe [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evoluti
 Pfad ohne Keys: [Nachweis](#nachweis) · [Offline-zuerst](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · live: [SETUP](docs/SETUP.md).
 
 ```bash
-# Deterministisches Propose–Probe–Compose (keine Credentials)
+# Deterministisches Propose–Probe–Compose (Offline-zuerst; Standard --bench demo)
 go run ./cmd/sculpt-demo --output runs/demo --k 2
 go run ./cmd/sculpt-demo --output runs/demo-s7 --k 1 --seed 7
 # or: make demo   # --k 1 --seed 7

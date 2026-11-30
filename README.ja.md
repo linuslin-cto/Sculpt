@@ -319,7 +319,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 ゼロキー経路: [実証](#実証) · [オフライン優先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · ライブ: [SETUP](docs/SETUP.md)。
 
 ```bash
-# 決定的 Propose–Probe–Compose（資格情報不要）
+# 決定的 Propose–Probe–Compose（オフライン優先；既定 --bench demo）
 go run ./cmd/sculpt-demo --output runs/demo --k 2
 go run ./cmd/sculpt-demo --output runs/demo-s7 --k 1 --seed 7
 # or: make demo   # --k 1 --seed 7

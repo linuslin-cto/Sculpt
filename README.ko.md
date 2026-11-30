@@ -319,7 +319,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 제로 키 경로: [실증](#실증) · [오프라인 우선](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · 라이브: [SETUP](docs/SETUP.md).
 
 ```bash
-# 결정적 Propose–Probe–Compose (자격 증명 불필요)
+# 결정적 Propose–Probe–Compose (오프라인 우선; 기본 --bench demo)
 go run ./cmd/sculpt-demo --output runs/demo --k 2
 go run ./cmd/sculpt-demo --output runs/demo-s7 --k 1 --seed 7
 # or: make demo   # --k 1 --seed 7

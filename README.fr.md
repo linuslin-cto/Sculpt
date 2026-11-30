@@ -320,7 +320,7 @@ Voir [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolutio
 Chemin zéro clé : [Preuve](#preuve) · [Offline d'abord](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · live : [SETUP](docs/SETUP.md).
 
 ```bash
-# Propose–Probe–Compose déterministe (sans credentials)
+# Propose–Probe–Compose déterministe (Offline d'abord; défaut --bench demo)
 go run ./cmd/sculpt-demo --output runs/demo --k 2
 go run ./cmd/sculpt-demo --output runs/demo-s7 --k 1 --seed 7
 # or: make demo   # --k 1 --seed 7
