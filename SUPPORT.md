@@ -8,7 +8,7 @@ Issues vs Discussions · Offline first (`make self-evolution` · `make check`) �
 |------|--------|
 | Bugs, feature ideas | [GitHub Issues](https://github.com/linuslin-cto/Sculpt/issues) (bug / feature templates) |
 | Questions / show-and-tell | [GitHub Discussions](https://github.com/linuslin-cto/Sculpt/discussions) |
-| Docs / setup | [docs hub](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [FAQ.de](docs/FAQ.de.md) · [FAQ.fr](docs/FAQ.fr.md) · [FAQ.es](docs/FAQ.es.md) · [FAQ.ja](docs/FAQ.ja.md) · [FAQ.ko](docs/FAQ.ko.md) · [FAQ.pt-BR](docs/FAQ.pt-BR.md) · [FAQ 中文](docs/FAQ.zh-CN.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) |
+| Docs / setup | [docs hub](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [FAQ.de](docs/FAQ.de.md) · [FAQ.fr](docs/FAQ.fr.md) · [FAQ.es](docs/FAQ.es.md) · [FAQ.ja](docs/FAQ.ja.md) · [FAQ.ko](docs/FAQ.ko.md) · [FAQ.pt-BR](docs/FAQ.pt-BR.md) (anchors: dry-run / R=4k / parallel) · [FAQ 中文](docs/FAQ.zh-CN.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) |
 | Releases | [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all](https://github.com/linuslin-cto/Sculpt/releases) · [CHANGELOG](CHANGELOG.md) |
 | Translations | [docs/i18n/README.md](docs/i18n/README.md) — 8 README locales (en · zh-CN · ja · ko · es · fr · de · pt-BR) |
 | Contributing | [CONTRIBUTING.md](CONTRIBUTING.md) |
