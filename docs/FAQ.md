@@ -30,6 +30,10 @@ It is **not** at the repo root. The offline demo materializes it under each run�
 Budgets scale with `--k`: roughly **4k** rollouts and **3k** improver sessions for recursion depth `k`. Use `--k 1` for a single Propose–Probe–Compose step. Offline first: `make self-evolution` · `make check`.
 See the Architecture budget line and Mermaid pipeline in [README](../README.md#architecture) · [API contract](API_CONTRACT.md).
 
+## What is `--dry-run` / `--seed`?
+
+`--dry-run` prints the planned harness steps without calling a live substrate (safe after Offline first). `--seed` fixes RNG for reproducible demo paths (FAQ example uses `--seed 7`). Defaults stay Offline first: `--bench demo`. See [SETUP](SETUP.md) · CLI Usage in the README.
+
 ## Parallel vs sequential?
 
 Start Offline first (make self-evolution · make check) before live --modes runs · [reading order](papers/README.md#suggested-reading-order).

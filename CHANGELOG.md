@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- FAQ `--dry-run`/`--seed`; NOTICE/CODEOWNERS/Makefile/ISSUE FAQ×8 tips
 - i18n Status FAQ stub ×7; howto FAQ.<locale>; glossary.zh Offline FAQ×8; COC/SECURITY FAQ tip
 - Locale Status Multilingual+FAQ ×7; glossary Offline-first FAQ×8 tip
 - FAQ locale stubs ×6 (de · fr · es · ja · ko · pt-BR) complete 8-locale set with EN/zh-CN; hub/i18n/SUPPORT/README cross-links; ROADMAP checked

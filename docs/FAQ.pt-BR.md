@@ -29,4 +29,4 @@ make ci-local
 
 ## Mais perguntas
 
-Chaves, `summarize.py`, `R=4k`/`P=3k`, parallel vs sequential, citacao → [FAQ.md](FAQ.md) (EN). Ajuda: [SUPPORT](../SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions).
+Chaves, `summarize.py`, `R=4k`/`P=3k`, `--dry-run`/`--seed`, parallel vs sequential, citacao → [FAQ.md](FAQ.md) (EN). Ajuda: [SUPPORT](../SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions).

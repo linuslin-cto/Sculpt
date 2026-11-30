@@ -29,4 +29,4 @@ make ci-local
 
 ## その他
 
-キー、`summarize.py`、`R=4k`/`P=3k`、parallel vs sequential、引用 → [FAQ.md](FAQ.md)（EN）。ヘルプ: [SUPPORT](../SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions).
+キー、`summarize.py`、`R=4k`/`P=3k`、`--dry-run`/`--seed`、parallel vs sequential、引用 → [FAQ.md](FAQ.md)（EN）。ヘルプ: [SUPPORT](../SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions).

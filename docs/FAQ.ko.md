@@ -29,4 +29,4 @@ make ci-local
 
 ## 그 밖의 질문
 
-키, `summarize.py`, `R=4k`/`P=3k`, parallel vs sequential, 인용 → [FAQ.md](FAQ.md)(EN). 도움: [SUPPORT](../SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions).
+키, `summarize.py`, `R=4k`/`P=3k`, `--dry-run`/`--seed`, parallel vs sequential, 인용 → [FAQ.md](FAQ.md)(EN). 도움: [SUPPORT](../SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions).
