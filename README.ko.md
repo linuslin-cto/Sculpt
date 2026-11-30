@@ -84,7 +84,7 @@
 
 ### 헤드라인 결과
 
-피크와 Δ: [실증](#실증) · 오프라인 우선: `make self-evolution` · `make check` · 채점 계약: [EVAL](docs/EVAL.md).
+피크와 Δ: [실증](#실증) · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ko.md) · 채점 계약: [EVAL](docs/EVAL.md).
 
 | 신호 | 값 |
 |------|-----|
@@ -416,7 +416,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 레이아웃
 
-모듈 루트: [go.mod](go.mod) · 계약: [API](docs/API_CONTRACT.md) · 트리: [패키지 맵](#패키지-맵) · 오프라인 우선: `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+모듈 루트: [go.mod](go.mod) · 계약: [API](docs/API_CONTRACT.md) · 트리: [패키지 맵](#패키지-맵) · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ko.md) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 | 경로 · [아키텍처](#아키텍처) | 역할 |
 |------|------|

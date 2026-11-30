@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Locale Layout/Benchmarks Offline lines → FAQ
 - Locale Proof/Nachweis/Preuve… zero-key lines → FAQ dry-run/seed
 - EN Proof/Layout/Benchmarks/Why Task + peaks → FAQ dry-run/Offline tips
 - Quick start ja/ko/pt-BR + API.zh dry-run/seed tips

@@ -85,7 +85,7 @@ y mejora el harness con dos bucles anidados — el mismo método que
 
 ### Resultados destacados
 
-Picos y Δ: [Prueba](#prueba) · Offline primero: `make self-evolution` · `make check` · contrato de scoring: [EVAL](docs/EVAL.md).
+Picos y Δ: [Prueba](#prueba) · Offline primero: `make self-evolution` · `make check` · [FAQ](docs/FAQ.es.md) · contrato de scoring: [EVAL](docs/EVAL.md).
 
 | Señal | Valor |
 |-------|-------|
@@ -417,7 +417,7 @@ Repite el mismo comando para **reanudar** ([contrato API](docs/API_CONTRACT.md#r
 
 ## Estructura
 
-Raíz del módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) · árbol: [Mapa de paquetes](#mapa-de-paquetes) · Offline primero: `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
+Raíz del módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) · árbol: [Mapa de paquetes](#mapa-de-paquetes) · Offline primero: `make self-evolution` · `make check` · [FAQ](docs/FAQ.es.md) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 | Ruta · [Arquitectura](#arquitectura) | Rol |
 |------|-----|

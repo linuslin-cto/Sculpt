@@ -82,7 +82,7 @@
 
 ### 头条结果
 
-峰值与 Δ：[实证](#实证) · 离线优先：`make self-evolution` · `make check` · 评分约定：[EVAL](docs/EVAL.md)。
+峰值与 Δ：[实证](#实证) · 离线优先：`make self-evolution` · `make check` · [FAQ](docs/FAQ.zh-CN.md) · 评分约定：[EVAL](docs/EVAL.md)。
 
 | 信号 | 数值 |
 |------|------|
@@ -410,7 +410,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 布局
 
-模块根：[go.mod](go.mod) · 约定：[API](docs/API_CONTRACT.zh-CN.md) · 树：[包结构](#包结构) · 离线优先：`make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+模块根：[go.mod](go.mod) · 约定：[API](docs/API_CONTRACT.zh-CN.md) · 树：[包结构](#包结构) · 离线优先：`make self-evolution` · `make check` · [FAQ](docs/FAQ.zh-CN.md) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 | 路径 · [架构](#架构) | 职责 |
 |------|------|

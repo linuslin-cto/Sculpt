@@ -85,7 +85,7 @@ fix; zwei verschachtelte Schleifen verbessern das Harness — dieselbe Methode w
 
 ### Top-Ergebnisse
 
-Peaks & Δ: [Nachweis](#nachweis) · Offline-zuerst: `make self-evolution` · `make check` · Scoring-Vertrag: [EVAL](docs/EVAL.md).
+Peaks & Δ: [Nachweis](#nachweis) · Offline-zuerst: `make self-evolution` · `make check` · [FAQ](docs/FAQ.de.md) · Scoring-Vertrag: [EVAL](docs/EVAL.md).
 
 | Signal | Wert |
 |--------|------|
@@ -417,7 +417,7 @@ Denselben Befehl wiederholen zum **Fortsetzen** ([API-Vertrag](docs/API_CONTRACT
 
 ## Struktur
 
-Modulwurzel: [go.mod](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum: [Paketkarte](#paketkarte) · Offline-zuerst: `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Modulwurzel: [go.mod](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum: [Paketkarte](#paketkarte) · Offline-zuerst: `make self-evolution` · `make check` · [FAQ](docs/FAQ.de.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 | Pfad · [Architektur](#architektur) | Rolle |
 |------|-------|
