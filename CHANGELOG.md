@@ -11,11 +11,8 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
-- CoC/NOTICE/i18n/dependabot/CODEOWNERS → FAQ dry-run/seed tips
-- CONTRIBUTING/SECURITY/MAINTAINERS → FAQ dry-run/seed tips
-- SUPPORT/docs hub/RELEASING Offline tips → make help / FAQ dry-run
-- SETUP Offline install comments → make help
-- FAQ ×8 + `--dry-run`/`--seed` + `make help` discoverability across README/SETUP/EVAL/papers/CLIs (condensed; see git history since v0.1.0)
+- ROADMAP Offline-first discoverability → `--dry-run`/`--seed`; FAQ Actions tip
+- FAQ ×8 + `--dry-run`/`--seed` + `make help` discoverability across product docs, community files, and CLIs (condensed; see git history since v0.1.0)
 #### Community & security
 
 - SECURITY private advisories linked from templates / SUPPORT / CoC / MAINTAINERS / CONTRIBUTING / FAQ / Community / hero
