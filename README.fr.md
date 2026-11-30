@@ -382,10 +382,10 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 |------|---------------|
 | `--k K` | Budget de récursion (`R=4k` rollouts, `P=3k` sessions de l'improver) · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--modes parallel,sequential` | Espaces de noms `agg` / `seq` · [Architecture](#architecture) |
-| `--substrate oc \| cx` | OpenCode ou Codex · [SETUP](docs/SETUP.md) |
+| `--substrate oc \| cx` | OpenCode ou Codex · après Offline : `make check` · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | Restreindre les domaines · [Architecture](#architecture) |
 | `--max-tasks N` | Plafond par domaine · [Architecture](#architecture) |
-| `--dry-run` | Aperçu du flux uniquement · [SETUP](docs/SETUP.md) |
+| `--dry-run` | Aperçu du flux uniquement · Offline d'abord : `make self-evolution` · `make check` · [SETUP](docs/SETUP.md) |
 
 Judge et report doivent réutiliser le même bench, substrate, `--k`, modes et seed · Offline d'abord : `make self-evolution` · `make check` · [EVAL](docs/EVAL.md).
 
@@ -395,7 +395,7 @@ FAQ modes : [parallèle vs séquentiel](docs/FAQ.md#parallel-vs-sequential) · O
 
 | Option · [Architecture](#architecture) | Comportement |
 |--------|--------------|
-| `--k 1` | Un pas Propose–Probe–Compose · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
+| `--k 1` | Un pas Propose–Probe–Compose · Offline d'abord : `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--k K --modes parallel` | Explore des pools plus larges, puis compose · [Architecture](#architecture) |
 | `--k K --modes sequential` | Affine plus profondément sur `K` pas successifs · [Architecture](#architecture) |
 | `--substrate cx` | Codex à la place d'OpenCode · [SETUP](docs/SETUP.md) |
@@ -427,11 +427,11 @@ Racine du module : [go.mod](go.mod) · contrats : [API](docs/API_CONTRACT.md) ·
 | `core/recursion` | PPC parallèle + séquentielle · [Architecture](#architecture) |
 | `core/selection` | Choix aveugle + réflexion · [contrat API](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | Espaces de noms · flux · domaines ·  [Architecture](#architecture) |
-| `core/library` | Magasin d'expérience par domaine · [contrat API](docs/API_CONTRACT.md#library) |
+| `core/library` | Magasin d'expérience par domaine · Offline d'abord : `make self-evolution` · `make check` · [contrat API](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Notes et Δ · [EVAL](docs/EVAL.md) |
 | `demo` | Adapter / proposer déterministe · Offline d'abord (`make self-evolution` · `make check`) · [Preuve](#preuve) |
 | `runs/` | Racines de sortie locales (gitignored — jamais commit) · [contrat API](docs/API_CONTRACT.md#env) |
-| [`.env.example`](.env.example) | Clés fournisseur + modèle `SCULPT_*` (copier → `.env`) |
+| [`.env.example`](.env.example) | Clés fournisseur + modèle `SCULPT_*` (copier → `.env`) · après Offline : `make check` |
 | `benchmarks/*` | jb · lab · wb · discovery · [Bancs](#bancs) |
 | `substrate` | Surfaces OpenCode / Codex (live; après `make self-evolution` · `make check`) · [SETUP](docs/SETUP.md) |
 | `cmd/sculpt*` | CLIs (défaut `--bench demo` = Offline d'abord; `make check`) · [SETUP](docs/SETUP.md) |

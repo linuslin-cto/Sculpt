@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Flags/Layout dry-run·substrate·k1·library·env Offline tips (×8)
 - CLI map + live benches Offline make check (×8)
 - Contributing Before-PR make check (×8); API Library/Env/Resume Offline tips
 - Architecture/E2E Offline make check intros (×8)

@@ -382,10 +382,10 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 |------|-------------|
 | `--k K` | Orçamento de recursão (`R=4k` rollouts, `P=3k` sessões improver) · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--modes parallel,sequential` | Espaços de nomes `agg` / `seq` · [Arquitetura](#arquitetura) |
-| `--substrate oc \| cx` | OpenCode ou Codex · [SETUP](docs/SETUP.md) |
+| `--substrate oc \| cx` | OpenCode ou Codex · após Offline: `make check` · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | Restringir domínios · [Arquitetura](#arquitetura) |
 | `--max-tasks N` | Teto por domínio · [Arquitetura](#arquitetura) |
-| `--dry-run` | Só prévia do stream · [SETUP](docs/SETUP.md) |
+| `--dry-run` | Só prévia do stream · Offline primeiro: `make self-evolution` · `make check` · [SETUP](docs/SETUP.md) |
 
 Judge e report devem reutilizar o mesmo bench, substrate, `--k`, modes e seed · Offline primeiro: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md).
 
@@ -395,7 +395,7 @@ FAQ de modos: [paralelo vs sequencial](docs/FAQ.md#parallel-vs-sequential) · Of
 
 | Opção · [Arquitetura](#arquitetura) | Comportamento |
 |-------|---------------|
-| `--k 1` | Um passo Propose–Probe–Compose · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
+| `--k 1` | Um passo Propose–Probe–Compose · Offline primeiro: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--k K --modes parallel` | Explora pools mais largos, depois compõe · [Arquitetura](#arquitetura) |
 | `--k K --modes sequential` | Refina mais fundo em `K` passos sucessivos · [Arquitetura](#arquitetura) |
 | `--substrate cx` | Codex em vez de OpenCode · [SETUP](docs/SETUP.md) |
@@ -427,11 +427,11 @@ Raiz do módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) · �
 | `core/recursion` | PPC paralelo + sequencial · [Arquitetura](#arquitetura) |
 | `core/selection` | Escolha cega + reflexão · [contrato da API](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | Espaços de nomes · streams · domínios ·  [Arquitetura](#arquitetura) |
-| `core/library` | Armazém de experiência por domínio · [contrato da API](docs/API_CONTRACT.md#library) |
+| `core/library` | Armazém de experiência por domínio · Offline primeiro: `make self-evolution` · `make check` · [contrato da API](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Pontuações e Δ · [EVAL](docs/EVAL.md) |
 | `demo` | Adapter / proposer determinístico · Offline primeiro (`make self-evolution` · `make check`) · [Prova](#prova) |
 | `runs/` | Raízes de saída local (gitignored — nunca faça commit) · [contrato da API](docs/API_CONTRACT.md#env) |
-| [`.env.example`](.env.example) | Chaves de provedor + modelo `SCULPT_*` (copiar → `.env`) |
+| [`.env.example`](.env.example) | Chaves de provedor + modelo `SCULPT_*` (copiar → `.env`) · após Offline: `make check` |
 | `benchmarks/*` | jb · lab · wb · discovery · [Bancos](#bancos) |
 | `substrate` | Superfícies OpenCode / Codex (live; após `make self-evolution` · `make check`) · [SETUP](docs/SETUP.md) |
 | `cmd/sculpt*` | CLIs (padrão `--bench demo` = Offline primeiro; `make check`) · [SETUP](docs/SETUP.md) |

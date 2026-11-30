@@ -381,10 +381,10 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 |--------|------|
 | `--k K` | 再帰予算（`R=4k` rollouts、`P=3k` improver セッション） · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--modes parallel,sequential` | `agg` / `seq` 名前空間 · [アーキテクチャ](#アーキテクチャ) |
-| `--substrate oc \| cx` | OpenCode または Codex · [SETUP](docs/SETUP.md) |
+| `--substrate oc \| cx` | OpenCode または Codex · オフライン後: `make check` · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | ドメイン制限 · [アーキテクチャ](#アーキテクチャ) |
 | `--max-tasks N` | ドメインあたり上限 · [アーキテクチャ](#アーキテクチャ) |
-| `--dry-run` | ストリームプレビューのみ · [SETUP](docs/SETUP.md) |
+| `--dry-run` | ストリームプレビューのみ · オフライン優先: `make self-evolution` · `make check` · [SETUP](docs/SETUP.md) |
 
 judge / report は同じ bench、substrate、`--k`、modes、seed を再利用してください · オフライン優先: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md)。
 
@@ -394,7 +394,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 | オプション · [アーキテクチャ](#アーキテクチャ) | 挙動 |
 |------------|------|
-| `--k 1` | 1 回の Propose–Probe–Compose · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
+| `--k 1` | 1 回の Propose–Probe–Compose · オフライン優先: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--k K --modes parallel` | より広い候補を探り、合成 · [アーキテクチャ](#アーキテクチャ) |
 | `--k K --modes sequential` | `K` 連続ステップでより深く精錬 · [アーキテクチャ](#アーキテクチャ) |
 | `--substrate cx` | Codex を使用 · [SETUP](docs/SETUP.md) |
@@ -426,11 +426,11 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `core/recursion` | 並列 + 直列 PPC · [アーキテクチャ](#アーキテクチャ) |
 | `core/selection` | 盲目選択 + 反省 · [API 契約](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | 名前空間 · ストリーム · ドメイン · [アーキテクチャ](#アーキテクチャ) |
-| `core/library` | ドメイン別経験ストア · [API 契約](docs/API_CONTRACT.md#library) |
+| `core/library` | ドメイン別経験ストア · オフライン優先: `make self-evolution` · `make check` · [API 契約](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | スコアと Δ · [EVAL](docs/EVAL.md) |
 | `demo` | 決定的アダプタ / proposer · オフライン優先（`make self-evolution` · `make check`）· [実証](#実証) |
 | `runs/` | ローカル出力ルート（gitignored — コミット禁止） · [API 契約](docs/API_CONTRACT.md#env) |
-| [`.env.example`](.env.example) | プロバイダーキー + `SCULPT_*` 雛形（コピー → `.env`） |
+| [`.env.example`](.env.example) | プロバイダーキー + `SCULPT_*` 雛形（コピー → `.env`） · オフライン後: `make check` |
 | `benchmarks/*` | jb · lab · wb · discovery · [ベンチマーク](#ベンチマーク) |
 | `substrate` | OpenCode / Codex 面（ライブ；`make self-evolution` · `make check` の後） · [SETUP](docs/SETUP.md) |
 | `cmd/sculpt*` | CLI（既定 `--bench demo` = オフライン優先；`make check`） · [SETUP](docs/SETUP.md) |

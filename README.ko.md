@@ -381,10 +381,10 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 |--------|------|
 | `--k K` | 재귀 예산 (`R=4k` rollouts, `P=3k` improver 세션) · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--modes parallel,sequential` | `agg` / `seq` 네임스페이스 · [아키텍처](#아키텍처) |
-| `--substrate oc \| cx` | OpenCode 또는 Codex · [SETUP](docs/SETUP.md) |
+| `--substrate oc \| cx` | OpenCode 또는 Codex · 오프라인 후: `make check` · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | 도메인 제한 · [아키텍처](#아키텍처) |
 | `--max-tasks N` | 도메인당 상한 · [아키텍처](#아키텍처) |
-| `--dry-run` | 스트림 미리보기만 · [SETUP](docs/SETUP.md) |
+| `--dry-run` | 스트림 미리보기만 · 오프라인 우선: `make self-evolution` · `make check` · [SETUP](docs/SETUP.md) |
 
 judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용해야 합니다 · 오프라인 우선: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md).
 
@@ -394,7 +394,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 | 옵션 · [아키텍처](#아키텍처) | 동작 |
 |------|------|
-| `--k 1` | Propose–Probe–Compose 1회 · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
+| `--k 1` | Propose–Probe–Compose 1회 · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--k K --modes parallel` | 더 넓은 후보를 탐침한 뒤 합성 · [아키텍처](#아키텍처) |
 | `--k K --modes sequential` | `K`번 연속으로 더 깊게 정제 · [아키텍처](#아키텍처) |
 | `--substrate cx` | Codex 사용 · [SETUP](docs/SETUP.md) |
@@ -426,11 +426,11 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | `core/recursion` | 병렬 + 순차 PPC · [아키텍처](#아키텍처) |
 | `core/selection` | 맹목 선택 + 성찰 · [API 계약](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | 네임스페이스 · 스트림 · 도메인 · [아키텍처](#아키텍처) |
-| `core/library` | 도메인별 경험 저장소 · [API 계약](docs/API_CONTRACT.md#library) |
+| `core/library` | 도메인별 경험 저장소 · 오프라인 우선: `make self-evolution` · `make check` · [API 계약](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | 점수와 Δ · [EVAL](docs/EVAL.md) |
 | `demo` | 결정적 어댑터 / proposer · 오프라인 우선(`make self-evolution` · `make check`) · [실증](#실증) |
 | `runs/` | 로컬 출력 루트(gitignored — 커밋 금지) · [API 계약](docs/API_CONTRACT.md#env) |
-| [`.env.example`](.env.example) | 프로바이더 키 + `SCULPT_*` 템플릿(복사 → `.env`) |
+| [`.env.example`](.env.example) | 프로바이더 키 + `SCULPT_*` 템플릿(복사 → `.env`) · 오프라인 후: `make check` |
 | `benchmarks/*` | jb · lab · wb · discovery · [벤치마크](#벤치마크) |
 | `substrate` | OpenCode / Codex 표면 (라이브; `make self-evolution` · `make check` 이후) · [SETUP](docs/SETUP.md) |
 | `cmd/sculpt*` | CLI (기본 `--bench demo` = 오프라인 우선; `make check`) · [SETUP](docs/SETUP.md) |
