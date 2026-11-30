@@ -32,7 +32,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-34A853?logo=apache&logoColor=white" alt="License" /></a>
   <a href="SECURITY.md"><img src="https://img.shields.io/badge/security-private%20advisories-0F766E" alt="Security" /></a>
   <a href="docs/i18n/README.md"><img src="https://img.shields.io/badge/i18n-8%20locales-0F766E" alt="i18n" /></a>
-  <a href="scripts/README.md"><img src="https://img.shields.io/badge/CI-ci--local-0F766E" alt="Local CI" /></a>
+  <a href="scripts/README.md"><img src="https://img.shields.io/badge/CI-ci--local-0F766E" alt="Lokale CI" /></a>
   <a href="#architektur"><img src="https://img.shields.io/badge/mermaid-%C3%974-0F766E" alt="Mermaid architecture" /></a>
   <a href="https://go.dev/"><img src="https://img.shields.io/badge/go-1.22+-00ADD8?logo=go&logoColor=white" alt="Go" /></a>
   <a href="https://pkg.go.dev/github.com/linuslin-cto/Sculpt"><img src="https://pkg.go.dev/badge/github.com/linuslin-cto/Sculpt.svg" alt="Go Reference" /></a>
@@ -137,7 +137,7 @@ flowchart LR
   end
 
   subgraph Level["Harnessing-Ebene · domain library"]
-    Hstar --> REFL["Reflect + Experience"]
+    Hstar --> REFL["Reflect + Erfahrung"]
     REFL --> LIB["Domain-Library R"]
     LIB -.->|"führt nächstes Propose"| PROP
   end
@@ -248,7 +248,7 @@ Gleiche Evaluationsform wie Demo / Experiment-Guide der Forschung · [Nachweis](
 
 1. **Basis scheitert** — positiv-additives `scripts/summarize.py` lässt Credits fallen. · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)
 2. **Task-Level-PPC** — propose · probe · compose ohne `reference_answer.txt` zu lesen. · [Blindauswahl](docs/API_CONTRACT.md#blind-selection)
-3. **Harnessing-Level** — adoptiertes Harness + Experience landen in `library/` für die nächste Task. · [Library](docs/API_CONTRACT.md#library)
+3. **Harnessing-Level** — adoptiertes Harness + Erfahrung landen in `library/` für die nächste Task. · [Library](docs/API_CONTRACT.md#library)
 
 ```bash
 make self-evolution
@@ -423,7 +423,7 @@ Modulwurzel: [go.mod](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum:
 | `core/recursion` | Paralleles + sequenzielles PPC · [Architektur](#architektur) |
 | `core/selection` | Blinde Wahl + Reflexion · [API-Vertrag](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | Namespaces · Streams · Domänen · [Architektur](#architektur) |
-| `core/library` | Domainweise Experience-Store · [API-Vertrag](docs/API_CONTRACT.md#library) |
+| `core/library` | Domainweiser Erfahrungs-Store · [API-Vertrag](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Punktzahlen und Δ · [EVAL](docs/EVAL.md) |
 | `demo` | Deterministischer Adapter / Proposer · [Nachweis](#nachweis) |
 | `runs/` | Lokale Ausgabe-Roots (gitignored — nie committen) · [API-Vertrag](docs/API_CONTRACT.md#env) |

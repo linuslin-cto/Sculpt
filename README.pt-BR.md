@@ -32,7 +32,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-34A853?logo=apache&logoColor=white" alt="License" /></a>
   <a href="SECURITY.md"><img src="https://img.shields.io/badge/security-private%20advisories-0F766E" alt="Security" /></a>
   <a href="docs/i18n/README.md"><img src="https://img.shields.io/badge/i18n-8%20locales-0F766E" alt="i18n" /></a>
-  <a href="scripts/README.md"><img src="https://img.shields.io/badge/CI-ci--local-0F766E" alt="Local CI" /></a>
+  <a href="scripts/README.md"><img src="https://img.shields.io/badge/CI-ci--local-0F766E" alt="CI local" /></a>
   <a href="#arquitetura"><img src="https://img.shields.io/badge/mermaid-%C3%974-0F766E" alt="Mermaid architecture" /></a>
   <a href="https://go.dev/"><img src="https://img.shields.io/badge/go-1.22+-00ADD8?logo=go&logoColor=white" alt="Go" /></a>
   <a href="https://pkg.go.dev/github.com/linuslin-cto/Sculpt"><img src="https://pkg.go.dev/badge/github.com/linuslin-cto/Sculpt.svg" alt="Go Reference" /></a>
@@ -423,7 +423,7 @@ Raiz do módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) · �
 | `core/recursion` | PPC paralelo + sequencial · [Arquitetura](#arquitetura) |
 | `core/selection` | Escolha cega + reflexão · [contrato da API](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | Namespaces · streams · domínios · [Arquitetura](#arquitetura) |
-| `core/library` | Store de experiência por domínio · [contrato da API](docs/API_CONTRACT.md#library) |
+| `core/library` | Armazém de experiência por domínio · [contrato da API](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Pontuações e Δ · [EVAL](docs/EVAL.md) |
 | `demo` | Adapter / proposer determinístico · [Prova](#prova) |
 | `runs/` | Raízes de saída local (gitignored — nunca faça commit) · [contrato da API](docs/API_CONTRACT.md#env) |

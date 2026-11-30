@@ -452,7 +452,7 @@ Locales and translation rules: [docs/i18n](docs/i18n/README.md) · [glossary](do
 Contributor guide: [docs/i18n/README.md](docs/i18n/README.md) · glossary: [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 
 **Rule:** keep commands, paths, flags, and `SCULPT_*` names untranslated · [i18n](docs/i18n/README.md).
-Status tracks this as **Multilingual READMEs · 8 locales** · **Architecture Mermaid (×4)** · Offline-first (`make self-evolution`) · [Status](#status) · [Architecture](#architecture) · [Proof](#proof).
+Status tracks this as **Multilingual READMEs · 8 locales** · **Architecture Mermaid (×4)** · Offline first (`make self-evolution`) · [Status](#status) · [Architecture](#architecture) · [Proof](#proof).
 
 ## Related
 
