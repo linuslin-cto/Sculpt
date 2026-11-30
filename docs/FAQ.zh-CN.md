@@ -25,9 +25,9 @@ make demo
 
 **不在**仓库根目录。离线 demo 会在每次 run 的 harness 树下生成它（例如 `runs/demo/.../harness/scripts/summarize.py`）。基线 harness 使用正数-only 求和；PPC 会改写脚本以计入贷方——这就是 +100 pt 约定——用 `make self-evolution` · `make check` 验证。
 
-## `R=4k` / `P=3k` 是什么意思？ · `make help`。
+## `R=4k` / `P=3k` 是什么意思？
 
-预算随 `--k` 缩放：递归深度为 `k` 时大约 **4k** 次 rollout、**3k** 次 improver session。单步 Propose–Probe–Compose 用 `--k 1`。离线优先：`make self-evolution` · `make check`。
+预算随 `--k` 缩放：递归深度为 `k` 时大约 **4k** 次 rollout、**3k** 次 improver session。单步 Propose–Probe–Compose 用 `--k 1`。离线优先：`make self-evolution` · `make check` · `make help`。
 见架构预算行与 Mermaid 流水线：[README](../README.zh-CN.md#架构) · [API 约定](API_CONTRACT.zh-CN.md)。
 
 ## `--dry-run` / `--seed` 是什么？
