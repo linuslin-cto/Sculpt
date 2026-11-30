@@ -168,7 +168,7 @@ Flag `--modes` · namespaces `agg` / `seq` · [FAQ · Parallel vs sequential](do
 
 ### Package map
 
-Tree ↔ dirs: [Layout](#layout) · module: [`go.mod`](go.mod) · Offline: `make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Tree ↔ dirs: [Layout](#layout) · module: [`go.mod`](go.mod) · Offline first: `make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB

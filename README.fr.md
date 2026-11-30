@@ -171,7 +171,7 @@ Option `--modes` · espaces de noms `agg` / `seq` · [FAQ · parallèle vs séqu
 
 ### Carte des packages
 
-Arbre ↔ dossiers : [Structure](#structure) · module : [`go.mod`](go.mod) · Offline: `make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
+Arbre ↔ dossiers : [Structure](#structure) · module : [`go.mod`](go.mod) · Offline d'abord: `make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB
