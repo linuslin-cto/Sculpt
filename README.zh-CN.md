@@ -437,7 +437,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 国际化
 
-语言与翻译规则：[docs/i18n](docs/i18n/README.md) · [术语表](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · 覆盖面：[状态](#状态)。
+语言与翻译规则：[docs/i18n](docs/i18n/README.md) · [术语表](docs/i18n/glossary.md) · 离线优先：[SUPPORT](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · 覆盖面：[状态](#状态)。
 
 | 语言 · [i18n](docs/i18n/README.md) | 入口 |
 |------|------|

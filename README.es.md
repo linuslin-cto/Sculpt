@@ -444,7 +444,7 @@ Raíz del módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) ·
 
 ## Internacionalización
 
-Locales y reglas de traducción: [docs/i18n](docs/i18n/README.md) · [glosario](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · cobertura: [Estado](#estado).
+Locales y reglas de traducción: [docs/i18n](docs/i18n/README.md) · [glosario](docs/i18n/glossary.md) · Offline primero: [SUPPORT](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · cobertura: [Estado](#estado).
 
 | Locale · [i18n](docs/i18n/README.md) | Entrada |
 |--------|---------|

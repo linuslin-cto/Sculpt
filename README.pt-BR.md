@@ -273,7 +273,7 @@ Porta local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline 
 | Demo offline + Propose–Probe–Compose | ✅ Pronto · [Prova](#prova) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Pronto · [Estrutura](#estrutura) |
 | Resume / falha de seleção / rejudge-merge | ✅ Testado · [contrato da API](docs/API_CONTRACT.md#resume) |
-| Eval de autoevolução (make self-evolution · TestSelfEvolution*) | ✅ Offline **+100 pt** · [Prova](#prova) · [Adoption](docs/API_CONTRACT.md#adoption) |
+| Eval de autoevolução (make self-evolution · make check · TestSelfEvolution*) | ✅ Offline **+100 pt** · [Prova](#prova) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Smoke Live DeepSeek | ✅ **100/100** · [Prova](#prova) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Pronto · [Início rápido](#início-rápido) |
 | Adapters JobBench / LAB / WorkBuddy | ✅ Conectado · [Bancos](#bancos) |
@@ -444,7 +444,7 @@ Raiz do módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) · �
 
 ## Internacionalização
 
-Locales e regras de tradução: [docs/i18n](docs/i18n/README.md) · [glossário](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · cobertura: [Estado](#estado).
+Locales e regras de tradução: [docs/i18n](docs/i18n/README.md) · [glossário](docs/i18n/glossary.md) · Offline primeiro: [SUPPORT](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · cobertura: [Estado](#estado).
 
 | Locale · [i18n](docs/i18n/README.md) | Entrada |
 |--------|---------|

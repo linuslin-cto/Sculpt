@@ -443,7 +443,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## 国際化
 
-ロケールと翻訳ルール: [docs/i18n](docs/i18n/README.md) · [用語集](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · カバレッジ: [ステータス](#ステータス)。
+ロケールと翻訳ルール: [docs/i18n](docs/i18n/README.md) · [用語集](docs/i18n/glossary.md) · オフライン優先: [SUPPORT](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · カバレッジ: [ステータス](#ステータス)。
 
 | ロケール · [i18n](docs/i18n/README.md) | 入口 |
 |----------|------|

@@ -443,7 +443,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 국제화
 
-로케일과 번역 규칙: [docs/i18n](docs/i18n/README.md) · [용어집](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · 범위: [상태](#상태).
+로케일과 번역 규칙: [docs/i18n](docs/i18n/README.md) · [용어집](docs/i18n/glossary.md) · 오프라인 우선: [SUPPORT](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · 범위: [상태](#상태).
 
 | 로케일 · [i18n](docs/i18n/README.md) | 진입점 |
 |--------|--------|
@@ -459,7 +459,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 가이드: [docs/i18n/README.md](docs/i18n/README.md) · 용어집: [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 
 **규칙:** 명령, 경로, 플래그, `SCULPT_*` 이름은 번역하지 마세요 · [i18n](docs/i18n/README.md).
-상태는 **다국어 README · 8개 언어** · **아키텍처 Mermaid (×4)** · 오프라인 우선(`make self-evolution`) 로 추적합니다 · [상태](#상태) · [아키텍처](#아키텍처) · [실증](#실증).
+상태는 **다국어 README · 8개 언어** · **아키텍처 Mermaid (×4)** · 오프라인 우선(`make self-evolution` · `make check`) 로 추적합니다 · [상태](#상태) · [아키텍처](#아키텍처) · [실증](#실증).
 
 ## 관련
 
