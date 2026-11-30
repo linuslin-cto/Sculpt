@@ -28,3 +28,4 @@ How to cut a Sculpt release after `v0.1.0`.
 - Do **not** force-push tags that others may have installed.
 - GitHub Actions workflow publish still needs a token with `workflow` scope ([ROADMAP.md](ROADMAP.md)).
 - Prefer `@latest` in everyday docs; mention `@vX.Y.Z` for pins.
+- Method notes stay at [papers](papers/README.md#sculpt--harness²) ([reading order](papers/README.md#suggested-reading-order)); Status “Method paper notes” row should keep the map deep-link.

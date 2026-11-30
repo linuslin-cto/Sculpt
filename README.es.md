@@ -150,7 +150,7 @@ Los presupuestos escalan con `--k`: **R=4k** rollouts · **P=3k** improver sessi
 
 ### Paralelo explora · secuencial profundiza
 
-FAQ de modos: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · recetas: [Experimentos](#experimentos).
+FAQ de modos: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · recetas: [Experimentos](#experimentos) · map: [papers](docs/papers/README.md#sculpt--harness²).
 
 ```mermaid
 flowchart TB

@@ -2,7 +2,7 @@
 
 [English](SETUP.md) · [简体中文](SETUP.zh-CN.md)
 
-如何在本地跑通 Sculpt：先 [离线优先](../SUPPORT.md#offline-first)，再按需接线上基准。文档入口：[README.md](README.md) · [FAQ](FAQ.zh-CN.md) · [论文笔记](papers/README.md) · [Sculpt ↔ Harness²](papers/README.md#sculpt--harness²)。本地门禁：`make ci-local` · [scripts](../scripts/README.md)。
+如何在本地跑通 Sculpt：先 [离线优先](../SUPPORT.md#offline-first)，再按需接线上基准。文档入口：[README.md](README.md) · [FAQ](FAQ.zh-CN.md) · [论文笔记 · Sculpt ↔ Harness²](papers/README.md#sculpt--harness²)。本地门禁：`make ci-local` · [scripts](../scripts/README.md)。
 
 ## 环境要求
 
