@@ -443,7 +443,7 @@ Raiz do módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) · �
 
 ## Internacionalização
 
-Locales e regras de tradução: [docs/i18n](docs/i18n/README.md) · [glossário](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · cobertura: [Status](#estado).
+Locales e regras de tradução: [docs/i18n](docs/i18n/README.md) · [glossário](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · cobertura: [Estado](#estado).
 
 | Locale · [i18n](docs/i18n/README.md) | Entrada |
 |--------|---------|
@@ -459,7 +459,7 @@ Locales e regras de tradução: [docs/i18n](docs/i18n/README.md) · [glossário]
 Guia: [docs/i18n/README.md](docs/i18n/README.md) · glossário: [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 
 **Regra:** não traduza comandos, caminhos, flags nem nomes `SCULPT_*` · [i18n](docs/i18n/README.md).
-O estado registra isso como **READMEs multilíngues · 8 locales** · **Mermaid de arquitetura (×4)** · Offline primeiro (`make self-evolution`) · [Status](#estado) · [Arquitetura](#arquitetura) · [Prova](#prova).
+O estado registra isso como **READMEs multilíngues · 8 locales** · **Mermaid de arquitetura (×4)** · Offline primeiro (`make self-evolution`) · [Estado](#estado) · [Arquitetura](#arquitetura) · [Prova](#prova).
 
 ## Relacionado
 
