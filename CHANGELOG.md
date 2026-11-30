@@ -7,12 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
-- API_CONTRACT + README Offline-first rows · `make help` (locales).
-- CLI Usages (check/demo/judge/report) · `make help`; CITATION Offline abstract tip.
-- CoC / MAINTAINERS Offline tips · `make help` + FAQ link.
-- FAQ.fr/es/pt-BR ask-for-help sections with `make help` checklist.
-- FAQ.de/ko ask-for-help checklists · `make help`; sculpt Readiness · SECURITY tip.
-- FAQ ask-for-help checklist · `make help`; `sculpt-judge` / `sculpt-report` Usage → FAQ.
+- `make help` discoverability: FAQ ×8 ask-for-help · CLI Usages · API_CONTRACT/READMEs Offline rows · CoC/MAINTAINERS/SECURITY/CITATION/papers.
 
 ### Added
 
