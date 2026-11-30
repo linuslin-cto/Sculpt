@@ -79,8 +79,8 @@
 
 | 수준 · [아키텍처](#아키텍처) | 무엇이 일어나는가 |
 |------|-------------------|
-| **과제** | 대조적 **Propose → Probe → Compose**: *같은* 과제에서 편집·탐침·합성 — 개선 루프에 **정답 피드백 없음** · [아키텍처](#아키텍처) · [블라인드 선택](docs/API_CONTRACT.md#blind-selection) |
-| **하네싱** | 채택된 하네스와 근거 있는 교훈을 도메인별 **library**에 남겨 다음 과제를 안내 · [Library](docs/API_CONTRACT.md#library) |
+| **과제** | 대조적 **Propose → Probe → Compose**: *같은* 과제에서 편집·탐침·합성 — 개선 루프에 **정답 피드백 없음** · 오프라인 우선: `make check` · [아키텍처](#아키텍처) · [블라인드 선택](docs/API_CONTRACT.md#blind-selection) |
+| **하네싱** | 채택된 하네스와 근거 있는 교훈을 도메인별 **library**에 남겨 다음 과제를 안내 · 오프라인 우선: `make check` · [Library](docs/API_CONTRACT.md#library) |
 
 ### 헤드라인 결과
 
@@ -287,7 +287,7 @@ make check
 | 아키텍처 Mermaid (×4) | ✅ PPC · modes · packages · c1–c8 · 오프라인 우선: `make check` · [아키텍처](#아키텍처) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · 오프라인 우선: `make check` |
 | Discussions · 보안 정책 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · 오프라인 우선: `make check` · [SECURITY](SECURITY.md) |
-| GitHub Actions workflow | ⏳ token `workflow` scope 대기 · [FAQ](docs/FAQ.md#why-wont-ci-run-on-my-forks-actions) · 로컬: `make ci-local` |
+| GitHub Actions workflow | ⏳ token `workflow` scope 대기 · 오프라인 우선: `make check` · [FAQ](docs/FAQ.md#why-wont-ci-run-on-my-forks-actions) · 로컬: `make ci-local` |
 
 ## 설치
 

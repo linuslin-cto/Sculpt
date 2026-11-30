@@ -11,7 +11,7 @@ Canonical READMEs + dual-language supporting docs. New locale? see [How to add a
 
 | Locale | Code | Entry | Status |
 |--------|------|-------|--------|
-| English | `en` | [README.md](../../README.md) | Canonical |
+| English | `en` | [README.md](../../README.md) | Canonical · Offline first: `make check` |
 | 简体中文 | `zh-CN` | [README.zh-CN.md](../../README.zh-CN.md) | Maintained |
 | 日本語 | `ja` | [README.ja.md](../../README.ja.md) | Maintained |
 | 한국어 | `ko` | [README.ko.md](../../README.ko.md) | Maintained |

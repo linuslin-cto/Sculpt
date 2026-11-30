@@ -77,8 +77,8 @@ typed seams, fast tests, resume-safe CLIs, and a measurable base → refined **�
 
 | Level · [Architecture](#architecture) | What happens |
 |-------|----------------|
-| **Task** | Contrastive **Propose → Probe → Compose** on the *same* task — **no ground-truth feedback** in the improver loop · [Architecture](#architecture) · [Blind selection](docs/API_CONTRACT.md#blind-selection) |
-| **Harnessing** | Persist adopted harness + evidence-backed lessons in a per-domain **library** that guides the next task · [Library](docs/API_CONTRACT.md#library) |
+| **Task** | Contrastive **Propose → Probe → Compose** on the *same* task — **no ground-truth feedback** in the improver loop · Offline first: `make check` · [Architecture](#architecture) · [Blind selection](docs/API_CONTRACT.md#blind-selection) |
+| **Harnessing** | Persist adopted harness + evidence-backed lessons in a per-domain **library** that guides the next task · Offline first: `make check` · [Library](docs/API_CONTRACT.md#library) |
 
 ### Headline results
 
@@ -286,7 +286,7 @@ Local gate: `make ci-local` · `make self-evolution` · `make check` · [scripts
 | Architecture Mermaid (×4) | ✅ PPC · modes · packages · c1–c8 · Offline first: `make check` · [Architecture](#architecture) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · Offline first: `make check` |
 | Discussions · security policy | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · Offline first: `make check` · [SECURITY](SECURITY.md) |
-| GitHub Actions workflow | ⏳ Awaits token `workflow` scope · [FAQ](docs/FAQ.md#why-wont-ci-run-on-my-forks-actions) · Local: `make ci-local` |
+| GitHub Actions workflow | ⏳ Awaits token `workflow` scope · Offline first: `make check` · [FAQ](docs/FAQ.md#why-wont-ci-run-on-my-forks-actions) · Local: `make ci-local` |
 
 ## Install
 
@@ -445,7 +445,7 @@ Locales and translation rules: [docs/i18n](docs/i18n/README.md) · [glossary](do
 
 | Locale · [i18n](docs/i18n/README.md) | Entry |
 |--------|--------|
-| English | [README.md](README.md) |
+| English | Offline first: `make check` · [README.md](README.md) |
 | 简体中文 | [README.zh-CN.md](README.zh-CN.md) |
 | 日本語 | [README.ja.md](README.ja.md) |
 | 한국어 | [README.ko.md](README.ko.md) |

@@ -80,8 +80,8 @@ fixes ; deux boucles imbriquées améliorent le harness — la même méthode qu
 
 | Niveau · [Architecture](#architecture) | Ce qui se passe |
 |--------|-----------------|
-| **Tâche** | **Propose → Probe → Compose** contrastif sur la *même* tâche — **sans feedback de vérité terrain** dans l'improver · [Architecture](#architecture) · [sélection aveugle](docs/API_CONTRACT.md#blind-selection) |
-| **Niveau harness** | Persiste le harness adopté + leçons étayées dans une **library** par domaine · [Library](docs/API_CONTRACT.md#library) |
+| **Tâche** | **Propose → Probe → Compose** contrastif sur la *même* tâche — **sans feedback de vérité terrain** dans l'improver · Offline d'abord : `make check` · [Architecture](#architecture) · [sélection aveugle](docs/API_CONTRACT.md#blind-selection) |
+| **Niveau harness** | Persiste le harness adopté + leçons étayées dans une **library** par domaine · Offline d'abord : `make check` · [Library](docs/API_CONTRACT.md#library) |
 
 ### Résultats phares
 
@@ -288,7 +288,7 @@ Porte locale : `make ci-local` · `make self-evolution` · `make check` · [scri
 | Mermaid d'architecture (×4) | ✅ PPC · modes · packages · c1–c8 · Offline d'abord : `make check` · [Architecture](#architecture) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · Offline d'abord : `make check` |
 | Discussions · politique de sécurité | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · Offline d'abord : `make check` · [SECURITY](SECURITY.md) |
-| GitHub Actions workflow | ⏳ En attente du scope `workflow` du token · [FAQ](docs/FAQ.md#why-wont-ci-run-on-my-forks-actions) · Local : `make ci-local` |
+| GitHub Actions workflow | ⏳ En attente du scope `workflow` du token · Offline d'abord : `make check` · [FAQ](docs/FAQ.md#why-wont-ci-run-on-my-forks-actions) · Local : `make ci-local` |
 
 ## Installation
 

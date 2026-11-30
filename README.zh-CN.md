@@ -77,8 +77,8 @@
 
 | 层级 · [架构](#架构) | 发生什么 |
 |------|----------|
-| **任务级** | 同一任务上对比式 **提出 → 探测 → 组合** —— 改进环路**不见真值** · [架构](#架构) · [盲选择](docs/API_CONTRACT.zh-CN.md#盲选择) |
-| **装具化级** | 将被采纳装具与有证据的经验写入按领域划分的 **library**，指导后续任务 · [Library](docs/API_CONTRACT.zh-CN.md#library) |
+| **任务级** | 同一任务上对比式 **提出 → 探测 → 组合** —— 改进环路**不见真值** · 离线优先：`make check` · [架构](#架构) · [盲选择](docs/API_CONTRACT.zh-CN.md#盲选择) |
+| **装具化级** | 将被采纳装具与有证据的经验写入按领域划分的 **library**，指导后续任务 · 离线优先：`make check` · [Library](docs/API_CONTRACT.zh-CN.md#library) |
 
 ### 头条结果
 
@@ -285,7 +285,7 @@ make check
 | 架构 Mermaid（×4） | ✅ PPC · modes · packages · c1–c8 · 离线优先：`make check` · [架构](#架构) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · 离线优先：`make check` |
 | Discussions · 安全策略 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · 离线优先：`make check` · [SECURITY](SECURITY.md) |
-| GitHub Actions workflow | ⏳ 等待 token `workflow` 权限 · [FAQ](docs/FAQ.zh-CN.md#为什么我-fork-上的-actions-ci-不跑) · 本地：`make ci-local` |
+| GitHub Actions workflow | ⏳ 等待 token `workflow` 权限 · 离线优先：`make check` · [FAQ](docs/FAQ.zh-CN.md#为什么我-fork-上的-actions-ci-不跑) · 本地：`make ci-local` |
 
 ## 安装
 
