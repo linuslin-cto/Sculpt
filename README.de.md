@@ -244,7 +244,7 @@ Dokumentation: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.de.md) · [FAQ
 
 ## Nachweis
 
-Offline reproduzieren: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) · [Offline-zuerst](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · Tabellen: [Messreihen](#messreihen).
+Offline reproduzieren: `make self-evolution` · `make check` · [FAQ dry-run/seed](docs/FAQ.de.md) · [EVAL](docs/EVAL.md) · [Offline-zuerst](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · Tabellen: [Messreihen](#messreihen).
 
 Gleiche Evaluationsform wie Demo / Experiment-Guide der Forschung · [Nachweis](#nachweis) · [EVAL](docs/EVAL.md):
 
