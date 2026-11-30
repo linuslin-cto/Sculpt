@@ -68,7 +68,7 @@ Supporting docs for other locales may fall back to English until translated.
 Keep Offline-first beats, Mermaid ×4, hero jump links, and localized Status/Layout/Benchmarks labels identical in intent across locales.
 
 - Lead with what the reader can **run in 60 seconds**.
-- Hero command strip: `make self-evolution` · `go test …TestSelfEvolution` · `go run ./cmd/sculpt-demo --k 2` · offline / zero-keys beat.
+- Hero command strip: `make self-evolution` · `make check` · `go test …TestSelfEvolution` · `go run ./cmd/sculpt-demo --k 2` · offline / zero-keys beat.
 - Why-teams Offline-first + Proof snippets lead with `make self-evolution` (go test as alternate).
 - Architecture budget caption · Benchmarks Offline demo · Install footer · Contributing first-hour also mention `make self-evolution` · tip [Suggested reading order](../papers/README.md#suggested-reading-order) on method blurbs · localize Parallel FAQ / `--modes` / Scoring labels.
 - Put badges and language links above the fold.

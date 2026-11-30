@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- papers reading order/map make check · Makefile check Offline note · i18n hero strip
 - locale Proof make check tip (zh/ja/ko/es/fr/de/pt) · docs hub
 - Proof make check tip · go.mod/CITATION/CODEOWNERS Offline first
 - locale Quick start Offline first comments (zh/ja/ko/es/fr/de/pt)

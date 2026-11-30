@@ -16,7 +16,7 @@ Method notes for **Harness²** (Sculpt’s inspiration). Product docs: [docs hub
 
 1. [Sculpt ↔ Harness²](#sculpt--harness²) — product surface for PPC, `R`/`P`, c1–c8, library, peaks · contracts: [API](../API_CONTRACT.md) · [EVAL](../EVAL.md) · [SETUP](../SETUP.md)
 2. [2610.14224_en.md](2610.14224_en.md) / [Harness2_zh-CN.md](Harness2_zh-CN.md) — method notes (PDFs are convenience copies)
-3. Offline proof — `make self-evolution` · [SUPPORT · Offline first](../../SUPPORT.md#offline-first) · [README Proof](../../README.md#proof) · [EVAL](../EVAL.md) · first hour: [Contributing](../../README.md#contributing) · [Quick start](../../README.md#quick-start)
+3. Offline proof — `make self-evolution` · `make check` · [SUPPORT · Offline first](../../SUPPORT.md#offline-first) · [README Proof](../../README.md#proof) · [EVAL](../EVAL.md) · first hour: [Contributing](../../README.md#contributing) · [Quick start](../../README.md#quick-start)
 4. Canonical preprint — [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · cite: [CITATION.cff](../../CITATION.cff)
 
 ## Sculpt ↔ Harness²
@@ -31,8 +31,8 @@ How the Go product surfaces the method (weights stay frozen):
 | Harness components c1–c8 | `core/tree` · [Architecture](../../README.md#architecture) · [EVAL](../EVAL.md) |
 | Experience / library | `core/library` · [API · Library](../API_CONTRACT.md#library) |
 | Live benches (qualitative peaks) | JobBench · LAB · WorkBuddy · [EVAL](../EVAL.md) · not CI gates |
-| Offline proof / local CI | `make self-evolution` · `make ci-local` · [SUPPORT · Offline first](../../SUPPORT.md#offline-first) |
-| Discoverability | Architecture · Parallel/c1–c8 map · Layout · i18n · Why Offline · Install · Community · Contributing/License/Disclaimer (×8) · locale Proof make check tip (×7) · docs hub · [docs hub](../README.md) · FAQ [paper notes](../FAQ.md#where-are-the-method-paper-notes) · Issues/Dependabot tips · [reading order](#suggested-reading-order) |
+| Offline proof / local CI | `make self-evolution` · `make check` · `make ci-local` · [SUPPORT · Offline first](../../SUPPORT.md#offline-first) |
+| Discoverability | Architecture · Parallel/c1–c8 map · Layout · i18n · Why Offline · Install · Community · Contributing/License/Disclaimer (×8) · papers reading order + map make check · [docs hub](../README.md) · FAQ [paper notes](../FAQ.md#where-are-the-method-paper-notes) · Issues/Dependabot tips · [reading order](#suggested-reading-order) |
 
 PDFs under this folder are convenience copies; prefer arXiv for the authoritative text.
 Upstream method code is **not** redistributed as Sculpt’s product surface · [NOTICE](../../NOTICE).

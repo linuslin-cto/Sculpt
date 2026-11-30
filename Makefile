@@ -22,7 +22,7 @@ self-evolution:
 demo:
 	go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
 
-check:
+check:  # Offline first readiness (no API keys)
 	go run ./cmd/sculpt-check --bench demo --output runs/check-demo
 
 fmt:
