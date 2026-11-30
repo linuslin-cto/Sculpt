@@ -31,7 +31,7 @@ Issues vs Discussions · Offline first (`make self-evolution` · `make check`) �
 
 ## Offline first
 
-Most demos and unit tests need **no API keys** (prove the **+100 pt** contract before live benches):
+Most demos and unit tests need **no API keys** (prove the **+100 pt** contract with `make self-evolution` · `make check` before live benches):
 
 ```bash
 make self-evolution

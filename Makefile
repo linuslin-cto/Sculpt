@@ -4,12 +4,12 @@
 help:
 	@echo "Sculpt make targets:"
 	@echo "  make help            - show this list"
-	@echo "  make test            - go test ./..."
+	@echo "  make test            - go test ./... (Offline first sibling of make check)"
 	@echo "  make self-evolution  - offline +100 pt contract (no API keys)"
 	@echo "  make demo            - Offline first sculpt-demo --k 1 --seed 7"
 	@echo "  make check           - Offline first sculpt-check --bench demo"
-	@echo "  make fmt             - go fmt ./..."
-	@echo "  make vet             - go vet ./..."
+	@echo "  make fmt             - go fmt ./... (run before make ci-local)"
+	@echo "  make vet             - go vet ./... (run before make ci-local)"
 	@echo "  make ci-local        - fmt · vet · test · self-evolution · sculpt-check (bash; Windows: scripts/ci-local.ps1)"
 	@echo "Offline first: SUPPORT.md#offline-first · CLIs --bench demo · docs/FAQ.md · docs/papers/README.md#sculpt--harness² · docs/papers/README.md#suggested-reading-order · make self-evolution · make check"
 

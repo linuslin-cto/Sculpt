@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Makefile help Offline siblings; ROADMAP/SUPPORT/NOTICE Offline make check tips
 - Locale tables · Dependabot · .github Layout Offline make check (×8)
 - Headline DeepSeek · c1–c8 · editor meta · Task/Harnessing · Status/Proof Offline mesh
 - Fine-tune/Why-teams · flags/SCULPT · API/SETUP/EVAL · CLI Usage Offline tips
