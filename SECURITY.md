@@ -6,7 +6,7 @@ Private advisories only — never public issues. Support routes: [SUPPORT.md](SU
 
 Security fixes are applied on the `main` branch of
 [linuslin-cto/Sculpt](https://github.com/linuslin-cto/Sculpt).
-The latest tagged release is [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0).
+The latest tagged release is [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0). Offline first: `make self-evolution` · `make check` · `make ci-local`.
 
 ## Reporting a vulnerability
 

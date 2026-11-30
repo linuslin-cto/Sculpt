@@ -26,7 +26,7 @@ before live substrates. Do not commit `.env`, API keys, or run artifacts under
 
 ## Workflow
 
-1. Prefer a focused change (one concern per PR).
+1. Prefer a focused change (one concern per PR). Offline first: `make self-evolution` · `make check` before live-bench work.
 2. Match existing package layout and error/resume semantics in `docs/API_CONTRACT.md`.
 3. Add or update tests next to the code you touch.
 4. Run the local CI equivalent (GitHub Actions workflow is pending `workflow`
@@ -53,7 +53,7 @@ before live substrates. Do not commit `.env`, API keys, or run artifacts under
 
 ## Documentation & translations
 
-- `README.md` is the source of truth (English).
+- `README.md` is the source of truth (English). Keep Offline first beats (`make self-evolution` · `make check`) in every locale.
 - Localized READMEs: `README.<locale>.md` (e.g. `README.zh-CN.md`).
 - Keep section order aligned across languages.
 - Do **not** translate commands, paths, flag names, or `SCULPT_*` variables.
@@ -61,7 +61,7 @@ before live substrates. Do not commit `.env`, API keys, or run artifacts under
 
 ## Issues & PRs
 
-- See [SUPPORT.md](SUPPORT.md) for where to ask questions vs. report bugs.
+- See [SUPPORT.md](SUPPORT.md) for where to ask questions vs. report bugs. Prefer Offline proof (`make self-evolution` · `make check`) in bug reports.
 - Issues use the GitHub forms under `.github/ISSUE_TEMPLATE/`.
 - PRs use [`.github/pull_request_template.md`](.github/pull_request_template.md)
   — fill Summary + Test plan checkboxes.
