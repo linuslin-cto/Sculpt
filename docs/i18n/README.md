@@ -70,7 +70,7 @@ Keep Offline-first beats, Mermaid ×4, and hero jump links identical across loca
 - Lead with what the reader can **run in 60 seconds**.
 - Hero command strip: `make self-evolution` · `go test …TestSelfEvolution` · `go run ./cmd/sculpt-demo --k 2` · offline / zero-keys beat.
 - Why-teams Offline-first + Proof snippets lead with `make self-evolution` (go test as alternate).
-- Architecture budget caption · Benchmarks Offline demo · Install footer · Contributing first-hour also mention `make self-evolution` · tip [Suggested reading order](../papers/README.md#suggested-reading-order) on method blurbs.
+- Architecture budget caption · Benchmarks Offline demo · Install footer · Contributing first-hour also mention `make self-evolution` · tip [Suggested reading order](../papers/README.md#suggested-reading-order) on method blurbs · localize Parallel FAQ / `--modes` / Scoring labels.
 - Put badges and language links above the fold.
 - Hero **jump links** (localized labels, matching TOC anchors): Proof · Status · Install · Quick start · Architecture · Layout · Citation.
 - **Four Mermaid diagrams**: end-to-end pipeline (subgraph titles note PPC · `R=4k`/`P=3k` · domain library; budget line → Proof) · parallel vs sequential (from `--modes`; caption → FAQ Parallel vs sequential + `agg`/`seq` + API_CONTRACT; FAQ links back to Architecture) · package map (incl. `core/ledger`; caption → Layout + `go.mod` + offline `demo` → SCH/PROP/LED) · eight components (`c1`…`c8`; caption → `core/tree` + Layout + EVAL).

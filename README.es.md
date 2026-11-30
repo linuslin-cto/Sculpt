@@ -115,7 +115,7 @@ Comparar: [fine-tuning](#por-qué-no-solo-fine-tuning) · prueba: [Prueba](#prue
 | **Dos modos de recursión** | Paralelo (`agg`) explora · secuencial (`seq`) profundiza · [Arquitectura](#paralelo-explora--secuencial-profundiza) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **Presupuestos explícitos** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
 | **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · demo offline · [Benchmarks](#benchmarks) · [EVAL](docs/EVAL.md) · [Prueba](#prueba) |
-| **Offline-first** | Demuestra **+100 pt** sin API keys (`make self-evolution`) · [Prueba](#prueba) · [reading order](docs/papers/README.md#suggested-reading-order) |
+| **Offline-first** | Demuestra **+100 pt** sin API keys (`make self-evolution`) · [Prueba](#prueba) · [orden de lectura](docs/papers/README.md#suggested-reading-order) |
 
 ## Arquitectura
 
@@ -123,7 +123,7 @@ Contratos: [API](docs/API_CONTRACT.md) · árbol: [Layout](#layout) · flujo: [P
 
 ### Pipeline de extremo a extremo
 
-Flujo Propose→Probe→Compose: [Arquitectura](#arquitectura) · contratos: [API](docs/API_CONTRACT.md) · mapa del método: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Flujo Propose→Probe→Compose: [Arquitectura](#arquitectura) · contratos: [API](docs/API_CONTRACT.md) · mapa del método: [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart LR
@@ -150,7 +150,7 @@ Los presupuestos escalan con `--k`: **R=4k** rollouts · **P=3k** improver sessi
 
 ### Paralelo explora · secuencial profundiza
 
-FAQ de modos: [paralelo vs secuencial](docs/FAQ.md#parallel-vs-sequential) · recetas: [Experimentos](#experimentos) · mapa: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+FAQ de modos: [paralelo vs secuencial](docs/FAQ.md#parallel-vs-sequential) · recetas: [Experimentos](#experimentos) · mapa: [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB
@@ -171,7 +171,7 @@ Opción `--modes` · espacios de nombres `agg` / `seq` · [FAQ · paralelo vs se
 
 ### Mapa de paquetes
 
-Árbol ↔ dirs: [Layout](#layout) · módulo: [`go.mod`](go.mod) · Offline: `make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Árbol ↔ dirs: [Layout](#layout) · módulo: [`go.mod`](go.mod) · Offline: `make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB
@@ -216,7 +216,7 @@ flowchart LR
   C --- T --- O
 ```
 
-Implementado en `core/tree` — ver [Layout](#layout) · superficie del método c1–c8 · [EVAL](docs/EVAL.md) · mapa: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Implementado en `core/tree` — ver [Layout](#layout) · superficie del método c1–c8 · [EVAL](docs/EVAL.md) · mapa: [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 ## Contenidos
 
@@ -242,7 +242,7 @@ Implementado en `core/tree` — ver [Layout](#layout) · superficie del método 
 
 ## Prueba
 
-Reproducir offline: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · tablas: [Benchmarks](#benchmarks).
+Reproducir offline: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · tablas: [Benchmarks](#benchmarks).
 
 Misma forma de evaluación que el demo / guía de experimentos de la investigación · [Prueba](#prueba) · [EVAL](docs/EVAL.md):
 
@@ -261,11 +261,11 @@ make self-evolution
 | Tras un paso PPC | **100%** · [EVAL](docs/EVAL.md) |
 | Δ | **+100 pt** · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
 
-Picos del paper en benches live (objetivos cualitativos, no gates de CI): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — ver [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [reading order](docs/papers/README.md#suggested-reading-order).
+Picos del paper en benches live (objetivos cualitativos, no gates de CI): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — ver [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 ## Estado
 
-Gate local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · shipped: [CHANGELOG](CHANGELOG.md).
+Gate local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · shipped: [CHANGELOG](CHANGELOG.md).
 
 | Área · [Prueba](#prueba) | Estado |
 |------|--------|
@@ -281,7 +281,7 @@ Gate local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline f
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Ready · [Cita](#cita) |
 | READMEs multilingües | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
-| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
+| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | Mermaid de arquitectura (×4) | ✅ PPC · modes · packages · c1–c8 · [Arquitectura](#arquitectura) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · política de seguridad | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
@@ -289,7 +289,7 @@ Gate local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline f
 
 ## Instalación
 
-Guía completa: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · targets: `make help` · [Makefile](Makefile).
+Guía completa: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · targets: `make help` · [Makefile](Makefile).
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
@@ -317,7 +317,7 @@ Ver [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution
 
 ## Inicio rápido
 
-Ruta sin keys: [Prueba](#prueba) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · live: [SETUP](docs/SETUP.md).
+Ruta sin keys: [Prueba](#prueba) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · live: [SETUP](docs/SETUP.md).
 
 ```bash
 # Propose–Probe–Compose determinista (sin credenciales)
@@ -356,11 +356,11 @@ Cada CLI admite `--help` para flags y semántica de reanudación · [SETUP](docs
 
 Targets de conveniencia (GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [Local CI](scripts/README.md) · [Prueba](#prueba).
 
-Ruta sin claves: `make self-evolution` · [Prueba](#prueba) · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [reading order](docs/papers/README.md#suggested-reading-order).
+Ruta sin claves: `make self-evolution` · [Prueba](#prueba) · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 ## Benchmarks
 
-Puntuación + Δ: [EVAL](docs/EVAL.md) · setup en vivo: [SETUP](docs/SETUP.md) · picos: [Prueba](#prueba) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Puntuación + Δ: [EVAL](docs/EVAL.md) · setup en vivo: [SETUP](docs/SETUP.md) · picos: [Prueba](#prueba) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Enfoque |
 |-----------|-------|---------|
@@ -413,7 +413,7 @@ Repite el mismo comando para **reanudar** ([API contract](docs/API_CONTRACT.md#r
 
 ## Layout
 
-Raíz del módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) · árbol: [Mapa de paquetes](#mapa-de-paquetes) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Raíz del módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) · árbol: [Mapa de paquetes](#mapa-de-paquetes) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 | Ruta · [Arquitectura](#arquitectura) | Rol |
 |------|-----|
@@ -436,14 +436,14 @@ Raíz del módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) ·
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | CI local (`make ci-local` · `ci-local.sh` / `.ps1`) |
-| Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
+| Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub “Cite this repository” |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR templates · CODEOWNERS · Dependabot |
 | [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · notas del paper |
 
 ## Internacionalización
 
-Locales y reglas de traducción: [docs/i18n](docs/i18n/README.md) · [glosario](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · cobertura: [Estado](#estado).
+Locales y reglas de traducción: [docs/i18n](docs/i18n/README.md) · [glosario](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · cobertura: [Estado](#estado).
 
 | Locale · [i18n](docs/i18n/README.md) | Entrada |
 |--------|---------|
@@ -465,7 +465,7 @@ Status lo registra como **READMEs multilingües · 8 locales** · **Mermaid de a
 
 Método: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notas: [docs/papers](docs/papers/README.md) · orden de lectura: [orden sugerido](docs/papers/README.md#suggested-reading-order) · docs: [docs/README.md](docs/README.md) · plan: [ROADMAP](docs/ROADMAP.md).
 
-- Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [reading order](docs/papers/README.md#suggested-reading-order)
+- Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [orden de lectura](docs/papers/README.md#suggested-reading-order)
 - Investigación del método: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
 - Docs: [docs index](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API contract](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [Local CI](scripts/README.md)
@@ -496,20 +496,20 @@ Si usas el método de harnessing recursivo, cita el trabajo original ([arXiv:261
 
 ## Comunidad
 
-Rutas de soporte: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · maintainers: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Rutas de soporte: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · maintainers: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 Si Sculpt ayuda a tu stack de agentes, [⭐ dale una estrella](https://github.com/linuslin-cto/Sculpt) abre un [issue](https://github.com/linuslin-cto/Sculpt/issues) para bugs/ideas o una [Discussion](https://github.com/linuslin-cto/Sculpt/discussions) para preguntas ([SUPPORT.md](SUPPORT.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first)). Traducciones: [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md). Seguridad: [SECURITY.md](SECURITY.md) (advisories privados — no issues públicos).
 
 ## Contribuir
 
-Antes de un PR: `make ci-local` · guía: [CONTRIBUTING.md](CONTRIBUTING.md) · vulns: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Antes de un PR: `make ci-local` · guía: [CONTRIBUTING.md](CONTRIBUTING.md) · vulns: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 Ver [CONTRIBUTING.md](CONTRIBUTING.md). Traducciones: [docs/i18n/README.md](docs/i18n/README.md).
-Primera hora: `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order). Antes del PR: `make ci-local` (o `scripts/ci-local.sh` / `.ps1`; ver `make help`).
+Primera hora: `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order). Antes del PR: `make ci-local` (o `scripts/ci-local.sh` / `.ps1`; ver `make help`).
 
 ## Licencia
 
-Términos: [LICENSE](LICENSE) · terceros: [NOTICE](NOTICE) · notas del método: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Términos: [LICENSE](LICENSE) · terceros: [NOTICE](NOTICE) · notas del método: [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 Apache **2.0** (`Apache-2.0`) — ver [LICENSE](LICENSE) · [NOTICE](NOTICE).
 
@@ -518,6 +518,6 @@ El árbol de investigación [harness2](https://github.com/google-research/harnes
 
 ## Aviso
 
-Sculpt es un proyecto open-source independiente inspirado en investigación publicada · [Relacionado](#relacionado) · [Cita](#cita) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Sculpt es un proyecto open-source independiente inspirado en investigación publicada · [Relacionado](#relacionado) · [Cita](#cita) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 **No** es un producto oficial de Google ni está afiliado a Google Research · [Cita](#cita).
 Ver [NOTICE](NOTICE) y [LICENSE](LICENSE) (`Apache-2.0`).

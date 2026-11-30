@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- locale [reading order] link labels (×7) · i18n beat Parallel/`--modes`/Scoring
 - locale Benchmarks Scoring blurbs (es/pt/de/fr) · papers Discoverability Parallel/`--modes`
 - locale `--modes` Flag/namespaces blurbs (zh/ja/ko/es/pt/de/fr)
 - locale Parallel FAQ link text (ja/ko/es/pt/de/fr) · modes label · de map→Karte
