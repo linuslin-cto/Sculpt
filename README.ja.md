@@ -467,7 +467,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 - オフライン優先:  [SUPPORT · オフライン優先](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [読書順](docs/papers/README.md#suggested-reading-order)
 - 手法研究: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
-- ドキュメント: [docs 索引](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API 契約](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [ローカル CI](scripts/README.md)
+- ドキュメント: [docs 索引](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API 契約](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [メンテナー](MAINTAINERS.md) · [ローカル CI](scripts/README.md)
 
 ## 引用
 
@@ -497,7 +497,7 @@ GitHub「Cite this repository」は [CITATION.cff](CITATION.cff)。
 
 サポート: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · メンテナ: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
-Sculpt が役に立ったら [⭐ Star](https://github.com/linuslin-cto/Sculpt) を、不具合・提案は [Issues](https://github.com/linuslin-cto/Sculpt/issues)、質問は [Discussions](https://github.com/linuslin-cto/Sculpt/discussions)（[SUPPORT.md](SUPPORT.md) · `make self-evolution` · [オフライン優先](SUPPORT.md#offline-first)）。翻訳は [docs/i18n](docs/i18n/README.md)。Maintainers: [MAINTAINERS.md](MAINTAINERS.md)。セキュリティ報告: [SECURITY.md](SECURITY.md)（private advisory、公開 Issue は不可）。
+Sculpt が役に立ったら [⭐ Star](https://github.com/linuslin-cto/Sculpt) を、不具合・提案は [Issues](https://github.com/linuslin-cto/Sculpt/issues)、質問は [Discussions](https://github.com/linuslin-cto/Sculpt/discussions)（[SUPPORT.md](SUPPORT.md) · `make self-evolution` · [オフライン優先](SUPPORT.md#offline-first)）。翻訳は [docs/i18n](docs/i18n/README.md)。メンテナー: [MAINTAINERS.md](MAINTAINERS.md)。セキュリティ報告: [SECURITY.md](SECURITY.md)（private advisory、公開 Issue は不可）。
 
 ## 貢献
 

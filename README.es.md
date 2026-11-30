@@ -400,8 +400,8 @@ Diagrama + FAQ: [Arquitectura · modos](#paralelo-explora--secuencial-profundiza
 
 | Env · [API](docs/API_CONTRACT.md#env) | Rol |
 |-----|-----|
-| `SCULPT_PHASE_WIDTH` | Concurrencia Propose/rollout (default `2`) · [contrato API](docs/API_CONTRACT.md#env) |
-| `SCULPT_TRANSPORT_ATTEMPTS` | Reintentos de transporte (default `2`) · [SETUP](docs/SETUP.md) |
+| `SCULPT_PHASE_WIDTH` | Concurrencia Propose/rollout (por defecto `2`) · [contrato API](docs/API_CONTRACT.md#env) |
+| `SCULPT_TRANSPORT_ATTEMPTS` | Reintentos de transporte (por defecto `2`) · [SETUP](docs/SETUP.md) |
 | `SCULPT_IMPROVER_MODEL` | Id del modelo improver (prefijo provider para OpenCode) · [SETUP](docs/SETUP.md) |
 | `SCULPT_SOLVER_MODEL` | Modelo solver para execute live · [SETUP](docs/SETUP.md) |
 | `SCULPT_JUDGE_MODEL` | Id del modelo judge live · [SETUP](docs/SETUP.md) |
@@ -436,7 +436,7 @@ Raíz del módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) ·
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | CI local (`make ci-local` · `ci-local.sh` / `.ps1`) |
-| Meta de comunidad |  [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
+| Meta de comunidad | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub “Cite this repository” |
 | [`.github/`](.github/CODEOWNERS) | Plantillas Issue / PR · CODEOWNERS · Dependabot |
 | [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · notas del paper |
@@ -468,7 +468,7 @@ Método: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notas: [docs/pa
 - Offline primero: [SUPPORT · Offline primero](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [orden de lectura](docs/papers/README.md#suggested-reading-order)
 - Investigación del método: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
-- Documentación: [índice de docs](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [contrato API](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [CI local](scripts/README.md)
+- Documentación: [índice de docs](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [contrato API](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Mantenedores](MAINTAINERS.md) · [CI local](scripts/README.md)
 
 ## Cita
 
@@ -496,9 +496,9 @@ Si usas el método de harnessing recursivo, cita el trabajo original ([arXiv:261
 
 ## Comunidad
 
-Rutas de soporte: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · maintainers: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
+Rutas de soporte: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · mantenedores: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
-Si Sculpt ayuda a tu stack de agentes, [⭐ dale una estrella](https://github.com/linuslin-cto/Sculpt) abre un [issue](https://github.com/linuslin-cto/Sculpt/issues) para bugs/ideas o una [Discussion](https://github.com/linuslin-cto/Sculpt/discussions) para preguntas ([SUPPORT.md](SUPPORT.md) · `make self-evolution` · [Offline primero](SUPPORT.md#offline-first)). Traducciones: [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md). Seguridad: [SECURITY.md](SECURITY.md) (advisories privados — no issues públicos).
+Si Sculpt ayuda a tu stack de agentes, [⭐ dale una estrella](https://github.com/linuslin-cto/Sculpt) abre un [issue](https://github.com/linuslin-cto/Sculpt/issues) para bugs/ideas o una [Discussion](https://github.com/linuslin-cto/Sculpt/discussions) para preguntas ([SUPPORT.md](SUPPORT.md) · `make self-evolution` · [Offline primero](SUPPORT.md#offline-first)). Traducciones: [docs/i18n](docs/i18n/README.md). Mantenedores: [MAINTAINERS.md](MAINTAINERS.md). Seguridad: [SECURITY.md](SECURITY.md) (advisories privados — no issues públicos).
 
 ## Contribuir
 

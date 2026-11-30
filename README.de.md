@@ -400,8 +400,8 @@ Diagramm + FAQ: [Architektur · Modi](#parallel-exploriert--sequenziell-vertieft
 
 | Env · [API](docs/API_CONTRACT.md#env) | Rolle |
 |-----|-------|
-| `SCULPT_PHASE_WIDTH` | Propose/Rollout-Concurrency (Default `2`) · [API-Vertrag](docs/API_CONTRACT.md#env) |
-| `SCULPT_TRANSPORT_ATTEMPTS` | Transport-Retries (Default `2`) · [SETUP](docs/SETUP.md) |
+| `SCULPT_PHASE_WIDTH` | Propose/Rollout-Parallelität (Standard `2`) · [API-Vertrag](docs/API_CONTRACT.md#env) |
+| `SCULPT_TRANSPORT_ATTEMPTS` | Transport-Retries (Standard `2`) · [SETUP](docs/SETUP.md) |
 | `SCULPT_IMPROVER_MODEL` | Improver-Modell-ID (Provider-Präfix für OpenCode) · [SETUP](docs/SETUP.md) |
 | `SCULPT_SOLVER_MODEL` | Solver-Modell für Live-Execute · [SETUP](docs/SETUP.md) |
 | `SCULPT_JUDGE_MODEL` | Live-Judge-Modell-ID · [SETUP](docs/SETUP.md) |
@@ -468,7 +468,7 @@ Methode: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · Notizen: [docs/
 - Offline-zuerst: [SUPPORT · Offline-zuerst](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order)
 - Methoden-Forschung: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
-- Dokumentation: [Docs-Index](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API-Vertrag](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [Lokale CI](scripts/README.md)
+- Dokumentation: [Docs-Index](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API-Vertrag](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainer](MAINTAINERS.md) · [Lokale CI](scripts/README.md)
 
 ## Zitation
 
@@ -496,9 +496,9 @@ Wenn du die rekursive Harnessing-Methode nutzt, zitiere bitte die Originalarbeit
 
 ## Mitmachen
 
-Support-Wege: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · Maintainers: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Support-Wege: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · Maintainer: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
-Wenn Sculpt deinem Agent-Stack hilft, [⭐ gib dem Repo einen Stern](https://github.com/linuslin-cto/Sculpt) öffne ein [Issue](https://github.com/linuslin-cto/Sculpt/issues) für Bugs/Ideen oder eine [Discussion](https://github.com/linuslin-cto/Sculpt/discussions) für Fragen ([SUPPORT.md](SUPPORT.md) · `make self-evolution` · [Offline-zuerst](SUPPORT.md#offline-first)). Übersetzungen: [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md). Sicherheit: [SECURITY.md](SECURITY.md) (private Advisories — keine öffentlichen Issues).
+Wenn Sculpt deinem Agent-Stack hilft, [⭐ gib dem Repo einen Stern](https://github.com/linuslin-cto/Sculpt) öffne ein [Issue](https://github.com/linuslin-cto/Sculpt/issues) für Bugs/Ideen oder eine [Discussion](https://github.com/linuslin-cto/Sculpt/discussions) für Fragen ([SUPPORT.md](SUPPORT.md) · `make self-evolution` · [Offline-zuerst](SUPPORT.md#offline-first)). Übersetzungen: [docs/i18n](docs/i18n/README.md). Maintainer: [MAINTAINERS.md](MAINTAINERS.md). Sicherheit: [SECURITY.md](SECURITY.md) (private Advisories — keine öffentlichen Issues).
 
 ## Mitwirken
 
