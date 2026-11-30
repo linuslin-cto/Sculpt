@@ -499,7 +499,7 @@ GitHub「Cite this repository」は [CITATION.cff](CITATION.cff)。
 
 ## コミュニティ
 
-サポート: [SUPPORT.md](SUPPORT.md) · オフライン優先: `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.ja.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · メンテナ: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
+サポート: [SUPPORT.md](SUPPORT.md) · オフライン優先: `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.ja.md#where-should-i-ask-for-help) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · メンテナ: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 Sculpt が役に立ったら [⭐ Star](https://github.com/linuslin-cto/Sculpt) を、不具合・提案は [Issues](https://github.com/linuslin-cto/Sculpt/issues)、質問は [Discussions](https://github.com/linuslin-cto/Sculpt/discussions)（[SUPPORT.md](SUPPORT.md) · `make self-evolution` · `make check` · [オフライン優先](SUPPORT.md#offline-first)）。翻訳は [docs/i18n](docs/i18n/README.md)。メンテナー: [MAINTAINERS.md](MAINTAINERS.md)。セキュリティ報告: [SECURITY.md](SECURITY.md)（private advisory、公開 Issue は不可）。
 
