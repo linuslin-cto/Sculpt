@@ -38,7 +38,7 @@ make self-evolution
 # or: go test ./demo -run TestSelfEvolution -count=1
 make demo
 # or: go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
-# also: make help · make ci-local
+# also: make check · make help · make ci-local
 ```
 
 CLI defaults (`sculpt* --bench demo`) stay Offline first. See [README.md](README.md#proof) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · glossary term [Offline-first](docs/i18n/glossary.md).

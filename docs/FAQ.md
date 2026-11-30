@@ -13,7 +13,7 @@ make self-evolution
 # or: go test ./demo -run TestSelfEvolution -count=1
 make demo
 # or: go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
-# also: make help · make ci-local
+# also: make check · make help · make ci-local
 ```
 
 Live benches (`--substrate oc|cx`, paid models) need provider keys in `.env` — start from [`.env.example`](../.env.example) only after Offline proof · [reading order](papers/README.md#suggested-reading-order).

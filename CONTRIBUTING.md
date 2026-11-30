@@ -15,7 +15,7 @@ make help
 make test
 make self-evolution
 # or: go test ./... && go test ./demo -run TestSelfEvolution -count=1
-# also: make ci-local
+# also: make check · make ci-local
 ```
 
 Go module path: `github.com/linuslin-cto/Sculpt`. CLIs default to `--bench demo` (Offline first). Offline-first demo and most unit

@@ -13,7 +13,7 @@ make self-evolution
 # or: go test ./demo -run TestSelfEvolution -count=1
 make demo
 # or: go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
-# also: make help · make ci-local
+# also: make check · make help · make ci-local
 ```
 
 线上基准（`--substrate oc|cx`、付费模型）需要在 `.env` 配置提供商密钥——从 [`.env.example`](../.env.example) 复制，且须在 离线实证之后 · [阅读顺序](papers/README.md#suggested-reading-order)。
