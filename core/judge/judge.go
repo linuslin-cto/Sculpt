@@ -2,6 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package judge measures the run that selection chose, after it chose it.
+// Grades feed EVAL deltas; Offline first path proves +100 pt without live keys.
 // A judge failure is ungraded, never a fabricated zero.
 package judge
 
