@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- Harness2_zh Offline优先+阅读顺序 · 2610 reading-order link
 - CJK Architecture Offline优先 · papers 2610 Offline first
 - Architecture Offline first blurbs across READMEs
 - gitattributes Offline first header
