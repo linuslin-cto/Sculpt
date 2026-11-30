@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- Proof make check tip · go.mod/CITATION/CODEOWNERS Offline first
 - locale Quick start Offline first comments (zh/ja/ko/es/fr/de/pt)
 - EN Quick start/CONTRIBUTING/docs hub/CoC Offline first notes
 - API/SECURITY/Makefile Offline first CLI defaults
