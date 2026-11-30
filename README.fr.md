@@ -218,7 +218,7 @@ flowchart LR
   C --- T --- O
 ```
 
-Implémenté sous `core/tree` — voir [Structure](#structure) · surface méthode c1–c8 · [EVAL](docs/EVAL.md) · carte : [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
+Implémenté sous `core/tree` — voir [Structure](#structure) · Offline d'abord : `make self-evolution` · `make check` · surface méthode c1–c8 · [EVAL](docs/EVAL.md) · carte : [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
 
 ## Sommaire
 

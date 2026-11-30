@@ -217,7 +217,7 @@ flowchart LR
   C --- T --- O
 ```
 
-実装は `core/tree` — [レイアウト](#レイアウト) · 手法面 c1–c8 · [EVAL](docs/EVAL.md) · 対照: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
+実装は `core/tree` — [レイアウト](#レイアウト) · オフライン優先: `make self-evolution` · `make check` · 手法面 c1–c8 · [EVAL](docs/EVAL.md) · 対照: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 ## 目次
 

@@ -217,7 +217,7 @@ flowchart LR
   C --- T --- O
 ```
 
-구현은 `core/tree` — [레이아웃](#레이아웃) · 방법 표면 c1–c8 · [EVAL](docs/EVAL.md) · 대조: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+구현은 `core/tree` — [레이아웃](#레이아웃) · 오프라인 우선: `make self-evolution` · `make check` · 방법 표면 c1–c8 · [EVAL](docs/EVAL.md) · 대조: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 ## 목차
 

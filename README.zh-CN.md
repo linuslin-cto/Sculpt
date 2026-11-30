@@ -215,7 +215,7 @@ flowchart LR
   C --- T --- O
 ```
 
-实现位于 `core/tree` — 见 [布局](#布局) · 方法面 c1–c8 · [EVAL](docs/EVAL.md) · 对照：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+实现位于 `core/tree` — 见 [布局](#布局) · 离线优先：`make self-evolution` · `make check` · 方法面 c1–c8 · [EVAL](docs/EVAL.md) · 对照：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 ## 目录
 
