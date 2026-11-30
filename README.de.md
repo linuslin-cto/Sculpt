@@ -253,6 +253,7 @@ Gleiche Evaluationsform wie Demo / Experiment-Guide der Forschung · [Nachweis](
 ```bash
 make self-evolution
 # or: go test ./demo -run TestSelfEvolution -count=1
+# also: make check  # Offline first sculpt-check --bench demo
 ```
 
 | Stufe · [EVAL](docs/EVAL.md) | Offline-Vertrag |

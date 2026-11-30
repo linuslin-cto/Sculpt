@@ -250,6 +250,7 @@ flowchart LR
 ```bash
 make self-evolution
 # or: go test ./demo -run TestSelfEvolution -count=1
+# also: make check  # Offline first sculpt-check --bench demo
 ```
 
 | 阶段 · [EVAL](docs/EVAL.zh-CN.md) | 离线约定 |

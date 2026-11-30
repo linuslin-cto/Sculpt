@@ -252,6 +252,7 @@ flowchart LR
 ```bash
 make self-evolution
 # or: go test ./demo -run TestSelfEvolution -count=1
+# also: make check  # Offline first sculpt-check --bench demo
 ```
 
 | 段階 · [EVAL](docs/EVAL.md) | オフライン契約 |
