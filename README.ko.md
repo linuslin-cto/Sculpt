@@ -416,11 +416,11 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 레이아웃
 
-모듈 루트: [go.mod](go.mod) · 계약: [API](docs/API_CONTRACT.md) · 트리: [패키지 맵](#패키지-맵) · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ko.md) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+모듈 루트: [go.mod](go.mod) · 계약: [API](docs/API_CONTRACT.md) · 트리: [패키지 맵](#패키지-맵) · 오프라인 우선: `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.ko.md) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 | 경로 · [아키텍처](#아키텍처) | 역할 |
 |------|------|
-| `core/tree` | c1–c8 하네스 표면 · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) |
+| `core/tree` | c1–c8 하네스 표면 · 오프라인 우선: `make self-evolution` · `make check` · `make help` · [아키텍처](#아키텍처) |
 | `core/spec` | BenchSpec + 어댑터 시임 · 오프라인 우선: `make self-evolution` · `make check` · [벤치마크](#벤치마크) |
 | `core/ledger` | `R=4k` / `P=3k` 항등식 · 오프라인 우선: `make self-evolution` · `make check` · [API 계약](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | 병렬 + 순차 PPC · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) |

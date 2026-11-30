@@ -410,11 +410,11 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 布局
 
-模块根：[go.mod](go.mod) · 约定：[API](docs/API_CONTRACT.zh-CN.md) · 树：[包结构](#包结构) · 离线优先：`make self-evolution` · `make check` · [FAQ](docs/FAQ.zh-CN.md) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+模块根：[go.mod](go.mod) · 约定：[API](docs/API_CONTRACT.zh-CN.md) · 树：[包结构](#包结构) · 离线优先：`make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.zh-CN.md) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 | 路径 · [架构](#架构) | 职责 |
 |------|------|
-| `core/tree` | c1–c8 装具表面 · 离线优先：`make self-evolution` · `make check` · [架构](#架构) |
+| `core/tree` | c1–c8 装具表面 · 离线优先：`make self-evolution` · `make check` · `make help` · [架构](#架构) |
 | `core/spec` | BenchSpec + 适配器缝合面 · 离线优先：`make self-evolution` · `make check` · [基准](#基准) |
 | `core/ledger` | `R=4k` / `P=3k` 预算恒等式 · 离线优先：`make self-evolution` · `make check` · [API 契约](docs/API_CONTRACT.zh-CN.md#预算恒等) |
 | `core/recursion` | 并行 + 串行 PPC · 离线优先：`make self-evolution` · `make check` · [架构](#架构) |

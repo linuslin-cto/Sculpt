@@ -416,7 +416,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## レイアウト
 
-モジュール根: [go.mod](go.mod) · 契約: [API](docs/API_CONTRACT.md) · ツリー: [パッケージマップ](#パッケージマップ) · オフライン優先: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ja.md) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
+モジュール根: [go.mod](go.mod) · 契約: [API](docs/API_CONTRACT.md) · ツリー: [パッケージマップ](#パッケージマップ) · オフライン優先: `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.ja.md) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 | パス · [アーキテクチャ](#アーキテクチャ) | 役割 |
 |------|------|

@@ -411,7 +411,7 @@ Repeat the same command to **resume** ([API contract](docs/API_CONTRACT.md#resum
 
 ## Layout
 
-Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tree: [Package map](#package-map) · Offline first: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tree: [Package map](#package-map) · Offline first: `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | Path · [Architecture](#architecture) | Role |
 |------|------|

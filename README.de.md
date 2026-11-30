@@ -417,7 +417,7 @@ Denselben Befehl wiederholen zum **Fortsetzen** ([API-Vertrag](docs/API_CONTRACT
 
 ## Struktur
 
-Modulwurzel: [go.mod](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum: [Paketkarte](#paketkarte) · Offline-zuerst: `make self-evolution` · `make check` · [FAQ](docs/FAQ.de.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Modulwurzel: [go.mod](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum: [Paketkarte](#paketkarte) · Offline-zuerst: `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.de.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 | Pfad · [Architektur](#architektur) | Rolle |
 |------|-------|

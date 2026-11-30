@@ -417,7 +417,7 @@ Répétez la même commande pour **reprendre** ([contrat API](docs/API_CONTRACT.
 
 ## Structure
 
-Racine du module : [go.mod](go.mod) · contrats : [API](docs/API_CONTRACT.md) · arbre : [Carte des packages](#carte-des-packages) · Offline d'abord : `make self-evolution` · `make check` · [FAQ](docs/FAQ.fr.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
+Racine du module : [go.mod](go.mod) · contrats : [API](docs/API_CONTRACT.md) · arbre : [Carte des packages](#carte-des-packages) · Offline d'abord : `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.fr.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
 
 | Chemin · [Architecture](#architecture) | Rôle |
 |--------|------|

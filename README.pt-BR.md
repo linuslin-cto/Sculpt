@@ -417,7 +417,7 @@ Repita o mesmo comando para **retomar** ([contrato da API](docs/API_CONTRACT.md#
 
 ## Estrutura
 
-Raiz do módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) · árvore: [Mapa de pacotes](#mapa-de-pacotes) · Offline primeiro: `make self-evolution` · `make check` · [FAQ](docs/FAQ.pt-BR.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
+Raiz do módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) · árvore: [Mapa de pacotes](#mapa-de-pacotes) · Offline primeiro: `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.pt-BR.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
 
 | Caminho · [Arquitetura](#arquitetura) | Papel |
 |---------|-------|
