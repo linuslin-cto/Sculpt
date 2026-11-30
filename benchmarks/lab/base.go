@@ -36,7 +36,7 @@ directly with shell tools such as ` + "`cat`" + `.
   to a source document, and say so explicitly where the record is silent.
 `
 
-// OpenCodeBaseBodyStub is the offline H0 systemprompt when harvey-labs compose is unavailable.
+// OpenCodeBaseBodyStub is the offline H0 systemprompt when harvey-labs compose is unavailable. See docs/FAQ.md.
 // Live Python composes from DEFAULT_SKILLS via opencode.render; this keeps the surface valid.
 const OpenCodeBaseBodyStub = `You are completing a LAB professional assignment in this workspace.
 

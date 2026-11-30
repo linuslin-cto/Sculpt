@@ -11,7 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
-- More core Offline FAQ tips (context/eval/prompts/report/runmark/proposer); workbuddy tip
+- More core Offline FAQ tips (context/eval/prompts/report/runmark); workbuddy + lab OpenCodeBaseBodyStub FAQ tips
 - Core package Offline FAQ tips (library/selection/schedule/spec/judge); ROADMAP FAQ dry-run; go.mod FAQ
 - Deepen FAQ.ja/ko/pt-BR dry-run; fr polish; tree/recursion package FAQ tips
 - Deepen FAQ.de/fr/es `--dry-run`/`--seed`; editorconfig/gitattributes/papers/ledger FAQ tips
