@@ -1,4 +1,4 @@
-# Sculpt linguist hints · Offline first: make self-evolution · make check · Local CI: make ci-local · docs/papers/README.md#sculpt--harness² · docs/papers/README.md#suggested-reading-order
+# Sculpt linguist hints · Offline first: make self-evolution · make check · Local CI: make ci-local · docs/FAQ.md · docs/papers/README.md#sculpt--harness² · docs/papers/README.md#suggested-reading-order
 # Prefer Go as the primary language on GitHub.
 *.go linguist-detectable=true
 go.mod linguist-detectable=true
