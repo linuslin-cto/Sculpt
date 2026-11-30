@@ -32,4 +32,6 @@ make ci-local
 `--dry-run` affiche le flux prévu sans substrate live. `--seed` fixe le RNG (ex. `--seed 7`). Défaut Offline d'abord : `--bench demo`. Détail : [FAQ.md](FAQ.md#what-is---dry-run-----seed) (EN) · [SETUP](SETUP.md) · `make help`.
 ## Autres questions
 
-Clés, `summarize.py`, `R=4k`/`P=3k`, `--dry-run`/`--seed`, parallel vs sequential, citation → [FAQ.md](FAQ.md) (EN). Aide : [SUPPORT](../SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions).
+Clés, `summarize.py`, `R=4k`/`P=3k`, `--dry-run`/`--seed`, parallel vs sequential, citation → [FAQ.md](FAQ.md) (EN). ## Où demander de l'aide ?
+
+Voir [SUPPORT.md](../SUPPORT.md) (checklist avant issue : Go / OS / Python / `make self-evolution` · `make check` · `make ci-local` · `make help`). Questions → [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) ; bugs/features → [Issues](https://github.com/linuslin-cto/Sculpt/issues). Sécurité : [SECURITY.md](../SECURITY.md).
