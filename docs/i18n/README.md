@@ -12,13 +12,13 @@ Canonical READMEs + dual-language supporting docs. New locale? see [How to add a
 | Locale | Code | Entry | Status |
 |--------|------|-------|--------|
 | English | `en` | [README.md](../../README.md) | Canonical · Offline first: `make check` |
-| 简体中文 | `zh-CN` | [README.zh-CN.md](../../README.zh-CN.md) | Maintained |
-| 日本語 | `ja` | [README.ja.md](../../README.ja.md) | Maintained |
-| 한국어 | `ko` | [README.ko.md](../../README.ko.md) | Maintained |
-| Español | `es` | [README.es.md](../../README.es.md) | Maintained |
-| Français | `fr` | [README.fr.md](../../README.fr.md) | Maintained |
-| Deutsch | `de` | [README.de.md](../../README.de.md) | Maintained |
-| Português (BR) | `pt-BR` | [README.pt-BR.md](../../README.pt-BR.md) | Maintained |
+| 简体中文 | `zh-CN` | [README.zh-CN.md](../../README.zh-CN.md) | Maintained · FAQ stub |
+| 日本語 | `ja` | [README.ja.md](../../README.ja.md) | Maintained · FAQ stub |
+| 한국어 | `ko` | [README.ko.md](../../README.ko.md) | Maintained · FAQ stub |
+| Español | `es` | [README.es.md](../../README.es.md) | Maintained · FAQ stub |
+| Français | `fr` | [README.fr.md](../../README.fr.md) | Maintained · FAQ stub |
+| Deutsch | `de` | [README.de.md](../../README.de.md) | Maintained · FAQ stub |
+| Português (BR) | `pt-BR` | [README.pt-BR.md](../../README.pt-BR.md) | Maintained · FAQ stub |
 
 ### Supporting docs
 
@@ -38,7 +38,7 @@ FAQ stubs now cover all eight README locales (`FAQ.md` · `FAQ.zh-CN.md` · de �
 
 ## How to add a language
 
-1. Copy `README.md` → `README.<locale>.md` (BCP-47, e.g. `it`, `ru`). Keep Offline first beats (`make self-evolution` · `make check`).
+1. Copy `README.md` → `README.<locale>.md` (BCP-47, e.g. `it`, `ru`). Keep Offline first beats (`make self-evolution` · `make check`). Also stub `docs/FAQ.<locale>.md` from `docs/FAQ.md` (see FAQ ×8).
 2. Translate prose only. **Do not** translate:
    - commands (`go run ./cmd/sculpt-demo`)
    - flags (`--k`, `--modes`, `--dry-run`)
