@@ -1,6 +1,6 @@
 # Scripts
 
-Prefer `make ci-local` before a PR · [CONTRIBUTING](../CONTRIBUTING.md) · Offline first: `make self-evolution` · `make check` · `make help` · [papers](../docs/papers/README.md#sculpt--harness²) · [reading order](../docs/papers/README.md#suggested-reading-order).
+Prefer `make ci-local` before a PR · [CONTRIBUTING](../CONTRIBUTING.md) · Offline first: `make self-evolution` · `make check` · `make help` · [FAQ anchors](../docs/FAQ.md) · [papers](../docs/papers/README.md#sculpt--harness²) · [reading order](../docs/papers/README.md#suggested-reading-order).
 
 Helper scripts that are **not** part of the demo harness tree
 (`scripts/summarize.py` is materialized per-run under `runs/.../harness/`).
