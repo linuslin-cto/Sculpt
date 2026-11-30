@@ -200,7 +200,7 @@ Alinhados ao paper — a superfície que o Sculpt lê, escreve e valida · [Arqu
 
 | Contexto (c1–c4) · [Arquitetura](#arquitetura) | Loop de ferramentas (c5–c6) | Orquestração (c7–c8) |
 |----------|---------------------|--------------|
-| c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins · [Estrutura](#estrutura) · [EVAL](docs/EVAL.md) |
+| c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins · Offline primeiro: `make check` · [Estrutura](#estrutura) · [EVAL](docs/EVAL.md) |
 
 ```mermaid
 flowchart LR
@@ -436,8 +436,8 @@ Raiz do módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) · �
 | `substrate` | Superfícies OpenCode / Codex (live; após `make self-evolution` · `make check`) · [SETUP](docs/SETUP.md) |
 | `cmd/sculpt*` | CLIs (padrão `--bench demo` = Offline primeiro; `make check`) · [SETUP](docs/SETUP.md) |
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** · Offline primeiro: `make check` |
-| [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
-| [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
+| [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces · Offline primeiro: `make check` |
+| [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs · Offline primeiro: `make check` |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | CI local (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) · Offline primeiro: `make check` |
 | Meta da comunidade | Offline primeiro: `make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |

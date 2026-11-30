@@ -199,7 +199,7 @@ flowchart TB
 
 | 컨텍스트 (c1–c4) · [아키텍처](#아키텍처) | 도구 루프 (c5–c6) | 오케스트레이션 (c7–c8) |
 |----------|-----------|----------------|
-| c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins · [레이아웃](#레이아웃) · [EVAL](docs/EVAL.md) |
+| c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins · 오프라인 우선: `make check` · [레이아웃](#레이아웃) · [EVAL](docs/EVAL.md) |
 
 ```mermaid
 flowchart LR
@@ -435,8 +435,8 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | `substrate` | OpenCode / Codex 표면 (라이브; `make self-evolution` · `make check` 이후) · [SETUP](docs/SETUP.md) |
 | `cmd/sculpt*` | CLI (기본 `--bench demo` = 오프라인 우선; `make check`) · [SETUP](docs/SETUP.md) |
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** · 오프라인 우선: `make check` |
-| [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
-| [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
+| [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces · 오프라인 우선: `make check` |
+| [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs · 오프라인 우선: `make check` |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | 로컬 CI (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) · 오프라인 우선: `make check` |
 | 커뮤니티 메타 | 오프라인 우선: `make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |

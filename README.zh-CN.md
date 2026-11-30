@@ -197,7 +197,7 @@ Sculpt 读写并校验的装具表面（与方法论文对齐） · [架构](#�
 
 | 上下文 (c1–c4) · [架构](#架构) | 工具环 (c5–c6) | 编排 (c7–c8) |
 |--------|--------|------|
-| c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins · [布局](#布局) · [EVAL](docs/EVAL.zh-CN.md) |
+| c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins · 离线优先：`make check` · [布局](#布局) · [EVAL](docs/EVAL.zh-CN.md) |
 
 ```mermaid
 flowchart LR
@@ -429,8 +429,8 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `substrate` | OpenCode / Codex 表面（直播；`make self-evolution` · `make check` 之后） · [SETUP](docs/SETUP.zh-CN.md) |
 | `cmd/sculpt*` | CLI（默认 `--bench demo` = 离线优先；`make check`） · [SETUP](docs/SETUP.zh-CN.md) |
 | [`go.mod`](go.mod) | 模块 `github.com/linuslin-cto/Sculpt` · Go **1.22** · 离线优先：`make check` |
-| [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
-| [`.gitattributes`](.gitattributes) | Linguist：优先统计 Go，而非 Markdown 文档 |
+| [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces · 离线优先：`make check` |
+| [`.gitattributes`](.gitattributes) | Linguist：优先统计 Go，而非 Markdown 文档 · 离线优先：`make check` |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | 本地 CI（`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`） · 离线优先：`make check` |
 | 社区元文件 | 离线优先：`make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |

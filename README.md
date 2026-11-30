@@ -197,7 +197,7 @@ The surface Sculpt reads, writes, and validates (aligned with the method paper) 
 
 | Context (c1–c4) · [Architecture](#architecture) | Tool loop (c5–c6) | Orchestration (c7–c8) |
 |---------|-----------|---------------|
-| c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins · [Layout](#layout) · [EVAL](docs/EVAL.md) |
+| c1 system prompt · c2 guardrails · c3 memory · c4 skills | c5 tool guidance · c6 scripts | c7 subagents · c8 plugins · Offline first: `make check` · [Layout](#layout) · [EVAL](docs/EVAL.md) |
 
 ```mermaid
 flowchart LR
@@ -430,8 +430,8 @@ Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tre
 | `substrate` | OpenCode / Codex surfaces (live; after `make self-evolution` · `make check`) · [SETUP](docs/SETUP.md) |
 | `cmd/sculpt*` | CLIs (default `--bench demo` = Offline first; `make check`) · [SETUP](docs/SETUP.md) |
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** · Offline first: `make check` |
-| [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
-| [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
+| [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces · Offline first: `make check` |
+| [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs · Offline first: `make check` |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | Local CI (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) · Offline first: `make check` |
 | Community meta | Offline first: `make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |

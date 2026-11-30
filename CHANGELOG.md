@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- c1–c8 · editorconfig/gitattributes Offline tips; sculpt Usage readiness Offline
 - Level Task/Harnessing · GitHub Actions · i18n English Offline tips (×8)
 - Fine-tune comparison · Community meta · Why-teams capabilities Offline make check (×8)
 - Proof Δ · Live Execute · Layout go.mod/docs/scripts · Status/Headline Offline mesh (×8)
