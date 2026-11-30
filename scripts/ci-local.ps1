@@ -28,4 +28,4 @@ Write-Host "==> sculpt-check (Offline first demo)"
 go run ./cmd/sculpt-check --bench demo --output runs/check-ci-local
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
-Write-Host "OK — local CI passed."
+Write-Host "OK — local CI passed (Offline first: make self-evolution · make check)."

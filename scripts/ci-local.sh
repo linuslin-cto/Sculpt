@@ -21,4 +21,4 @@ go test ./demo -run TestSelfEvolution -count=1
 echo "==> sculpt-check (Offline first demo)"
 go run ./cmd/sculpt-check --bench demo --output runs/check-ci-local
 
-echo "OK — local CI passed."
+echo "OK — local CI passed (Offline first: make self-evolution · make check)."

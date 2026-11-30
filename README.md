@@ -407,7 +407,7 @@ Repeat the same command to **resume** ([API contract](docs/API_CONTRACT.md#resum
 
 ## Layout
 
-Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tree: [Package map](#package-map) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tree: [Package map](#package-map) · Offline first: `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | Path · [Architecture](#architecture) | Role |
 |------|------|
@@ -419,7 +419,7 @@ Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tre
 | `core/schedule` | Namespaces · streams · domains · [Architecture](#architecture) |
 | `core/library` | Per-domain experience store · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Scores and Δ · [EVAL](docs/EVAL.md) |
-| `demo` | Deterministic adapter / proposer · Offline first · [Proof](#proof) |
+| `demo` | Deterministic adapter / proposer · Offline first (`make self-evolution` · `make check`) · [Proof](#proof) |
 | `runs/` | Local output roots (gitignored — never commit) · [API contract](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) |
 | `benchmarks/*` | jb · lab · wb · discovery · [Benchmarks](#benchmarks) |

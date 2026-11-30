@@ -48,3 +48,4 @@ body:
       options:
         - label: I am willing to open a PR for this
         - label: I read [CONTRIBUTING.md](https://github.com/linuslin-cto/Sculpt/blob/main/CONTRIBUTING.md)
+        - label: I tried Offline first (make self-evolution · make check) when relevant
