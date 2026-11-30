@@ -379,8 +379,8 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 | 플래그 · [SETUP](docs/SETUP.md) | 의미 |
 |--------|------|
-| `--k K` | 재귀 예산 (`R=4k` rollouts, `P=3k` improver 세션) · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
-| `--modes parallel,sequential` | `agg` / `seq` 네임스페이스 · [아키텍처](#아키텍처) |
+| `--k K` | 재귀 예산 (`R=4k` rollouts, `P=3k` improver 세션) · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
+| `--modes parallel,sequential` | `agg` / `seq` 네임스페이스 · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) |
 | `--substrate oc \| cx` | OpenCode 또는 Codex · 오프라인 후: `make check` · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | 도메인 제한 · [아키텍처](#아키텍처) |
 | `--max-tasks N` | 도메인당 상한 · [아키텍처](#아키텍처) |
@@ -397,18 +397,18 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | `--k 1` | Propose–Probe–Compose 1회 · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--k K --modes parallel` | 더 넓은 후보를 탐침한 뒤 합성 · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) |
 | `--k K --modes sequential` | `K`번 연속으로 더 깊게 정제 · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) |
-| `--substrate cx` | Codex 사용 · [SETUP](docs/SETUP.md) |
+| `--substrate cx` | Codex 사용 · 오프라인 후: `make check` · [SETUP](docs/SETUP.md) |
 
 다이어그램 + FAQ: [아키텍처 · 모드](#병렬은-넓게--순차는-깊게) · [병렬 vs 순차](docs/FAQ.md#parallel-vs-sequential).
 
 | 환경 변수 · [API](docs/API_CONTRACT.md#env) | 역할 |
 |-----------|------|
-| `SCULPT_PHASE_WIDTH` | Propose/rollout 동시성 (기본 `2`) · [API 계약](docs/API_CONTRACT.md#env) |
+| `SCULPT_PHASE_WIDTH` | Propose/rollout 동시성 (기본 `2`) · 오프라인 후: `make check` · [API 계약](docs/API_CONTRACT.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | 전송 재시도 (기본 `2`) · [SETUP](docs/SETUP.md) |
 | `SCULPT_IMPROVER_MODEL` | 개선기 모델 id (OpenCode는 provider 접두사) · [SETUP](docs/SETUP.md) |
 | `SCULPT_SOLVER_MODEL` | 라이브 실행 솔버 모델 · [SETUP](docs/SETUP.md) |
 | `SCULPT_JUDGE_MODEL` | Live judge 모델 id · [SETUP](docs/SETUP.md) |
-| `SCULPT_RUNS_DIR` | runs 루트 재정의 · [API 계약](docs/API_CONTRACT.md#env) |
+| `SCULPT_RUNS_DIR` | runs 루트 재정의 · 오프라인 우선: `make self-evolution` · `make check` · [API 계약](docs/API_CONTRACT.md#env) |
 
 전체 목록과 프로바이더 키:  [docs/SETUP.md](docs/SETUP.md) · 템플릿 [`.env.example`](.env.example). 라이브 키는 `make self-evolution` · `make check` · [오프라인 우선](SUPPORT.md#offline-first) 이후.
 
@@ -429,9 +429,9 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | `core/library` | 도메인별 경험 저장소 · 오프라인 우선: `make self-evolution` · `make check` · [API 계약](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | 점수와 Δ · 오프라인 우선: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) |
 | `demo` | 결정적 어댑터 / proposer · 오프라인 우선(`make self-evolution` · `make check`) · [실증](#실증) |
-| `runs/` | 로컬 출력 루트(gitignored — 커밋 금지) · [API 계약](docs/API_CONTRACT.md#env) |
+| `runs/` | 로컬 출력 루트(gitignored — 커밋 금지) · 오프라인 우선: `make self-evolution` · `make check` · [API 계약](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | 프로바이더 키 + `SCULPT_*` 템플릿(복사 → `.env`) · 오프라인 후: `make check` |
-| `benchmarks/*` | jb · lab · wb · discovery · [벤치마크](#벤치마크) |
+| `benchmarks/*` | jb · lab · wb · discovery · 오프라인 후: `make check` · [벤치마크](#벤치마크) |
 | `substrate` | OpenCode / Codex 표면 (라이브; `make self-evolution` · `make check` 이후) · [SETUP](docs/SETUP.md) |
 | `cmd/sculpt*` | CLI (기본 `--bench demo` = 오프라인 우선; `make check`) · [SETUP](docs/SETUP.md) |
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |

@@ -380,8 +380,8 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 | Schalter · [SETUP](docs/SETUP.md) | Bedeutung |
 |------|-----------|
-| `--k K` | Rekursionsbudget (`R=4k` Rollouts, `P=3k` Improver-Sitzungen) · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
-| `--modes parallel,sequential` | Namensräume `agg` / `seq` · [Architektur](#architektur) |
+| `--k K` | Rekursionsbudget (`R=4k` Rollouts, `P=3k` Improver-Sitzungen) · Offline-zuerst: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
+| `--modes parallel,sequential` | Namensräume `agg` / `seq` · Offline-zuerst: `make self-evolution` · `make check` · [Architektur](#architektur) |
 | `--substrate oc \| cx` | OpenCode oder Codex · nach Offline: `make check` · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | Domains einschränken · [Architektur](#architektur) |
 | `--max-tasks N` | Cap pro Domain · [Architektur](#architektur) |
@@ -398,18 +398,18 @@ Modi-FAQ: [parallel vs sequenziell](docs/FAQ.md#parallel-vs-sequential) · Offli
 | `--k 1` | Ein Propose–Probe–Compose-Schritt · Offline-zuerst: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--k K --modes parallel` | Breitere Kandidatenpools, dann Compose · Offline-zuerst: `make self-evolution` · `make check` · [Architektur](#architektur) |
 | `--k K --modes sequential` | Tiefer über `K` aufeinanderfolgende Schritte · Offline-zuerst: `make self-evolution` · `make check` · [Architektur](#architektur) |
-| `--substrate cx` | Codex statt OpenCode · [SETUP](docs/SETUP.md) |
+| `--substrate cx` | Codex statt OpenCode · nach Offline: `make check` · [SETUP](docs/SETUP.md) |
 
 Diagramm + FAQ: [Architektur · Modi](#parallel-exploriert--sequenziell-vertieft) · [parallel vs sequenziell](docs/FAQ.md#parallel-vs-sequential).
 
 | Env · [API](docs/API_CONTRACT.md#env) | Rolle |
 |-----|-------|
-| `SCULPT_PHASE_WIDTH` | Propose/Rollout-Parallelität (Standard `2`) · [API-Vertrag](docs/API_CONTRACT.md#env) |
+| `SCULPT_PHASE_WIDTH` | Propose/Rollout-Parallelität (Standard `2`) · nach Offline: `make check` · [API-Vertrag](docs/API_CONTRACT.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | Transport-Retries (Standard `2`) · [SETUP](docs/SETUP.md) |
 | `SCULPT_IMPROVER_MODEL` | Improver-Modell-ID (Provider-Präfix für OpenCode) · [SETUP](docs/SETUP.md) |
 | `SCULPT_SOLVER_MODEL` | Solver-Modell für Live-Execute · [SETUP](docs/SETUP.md) |
 | `SCULPT_JUDGE_MODEL` | Live-Judge-Modell-ID · [SETUP](docs/SETUP.md) |
-| `SCULPT_RUNS_DIR` | Überschreibt Runs-Root · [API-Vertrag](docs/API_CONTRACT.md#env) |
+| `SCULPT_RUNS_DIR` | Überschreibt Runs-Root · Offline-zuerst: `make self-evolution` · `make check` · [API-Vertrag](docs/API_CONTRACT.md#env) |
 
 Volle Liste + Anbieter-Keys: [docs/SETUP.md](docs/SETUP.md) · Vorlage [`.env.example`](.env.example). Live-Schlüssel erst nach `make self-evolution` · `make check` · [Offline-zuerst](SUPPORT.md#offline-first).
 
@@ -430,9 +430,9 @@ Modulwurzel: [go.mod](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum:
 | `core/library` | Domainweiser Erfahrungs-Store · Offline-zuerst: `make self-evolution` · `make check` · [API-Vertrag](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Punktzahlen und Δ · Offline-zuerst: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) |
 | `demo` | Deterministischer Adapter / Proposer · Offline-zuerst (`make self-evolution` · `make check`) · [Nachweis](#nachweis) |
-| `runs/` | Lokale Ausgabe-Roots (gitignored — nie committen) · [API-Vertrag](docs/API_CONTRACT.md#env) |
+| `runs/` | Lokale Ausgabe-Roots (gitignored — nie committen) · Offline-zuerst: `make self-evolution` · `make check` · [API-Vertrag](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Anbieter-Keys + `SCULPT_*`-Vorlage (kopieren → `.env`) · nach Offline: `make check` |
-| `benchmarks/*` | jb · lab · wb · discovery · [Messreihen](#messreihen) |
+| `benchmarks/*` | jb · lab · wb · discovery · nach Offline: `make check` · [Messreihen](#messreihen) |
 | `substrate` | OpenCode- / Codex-Oberflächen (live; nach `make self-evolution` · `make check`) · [SETUP](docs/SETUP.md) |
 | `cmd/sculpt*` | CLIs (Standard `--bench demo` = Offline-zuerst; `make check`) · [SETUP](docs/SETUP.md) |
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |

@@ -373,8 +373,8 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 | 参数 · [SETUP](docs/SETUP.zh-CN.md) | 含义 |
 |------|------|
-| `--k K` | 递归预算（`R=4k` 次 rollout，`P=3k` 次改进会话） · [FAQ](docs/FAQ.zh-CN.md#r4k--p3k-是什么意思) |
-| `--modes parallel,sequential` | `agg` / `seq` 命名空间 · [架构](#架构) |
+| `--k K` | 递归预算（`R=4k` 次 rollout，`P=3k` 次改进会话） · 离线优先：`make self-evolution` · `make check` · [FAQ](docs/FAQ.zh-CN.md#r4k--p3k-是什么意思) |
+| `--modes parallel,sequential` | `agg` / `seq` 命名空间 · 离线优先：`make self-evolution` · `make check` · [架构](#架构) |
 | `--substrate oc \| cx` | OpenCode 或 Codex · 离线后：`make check` · [SETUP](docs/SETUP.zh-CN.md) |
 | `--only-domains …` | 限制领域 · [架构](#架构) |
 | `--max-tasks N` | 每领域上限 · [架构](#架构) |
@@ -391,18 +391,18 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `--k 1` | 一次 Propose–Probe–Compose · 离线优先：`make self-evolution` · `make check` · [FAQ](docs/FAQ.zh-CN.md#r4k--p3k-是什么意思) |
 | `--k K --modes parallel` | 更宽的候选探测，再组合 · 离线优先：`make self-evolution` · `make check` · [架构](#架构) |
 | `--k K --modes sequential` | 连续 `K` 步更深精炼 · 离线优先：`make self-evolution` · `make check` · [架构](#架构) |
-| `--substrate cx` | 使用 Codex · [SETUP](docs/SETUP.zh-CN.md) |
+| `--substrate cx` | 使用 Codex · 离线后：`make check` · [SETUP](docs/SETUP.zh-CN.md) |
 
 示意图 + FAQ：[架构 · 模式](#并行更宽--串行更深) · [并行和串行](docs/FAQ.zh-CN.md#并行和串行有何区别)。
 
 | 环境变量 · [API](docs/API_CONTRACT.zh-CN.md#env) | 作用 |
 |----------|------|
-| `SCULPT_PHASE_WIDTH` | 提出/rollout 并发（默认 `2`） · [API 契约](docs/API_CONTRACT.zh-CN.md#env) |
+| `SCULPT_PHASE_WIDTH` | 提出/rollout 并发（默认 `2`） · 离线后：`make check` · [API 契约](docs/API_CONTRACT.zh-CN.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | 传输重试（默认 `2`） · [SETUP](docs/SETUP.zh-CN.md) |
 | `SCULPT_IMPROVER_MODEL` | 改进器模型 id（OpenCode 需带 provider 前缀） · [SETUP](docs/SETUP.zh-CN.md) |
 | `SCULPT_SOLVER_MODEL` | 在线执行求解模型 · [SETUP](docs/SETUP.zh-CN.md) |
 | `SCULPT_JUDGE_MODEL` | Live judge 模型 id · [SETUP](docs/SETUP.zh-CN.md) |
-| `SCULPT_RUNS_DIR` | 覆盖 runs 根目录 · [API 契约](docs/API_CONTRACT.zh-CN.md#env) |
+| `SCULPT_RUNS_DIR` | 覆盖 runs 根目录 · 离线优先：`make self-evolution` · `make check` · [API 契约](docs/API_CONTRACT.zh-CN.md#env) |
 
 完整列表与 提供商密钥：[docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · 模板 [`.env.example`](.env.example)。线上密钥请先走 `make self-evolution` · `make check` · [离线优先](SUPPORT.md#offline-first)。
 
@@ -423,9 +423,9 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `core/library` | 按领域的经验库 · 离线优先：`make self-evolution` · `make check` · [API 契约](docs/API_CONTRACT.zh-CN.md#library) |
 | `core/judge` · `eval` · `report` | 打分与 Δ · 离线优先：`make self-evolution` · `make check` · [EVAL](docs/EVAL.zh-CN.md) |
 | `demo` | 确定性适配器 / 提出器 · 离线优先（`make self-evolution` · `make check`）· [实证](#实证) |
-| `runs/` | 本地输出目录（已 gitignore — 勿提交） · [API 契约](docs/API_CONTRACT.zh-CN.md#env) |
+| `runs/` | 本地输出目录（已 gitignore — 勿提交） · 离线优先：`make self-evolution` · `make check` · [API 契约](docs/API_CONTRACT.zh-CN.md#env) |
 | [`.env.example`](.env.example) | 提供商密钥 + `SCULPT_*` 模板（复制为 `.env`） · 离线后：`make check` |
-| `benchmarks/*` | jb · lab · wb · 发现 · [基准](#基准) |
+| `benchmarks/*` | jb · lab · wb · 发现 · 离线后：`make check` · [基准](#基准) |
 | `substrate` | OpenCode / Codex 表面（直播；`make self-evolution` · `make check` 之后） · [SETUP](docs/SETUP.zh-CN.md) |
 | `cmd/sculpt*` | CLI（默认 `--bench demo` = 离线优先；`make check`） · [SETUP](docs/SETUP.zh-CN.md) |
 | [`go.mod`](go.mod) | 模块 `github.com/linuslin-cto/Sculpt` · Go **1.22** |

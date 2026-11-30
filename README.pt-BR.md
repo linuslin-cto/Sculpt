@@ -380,8 +380,8 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 | Flag · [SETUP](docs/SETUP.md) | Significado |
 |------|-------------|
-| `--k K` | Orçamento de recursão (`R=4k` rollouts, `P=3k` sessões improver) · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
-| `--modes parallel,sequential` | Espaços de nomes `agg` / `seq` · [Arquitetura](#arquitetura) |
+| `--k K` | Orçamento de recursão (`R=4k` rollouts, `P=3k` sessões improver) · Offline primeiro: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
+| `--modes parallel,sequential` | Espaços de nomes `agg` / `seq` · Offline primeiro: `make self-evolution` · `make check` · [Arquitetura](#arquitetura) |
 | `--substrate oc \| cx` | OpenCode ou Codex · após Offline: `make check` · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | Restringir domínios · [Arquitetura](#arquitetura) |
 | `--max-tasks N` | Teto por domínio · [Arquitetura](#arquitetura) |
@@ -398,18 +398,18 @@ FAQ de modos: [paralelo vs sequencial](docs/FAQ.md#parallel-vs-sequential) · Of
 | `--k 1` | Um passo Propose–Probe–Compose · Offline primeiro: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--k K --modes parallel` | Explora pools mais largos, depois compõe · Offline primeiro: `make self-evolution` · `make check` · [Arquitetura](#arquitetura) |
 | `--k K --modes sequential` | Refina mais fundo em `K` passos sucessivos · Offline primeiro: `make self-evolution` · `make check` · [Arquitetura](#arquitetura) |
-| `--substrate cx` | Codex em vez de OpenCode · [SETUP](docs/SETUP.md) |
+| `--substrate cx` | Codex em vez de OpenCode · após Offline: `make check` · [SETUP](docs/SETUP.md) |
 
 Diagrama + FAQ: [Arquitetura · modos](#paralelo-explora--sequencial-aprofunda) · [paralelo vs sequencial](docs/FAQ.md#parallel-vs-sequential).
 
 | Env · [API](docs/API_CONTRACT.md#env) | Papel |
 |-----|-------|
-| `SCULPT_PHASE_WIDTH` | Concorrência Propose/rollout (padrão `2`) · [contrato da API](docs/API_CONTRACT.md#env) |
+| `SCULPT_PHASE_WIDTH` | Concorrência Propose/rollout (padrão `2`) · após Offline: `make check` · [contrato da API](docs/API_CONTRACT.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | Retentativas de transporte (padrão `2`) · [SETUP](docs/SETUP.md) |
 | `SCULPT_IMPROVER_MODEL` | Id do modelo improver (prefixo provider para OpenCode) · [SETUP](docs/SETUP.md) |
 | `SCULPT_SOLVER_MODEL` | Modelo solver para execute live · [SETUP](docs/SETUP.md) |
 | `SCULPT_JUDGE_MODEL` | Id do modelo judge live · [SETUP](docs/SETUP.md) |
-| `SCULPT_RUNS_DIR` | Sobrescreve a raiz de runs · [contrato da API](docs/API_CONTRACT.md#env) |
+| `SCULPT_RUNS_DIR` | Sobrescreve a raiz de runs · Offline primeiro: `make self-evolution` · `make check` · [contrato da API](docs/API_CONTRACT.md#env) |
 
 Lista completa e chaves de provedor: [docs/SETUP.md](docs/SETUP.md) · modelo [`.env.example`](.env.example). Chaves live só após `make self-evolution` · `make check` · [Offline primeiro](SUPPORT.md#offline-first).
 
@@ -430,9 +430,9 @@ Raiz do módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) · �
 | `core/library` | Armazém de experiência por domínio · Offline primeiro: `make self-evolution` · `make check` · [contrato da API](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Pontuações e Δ · Offline primeiro: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) |
 | `demo` | Adapter / proposer determinístico · Offline primeiro (`make self-evolution` · `make check`) · [Prova](#prova) |
-| `runs/` | Raízes de saída local (gitignored — nunca faça commit) · [contrato da API](docs/API_CONTRACT.md#env) |
+| `runs/` | Raízes de saída local (gitignored — nunca faça commit) · Offline primeiro: `make self-evolution` · `make check` · [contrato da API](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Chaves de provedor + modelo `SCULPT_*` (copiar → `.env`) · após Offline: `make check` |
-| `benchmarks/*` | jb · lab · wb · discovery · [Bancos](#bancos) |
+| `benchmarks/*` | jb · lab · wb · discovery · após Offline: `make check` · [Bancos](#bancos) |
 | `substrate` | Superfícies OpenCode / Codex (live; após `make self-evolution` · `make check`) · [SETUP](docs/SETUP.md) |
 | `cmd/sculpt*` | CLIs (padrão `--bench demo` = Offline primeiro; `make check`) · [SETUP](docs/SETUP.md) |
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |

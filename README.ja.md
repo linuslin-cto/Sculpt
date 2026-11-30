@@ -379,8 +379,8 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 | フラグ · [SETUP](docs/SETUP.md) | 意味 |
 |--------|------|
-| `--k K` | 再帰予算（`R=4k` rollouts、`P=3k` improver セッション） · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
-| `--modes parallel,sequential` | `agg` / `seq` 名前空間 · [アーキテクチャ](#アーキテクチャ) |
+| `--k K` | 再帰予算（`R=4k` rollouts、`P=3k` improver セッション） · オフライン優先: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
+| `--modes parallel,sequential` | `agg` / `seq` 名前空間 · オフライン優先: `make self-evolution` · `make check` · [アーキテクチャ](#アーキテクチャ) |
 | `--substrate oc \| cx` | OpenCode または Codex · オフライン後: `make check` · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | ドメイン制限 · [アーキテクチャ](#アーキテクチャ) |
 | `--max-tasks N` | ドメインあたり上限 · [アーキテクチャ](#アーキテクチャ) |
@@ -397,18 +397,18 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `--k 1` | 1 回の Propose–Probe–Compose · オフライン優先: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--k K --modes parallel` | より広い候補を探り、合成 · オフライン優先: `make self-evolution` · `make check` · [アーキテクチャ](#アーキテクチャ) |
 | `--k K --modes sequential` | `K` 連続ステップでより深く精錬 · オフライン優先: `make self-evolution` · `make check` · [アーキテクチャ](#アーキテクチャ) |
-| `--substrate cx` | Codex を使用 · [SETUP](docs/SETUP.md) |
+| `--substrate cx` | Codex を使用 · オフライン後: `make check` · [SETUP](docs/SETUP.md) |
 
 図 + FAQ：[アーキテクチャ · モード](#並列は広く--直列は深く) · [並列 vs 直列](docs/FAQ.md#parallel-vs-sequential)。
 
 | 環境変数 · [API](docs/API_CONTRACT.md#env) | 役割 |
 |----------|------|
-| `SCULPT_PHASE_WIDTH` | Propose/rollout 並列度（既定 `2`） · [API 契約](docs/API_CONTRACT.md#env) |
+| `SCULPT_PHASE_WIDTH` | Propose/rollout 並列度（既定 `2`） · オフライン後: `make check` · [API 契約](docs/API_CONTRACT.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | 転送リトライ（既定 `2`） · [SETUP](docs/SETUP.md) |
 | `SCULPT_IMPROVER_MODEL` | 改善器モデル id（OpenCode は provider 接頭辞） · [SETUP](docs/SETUP.md) |
 | `SCULPT_SOLVER_MODEL` | ライブ実行のソルバモデル · [SETUP](docs/SETUP.md) |
 | `SCULPT_JUDGE_MODEL` | Live judge モデル id · [SETUP](docs/SETUP.md) |
-| `SCULPT_RUNS_DIR` | runs ルートの上書き · [API 契約](docs/API_CONTRACT.md#env) |
+| `SCULPT_RUNS_DIR` | runs ルートの上書き · オフライン優先: `make self-evolution` · `make check` · [API 契約](docs/API_CONTRACT.md#env) |
 
 一覧と プロバイダーキー：[docs/SETUP.md](docs/SETUP.md) · 雛形 [`.env.example`](.env.example)。ライブキーは `make self-evolution` · `make check` · [オフライン優先](SUPPORT.md#offline-first) の後で。
 
@@ -429,9 +429,9 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `core/library` | ドメイン別経験ストア · オフライン優先: `make self-evolution` · `make check` · [API 契約](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | スコアと Δ · オフライン優先: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) |
 | `demo` | 決定的アダプタ / proposer · オフライン優先（`make self-evolution` · `make check`）· [実証](#実証) |
-| `runs/` | ローカル出力ルート（gitignored — コミット禁止） · [API 契約](docs/API_CONTRACT.md#env) |
+| `runs/` | ローカル出力ルート（gitignored — コミット禁止） · オフライン優先: `make self-evolution` · `make check` · [API 契約](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | プロバイダーキー + `SCULPT_*` 雛形（コピー → `.env`） · オフライン後: `make check` |
-| `benchmarks/*` | jb · lab · wb · discovery · [ベンチマーク](#ベンチマーク) |
+| `benchmarks/*` | jb · lab · wb · discovery · オフライン後: `make check` · [ベンチマーク](#ベンチマーク) |
 | `substrate` | OpenCode / Codex 面（ライブ；`make self-evolution` · `make check` の後） · [SETUP](docs/SETUP.md) |
 | `cmd/sculpt*` | CLI（既定 `--bench demo` = オフライン優先；`make check`） · [SETUP](docs/SETUP.md) |
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |

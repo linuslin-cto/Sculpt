@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Flag k/modes/cx · SCULPT_* · runs/benchmarks Offline tips (×8)
 - API Budget/Blind + papers map + Layout spec/schedule/modes Offline (×8)
 - Layout core/* + FAQ R=4k Offline tips; flags/CLI/benches Offline mesh (×8)
 - Architecture/E2E · Headline · fine-tune/Why-teams · Status/judge Offline (×8)

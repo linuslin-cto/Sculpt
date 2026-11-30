@@ -374,8 +374,8 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 | Flag · [SETUP](docs/SETUP.md) | Meaning |
 |------|---------|
-| `--k K` | Recursion budget (`R=4k` rollouts, `P=3k` improver sessions) · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
-| `--modes parallel,sequential` | `agg` / `seq` namespaces · [Architecture](#architecture) |
+| `--k K` | Recursion budget (`R=4k` rollouts, `P=3k` improver sessions) · Offline first: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
+| `--modes parallel,sequential` | `agg` / `seq` namespaces · Offline first: `make self-evolution` · `make check` · [Architecture](#architecture) |
 | `--substrate oc \| cx` | OpenCode or Codex · after Offline: `make check` · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | Restrict domains · [Architecture](#architecture) |
 | `--max-tasks N` | Cap per domain · [Architecture](#architecture) |
@@ -392,18 +392,18 @@ Modes FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · Offli
 | `--k 1` | One Propose–Probe–Compose step · Offline first: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--k K --modes parallel` | Explore wider candidate pools, then compose · Offline first: `make self-evolution` · `make check` · [Architecture](#architecture) |
 | `--k K --modes sequential` | Refine deeper across `K` successive steps · Offline first: `make self-evolution` · `make check` · [Architecture](#architecture) |
-| `--substrate cx` | Codex instead of OpenCode · [SETUP](docs/SETUP.md) |
+| `--substrate cx` | Codex instead of OpenCode · after Offline: `make check` · [SETUP](docs/SETUP.md) |
 
 Diagram + FAQ: [Architecture · modes](#parallel-explores--sequential-deepens) · [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential).
 
 | Env · [API](docs/API_CONTRACT.md#env) | Role |
 |-----|------|
-| `SCULPT_PHASE_WIDTH` | Propose/rollout concurrency (default `2`) · [API contract](docs/API_CONTRACT.md#env) |
+| `SCULPT_PHASE_WIDTH` | Propose/rollout concurrency (default `2`) · after Offline: `make check` · [API contract](docs/API_CONTRACT.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | Transport retries (default `2`) · [SETUP](docs/SETUP.md) |
 | `SCULPT_IMPROVER_MODEL` | Improver model id (provider-prefixed for OpenCode) · [SETUP](docs/SETUP.md) |
 | `SCULPT_SOLVER_MODEL` | Solver model for live execute · [SETUP](docs/SETUP.md) |
 | `SCULPT_JUDGE_MODEL` | Live judge model id · [SETUP](docs/SETUP.md) |
-| `SCULPT_RUNS_DIR` | Override runs root · [API contract](docs/API_CONTRACT.md#env) |
+| `SCULPT_RUNS_DIR` | Override runs root · Offline first: `make self-evolution` · `make check` · [API contract](docs/API_CONTRACT.md#env) |
 
 Full list + provider keys: [docs/SETUP.md](docs/SETUP.md) · starter [`.env.example`](.env.example). Live keys only after `make self-evolution` · `make check` · [Offline first](SUPPORT.md#offline-first).
 
@@ -424,9 +424,9 @@ Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tre
 | `core/library` | Per-domain experience store · Offline first: `make self-evolution` · `make check` · [API contract](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Scores and Δ · Offline first: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) |
 | `demo` | Deterministic adapter / proposer · Offline first (`make self-evolution` · `make check`) · [Proof](#proof) |
-| `runs/` | Local output roots (gitignored — never commit) · [API contract](docs/API_CONTRACT.md#env) |
+| `runs/` | Local output roots (gitignored — never commit) · Offline first: `make self-evolution` · `make check` · [API contract](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) · after Offline: `make check` |
-| `benchmarks/*` | jb · lab · wb · discovery · [Benchmarks](#benchmarks) |
+| `benchmarks/*` | jb · lab · wb · discovery · after Offline: `make check` · [Benchmarks](#benchmarks) |
 | `substrate` | OpenCode / Codex surfaces (live; after `make self-evolution` · `make check`) · [SETUP](docs/SETUP.md) |
 | `cmd/sculpt*` | CLIs (default `--bench demo` = Offline first; `make check`) · [SETUP](docs/SETUP.md) |
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
