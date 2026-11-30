@@ -269,17 +269,17 @@ Puerta local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline
 
 | Área · [Prueba](#prueba) | Estado |
 |------|--------|
-| Demo offline + Propose–Probe–Compose | ✅ Ready · [Prueba](#prueba) |
-| Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready · [Layout](#layout) |
+| Demo offline + Propose–Probe–Compose | ✅ Listo ·  [Prueba](#prueba) |
+| Tree · ledger · recursion · selection · schedule · library · judge | ✅ Listo ·  [Layout](#layout) |
 | Resume / selection failure / rejudge-merge | ✅ Tested · [API contract](docs/API_CONTRACT.md#resume) |
 | Eval de autoevolución (`make self-evolution` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Prueba](#prueba) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Smoke Live DeepSeek | ✅ **100/100** · [Prueba](#prueba) |
-| CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready · [Inicio rápido](#inicio-rápido) |
+| CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Listo ·  [Inicio rápido](#inicio-rápido) |
 | Adapters JobBench / LAB / WorkBuddy | ✅ Wired · [Benchmarks](#benchmarks) |
 | Live Execute vía OpenCode / Codex | ⏳ Necesita checkouts + credenciales · [SETUP](docs/SETUP.md) |
-| CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |
+| CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Listo ·  [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
-| Cite this repository (`CITATION.cff`) | ✅ Ready · [Cita](#cita) |
+| Cite this repository (`CITATION.cff`) | ✅ Listo ·  [Cita](#cita) |
 | READMEs multilingües | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
 | Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | Mermaid de arquitectura (×4) | ✅ PPC · modes · packages · c1–c8 · [Arquitectura](#arquitectura) |

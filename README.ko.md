@@ -268,17 +268,17 @@ make self-evolution
 
 | 영역 · [실증](#실증) | 상태 |
 |------|------|
-| 오프라인 demo + Propose–Probe–Compose | ✅ Ready · [실증](#실증) |
-| Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready · [레이아웃](#레이아웃) |
+| 오프라인 demo + Propose–Probe–Compose | ✅ 준비됨 ·  [실증](#실증) |
+| Tree · ledger · recursion · selection · schedule · library · judge | ✅ 준비됨 ·  [레이아웃](#레이아웃) |
 | Resume / selection failure / rejudge-merge | ✅ Tested · [API contract](docs/API_CONTRACT.md#resume) |
 | 자기 진화 평가(`make self-evolution` · `TestSelfEvolution*`) | ✅ 오프라인 **+100 pt** · [실증](#실증) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Live DeepSeek 수리 스모크 | ✅ **100/100** · [실증](#실증) |
-| CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready · [빠른 시작](#빠른-시작) |
+| CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 준비됨 ·  [빠른 시작](#빠른-시작) |
 | JobBench / LAB / WorkBuddy 어댑터 | ✅ Wired · [벤치마크](#벤치마크) |
 | OpenCode / Codex Live Execute | ⏳ checkout + 자격 증명 필요 · [SETUP](docs/SETUP.md) |
-| Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |
+| Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ 준비됨 ·  [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
-| Cite this repository (`CITATION.cff`) | ✅ Ready · [인용](#인용) |
+| Cite this repository (`CITATION.cff`) | ✅ 준비됨 ·  [인용](#인용) |
 | 다국어 README | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
 | Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | 아키텍처 Mermaid (×4) | ✅ PPC · modes · packages · c1–c8 · [아키텍처](#아키텍처) |

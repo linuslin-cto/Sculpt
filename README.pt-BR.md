@@ -269,17 +269,17 @@ Porta local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline 
 
 | Área · [Prova](#prova) | Estado |
 |------|--------|
-| Demo offline + Propose–Probe–Compose | ✅ Ready · [Prova](#prova) |
-| Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready · [Layout](#layout) |
+| Demo offline + Propose–Probe–Compose | ✅ Pronto ·  [Prova](#prova) |
+| Tree · ledger · recursion · selection · schedule · library · judge | ✅ Pronto ·  [Layout](#layout) |
 | Resume / selection failure / rejudge-merge | ✅ Tested · [API contract](docs/API_CONTRACT.md#resume) |
 | Eval de autoevolução (make self-evolution · TestSelfEvolution*) | ✅ Offline **+100 pt** · [Prova](#prova) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Smoke Live DeepSeek | ✅ **100/100** · [Prova](#prova) |
-| CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready · [Início rápido](#início-rápido) |
+| CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Pronto ·  [Início rápido](#início-rápido) |
 | Adapters JobBench / LAB / WorkBuddy | ✅ Wired · [Benchmarks](#benchmarks) |
 | Live Execute via OpenCode / Codex | ⏳ Precisa de checkouts + credenciais · [SETUP](docs/SETUP.md) |
-| CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |
+| CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Pronto ·  [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
-| Cite this repository (`CITATION.cff`) | ✅ Ready · [Citação](#citação) |
+| Cite this repository (`CITATION.cff`) | ✅ Pronto ·  [Citação](#citação) |
 | READMEs multilíngues | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
 | Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | Mermaid de arquitetura (×4) | ✅ PPC · modes · packages · c1–c8 · [Arquitetura](#arquitetura) |
@@ -317,7 +317,7 @@ Veja [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolutio
 
 ## Início rápido
 
-Caminho zero-key: [Prova](#prova) · [Offline primeiro](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · live: [SETUP](docs/SETUP.md).
+Caminho sem chaves:  [Prova](#prova) · [Offline primeiro](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · live: [SETUP](docs/SETUP.md).
 
 ```bash
 # Propose–Probe–Compose determinístico (sem credenciais)

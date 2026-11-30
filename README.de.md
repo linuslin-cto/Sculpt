@@ -220,7 +220,7 @@ Umgesetzt unter `core/tree` — siehe [Layout](#layout) · Methodenfläche c1–
 
 ## Inhalt
 
-Docs-Hub: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline-zuerst](SUPPORT.md#offline-first).
+Dokumentation:   [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline-zuerst](SUPPORT.md#offline-first).
 
 - [Warum nicht nur Fine-Tuning?](#warum-nicht-nur-fine-tuning)
 - [Warum Sculpt](#warum-sculpt)
@@ -269,17 +269,17 @@ Lokales Gate: `make ci-local` · [scripts/README](scripts/README.md) · [Offline
 
 | Bereich · [Nachweis](#nachweis) | Zustand |
 |---------|---------|
-| Offline-Demo + Propose–Probe–Compose | ✅ Ready · [Nachweis](#nachweis) |
-| Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready · [Layout](#layout) |
+| Offline-Demo + Propose–Probe–Compose | ✅ Bereit ·  [Nachweis](#nachweis) |
+| Tree · ledger · recursion · selection · schedule · library · judge | ✅ Bereit ·  [Layout](#layout) |
 | Resume / selection failure / rejudge-merge | ✅ Tested · [API contract](docs/API_CONTRACT.md#resume) |
 | Selbst-Evolution-Eval (`make self-evolution` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Nachweis](#nachweis) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Live-DeepSeek-Repair-Smoke | ✅ **100/100** · [Nachweis](#nachweis) |
-| CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready · [Schnellstart](#schnellstart) |
+| CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Bereit ·  [Schnellstart](#schnellstart) |
 | JobBench- / LAB- / WorkBuddy-Adapter | ✅ Wired · [Benchmarks](#benchmarks) |
 | Live Execute via OpenCode / Codex | ⏳ Braucht Checkouts + Credentials · [SETUP](docs/SETUP.md) |
-| Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |
+| Local CI (`make ci-local` · `scripts/ci-local.*`) | ✅ Bereit ·  [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
-| Cite this repository (`CITATION.cff`) | ✅ Ready · [Zitation](#zitation) |
+| Cite this repository (`CITATION.cff`) | ✅ Bereit ·  [Zitation](#zitation) |
 | Mehrsprachige READMEs | ✅ 8 Locales ([i18n](docs/i18n/README.md)) |
 | Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | Architektur-Mermaid (×4) | ✅ PPC · modes · packages · c1–c8 · [Architektur](#architektur) |
@@ -317,7 +317,7 @@ Siehe [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evoluti
 
 ## Schnellstart
 
-Null-Key-Pfad: [Nachweis](#nachweis) · [Offline-zuerst](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · live: [SETUP](docs/SETUP.md).
+Pfad ohne Keys:   [Nachweis](#nachweis) · [Offline-zuerst](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · live: [SETUP](docs/SETUP.md).
 
 ```bash
 # Deterministisches Propose–Probe–Compose (keine Credentials)
@@ -356,7 +356,7 @@ Jeder CLI unterstützt `--help` für Flags und Resume-Semantik · [SETUP](docs/S
 
 Komfort-Targets (GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [Local CI](scripts/README.md) · [Nachweis](#nachweis).
 
-Null-Key-Pfad: `make self-evolution` · [Nachweis](#nachweis) · [SUPPORT · Offline-zuerst](SUPPORT.md#offline-first) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Pfad ohne Keys:   `make self-evolution` · [Nachweis](#nachweis) · [SUPPORT · Offline-zuerst](SUPPORT.md#offline-first) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 ## Benchmarks
 
@@ -407,7 +407,7 @@ Diagramm + FAQ: [Architektur · Modi](#parallel-exploriert--sequenziell-vertieft
 | `SCULPT_JUDGE_MODEL` | Live-Judge-Modell-ID · [SETUP](docs/SETUP.md) |
 | `SCULPT_RUNS_DIR` | Überschreibt Runs-Root · [API contract](docs/API_CONTRACT.md#env) |
 
-Volle Liste + Provider-Keys: [docs/SETUP.md](docs/SETUP.md) · Vorlage [`.env.example`](.env.example). Live-Keys erst nach `make self-evolution` · [Offline-zuerst](SUPPORT.md#offline-first).
+Volle Liste + Provider-Keys: [docs/SETUP.md](docs/SETUP.md) · Vorlage [`.env.example`](.env.example). Live-Schlüssel erst nach   `make self-evolution` · [Offline-zuerst](SUPPORT.md#offline-first).
 
 Denselben Befehl wiederholen zum **Fortsetzen** ([API contract](docs/API_CONTRACT.md#resume)). Bei Modell- oder Task-Änderungen neue Ausgabe-Root nutzen · [Env](docs/API_CONTRACT.md#env).
 

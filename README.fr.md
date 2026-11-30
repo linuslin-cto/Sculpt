@@ -269,17 +269,17 @@ Porte locale : `make ci-local` · [scripts/README](scripts/README.md) · [Offlin
 
 | Domaine · [Preuve](#preuve) | État |
 |---------|------|
-| Demo offline + Propose–Probe–Compose | ✅ Ready · [Preuve](#preuve) |
-| Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready · [Layout](#layout) |
+| Demo offline + Propose–Probe–Compose | ✅ Prêt ·  [Preuve](#preuve) |
+| Tree · ledger · recursion · selection · schedule · library · judge | ✅ Prêt ·  [Layout](#layout) |
 | Resume / selection failure / rejudge-merge | ✅ Tested · [API contract](docs/API_CONTRACT.md#resume) |
 | Eval d'auto-évolution (`make self-evolution` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Preuve](#preuve) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Smoke Live DeepSeek | ✅ **100/100** · [Preuve](#preuve) |
-| CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready · [Démarrage rapide](#démarrage-rapide) |
+| CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Prêt ·  [Démarrage rapide](#démarrage-rapide) |
 | Adapters JobBench / LAB / WorkBuddy | ✅ Wired · [Benchmarks](#benchmarks) |
 | Live Execute via OpenCode / Codex | ⏳ Checkouts + credentials requis · [SETUP](docs/SETUP.md) |
-| CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Ready · [scripts](scripts/README.md) |
+| CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Prêt ·  [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
-| Cite this repository (`CITATION.cff`) | ✅ Ready · [Citation](#citation) |
+| Cite this repository (`CITATION.cff`) | ✅ Prêt ·  [Citation](#citation) |
 | READMEs multilingues | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
 | Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | Mermaid d'architecture (×4) | ✅ PPC · modes · packages · c1–c8 · [Architecture](#architecture) |
