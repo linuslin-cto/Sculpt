@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- locale `--modes` Flag/namespaces blurbs (zh/ja/ko/es/pt/de/fr)
 - locale Parallel FAQ link text (ja/ko/es/pt/de/fr) · modes label · de map→Karte
 - locale method-map / map / method-notes labels · papers Discoverability Issues/Dependabot
 - locale Citation/fine-tune labels · dependabot/issue reading-order · ROADMAP RO checkbox

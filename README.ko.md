@@ -166,7 +166,7 @@ flowchart TB
   end
 ```
 
-Flag `--modes` · 네임스페이스 `agg` / `seq` · [FAQ · 병렬 vs 순차](docs/FAQ.md#parallel-vs-sequential) · [API 계약](docs/API_CONTRACT.md).
+플래그 `--modes` · 네임스페이스 `agg` / `seq` · [FAQ · 병렬 vs 순차](docs/FAQ.md#parallel-vs-sequential) · [API 계약](docs/API_CONTRACT.md).
 
 ### 패키지 맵
 

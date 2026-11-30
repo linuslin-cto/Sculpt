@@ -167,7 +167,7 @@ flowchart TB
   end
 ```
 
-Flag `--modes` · namespaces `agg` / `seq` · [FAQ · parallèle vs séquentiel](docs/FAQ.md#parallel-vs-sequential) · [Contrat API](docs/API_CONTRACT.md).
+Option `--modes` · espaces de noms `agg` / `seq` · [FAQ · parallèle vs séquentiel](docs/FAQ.md#parallel-vs-sequential) · [Contrat API](docs/API_CONTRACT.md).
 
 ### Carte des packages
 
@@ -377,7 +377,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | Flag · [SETUP](docs/SETUP.md) | Signification |
 |------|---------------|
 | `--k K` | Budget de récursion (`R=4k` rollouts, `P=3k` sessions improver) · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
-| `--modes parallel,sequential` | Namespaces `agg` / `seq` · [Architecture](#architecture) |
+| `--modes parallel,sequential` | Espaces de noms `agg` / `seq` · [Architecture](#architecture) |
 | `--substrate oc \| cx` | OpenCode ou Codex · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | Restreindre les domaines · [Architecture](#architecture) |
 | `--max-tasks N` | Plafond par domaine · [Architecture](#architecture) |
