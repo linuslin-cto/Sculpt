@@ -27,7 +27,7 @@ body:
     id: alternatives
     attributes:
       label: Alternatives considered
-      description: Workarounds, other tools, or scope you intentionally left out.
+      description: Workarounds, other tools, or scope you intentionally left out. Prefer Offline first (`make self-evolution` · `make check`) when the ask is demo/eval.
   - type: dropdown
     id: area
     attributes:

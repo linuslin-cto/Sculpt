@@ -11,12 +11,10 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
-- FAQ Actions make check tip; bug_report Offline repro placeholder
-- Layout CITATION.cff Offline tip (×8); PR Notes/MAINTAINERS Offline make check
-- CONTRIBUTING Workflow/docs/Issues Offline tips; SECURITY Supported versions Offline
-- .env.example live-keys after Offline; RELEASING Notes Offline gate
-- CLI Usage Offline banners (check/judge/report/demo) · glossary · Makefile/SUPPORT Offline tips
-- Locale/Status/Proof/flags Offline make check mesh (×8) · i18n add-language Offline beat
+- FAQ Actions Offline gate + bug_report repro; feature Alternatives Offline tip
+- .gitignore / ROADMAP CI Offline make check siblings
+- Layout CITATION · PR/MAINTAINERS · CONTRIBUTING/SECURITY · .env/RELEASING Offline mesh
+- CLI Usage Offline banners · Makefile/SUPPORT · locale Status/Proof/flags make check mesh (×8)
 - Prior Offline first / make check / locale discoverability pass (condensed; see git history since v0.1.0)
 
 
