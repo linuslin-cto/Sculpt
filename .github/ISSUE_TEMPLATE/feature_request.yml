@@ -8,7 +8,7 @@ body:
       value: |
         Describe the user problem first. Keep the surface small — prefer adapters
         and docs over new top-level packages when possible.
-        Offline-first path for demos: `make self-evolution` · [SUPPORT · Offline first](https://github.com/linuslin-cto/Sculpt/blob/main/SUPPORT.md#offline-first) · method [papers](https://github.com/linuslin-cto/Sculpt/blob/main/docs/papers/README.md#sculpt--harness²) · Mermaid ×4 stays in sync across README locales.
+        Offline-first path for demos: `make self-evolution` · [SUPPORT · Offline first](https://github.com/linuslin-cto/Sculpt/blob/main/SUPPORT.md#offline-first) · method [papers](https://github.com/linuslin-cto/Sculpt/blob/main/docs/papers/README.md#sculpt--harness²) · [reading order](https://github.com/linuslin-cto/Sculpt/blob/main/docs/papers/README.md#suggested-reading-order) · Mermaid ×4 stays in sync across README locales.
   - type: textarea
     id: problem
     attributes:

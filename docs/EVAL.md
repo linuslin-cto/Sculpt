@@ -2,7 +2,7 @@
 
 [English](EVAL.md) · [简体中文](EVAL.zh-CN.md)
 
-Judge → report → Δ. Offline contract: `make self-evolution` (+100 pt) · [Proof](../README.md#proof) · [FAQ](FAQ.md) · [papers](papers/README.md).
+Judge → report → Δ. Offline contract: `make self-evolution` (+100 pt) · [Proof](../README.md#proof) · [FAQ](FAQ.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order).
 
 Sculpt follows the upstream experiment pipeline:
 

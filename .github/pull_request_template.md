@@ -1,4 +1,4 @@
-﻿Before opening: Offline `make self-evolution` · gate `make ci-local` · guide [CONTRIBUTING.md](../CONTRIBUTING.md) · method [papers](../docs/papers/README.md#sculpt--harness²).
+﻿Before opening: Offline `make self-evolution` · gate `make ci-local` · guide [CONTRIBUTING.md](../CONTRIBUTING.md) · method [papers](../docs/papers/README.md#sculpt--harness²) · [reading order](../docs/papers/README.md#suggested-reading-order).
 
 ## Summary
 
