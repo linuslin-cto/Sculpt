@@ -13,7 +13,7 @@ Primary contact for reviews and releases. Issues vs security: [SUPPORT.md](SUPPO
 - Conduct: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
 
 Pull requests are welcome. Prefer focused changes and the local CI gate
-(`make ci-local` / `scripts/ci-local.sh` / `scripts/ci-local.ps1`; see `make help`).
+(`make ci-local` / `scripts/ci-local.sh` / `scripts/ci-local.ps1` — includes sculpt-check; see `make help`).
 First-hour path: `make self-evolution` · `make check` · [SUPPORT · Offline first](SUPPORT.md#offline-first) · CLI defaults `--bench demo` · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 Cutting a release: follow [docs/RELEASING.md](docs/RELEASING.md).

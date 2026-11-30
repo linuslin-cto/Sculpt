@@ -8,7 +8,7 @@ How to cut a Sculpt release after `v0.1.0`.
 
 1. **Local CI** — `make ci-local` (or `bash scripts/ci-local.sh` /
    `powershell -File scripts/ci-local.ps1`; see `make help`)
-   (includes Offline-first `TestSelfEvolution` / +100 pt; see [SUPPORT.md#offline-first](../SUPPORT.md#offline-first)).
+   (includes Offline-first `TestSelfEvolution` / +100 pt · `sculpt-check` demo; see [SUPPORT.md#offline-first](../SUPPORT.md#offline-first)).
 2. **Changelog** — move bullets from `[Unreleased]` into a new `[x.y.z] - YYYY-MM-DD` section in [CHANGELOG.md](../CHANGELOG.md); add compare links at the bottom.
 3. **Version metadata** — update `version` / `date-released` in [CITATION.cff](../CITATION.cff) if needed (Status “Cite this repository” stays Ready).
 4. **Badges / Status** — point release badge and Status “Tagged release” row at the new tag (README locales); keep Dependabot / Discussions / SECURITY / Mermaid ×4 / `ci-local` badge rows accurate.
