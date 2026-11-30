@@ -32,7 +32,7 @@ How the Go product surfaces the method (weights stay frozen):
 | Experience / library | `core/library` · [API · Library](../API_CONTRACT.md#library) |
 | Live benches (qualitative peaks) | JobBench · LAB · WorkBuddy · [EVAL](../EVAL.md) · not CI gates |
 | Offline proof / local CI | `make self-evolution` · `make ci-local` · [SUPPORT · Offline first](../../SUPPORT.md#offline-first) |
-| Discoverability | Architecture · Parallel/c1–c8 map · Layout · i18n · Why Offline · Install · Community · Contributing/License/Disclaimer (×8) · ja Mermaid 真値 · MAINTAINERS Offline first · FAQ parallel Offline note · [docs hub](../README.md) · FAQ [paper notes](../FAQ.md#where-are-the-method-paper-notes) · Issues/Dependabot tips · [reading order](#suggested-reading-order) |
+| Discoverability | Architecture · Parallel/c1–c8 map · Layout · i18n · Why Offline · Install · Community · Contributing/License/Disclaimer (×8) · FAQ.zh parallel Offline note · glossary Offline Ready hint · [docs hub](../README.md) · FAQ [paper notes](../FAQ.md#where-are-the-method-paper-notes) · Issues/Dependabot tips · [reading order](#suggested-reading-order) |
 
 PDFs under this folder are convenience copies; prefer arXiv for the authoritative text.
 Upstream method code is **not** redistributed as Sculpt’s product surface · [NOTICE](../../NOTICE).
