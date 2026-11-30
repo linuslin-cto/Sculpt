@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- EN Proof/Layout/Benchmarks/Why Task + peaks → FAQ dry-run/Offline tips
 - Quick start ja/ko/pt-BR + API.zh dry-run/seed tips
 - Quick start zero-key lines → FAQ dry-run/seed (EN/zh + de/fr/es)
 - FAQ ×8 mesh + `--dry-run`/`--seed` deepen/cross-links across README sections, EVAL/papers, License/Disclaimer, core packages (condensed; see git history since v0.1.0)

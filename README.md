@@ -77,12 +77,12 @@ typed seams, fast tests, resume-safe CLIs, and a measurable base → refined **�
 
 | Level · [Architecture](#architecture) | What happens |
 |-------|----------------|
-| **Task** | Contrastive **Propose → Probe → Compose** on the *same* task — **no ground-truth feedback** in the improver loop · Offline first: `make check` · [Architecture](#architecture) · [Blind selection](docs/API_CONTRACT.md#blind-selection) |
+| **Task** | Contrastive **Propose → Probe → Compose** on the *same* task — **no ground-truth feedback** in the improver loop · Offline first: `make check` · [Architecture](#architecture) · [Blind selection](docs/API_CONTRACT.md#blind-selection)  · [FAQ](docs/FAQ.md) |
 | **Harnessing** | Persist adopted harness + evidence-backed lessons in a per-domain **library** that guides the next task · Offline first: `make check` · [Library](docs/API_CONTRACT.md#library) |
 
 ### Headline results
 
-Peaks & Δ: [Proof](#proof) · Offline first: `make self-evolution` · `make check` · scoring contract: [EVAL](docs/EVAL.md).
+Peaks & Δ: [Proof](#proof) · Offline first: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md) · scoring contract: [EVAL](docs/EVAL.md).
 
 | Signal | Value |
 |--------|-------|
@@ -241,7 +241,7 @@ Docs hub: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [FAQ.de](doc
 
 ## Proof
 
-Reproduce offline: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · tables: [Benchmarks](#benchmarks).
+Reproduce offline: `make self-evolution` · `make check` · [FAQ dry-run/seed](docs/FAQ.md#what-is---dry-run-----seed) · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · tables: [Benchmarks](#benchmarks).
 
 Same evaluation shape as the research demo · [Proof](#proof) · [EVAL](docs/EVAL.md):
 
@@ -358,7 +358,7 @@ Zero-key path: `make self-evolution` · `make check` · [Proof](#proof) · [SUPP
 
 ## Benchmarks
 
-Scoring + Δ: [EVAL](docs/EVAL.md) · Offline first: `make self-evolution` · `make check` · live setup: [SETUP](docs/SETUP.md) · peaks: [Proof](#proof) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Scoring + Δ: [EVAL](docs/EVAL.md) · Offline first: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md) · live setup: [SETUP](docs/SETUP.md) · peaks: [Proof](#proof) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Focus |
 |-----------|-------|--------|
@@ -411,7 +411,7 @@ Repeat the same command to **resume** ([API contract](docs/API_CONTRACT.md#resum
 
 ## Layout
 
-Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tree: [Package map](#package-map) · Offline first: `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tree: [Package map](#package-map) · Offline first: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | Path · [Architecture](#architecture) | Role |
 |------|------|
