@@ -84,9 +84,9 @@ func main() {
     sculpt-demo --output runs/demo --k 2
     # or: make demo · make self-evolution · make check
 
-  Readiness (Offline first · make check):
+  Readiness (Offline first · make check · docs/FAQ.md):
     sculpt-check --bench demo --output runs/check-demo
-    # or: make check · make self-evolution`)
+    # or: make check · make self-evolution · make help`)
 		os.Exit(2)
 	}
 
