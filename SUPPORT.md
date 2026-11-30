@@ -1,6 +1,6 @@
 # Support
 
-Issues vs Discussions · Offline first · private security. Docs hub: [docs/README.md](docs/README.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Issues vs Discussions · Offline first (`make self-evolution` · `make check`) · private security. Docs hub: [docs/README.md](docs/README.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ## Where to get help
 

@@ -37,4 +37,4 @@ Near-term priorities for Sculpt (not a commitment schedule).
 - [ ] Broader live-bench smoke docs (credentials scrubbed) · keep Offline first: `make self-evolution` · `make check`
 - [ ] More adapter examples beyond jb / lab / wb · benches: [EVAL](EVAL.md) · map: [papers](papers/README.md#sculpt--harness²)
 
-Contributions welcome via [CONTRIBUTING.md](../CONTRIBUTING.md) and [SUPPORT.md](../SUPPORT.md) · method: [reading order](papers/README.md#suggested-reading-order).
+Contributions welcome via [CONTRIBUTING.md](../CONTRIBUTING.md) and [SUPPORT.md](../SUPPORT.md) · Offline first: `make self-evolution` · `make check` · method: [reading order](papers/README.md#suggested-reading-order).

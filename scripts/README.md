@@ -24,7 +24,7 @@ make ci-local
 # also: make help
 ```
 
-Exit `0` only when all gates pass; non-zero on gofmt drift, vet/test failures, or a broken self-evolution contract.
+Exit `0` only when all gates pass; non-zero on gofmt drift, vet/test failures, a broken self-evolution contract, or sculpt-check failures.
 
 Self-evolution gate proves the offline **+100 pt** contract — see [SUPPORT · Offline first](../SUPPORT.md#offline-first) · [README Proof](../README.md#proof). CLIs default to `--bench demo` (Offline first).
 Also: `make help` · `make self-evolution` · `make check` · `make ci-local`.
