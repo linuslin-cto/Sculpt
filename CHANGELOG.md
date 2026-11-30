@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- RELEASING Offline-first · EN Improver gloss · ko Mermaid 참값 · gitignore runs note
 - locale Improver glosses · zh improver session · glossary.zh 实证节拍
 - go.mod Offline first · de Bewerter gloss · SUPPORT docs hub label
 - ci-local reading-order header · .env.example EVAL link

@@ -130,7 +130,7 @@ flowchart LR
     H0["베이스 하네스 H₀"] --> EXE["실행기 A"]
     EXE --> E0["참조 실행 e⁰"]
     E0 --> PROP["Propose<br/>불변 + 도메인 편집"]
-    PROP --> PROBE["Probe<br/>동일 과제 · GT 없음"]
+    PROP --> PROBE["Probe<br/>동일 과제 · 참값 없음"]
     PROBE --> COMP["Compose<br/>행동 대비"]
     COMP --> Hstar["채택 하네스 H*"]
   end
@@ -145,7 +145,7 @@ flowchart LR
   Hstar --> OUT["산출물 + summary.json"]
 ```
 
-예산은 `--k`에 비례: **R=4k** rollouts · **P=3k** improver 세션 ([API 계약](docs/API_CONTRACT.md)) · 오프라인 검증: `make self-evolution` · [실증](#실증).
+예산은 `--k`에 비례: **R=4k** rollouts · **P=3k** improver 세션 ([API 계약](docs/API_CONTRACT.md)) · 오프라인 우선:  `make self-evolution` · [실증](#실증).
 
 ### 병렬은 넓게 · 순차는 깊게
 
