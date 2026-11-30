@@ -315,7 +315,7 @@ See [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution
 
 ## Quick start
 
-Zero-key path: `make self-evolution` · `make check` · [Proof](#proof) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · live: [SETUP](docs/SETUP.md).
+Zero-key path: `make self-evolution` · `make check` · [Proof](#proof) · [Offline first](SUPPORT.md#offline-first) · [FAQ dry-run/seed](docs/FAQ.md#what-is---dry-run-----seed) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · live: [SETUP](docs/SETUP.md).
 
 ```bash
 # Deterministic Propose–Probe–Compose (Offline first; defaults --bench demo)

@@ -11,13 +11,9 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
-- Locale Citation → FAQ; EVAL.zh dry-run/seed tip
-- Papers reading-order Offline proof → FAQ dry-run/seed; EVAL contract tip
-- License/Disclaimer Offline+FAQ tips ×8; CITATION faq keyword; FAQ.fr démo
-- FAQ mesh: stubs ×8 · dry-run/seed · README i18n/Related/Community · docs hub · core/bench package tips (condensed; see git history)
-- CLI Offline flag help · SETUP substrate rows · FAQ Actions Offline prose · issue templates · Makefile Offline target comments
-- Layout CITATION · PR/MAINTAINERS · CONTRIBUTING/SECURITY · .env/RELEASING · locale make check mesh (×8)
-- Prior Offline first / make check / locale discoverability pass (condensed; see git history since v0.1.0)
+- Quick start zero-key lines → FAQ dry-run/seed (EN/zh + de/fr/es)
+- FAQ ×8 mesh + `--dry-run`/`--seed` deepen/cross-links across README sections, EVAL/papers, License/Disclaimer, core packages (condensed; see git history since v0.1.0)
+- CLI Offline flag help · SETUP/issue templates · Makefile · Layout/PR/MAINTAINERS mesh (condensed)
 #### Community & security
 
 - SECURITY private advisories linked from templates / SUPPORT / CoC / MAINTAINERS / CONTRIBUTING / FAQ / Community / hero

@@ -321,7 +321,7 @@ Siehe [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.de.md) · [FAQ EN](docs/F
 
 ## Schnellstart
 
-Pfad ohne Keys: `make self-evolution` · `make check` · [Nachweis](#nachweis) · [Offline-zuerst](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · live: [SETUP](docs/SETUP.md).
+Pfad ohne Keys: `make self-evolution` · `make check` · [Nachweis](#nachweis) · [Offline-zuerst](SUPPORT.md#offline-first) · [FAQ dry-run/seed](docs/FAQ.de.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · live: [SETUP](docs/SETUP.md).
 
 ```bash
 # Deterministisches Propose–Probe–Compose (Offline-zuerst; Standard --bench demo)
