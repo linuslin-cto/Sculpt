@@ -28,7 +28,7 @@ func main() {
 	substrate := flag.String("substrate", "oc", "oc | cx")
 	output := flag.String("output", "runs", "workspace used when constructing the adapter (Offline first · make check: runs/)")
 	kRaw := flag.String("k", "1", "comma list of scales, e.g. 1,2")
-	seedFlag := flag.Int("seed", 0, "stream-order seed; omit for seedless namespace")
+	seedFlag := flag.Int("seed", 0, "stream-order seed; omit for seedless namespace (docs/FAQ.md)")
 	modesRaw := flag.String("modes", "parallel,sequential", "comma list: parallel | sequential")
 	modeAlias := flag.String("mode", "", "alias for --modes")
 	flag.Usage = func() {

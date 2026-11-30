@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- CLI Usage/seed tips → FAQ (demo/check/judge/report); CITATION/`.gitignore` FAQ tips
 - Glossary dry-run/seed; SUPPORT/EVAL.zh/API.zh/RELEASING/dependabot/sculpt flags FAQ tips
 - README/CLI `--dry-run` → FAQ; PR/CONTRIBUTING/API/`.env`/feature tips
 - Cross-link FAQ `--dry-run`/`--seed` from EVAL/SETUP/papers/scripts/bug template

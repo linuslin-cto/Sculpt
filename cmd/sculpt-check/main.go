@@ -22,7 +22,7 @@ func main() {
 	output := flag.String("output", "runs/check", "workspace for demo / jb store root")
 	live := flag.Bool("live", false, "also check OpenCode/Codex binaries")
 	flag.Usage = func() {
-		fmt.Fprintf(os.Stderr, `Offline first readiness (no API keys for --bench demo):
+		fmt.Fprintf(os.Stderr, `Offline first readiness (no API keys for --bench demo; docs/FAQ.md):
   sculpt-check --bench demo --output runs/check-demo
   # or: make check · make self-evolution
 

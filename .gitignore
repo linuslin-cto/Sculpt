@@ -15,7 +15,7 @@ vendor/
 __pycache__/
 *.py[cod]
 
-# Local run outputs (Offline first: make self-evolution · make check write under runs/)
+# Local run outputs (Offline first: make self-evolution · make check write under runs/; docs/FAQ.md)
 /runs/
 
 # Optional local upstream checkouts (not part of the Go module)

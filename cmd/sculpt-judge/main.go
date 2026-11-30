@@ -24,7 +24,7 @@ func main() {
 	substrate := flag.String("substrate", "oc", "oc | cx")
 	output := flag.String("output", "runs", "workspace used when constructing the adapter (Offline first · make check: runs/)")
 	k := flag.Int("k", 1, "scale of the sweep namespace")
-	seedFlag := flag.Int("seed", 0, "stream-order seed; omit for seedless namespace")
+	seedFlag := flag.Int("seed", 0, "stream-order seed; omit for seedless namespace (docs/FAQ.md)")
 	modesRaw := flag.String("modes", "parallel,sequential", "comma list: parallel | sequential")
 	modeAlias := flag.String("mode", "", "alias for --modes")
 	bases := flag.Bool("bases", false, "score reference executions into base_judged.json")

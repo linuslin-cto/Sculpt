@@ -7,7 +7,7 @@ title: "Sculpt: Recursive Agent Harnessing in Go"
 abstract: >-
   A Go framework for recursive agent harnessing — improve the system around a
   model (Propose–Probe–Compose), then remember what worked in a domain library,
-  without touching model weights. Offline first proof: make self-evolution · make check (+100 pt, no API keys).
+  without touching model weights. Offline first proof: make self-evolution · make check (+100 pt, no API keys). First-hour FAQ: docs/FAQ.md.
 authors:
   - family-names: Lin
     given-names: Linus

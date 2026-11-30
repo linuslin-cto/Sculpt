@@ -18,9 +18,9 @@ func main() {
 	output := flag.String("output", "runs/demo", "demo output root (Offline first local adapter · make check)")
 	k := flag.Int("k", 2, "task-level recursion budget")
 	mode := flag.String("mode", "both", "parallel | sequential | both")
-	seedFlag := flag.Int("seed", 0, "stream-order / namespace seed; omit for seedless namespaces")
+	seedFlag := flag.Int("seed", 0, "stream-order / namespace seed; omit for seedless namespaces (docs/FAQ.md)")
 	flag.Usage = func() {
-		fmt.Fprintf(os.Stderr, `Offline first Propose–Probe–Compose demo (no API keys):
+		fmt.Fprintf(os.Stderr, `Offline first Propose–Probe–Compose demo (no API keys; docs/FAQ.md dry-run/seed):
   sculpt-demo --output runs/demo --k 1 --seed 7
   # or: make demo · make self-evolution · make check
 
