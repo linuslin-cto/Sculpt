@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
+- papers reading-order Offline proof + scripts README · `make help`.
 - `make help` discoverability: FAQ ×8 ask-for-help · CLI Usages · API_CONTRACT/READMEs Offline rows · CoC/MAINTAINERS/SECURITY/CITATION/papers.
 
 ### Added
