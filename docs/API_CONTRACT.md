@@ -25,7 +25,7 @@ Each mode runs with `R = 4k` rollouts and `P = 3k` improver sessions per task (i
 
 ## Adoption
 
-Chosen harnesses are materialised under `harnesses/<label>/` and recorded in `reflection/*/adoption.json` (invariant 3). Offline adoption is exercised by `make self-evolution` — see [EVAL](EVAL.md#offline-demo-contract).
+Chosen harnesses are materialised under `harnesses/<label>/` and recorded in `reflection/*/adoption.json` (invariant 3). Offline adoption is exercised by `make self-evolution` · `make check` — see [EVAL](EVAL.md#offline-demo-contract).
 
 ## Blind selection
 

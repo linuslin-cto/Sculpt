@@ -189,7 +189,7 @@ flowchart TB
   DEMO --> LED
 ```
 
-[レイアウト](#レイアウト) · モジュール [`go.mod`](go.mod) · オフライン優先 `demo` → SCH · PROP · LED · [実証](#実証)。
+[レイアウト](#レイアウト) · モジュール [`go.mod`](go.mod) · オフライン優先 `demo`（`make self-evolution` · `make check`）→ SCH · PROP · LED · [実証](#実証)。
 
 ### 8 つの編集可能コンポーネント
 

@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Package-map captions Offline make check (×8) · MAINTAINERS/API Adoption
 - ROADMAP/SUPPORT headers Offline make check · scripts exit notes sculpt-check
 - Layout cmd/sculpt* Offline make check (×8) · demo scored/round test notes
 - FAQ summarize/live/cite Offline make check (EN/zh)

@@ -1,6 +1,6 @@
 # Maintainers
 
-Primary contact for reviews and releases. Issues vs security: [SUPPORT.md](SUPPORT.md) · [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Primary contact for reviews and releases. Offline first: `make self-evolution` · `make check`. Issues vs security: [SUPPORT.md](SUPPORT.md) · [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | GitHub | Role |
 |--------|------|

@@ -190,7 +190,7 @@ flowchart TB
   DEMO --> LED
 ```
 
-Siehe [Struktur](#struktur) · Modul [`go.mod`](go.mod) · Offline-zuerst `demo` → SCH · PROP · LED · [Nachweis](#nachweis).
+Siehe [Struktur](#struktur) · Modul [`go.mod`](go.mod) · Offline-zuerst `demo` (`make self-evolution` · `make check`) → SCH · PROP · LED · [Nachweis](#nachweis).
 
 ### Acht editierbare Komponenten
 
