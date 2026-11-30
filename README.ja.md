@@ -221,7 +221,7 @@ flowchart LR
 
 ## 目次
 
-ドキュメント入口: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [オフライン優先](SUPPORT.md#offline-first)。
+ドキュメント入口: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [オフライン優先](SUPPORT.md#offline-first) · `make self-evolution` · `make check`。
 
 - [なぜファインチューンだけではないのか？](#なぜファインチューンだけではないのか)
 - [なぜ Sculpt か](#なぜ-sculpt-か)

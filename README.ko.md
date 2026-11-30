@@ -221,7 +221,7 @@ flowchart LR
 
 ## 목차
 
-문서 허브: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [오프라인 우선](SUPPORT.md#offline-first).
+문서 허브: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [오프라인 우선](SUPPORT.md#offline-first) · `make self-evolution` · `make check`.
 
 - [왜 파인튜닝만 하지 않나?](#왜-파인튜닝만-하지-않나)
 - [왜 Sculpt인가](#왜-sculpt인가)

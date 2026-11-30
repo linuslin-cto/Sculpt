@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Contents Offline make check intros (×7)
 - c1–c8 Mermaid captions + Contents Offline make check (×8)
 - Parallel Mermaid captions Offline make check (×8); CHANGELOG header Offline tip
 - Proof/hero/install/E2E Offline make check mesh (×8) · docs hub/SETUP cleanup

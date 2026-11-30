@@ -222,7 +222,7 @@ Implementado em `core/tree` — veja [Estrutura](#estrutura) · Offline primeiro
 
 ## Conteúdo
 
-Hub de docs: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline primeiro](SUPPORT.md#offline-first).
+Hub de docs: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline primeiro](SUPPORT.md#offline-first) · `make self-evolution` · `make check`.
 
 - [Por que não só fine-tuning?](#por-que-não-só-fine-tuning)
 - [Por que Sculpt](#por-que-sculpt)
