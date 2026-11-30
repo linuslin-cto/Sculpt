@@ -351,10 +351,10 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 | Befehl · [SETUP](docs/SETUP.md) | Rolle |
 |--------|-------|
 | `sculpt-demo` | Offline Propose–Probe–Compose · [Nachweis](#nachweis) |
-| `sculpt` | Bench- / Live-Runner · [SETUP](docs/SETUP.md) |
-| `sculpt-judge` | Refined + Bases bewerten · [EVAL](docs/EVAL.md) |
-| `sculpt-report` | Δ-Report ausgeben · [EVAL](docs/EVAL.md) |
-| `sculpt-check` | Preflight · [SETUP](docs/SETUP.md) |
+| `sculpt` | Bench- / Live-Runner · nach Offline: `make check` · [SETUP](docs/SETUP.md) |
+| `sculpt-judge` | Refined + Bases bewerten · Offline-zuerst: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) |
+| `sculpt-report` | Δ-Report ausgeben · Offline-zuerst: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) |
+| `sculpt-check` | Preflight · Offline-bereit: `make check` · [SETUP](docs/SETUP.md) |
 
 Jeder CLI unterstützt `--help` für Flags und Resume-Semantik · [SETUP](docs/SETUP.md) · [Resume](docs/API_CONTRACT.md#resume).
 
@@ -369,9 +369,9 @@ Bewertung + Δ: [EVAL](docs/EVAL.md) · Offline-zuerst: `make self-evolution` ·
 | Messreihe · [EVAL](docs/EVAL.md) | Alias | Fokus |
 |-----------|-------|-------|
 | Offline-Demo | `demo` | Deterministisches Ledger / PPC · `make self-evolution` · `make check` · [Nachweis](#nachweis) · [Offline-zuerst](SUPPORT.md#offline-first) |
-| JobBench | `jb` | Professionelle Arbeit · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
-| LAB | `lab` | Juristische Arbeit · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
-| WorkBuddy-Bench | `wb` | Office · web · code · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
+| JobBench | `jb` | Professionelle Arbeit · nach Offline: `make check` · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
+| LAB | `lab` | Juristische Arbeit · nach Offline: `make check` · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
+| WorkBuddy-Bench | `wb` | Office · web · code · nach Offline: `make check` · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
 
 ```bash
 go run ./cmd/sculpt --bench demo --k 1 --seed 7 --dry-run

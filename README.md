@@ -345,10 +345,10 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 | Command · [SETUP](docs/SETUP.md) | Role |
 |---------|------|
 | `sculpt-demo` | Offline Propose–Probe–Compose · [Proof](#proof) |
-| `sculpt` | Bench / live runner · [SETUP](docs/SETUP.md) |
-| `sculpt-judge` | Score refined + bases · [EVAL](docs/EVAL.md) |
-| `sculpt-report` | Emit Δ report · [EVAL](docs/EVAL.md) |
-| `sculpt-check` | Preflight · [SETUP](docs/SETUP.md) |
+| `sculpt` | Bench / live runner · after Offline: `make check` · [SETUP](docs/SETUP.md) |
+| `sculpt-judge` | Score refined + bases · Offline first: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) |
+| `sculpt-report` | Emit Δ report · Offline first: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) |
+| `sculpt-check` | Preflight · Offline readiness: `make check` · [SETUP](docs/SETUP.md) |
 
 Every CLI supports `--help` for flags and resume semantics · [SETUP](docs/SETUP.md) · [Resume](docs/API_CONTRACT.md#resume).
 
@@ -363,9 +363,9 @@ Scoring + Δ: [EVAL](docs/EVAL.md) · Offline first: `make self-evolution` · `m
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Focus |
 |-----------|-------|--------|
 | Offline demo | `demo` | Deterministic ledger / PPC · `make self-evolution` · `make check` · [Proof](#proof) · [Offline first](SUPPORT.md#offline-first) |
-| JobBench | `jb` | Professional work · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
-| LAB | `lab` | Legal work · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
-| WorkBuddy-Bench | `wb` | Office · web · code · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
+| JobBench | `jb` | Professional work · after Offline: `make check` · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
+| LAB | `lab` | Legal work · after Offline: `make check` · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
+| WorkBuddy-Bench | `wb` | Office · web · code · after Offline: `make check` · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
 
 ```bash
 go run ./cmd/sculpt --bench demo --k 1 --seed 7 --dry-run

@@ -350,10 +350,10 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 | コマンド · [SETUP](docs/SETUP.md) | 役割 |
 |----------|------|
 | `sculpt-demo` | オフライン Propose–Probe–Compose · [実証](#実証) |
-| `sculpt` | Bench / live runner · [SETUP](docs/SETUP.md) |
-| `sculpt-judge` | refined + bases の採点 · [EVAL](docs/EVAL.md) |
-| `sculpt-report` | Δ レポート出力 · [EVAL](docs/EVAL.md) |
-| `sculpt-check` | 事前チェック · [SETUP](docs/SETUP.md) |
+| `sculpt` | Bench / live runner · オフライン後: `make check` · [SETUP](docs/SETUP.md) |
+| `sculpt-judge` | refined + bases の採点 · オフライン優先: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) |
+| `sculpt-report` | Δ レポート出力 · オフライン優先: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) |
+| `sculpt-check` | 事前チェック · オフライン準備: `make check` · [SETUP](docs/SETUP.md) |
 
 各 CLI は `--help` でフラグと再開セマンティクスを確認できます · [SETUP](docs/SETUP.md) · [Resume](docs/API_CONTRACT.md#resume)。
 
@@ -368,9 +368,9 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 | ベンチマーク · [EVAL](docs/EVAL.md) | 別名 | 焦点 |
 |--------------|------|------|
 | オフライン demo | `demo` | 決定的 ledger / PPC · `make self-evolution` · `make check` · [実証](#実証) · [オフライン優先](SUPPORT.md#offline-first) |
-| JobBench | `jb` | 専門業務 · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
-| LAB | `lab` | 法律業務 · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
-| WorkBuddy-Bench | `wb` | Office · web · code · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
+| JobBench | `jb` | 専門業務 · オフライン後: `make check` · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
+| LAB | `lab` | 法律業務 · オフライン後: `make check` · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
+| WorkBuddy-Bench | `wb` | Office · web · code · オフライン後: `make check` · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
 
 ```bash
 go run ./cmd/sculpt --bench demo --k 1 --seed 7 --dry-run

@@ -351,10 +351,10 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 | Comando · [SETUP](docs/SETUP.md) | Rol |
 |---------|-----|
 | `sculpt-demo` | Propose–Probe–Compose offline · [Prueba](#prueba) |
-| `sculpt` | Runner de bench / live · [SETUP](docs/SETUP.md) |
-| `sculpt-judge` | Puntuar refined + bases · [EVAL](docs/EVAL.md) |
-| `sculpt-report` | Emitir informe Δ · [EVAL](docs/EVAL.md) |
-| `sculpt-check` | Preflight · [SETUP](docs/SETUP.md) |
+| `sculpt` | Runner de bench / live · tras Offline: `make check` · [SETUP](docs/SETUP.md) |
+| `sculpt-judge` | Puntuar refined + bases · Offline primero: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) |
+| `sculpt-report` | Emitir informe Δ · Offline primero: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) |
+| `sculpt-check` | Preflight · listo Offline: `make check` · [SETUP](docs/SETUP.md) |
 
 Cada CLI admite `--help` para flags y semántica de reanudación · [SETUP](docs/SETUP.md) · [Resume](docs/API_CONTRACT.md#resume).
 
@@ -369,9 +369,9 @@ Puntuación + Δ: [EVAL](docs/EVAL.md) · Offline primero: `make self-evolution`
 | Banco · [EVAL](docs/EVAL.md) | Alias | Enfoque |
 |-----------|-------|---------|
 | Demo offline | `demo` | Ledger / PPC determinista · `make self-evolution` · `make check` · [Prueba](#prueba) · [Offline primero](SUPPORT.md#offline-first) |
-| JobBench | `jb` | Trabajo profesional · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
-| LAB | `lab` | Trabajo legal · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
-| WorkBuddy-Bench | `wb` | Office · web · code · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
+| JobBench | `jb` | Trabajo profesional · tras Offline: `make check` · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
+| LAB | `lab` | Trabajo legal · tras offline: `make check` · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
+| WorkBuddy-Bench | `wb` | Office · web · code · tras Offline: `make check` · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
 
 ```bash
 go run ./cmd/sculpt --bench demo --k 1 --seed 7 --dry-run
