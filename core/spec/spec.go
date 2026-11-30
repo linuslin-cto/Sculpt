@@ -2,6 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package spec is the benchmark seam: BenchSpec, channels, and adapter contracts.
+// Demo adapter is Offline first (no live substrate required for self-evolution).
 package spec
 
 import (

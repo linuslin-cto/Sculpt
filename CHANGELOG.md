@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- tree/spec/eval Offline first godoc
 - library/judge Offline first godoc
 - ledger/selection Offline first godoc
 - demo package Offline first godoc
