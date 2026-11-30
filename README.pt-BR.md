@@ -111,11 +111,11 @@ Comparar: [fine-tuning](#por-que-não-só-fine-tuning) · prova: [Prova](#prova)
 
 | Capacidade · [Arquitetura](#arquitetura) | Por que importa |
 |------------|-----------------|
-| **Pesos congelados** | Todos os ganhos vêm do sistema *ao redor* do modelo · [fine-tuning](#por-que-não-só-fine-tuning) |
-| **Seleção cega** | O improver (melhorador) não vê o juiz — sem vazamento de verdade de base · `core/selection` · [Estrutura](#estrutura) · [seleção cega](docs/API_CONTRACT.md#blind-selection) |
-| **Nativo em Go** | Seams `BenchmarkAdapter`, CLIs mono-binário, testes em segundos · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Início rápido](#início-rápido) · [Estrutura](#estrutura) |
-| **Dois modos de recursão** | Paralelo (`agg`) explora · sequencial (`seq`) aprofunda · [Arquitetura](#paralelo-explora--sequencial-aprofunda) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
-| **Orçamentos explícitos** | `R=4k` rollouts · `P=3k` sessões do improver · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
+| **Pesos congelados** | Todos os ganhos vêm do sistema *ao redor* do modelo · Offline primeiro: `make check` · [fine-tuning](#por-que-não-só-fine-tuning) |
+| **Seleção cega** | O improver (melhorador) não vê o juiz — sem vazamento de verdade de base · `core/selection` · Offline primeiro: `make check` · [Estrutura](#estrutura) · [seleção cega](docs/API_CONTRACT.md#blind-selection) |
+| **Nativo em Go** | Seams `BenchmarkAdapter`, CLIs mono-binário, testes em segundos · Offline primeiro: `make check` · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Início rápido](#início-rápido) · [Estrutura](#estrutura) |
+| **Dois modos de recursão** | Paralelo (`agg`) explora · sequencial (`seq`) aprofunda · Offline primeiro: `make check` · [Arquitetura](#paralelo-explora--sequencial-aprofunda) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
+| **Orçamentos explícitos** | `R=4k` rollouts · `P=3k` sessões do improver · Offline primeiro: `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
 | **Pronto para benches** | JobBench · LAB · WorkBuddy-Bench · demo offline · [Bancos](#bancos) · [EVAL](docs/EVAL.md) · [Prova](#prova) |
 | **Offline primeiro** | Prova **+100 pt** sem API keys (`make self-evolution` · `make check`) · [Prova](#prova) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) |
 

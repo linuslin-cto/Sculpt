@@ -110,11 +110,11 @@
 
 | 能力 · [アーキテクチャ](#アーキテクチャ) | なぜ重要か |
 |------|------------|
-| **重みは凍結** | 改善はすべてモデル*周囲*から · [ファインチューン](#なぜファインチューンだけではないのか) |
-| **盲目選択** | Improver（改善器）は採点器を見ない — 真値リークなし · `core/selection` · [レイアウト](#レイアウト) · [ブラインド選択](docs/API_CONTRACT.md#blind-selection) |
-| **Go ネイティブ** | `BenchmarkAdapter` シーム、単一バイナリ CLI、秒単位のテスト · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [クイックスタート](#クイックスタート) · [レイアウト](#レイアウト) |
-| **2 つの再帰モード** | 並列（`agg`）は広く · 直列（`seq`）は深く · [アーキテクチャ](#並列は広く--直列は深く) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
-| **明示的予算** | `R=4k` rollouts · `P=3k` improver セッション · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
+| **重みは凍結** | 改善はすべてモデル*周囲*から · オフライン優先: `make check` · [ファインチューン](#なぜファインチューンだけではないのか) |
+| **盲目選択** | Improver（改善器）は採点器を見ない — 真値リークなし · `core/selection` · オフライン優先: `make check` · [レイアウト](#レイアウト) · [ブラインド選択](docs/API_CONTRACT.md#blind-selection) |
+| **Go ネイティブ** | `BenchmarkAdapter` シーム、単一バイナリ CLI、秒単位のテスト · オフライン優先: `make check` · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [クイックスタート](#クイックスタート) · [レイアウト](#レイアウト) |
+| **2 つの再帰モード** | 並列（`agg`）は広く · 直列（`seq`）は深く · オフライン優先: `make check` · [アーキテクチャ](#並列は広く--直列は深く) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
+| **明示的予算** | `R=4k` rollouts · `P=3k` improver セッション · オフライン優先: `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
 | **ベンチ対応** | JobBench · LAB · WorkBuddy-Bench · オフライン demo · [ベンチマーク](#ベンチマーク) · [EVAL](docs/EVAL.md) · [実証](#実証) |
 | **オフライン優先** | API キーなしで **+100 pt** を実証（`make self-evolution` · `make check`） · [実証](#実証) · [読書順](docs/papers/README.md#suggested-reading-order) |
 
