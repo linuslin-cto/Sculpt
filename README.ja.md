@@ -120,7 +120,7 @@
 
 ## アーキテクチャ
 
-契約: [API](docs/API_CONTRACT.md) · パッケージ: [レイアウト](#レイアウト) · オフライン優先: `make self-evolution` · `make check` · 流れ: [エンドツーエンド・パイプライン](#エンドツーエンドパイプライン) · 手法: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
+契約: [API](docs/API_CONTRACT.md) · パッケージ: [レイアウト](#レイアウト) · オフライン優先: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ja.md) · 流れ: [エンドツーエンド・パイプライン](#エンドツーエンドパイプライン) · 手法: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 ### エンドツーエンド・パイプライン
 

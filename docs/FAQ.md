@@ -32,7 +32,7 @@ See the Architecture budget line and Mermaid pipeline in [README](../README.md#a
 
 ## What is `--dry-run` / `--seed`?
 
-`--dry-run` prints the planned harness steps without calling a live substrate (safe after Offline first). `--seed` fixes RNG for reproducible demo paths (FAQ example uses `--seed 7`). Defaults stay Offline first: `--bench demo`. See [SETUP](SETUP.md) · CLI Usage in the README.
+`--dry-run` prints the planned harness steps without calling a live substrate (safe after Offline first). `--seed` fixes RNG for reproducible demo paths (FAQ example uses `--seed 7`). Defaults stay Offline first: `--bench demo`. See [SETUP](SETUP.md) · CLI Usage in the README · `make help`.
 
 ## Parallel vs sequential?
 
