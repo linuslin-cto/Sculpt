@@ -424,7 +424,7 @@ Racine du module : [go.mod](go.mod) · contrats : [API](docs/API_CONTRACT.md) ·
 | `core/selection` | Choix aveugle + réflexion · [contrat API](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | Namespaces · streams · domaines · [Architecture](#architecture) |
 | `core/library` | Store d'expérience par domaine · [contrat API](docs/API_CONTRACT.md#library) |
-| `core/judge` · `eval` · `report` | Scores et Δ · [EVAL](docs/EVAL.md) |
+| `core/judge` · `eval` · `report` | Notes et Δ ·  [EVAL](docs/EVAL.md) |
 | `demo` | Adapter / proposer déterministe · [Preuve](#preuve) |
 | `runs/` | Racines de sortie locales (gitignored — jamais commit) · [contrat API](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Clés fournisseur + modèle `SCULPT_*` (copier → `.env`) |

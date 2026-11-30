@@ -421,10 +421,10 @@ Modulwurzel: [go.mod](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum:
 | `core/spec` | BenchSpec + Adapter-Seam · [Messreihen](#messreihen) |
 | `core/ledger` | `R=4k` / `P=3k`-Identität · [API-Vertrag](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | Paralleles + sequenzielles PPC · [Architektur](#architektur) |
-| `core/selection` | Blinde Wahl + Reflection · [API-Vertrag](docs/API_CONTRACT.md#blind-selection) |
-| `core/schedule` | Namespaces · Streams · Domains · [Architektur](#architektur) |
+| `core/selection` | Blinde Wahl + Reflexion · [API-Vertrag](docs/API_CONTRACT.md#blind-selection) |
+| `core/schedule` | Namespaces · Streams · Domänen · [Architektur](#architektur) |
 | `core/library` | Domainweise Experience-Store · [API-Vertrag](docs/API_CONTRACT.md#library) |
-| `core/judge` · `eval` · `report` | Scores und Δ · [EVAL](docs/EVAL.md) |
+| `core/judge` · `eval` · `report` | Punktzahlen und Δ ·  [EVAL](docs/EVAL.md) |
 | `demo` | Deterministischer Adapter / Proposer · [Nachweis](#nachweis) |
 | `runs/` | Lokale Ausgabe-Roots (gitignored — nie committen) · [API-Vertrag](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Anbieter-Keys + `SCULPT_*`-Vorlage (kopieren → `.env`) |
