@@ -1,6 +1,6 @@
 # Contributing to Sculpt
 
-First hour: `make self-evolution` · `make check` · before a PR: `make ci-local` · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [scripts](scripts/README.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+First hour: `make self-evolution` · `make check` · before a PR: `make ci-local` · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [FAQ dry-run/seed](docs/FAQ.md#what-is---dry-run-----seed) · [scripts](scripts/README.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 Thanks for helping improve Sculpt. This project is a Go implementation of
 recursive agent harnessing ideas; keep the surface small, tested, and named
@@ -53,7 +53,7 @@ before live substrates. Do not commit `.env`, API keys, or run artifacts under
 
 ## Documentation & translations
 
-- `README.md` is the source of truth (English). Keep Offline first beats (`make self-evolution` · `make check`) in every locale.
+- `README.md` is the source of truth (English). Keep Offline first beats (`make self-evolution` · `make check`) in every locale · `make help`.
 - Localized READMEs: `README.<locale>.md` (e.g. `README.zh-CN.md`). FAQ stubs: `docs/FAQ.<locale>.md` (de · fr · es · ja · ko · pt-BR) · [`--dry-run`/`--seed`](docs/FAQ.md#what-is---dry-run-----seed) · Offline: `make check`.
 - Keep section order aligned across languages.
 - Do **not** translate commands, paths, flag names, or `SCULPT_*` variables.
