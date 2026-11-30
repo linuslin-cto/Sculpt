@@ -425,12 +425,12 @@ Raiz do módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) · �
 | `core/schedule` | Espaços de nomes · streams · domínios ·  [Arquitetura](#arquitetura) |
 | `core/library` | Armazém de experiência por domínio · [contrato da API](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Pontuações e Δ · [EVAL](docs/EVAL.md) |
-| `demo` | Adapter / proposer determinístico · [Prova](#prova) |
+| `demo` | Adapter / proposer determinístico · Offline primeiro · [Prova](#prova) |
 | `runs/` | Raízes de saída local (gitignored — nunca faça commit) · [contrato da API](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Chaves de provedor + modelo `SCULPT_*` (copiar → `.env`) |
 | `benchmarks/*` | jb · lab · wb · discovery · [Bancos](#bancos) |
-| `substrate` | Superfícies OpenCode / Codex · [SETUP](docs/SETUP.md) |
-| `cmd/sculpt*` | CLIs · [SETUP](docs/SETUP.md) |
+| `substrate` | Superfícies OpenCode / Codex (live; após offline primeiro) · [SETUP](docs/SETUP.md) |
+| `cmd/sculpt*` | CLIs (padrão `--bench demo` = Offline primeiro) · [SETUP](docs/SETUP.md) |
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |

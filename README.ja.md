@@ -424,12 +424,12 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `core/schedule` | 名前空間 · ストリーム · ドメイン · [アーキテクチャ](#アーキテクチャ) |
 | `core/library` | ドメイン別経験ストア · [API 契約](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | スコアと Δ · [EVAL](docs/EVAL.md) |
-| `demo` | 決定的アダプタ / proposer · [実証](#実証) |
+| `demo` | 決定的アダプタ / proposer · オフライン優先 · [実証](#実証) |
 | `runs/` | ローカル出力ルート（gitignored — コミット禁止） · [API 契約](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | プロバイダーキー + `SCULPT_*` 雛形（コピー → `.env`） |
 | `benchmarks/*` | jb · lab · wb · discovery · [ベンチマーク](#ベンチマーク) |
-| `substrate` | OpenCode / Codex 面 · [SETUP](docs/SETUP.md) |
-| `cmd/sculpt*` | CLI · [SETUP](docs/SETUP.md) |
+| `substrate` | OpenCode / Codex 面（ライブ；オフライン優先の後） · [SETUP](docs/SETUP.md) |
+| `cmd/sculpt*` | CLI（既定 `--bench demo` = オフライン優先） · [SETUP](docs/SETUP.md) |
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |

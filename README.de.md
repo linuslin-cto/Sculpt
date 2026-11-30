@@ -425,12 +425,12 @@ Modulwurzel: [go.mod](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum:
 | `core/schedule` | Namensräume · Streams · Domänen ·  [Architektur](#architektur) |
 | `core/library` | Domainweiser Erfahrungs-Store · [API-Vertrag](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Punktzahlen und Δ · [EVAL](docs/EVAL.md) |
-| `demo` | Deterministischer Adapter / Proposer · [Nachweis](#nachweis) |
+| `demo` | Deterministischer Adapter / Proposer · Offline-zuerst · [Nachweis](#nachweis) |
 | `runs/` | Lokale Ausgabe-Roots (gitignored — nie committen) · [API-Vertrag](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Anbieter-Keys + `SCULPT_*`-Vorlage (kopieren → `.env`) |
 | `benchmarks/*` | jb · lab · wb · discovery · [Messreihen](#messreihen) |
-| `substrate` | OpenCode- / Codex-Oberflächen · [SETUP](docs/SETUP.md) |
-| `cmd/sculpt*` | CLIs · [SETUP](docs/SETUP.md) |
+| `substrate` | OpenCode- / Codex-Oberflächen (live; nach Offline-zuerst) · [SETUP](docs/SETUP.md) |
+| `cmd/sculpt*` | CLIs (Standard `--bench demo` = Offline-zuerst) · [SETUP](docs/SETUP.md) |
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |

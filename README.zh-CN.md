@@ -418,12 +418,12 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `core/schedule` | 命名空间 · 任务流 · 领域 · [架构](#架构) |
 | `core/library` | 按领域的经验库 · [API 契约](docs/API_CONTRACT.zh-CN.md#library) |
 | `core/judge` · `eval` · `report` | 打分与 Δ · [EVAL](docs/EVAL.zh-CN.md) |
-| `demo` | 确定性适配器 / 提出器 · [实证](#实证) |
+| `demo` | 确定性适配器 / 提出器 · 离线优先 · [实证](#实证) |
 | `runs/` | 本地输出目录（已 gitignore — 勿提交） · [API 契约](docs/API_CONTRACT.zh-CN.md#env) |
 | [`.env.example`](.env.example) | 提供商密钥 + `SCULPT_*` 模板（复制为 `.env`） |
 | `benchmarks/*` | jb · lab · wb · 发现 · [基准](#基准) |
-| `substrate` | OpenCode / Codex 表面 · [SETUP](docs/SETUP.zh-CN.md) |
-| `cmd/sculpt*` | CLI · [SETUP](docs/SETUP.zh-CN.md) |
+| `substrate` | OpenCode / Codex 表面（直播；离线优先之后） · [SETUP](docs/SETUP.zh-CN.md) |
+| `cmd/sculpt*` | CLI（默认 `--bench demo` = 离线优先） · [SETUP](docs/SETUP.zh-CN.md) |
 | [`go.mod`](go.mod) | 模块 `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist：优先统计 Go，而非 Markdown 文档 |
