@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Condensed Unreleased Offline discoverability bullets; restored Community & security section
 - pt-BR/ko Status-i18n make check · locale i18n Offline SUPPORT intros
 - Status/i18n Offline make check beats (×8)
 - Citation Offline first (×8) · ci-local headers make check
@@ -23,6 +24,14 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - ja Related + FAQ.zh + Architecture Offline make check
 - Prior Offline first / make check / Layout / godoc / locale discoverability pass (condensed; see git history since v0.1.0)
 
+
+#### Community & security
+
+- SECURITY private advisories linked from templates / SUPPORT / CoC / MAINTAINERS / CONTRIBUTING / FAQ / Community / hero
+- [MAINTAINERS.md](MAINTAINERS.md); Discussions; [CODEOWNERS](.github/CODEOWNERS); Dependabot security updates
+- Topics: `apache2` · `harnessing` · `offline-first` · `mermaid`; description mentions offline +100 pt and 8 locales
+- Issue/PR templates: Offline-first + Mermaid ×4 checklist hints; feature area `architecture / Mermaid`; SUPPORT Mermaid-drift tip; MAINTAINERS Offline-first; condensed Unreleased docs bullets
+- CONTRIBUTING / i18n how-to: Mermaid ×4 + caption sync; hero CI → scripts/README
 
 ## [0.1.0] - 2026-11-29
 
