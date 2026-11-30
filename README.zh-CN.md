@@ -118,11 +118,11 @@
 
 ## 架构
 
-约定：[API](docs/API_CONTRACT.zh-CN.md) · 包树：[布局](#布局) · 流程：[端到端流水线](#端到端流水线) · 方法：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+约定：[API](docs/API_CONTRACT.zh-CN.md) · 包树：[布局](#布局) · 离线优先：`make self-evolution` · `make check` · 流程：[端到端流水线](#端到端流水线) · 方法：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 ### 端到端流水线
 
-Propose→Probe→Compose 流程：[架构](#架构) · 契约：[API](docs/API_CONTRACT.md) · 方法对照：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+Propose→Probe→Compose 流程：[架构](#架构) · 离线优先：`make self-evolution` · `make check` · 契约：[API](docs/API_CONTRACT.md) · 方法对照：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 ```mermaid
 flowchart LR

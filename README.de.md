@@ -121,11 +121,11 @@ Vergleich: [Fine-Tuning](#warum-nicht-nur-fine-tuning) · Nachweis: [Nachweis](#
 
 ## Architektur
 
-Verträge: [API](docs/API_CONTRACT.md) · Paketbaum: [Struktur](#struktur) · Ablauf: [End-to-end-Pipeline](#end-to-end-pipeline) · Methode: [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Verträge: [API](docs/API_CONTRACT.md) · Paketbaum: [Struktur](#struktur) · Offline-zuerst: `make self-evolution` · `make check` · Ablauf: [End-to-end-Pipeline](#end-to-end-pipeline) · Methode: [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 ### End-to-end-Pipeline
 
-Propose→Probe→Compose-Ablauf: [Architektur](#architektur) · Verträge: [API](docs/API_CONTRACT.md) · Methoden-Map: [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Propose→Probe→Compose-Ablauf: [Architektur](#architektur) · Offline-zuerst: `make self-evolution` · `make check` · Verträge: [API](docs/API_CONTRACT.md) · Methoden-Map: [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart LR

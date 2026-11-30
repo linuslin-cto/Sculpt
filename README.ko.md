@@ -120,11 +120,11 @@
 
 ## 아키텍처
 
-계약: [API](docs/API_CONTRACT.md) · 패키지 트리: [레이아웃](#레이아웃) · 흐름: [엔드투엔드 파이프라인](#엔드투엔드-파이프라인) · 방법: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+계약: [API](docs/API_CONTRACT.md) · 패키지 트리: [레이아웃](#레이아웃) · 오프라인 우선: `make self-evolution` · `make check` · 흐름: [엔드투엔드 파이프라인](#엔드투엔드-파이프라인) · 방법: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 ### 엔드투엔드 파이프라인
 
-Propose→Probe→Compose 흐름: [아키텍처](#아키텍처) · 계약: [API](docs/API_CONTRACT.md) · 방법 맵: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+Propose→Probe→Compose 흐름: [아키텍처](#아키텍처) · 오프라인 우선: `make self-evolution` · `make check` · 계약: [API](docs/API_CONTRACT.md) · 방법 맵: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart LR

@@ -121,11 +121,11 @@ Comparer : [fine-tuning](#pourquoi-pas-seulement-du-fine-tuning-) · preuve : [P
 
 ## Architecture
 
-Contrats : [API](docs/API_CONTRACT.md) · arbre : [Structure](#structure) · flux : [Pipeline de bout en bout](#pipeline-de-bout-en-bout) · méthode : [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
+Contrats : [API](docs/API_CONTRACT.md) · arbre : [Structure](#structure) · Offline d'abord : `make self-evolution` · `make check` · flux : [Pipeline de bout en bout](#pipeline-de-bout-en-bout) · méthode : [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
 
 ### Pipeline de bout en bout
 
-Flux Propose→Probe→Compose : [Architecture](#architecture) · contrats : [API](docs/API_CONTRACT.md) · carte méthode : [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
+Flux Propose→Probe→Compose : [Architecture](#architecture) · Offline d'abord : `make self-evolution` · `make check` · contrats : [API](docs/API_CONTRACT.md) · carte méthode : [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart LR

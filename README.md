@@ -118,11 +118,11 @@ Compare approaches: [fine-tune](#why-not-just-fine-tune) · prove offline: [Proo
 
 ## Architecture
 
-Contracts: [API](docs/API_CONTRACT.md) · package tree: [Layout](#layout) · flow: [End-to-end pipeline](#end-to-end-pipeline) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Contracts: [API](docs/API_CONTRACT.md) · package tree: [Layout](#layout) · Offline first: `make self-evolution` · `make check` · flow: [End-to-end pipeline](#end-to-end-pipeline) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ### End-to-end pipeline
 
-Propose→Probe→Compose flow: [Architecture](#architecture) · contracts: [API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Propose→Probe→Compose flow: [Architecture](#architecture) · Offline first: `make self-evolution` · `make check` · contracts: [API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart LR

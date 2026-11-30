@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Architecture/E2E Offline make check intros (×8)
 - Headline results Offline make check (×8)
 - Fine-tune/Why-teams · Status/judge · Benchmarks/Experiments Offline make check (×8)
 - Contents · Mermaid captions · Proof/hero/install/E2E Offline mesh (×8)

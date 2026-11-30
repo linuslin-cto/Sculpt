@@ -120,11 +120,11 @@
 
 ## アーキテクチャ
 
-契約: [API](docs/API_CONTRACT.md) · パッケージ: [レイアウト](#レイアウト) · 流れ: [エンドツーエンド・パイプライン](#エンドツーエンドパイプライン) · 手法: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
+契約: [API](docs/API_CONTRACT.md) · パッケージ: [レイアウト](#レイアウト) · オフライン優先: `make self-evolution` · `make check` · 流れ: [エンドツーエンド・パイプライン](#エンドツーエンドパイプライン) · 手法: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 ### エンドツーエンド・パイプライン
 
-Propose→Probe→Compose の流れ: [アーキテクチャ](#アーキテクチャ) · 契約: [API](docs/API_CONTRACT.md) · 手法マップ: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
+Propose→Probe→Compose の流れ: [アーキテクチャ](#アーキテクチャ) · オフライン優先: `make self-evolution` · `make check` · 契約: [API](docs/API_CONTRACT.md) · 手法マップ: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 ```mermaid
 flowchart LR
