@@ -47,6 +47,7 @@ make demo
 
 ```bash
 make ci-local
+# 另有: make check · make self-evolution
 # 或: bash scripts/ci-local.sh
 # Windows: powershell -File scripts/ci-local.ps1
 # 另有: make help

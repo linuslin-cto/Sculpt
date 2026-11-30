@@ -22,6 +22,7 @@ body:
       label: Steps to reproduce
       description: Exact commands (paths, flags, `--k`, modes, seed).
       placeholder: |
+        make check
         go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
     validations:
       required: true

@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- FAQ Actions make check tip; bug_report Offline repro placeholder
 - Layout CITATION.cff Offline tip (×8); PR Notes/MAINTAINERS Offline make check
 - CONTRIBUTING Workflow/docs/Issues Offline tips; SECURITY Supported versions Offline
 - .env.example live-keys after Offline; RELEASING Notes Offline gate
