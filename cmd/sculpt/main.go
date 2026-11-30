@@ -82,9 +82,11 @@ func main() {
 
   Offline Propose–Probe–Compose demo:
     sculpt-demo --output runs/demo --k 2
+    # or: make demo · make self-evolution
 
   Readiness (dataset / binaries):
-    sculpt-check --bench demo --output runs/check-demo`)
+    sculpt-check --bench demo --output runs/check-demo
+    # or: make check`)
 		os.Exit(2)
 	}
 

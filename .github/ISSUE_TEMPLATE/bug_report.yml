@@ -66,7 +66,7 @@ body:
     attributes:
       label: Local checks tried
       options:
-        - label: `make self-evolution` (or `go test ./demo -run TestSelfEvolution -count=1`)
+        - label: `make self-evolution` · `make check` (or `go test ./demo -run TestSelfEvolution -count=1`)
         - label: `make ci-local` (or `scripts/ci-local.sh` / `.ps1`; see `make help`)
         - label: `go test ./...`
   - type: textarea

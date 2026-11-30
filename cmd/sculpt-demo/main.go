@@ -71,7 +71,7 @@ func main() {
 	report := filepath.Join(root, "demo.json")
 	b, _ := json.MarshalIndent(result, "", "  ")
 	_ = os.WriteFile(report, append(b, '\n'), 0o644)
-	fmt.Printf("Offline first demo: %v tasks completed; %v failed. %s\n", result["done"], result["failed"], report)
+	fmt.Printf("Offline first demo: %v tasks completed; %v failed. %s Tip: make self-evolution · make check\n", result["done"], result["failed"], report)
 	if failed, _ := result["failed"].(int); failed > 0 {
 		os.Exit(1)
 	}
