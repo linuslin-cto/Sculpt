@@ -270,7 +270,7 @@ make self-evolution
 | 离线 demo + Propose–Probe–Compose | ✅ 可用 · [实证](#实证) |
 | tree · ledger · recursion · selection · schedule · library · judge | ✅ 可用 · [布局](#布局) |
 | 断点续跑 / 选择失败 / rejudge-merge | ✅ 有测试 · [API 契约](docs/API_CONTRACT.zh-CN.md#resume断点续跑) |
-| 自进化评测（`make self-evolution` · `TestSelfEvolution*`） | ✅ 离线 **+100 pt** · [实证](#实证) · [Adoption](docs/API_CONTRACT.zh-CN.md#adoption) |
+| 自进化评测（`make self-evolution` · `make check` · `TestSelfEvolution*`） | ✅ 离线 **+100 pt** · [实证](#实证) · [Adoption](docs/API_CONTRACT.zh-CN.md#adoption) |
 | Live DeepSeek 修复冒烟 | ✅ **100/100** · [实证](#实证) |
 | CLI：`sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 可用 · [快速开始](#快速开始) |
 | JobBench / LAB / WorkBuddy 适配器 | ✅ 已接线 · [基准](#基准) |
@@ -453,7 +453,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 贡献指南：[docs/i18n/README.md](docs/i18n/README.md) · 术语表：[glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md)。
 
 **约定：** 命令、路径、flags 与 `SCULPT_*` 名称保持英文，不要翻译 · [i18n](docs/i18n/README.md)。
-状态表以 **多语言 README · 8 种语言** · **架构 Mermaid（×4）** · 离线优先（`make self-evolution`）跟踪覆盖 · [状态](#状态) · [架构](#架构) · [实证](#实证)。
+状态表以 **多语言 README · 8 种语言** · **架构 Mermaid（×4）** · 离线优先（`make self-evolution` · `make check`）跟踪覆盖 · [状态](#状态) · [架构](#架构) · [实证](#实证)。
 
 ## 相关链接
 

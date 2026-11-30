@@ -272,7 +272,7 @@ make self-evolution
 | オフライン demo + Propose–Probe–Compose | ✅ 準備完了 · [実証](#実証) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ 準備完了 · [レイアウト](#レイアウト) |
 | Resume / 選択失敗 / rejudge-merge | ✅ 検証済 ·  [API 契約](docs/API_CONTRACT.md#resume) |
-| 自己進化評価（`make self-evolution` · `TestSelfEvolution*`） | ✅ オフライン **+100 pt** · [実証](#実証) · [Adoption](docs/API_CONTRACT.md#adoption) |
+| 自己進化評価（`make self-evolution` · `make check` · `TestSelfEvolution*`） | ✅ オフライン **+100 pt** · [実証](#実証) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Live DeepSeek 修復スモーク | ✅ **100/100** · [実証](#実証) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 準備完了 · [クイックスタート](#クイックスタート) |
 | JobBench / LAB / WorkBuddy アダプタ | ✅ 接続済 · [ベンチマーク](#ベンチマーク) |
@@ -459,7 +459,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 ガイド：[docs/i18n/README.md](docs/i18n/README.md) · 用語集：[glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md)。
 
 **規則：** コマンド、パス、フラグ、`SCULPT_*` 名は翻訳しない · [i18n](docs/i18n/README.md)。
-ステータスは **多言語 README · 8 言語** · **アーキテクチャ Mermaid（×4）** · オフライン優先（`make self-evolution`）として追跡 · [ステータス](#ステータス) · [アーキテクチャ](#アーキテクチャ) · [実証](#実証)。
+ステータスは **多言語 README · 8 言語** · **アーキテクチャ Mermaid（×4）** · オフライン優先（`make self-evolution` · `make check`）として追跡 · [ステータス](#ステータス) · [アーキテクチャ](#アーキテクチャ) · [実証](#実証)。
 
 ## 関連
 

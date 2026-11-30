@@ -270,7 +270,7 @@ Local gate: `make ci-local` · [scripts/README](scripts/README.md) · [Offline f
 | Offline demo + Propose–Probe–Compose | ✅ Ready · [Proof](#proof) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready · [Layout](#layout) |
 | Resume / selection failure / rejudge-merge | ✅ Tested · [API contract](docs/API_CONTRACT.md#resume) |
-| Self-evolution eval (`make self-evolution` · `TestSelfEvolution*`) | ✅ **+100 pt** offline · [Proof](#proof) · [Adoption](docs/API_CONTRACT.md#adoption) |
+| Self-evolution eval (`make self-evolution` · `make check` · `TestSelfEvolution*`) | ✅ **+100 pt** offline · [Proof](#proof) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Live DeepSeek repair smoke | ✅ **100/100** · [Proof](#proof) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready · [Quick start](#quick-start) |
 | JobBench / LAB / WorkBuddy adapters | ✅ Wired · [Benchmarks](#benchmarks) |
@@ -437,7 +437,7 @@ Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tre
 
 ## Internationalization
 
-Locales and translation rules: [docs/i18n](docs/i18n/README.md) · [glossary](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · coverage: [Status](#status).
+Locales and translation rules: [docs/i18n](docs/i18n/README.md) · [glossary](docs/i18n/glossary.md) · Offline first: [SUPPORT](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · coverage: [Status](#status).
 
 | Locale · [i18n](docs/i18n/README.md) | Entry |
 |--------|--------|
@@ -453,7 +453,7 @@ Locales and translation rules: [docs/i18n](docs/i18n/README.md) · [glossary](do
 Contributor guide: [docs/i18n/README.md](docs/i18n/README.md) · glossary: [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 
 **Rule:** keep commands, paths, flags, and `SCULPT_*` names untranslated · [i18n](docs/i18n/README.md).
-Status tracks this as **Multilingual READMEs · 8 locales** · **Architecture Mermaid (×4)** · Offline first (`make self-evolution`) · [Status](#status) · [Architecture](#architecture) · [Proof](#proof).
+Status tracks this as **Multilingual READMEs · 8 locales** · **Architecture Mermaid (×4)** · Offline first (`make self-evolution` · `make check`) · [Status](#status) · [Architecture](#architecture) · [Proof](#proof).
 
 ## Related
 

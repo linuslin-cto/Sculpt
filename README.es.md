@@ -273,7 +273,7 @@ Puerta local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline
 | Demo offline + Propose–Probe–Compose | ✅ Listo · [Prueba](#prueba) |
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Listo · [Estructura](#estructura) |
 | Resume / fallo de selección / rejudge-merge | ✅ Probado · [contrato API](docs/API_CONTRACT.md#resume) |
-| Eval de autoevolución (`make self-evolution` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Prueba](#prueba) · [Adoption](docs/API_CONTRACT.md#adoption) |
+| Eval de autoevolución (`make self-evolution` · `make check` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Prueba](#prueba) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Smoke Live DeepSeek | ✅ **100/100** · [Prueba](#prueba) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Listo · [Inicio rápido](#inicio-rápido) |
 | Adapters JobBench / LAB / WorkBuddy | ✅ Cableado · [Bancos](#bancos) |
@@ -460,7 +460,7 @@ Locales y reglas de traducción: [docs/i18n](docs/i18n/README.md) · [glosario](
 Guía: [docs/i18n/README.md](docs/i18n/README.md) · glosario: [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 
 **Regla:** no traduzcas comandos, rutas, flags ni nombres `SCULPT_*` · [i18n](docs/i18n/README.md).
-El estado lo registra como **READMEs multilingües · 8 idiomas** · **Mermaid de arquitectura (×4)** · Offline primero (`make self-evolution`) · [Estado](#estado) · [Arquitectura](#arquitectura) · [Prueba](#prueba).
+El estado lo registra como **READMEs multilingües · 8 idiomas** · **Mermaid de arquitectura (×4)** · Offline primero (`make self-evolution` · `make check`) · [Estado](#estado) · [Arquitectura](#arquitectura) · [Prueba](#prueba).
 
 ## Relacionado
 

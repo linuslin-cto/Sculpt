@@ -460,7 +460,7 @@ Locales e regras de tradução: [docs/i18n](docs/i18n/README.md) · [glossário]
 Guia: [docs/i18n/README.md](docs/i18n/README.md) · glossário: [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 
 **Regra:** não traduza comandos, caminhos, flags nem nomes `SCULPT_*` · [i18n](docs/i18n/README.md).
-O estado registra isso como **READMEs multilíngues · 8 idiomas** · **Mermaid de arquitetura (×4)** · Offline primeiro (`make self-evolution`) · [Estado](#estado) · [Arquitetura](#arquitetura) · [Prova](#prova).
+O estado registra isso como **READMEs multilíngues · 8 idiomas** · **Mermaid de arquitetura (×4)** · Offline primeiro (`make self-evolution` · `make check`) · [Estado](#estado) · [Arquitetura](#arquitetura) · [Prova](#prova).
 
 ## Relacionado
 

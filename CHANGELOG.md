@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- Status/i18n Offline make check beats (×8)
 - Citation Offline first (×8) · ci-local headers make check
 - Disclaimer Offline first (×8) · feature_request/gitattributes Offline tips
 - locale License Offline first (×7) · bug_report Offline tip
