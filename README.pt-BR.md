@@ -115,7 +115,7 @@ Comparar: [fine-tuning](#por-que-não-só-fine-tuning) · prova: [Prova](#prova)
 | **Dois modos de recursão** | Paralelo (`agg`) explora · sequencial (`seq`) aprofunda · [Arquitetura](#paralelo-explora--sequencial-aprofunda) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **Orçamentos explícitos** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
 | **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · demo offline · [Benchmarks](#benchmarks) · [EVAL](docs/EVAL.md) · [Prova](#prova) |
-| **Offline-first** | Prova **+100 pt** sem API keys (`make self-evolution`) · [Prova](#prova) |
+| **Offline-first** | Prova **+100 pt** sem API keys (`make self-evolution`) · [Prova](#prova) · [reading order](docs/papers/README.md#suggested-reading-order) |
 
 ## Arquitetura
 
@@ -171,7 +171,7 @@ Flag `--modes` · namespaces `agg` / `seq` · [FAQ · Parallel vs sequential](do
 
 ### Mapa de pacotes
 
-Árvore ↔ dirs: [Layout](#layout) · módulo: [`go.mod`](go.mod) · Offline: `make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²).
+Árvore ↔ dirs: [Layout](#layout) · módulo: [`go.mod`](go.mod) · Offline: `make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB
@@ -289,7 +289,7 @@ Gate local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline f
 
 ## Instalação
 
-Guia completo: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · targets: `make help` · [Makefile](Makefile).
+Guia completo: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · targets: `make help` · [Makefile](Makefile).
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
@@ -436,7 +436,7 @@ Raiz do módulo: [`go.mod`](go.mod) · contratos: [API](docs/API_CONTRACT.md) ·
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | CI local (`make ci-local` · `ci-local.sh` / `.ps1`) |
-| Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
+| Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub “Cite this repository” |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR templates · CODEOWNERS · Dependabot |
 | [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · notas do paper |
@@ -496,7 +496,7 @@ Se você usa o método de harnessing recursivo, cite o trabalho original ([arXiv
 
 ## Comunidade
 
-Rotas de suporte: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · maintainers: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²).
+Rotas de suporte: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · maintainers: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 Se o Sculpt ajuda seu stack de agentes, [⭐ dê uma estrela](https://github.com/linuslin-cto/Sculpt) abra uma [issue](https://github.com/linuslin-cto/Sculpt/issues) para bugs/ideias ou uma [Discussion](https://github.com/linuslin-cto/Sculpt/discussions) para perguntas ([SUPPORT.md](SUPPORT.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first)). Traduções: [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md). Segurança: [SECURITY.md](SECURITY.md) (advisories privados — sem issues públicas).
 

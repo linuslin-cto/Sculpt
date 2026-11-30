@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- Why-teams Offline / Install / Package-map / Community meta+routes / EN Status+Quick start → reading order (×8)
 - Locale Contributing first-hour + ja/zh License + Disclaimer → reading order (×8)
 - Status Method notes dedupe · papers Resource SETUP/EVAL · EN/zh Contributing/License RO
 - Related/Citation + editorconfig/gitattributes → reading order
