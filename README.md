@@ -441,7 +441,7 @@ Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tre
 
 ## Internationalization
 
-Locales and translation rules: [docs/i18n](docs/i18n/README.md) · [glossary](docs/i18n/glossary.md) · Offline first: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · coverage: [Status](#status).
+Locales and translation rules: [docs/i18n](docs/i18n/README.md) · [glossary](docs/i18n/glossary.md) · FAQ stubs ×8 · Offline first: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · coverage: [Status](#status).
 
 | Locale · [i18n](docs/i18n/README.md) | Entry |
 |--------|--------|
@@ -463,7 +463,7 @@ Status tracks this as **Multilingual READMEs · 8 locales** · **Architecture Me
 
 Method: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notes: [docs/papers](docs/papers/README.md) · map: [Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · docs hub: [docs/README.md](docs/README.md) · plan: [ROADMAP](docs/ROADMAP.md).
 
-- Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make ci-local` · [reading order](docs/papers/README.md#suggested-reading-order)
+- Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make ci-local` · [FAQ dry-run/seed](docs/FAQ.md#what-is---dry-run-----seed) · [reading order](docs/papers/README.md#suggested-reading-order)
 - Method research: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
 - Go docs: [pkg.go.dev/github.com/linuslin-cto/Sculpt](https://pkg.go.dev/github.com/linuslin-cto/Sculpt)

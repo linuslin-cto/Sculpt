@@ -446,7 +446,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 국제화
 
-로케일과 번역 규칙: [docs/i18n](docs/i18n/README.md) · [용어집](docs/i18n/glossary.md) · 오프라인 우선: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · 범위: [상태](#상태).
+로케일과 번역 규칙: [docs/i18n](docs/i18n/README.md) · [용어집](docs/i18n/glossary.md) · FAQ 요약 ×8 · 오프라인 우선: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · 범위: [상태](#상태).
 
 | 로케일 · [i18n](docs/i18n/README.md) | 진입점 |
 |--------|--------|

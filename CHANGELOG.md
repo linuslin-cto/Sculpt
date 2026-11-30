@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- README Internationalization/Related FAQ tips (EN + locales); self_evolution_test FAQ
 - Docs hub FAQ row `--dry-run`/`--seed`; seed namespace test Offline FAQ tip
 - FAQ stubs ×8 + `--dry-run`/`--seed` deepen/cross-links; core/jobbench/lab Offline FAQ tips; i18n keep-beats; ROADMAP/go.mod (condensed; see git history)
 - CLI Offline flag help · SETUP substrate rows · FAQ Actions Offline prose · issue templates · Makefile Offline target comments
