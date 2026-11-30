@@ -31,7 +31,7 @@ func main() {
 	flag.Usage = func() {
 		fmt.Fprintf(os.Stderr, `Score Offline/live runs (default --bench demo = Offline first · docs/FAQ.md):
   sculpt-judge --bench demo --output runs/demo --k 1 --modes parallel
-  # tip: make self-evolution · make check before live benches
+  # tip: make self-evolution · make check · make help before live benches
 
 `)
 		flag.PrintDefaults()

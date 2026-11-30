@@ -22,7 +22,7 @@ func main() {
 	flag.Usage = func() {
 		fmt.Fprintf(os.Stderr, `Offline first Propose–Probe–Compose demo (no API keys; docs/FAQ.md dry-run/seed):
   sculpt-demo --output runs/demo --k 1 --seed 7
-  # or: make demo · make self-evolution · make check
+  # or: make demo · make self-evolution · make check · make help
 
 `)
 		flag.PrintDefaults()

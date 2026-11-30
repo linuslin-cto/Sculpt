@@ -34,7 +34,7 @@ func main() {
 	flag.Usage = func() {
 		fmt.Fprintf(os.Stderr, `Emit Δ report (default --bench demo = Offline first · docs/FAQ.md):
   sculpt-report --bench demo --output runs/demo --k 1
-  # tip: make self-evolution · make check; run judge first
+  # tip: make self-evolution · make check · make help; run judge first
 
 `)
 		flag.PrintDefaults()

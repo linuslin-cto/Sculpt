@@ -24,7 +24,7 @@ func main() {
 	flag.Usage = func() {
 		fmt.Fprintf(os.Stderr, `Offline first readiness (no API keys for --bench demo; docs/FAQ.md):
   sculpt-check --bench demo --output runs/check-demo
-  # or: make check · make self-evolution
+  # or: make check · make self-evolution · make help
 
 `)
 		flag.PrintDefaults()
