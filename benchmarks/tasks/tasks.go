@@ -2,7 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package tasks discovers benchmark task IDs from on-disk datasets (Python: benchmarks/tasks.py).
-// Offline first demo tasks are bundled (`make self-evolution` · `make check`); live benches discover IDs from local datasets.
+// Offline first demo tasks are bundled (`make self-evolution` · `make check` · `make help`; docs/FAQ.md); live benches discover IDs from local datasets.
 package tasks
 
 import (

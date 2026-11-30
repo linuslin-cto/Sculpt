@@ -2,7 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package proposer defines improver session types and the Proposer interface.
-// Offline first (`make self-evolution` · `make check`) uses the deterministic demo improver; live paths need a substrate Proposer.
+// Offline first (`make self-evolution` · `make check` · `make help`; docs/FAQ.md) uses the deterministic demo improver; live paths need a substrate Proposer.
 package proposer
 
 import (

@@ -2,7 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package config holds deployment settings. Shell env overrides .env.
-// Offline first needs no provider keys (`make self-evolution` · `make check`); live benches load .env after Offline proof.
+// Offline first needs no provider keys (`make self-evolution` · `make check` · `make help`; docs/FAQ.md); live benches load .env after Offline proof.
 package config
 
 import (
