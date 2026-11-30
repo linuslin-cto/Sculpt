@@ -505,7 +505,7 @@ Sculpt が役に立ったら [⭐ Star](https://github.com/linuslin-cto/Sculpt) 
 
 ## 貢献
 
-PR 前: `make ci-local` · `make check` · ガイド: [CONTRIBUTING.md](CONTRIBUTING.md) · 脆弱性: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
+PR 前: `make ci-local` · `make check` · [FAQ](docs/FAQ.ja.md) · ガイド: [CONTRIBUTING.md](CONTRIBUTING.md) · 脆弱性: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 [CONTRIBUTING.md](CONTRIBUTING.md) を参照。翻訳は [docs/i18n/README.md](docs/i18n/README.md)。
 最初の 1 時間: `make self-evolution` · `make check` · [オフライン優先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。PR 前: `make ci-local`（または `scripts/ci-local.sh` / `.ps1`；`make help` 参照）。

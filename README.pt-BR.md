@@ -506,7 +506,7 @@ Se o Sculpt ajuda seu stack de agentes, [⭐ dê uma estrela](https://github.com
 
 ## Contribuir
 
-Antes de um PR: `make ci-local` · `make check` · guia: [CONTRIBUTING.md](CONTRIBUTING.md) · vulns: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
+Antes de um PR: `make ci-local` · `make check` · [FAQ](docs/FAQ.pt-BR.md) · guia: [CONTRIBUTING.md](CONTRIBUTING.md) · vulns: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
 
 Veja [CONTRIBUTING.md](CONTRIBUTING.md). Traduções: [docs/i18n/README.md](docs/i18n/README.md).
 Primeira hora: `make self-evolution` · `make check` · [Offline primeiro](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order). Antes do PR: `make ci-local` (ou `scripts/ci-local.sh` / `.ps1`; ver `make help`).
