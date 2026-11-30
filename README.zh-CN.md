@@ -257,9 +257,9 @@ make check
 
 | 阶段 · [EVAL](docs/EVAL.zh-CN.md) | 离线约定 |
 |------|----------|
-| 基线装具 | **0%** · [EVAL](docs/EVAL.zh-CN.md) |
-| 一次 PPC 之后 | **100%** · [EVAL](docs/EVAL.zh-CN.md) |
-| Δ | **+100 pt** · [EVAL](docs/EVAL.zh-CN.md) · [Adoption](docs/API_CONTRACT.zh-CN.md#adoption) |
+| 基线装具 | **0%** · 离线优先：`make check` · [EVAL](docs/EVAL.zh-CN.md) |
+| 一次 PPC 之后 | **100%** · 离线优先：`make check` · [EVAL](docs/EVAL.zh-CN.md) |
+| Δ | **+100 pt** · 离线优先：`make self-evolution` · `make check` · [EVAL](docs/EVAL.zh-CN.md) · [Adoption](docs/API_CONTRACT.zh-CN.md#adoption) |
 
 方法论文 live 峰值（定性目标，非 CI 门禁）：WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** — [EVAL](docs/EVAL.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md) · `make self-evolution` · `make check` · [SUPPORT · 离线优先](SUPPORT.md#offline-first)。
 
@@ -276,7 +276,7 @@ make check
 | Live DeepSeek 修复冒烟 | ✅ **100/100** · 离线优先：`make check` · [实证](#实证) |
 | CLI：`sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 可用 · 离线优先：`make check` · [快速开始](#快速开始) |
 | JobBench / LAB / WorkBuddy 适配器 | ✅ 已接线 · 离线后：`make check` · [基准](#基准) |
-| OpenCode / Codex 在线 Execute | ⏳ 需 checkout + 凭证 · [SETUP](docs/SETUP.zh-CN.md) |
+| OpenCode / Codex 在线 Execute | ⏳ 需 checkout + 凭证 · 离线后：`make check` · [SETUP](docs/SETUP.zh-CN.md) |
 | 本地 CI（`make ci-local` · sculpt-check · `scripts/ci-local.*`） | ✅ 可用 · 离线优先：`make check` · [scripts](scripts/README.md) |
 | Dependabot（gomod / Actions / 安全更新） | ✅ 已启用 · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository（`CITATION.cff`） | ✅ 可用 · [引用](#引用) |
@@ -428,7 +428,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `benchmarks/*` | jb · lab · wb · 发现 · 离线后：`make check` · [基准](#基准) |
 | `substrate` | OpenCode / Codex 表面（直播；`make self-evolution` · `make check` 之后） · [SETUP](docs/SETUP.zh-CN.md) |
 | `cmd/sculpt*` | CLI（默认 `--bench demo` = 离线优先；`make check`） · [SETUP](docs/SETUP.zh-CN.md) |
-| [`go.mod`](go.mod) | 模块 `github.com/linuslin-cto/Sculpt` · Go **1.22** |
+| [`go.mod`](go.mod) | 模块 `github.com/linuslin-cto/Sculpt` · Go **1.22** · 离线优先：`make check` |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist：优先统计 Go，而非 Markdown 文档 |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
@@ -436,7 +436,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | 社区元文件 | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub「Cite this repository」 |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR 模板 · CODEOWNERS · Dependabot |
-| [`docs/`](docs/README.md) | 安装 · 评测 · FAQ · 路线图 · 发版 · i18n · 论文笔记 |
+| [`docs/`](docs/README.md) | 安装 · 评测 · FAQ · 路线图 · 发版 · i18n · 论文笔记 · 离线优先：`make check` |
 
 ## 国际化
 

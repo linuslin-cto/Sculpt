@@ -260,9 +260,9 @@ make check
 
 | Etapa · [EVAL](docs/EVAL.md) | Contrato offline |
 |-------|------------------|
-| Harness base | **0%** · [EVAL](docs/EVAL.md) |
-| Tras un paso PPC | **100%** · [EVAL](docs/EVAL.md) |
-| Δ | **+100 pt** · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
+| Harness base | **0%** · Offline primero: `make check` · [EVAL](docs/EVAL.md) |
+| Tras un paso PPC | **100%** · Offline primero: `make check` · [EVAL](docs/EVAL.md) |
+| Δ | **+100 pt** · Offline primero: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
 
 Picos del paper en bancos en vivo (objetivos cualitativos, no puertas de CI): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — ver [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · `make check` · [SUPPORT · Offline primero](SUPPORT.md#offline-first) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
@@ -279,7 +279,7 @@ Puerta local: `make ci-local` · `make self-evolution` · `make check` · [scrip
 | Smoke Live DeepSeek | ✅ **100/100** · Offline primero: `make check` · [Prueba](#prueba) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Listo · Offline primero: `make check` · [Inicio rápido](#inicio-rápido) |
 | Adapters JobBench / LAB / WorkBuddy | ✅ Cableado · tras Offline: `make check` · [Bancos](#bancos) |
-| Live Execute vía OpenCode / Codex | ⏳ Necesita checkouts + credenciales · [SETUP](docs/SETUP.md) |
+| Live Execute vía OpenCode / Codex | ⏳ Necesita checkouts + credenciales · tras Offline: `make check` · [SETUP](docs/SETUP.md) |
 | CI local (`make ci-local` · sculpt-check · `scripts/ci-local.*`) | ✅ Listo · Offline primero: `make check` · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / actualizaciones de seguridad) | ✅ Activo · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Listo · [Cita](#cita) |
@@ -435,7 +435,7 @@ Raíz del módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) ·
 | `benchmarks/*` | jb · lab · wb · discovery · tras Offline: `make check` · [Bancos](#bancos) |
 | `substrate` | Superficies OpenCode / Codex (live; tras `make self-evolution` · `make check`) · [SETUP](docs/SETUP.md) |
 | `cmd/sculpt*` | CLIs (por defecto `--bench demo` = Offline primero; `make check`) · [SETUP](docs/SETUP.md) |
-| [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
+| [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** · Offline primero: `make check` |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
@@ -443,7 +443,7 @@ Raíz del módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) ·
 | Meta de comunidad | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub “Cite this repository” |
 | [`.github/`](.github/CODEOWNERS) | Plantillas Issue / PR · CODEOWNERS · Dependabot |
-| [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · notas del paper |
+| [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · notas del paper · Offline primero: `make check` |
 
 ## Internacionalización
 

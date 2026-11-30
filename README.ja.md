@@ -259,9 +259,9 @@ make check
 
 | 段階 · [EVAL](docs/EVAL.md) | オフライン契約 |
 |------|----------------|
-| ベースハーネス | **0%** · [EVAL](docs/EVAL.md) |
-| 1 回の PPC 後 | **100%** · [EVAL](docs/EVAL.md) |
-| Δ | **+100 pt** · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
+| ベースハーネス | **0%** · オフライン優先: `make check` · [EVAL](docs/EVAL.md) |
+| 1 回の PPC 後 | **100%** · オフライン優先: `make check` · [EVAL](docs/EVAL.md) |
+| Δ | **+100 pt** · オフライン優先: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
 
 ライブベンチの論文ピーク（定性目標、CI ゲートではない）：WorkBuddy **+11.5**、JobBench **+4.5**、LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · `make check` · [SUPPORT · オフライン優先](SUPPORT.md#offline-first)。
 
@@ -278,7 +278,7 @@ make check
 | Live DeepSeek 修復スモーク | ✅ **100/100** · オフライン優先: `make check` · [実証](#実証) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 準備完了 · オフライン優先: `make check` · [クイックスタート](#クイックスタート) |
 | JobBench / LAB / WorkBuddy アダプタ | ✅ 接続済 · オフライン後: `make check` · [ベンチマーク](#ベンチマーク) |
-| OpenCode / Codex による Live Execute | ⏳ checkout + 資格情報が必要 · [SETUP](docs/SETUP.md) |
+| OpenCode / Codex による Live Execute | ⏳ checkout + 資格情報が必要 · オフライン後: `make check` · [SETUP](docs/SETUP.md) |
 | ローカル CI（`make ci-local` · sculpt-check · `scripts/ci-local.*`） | ✅ 準備完了 · オフライン優先: `make check` · [scripts](scripts/README.md) |
 | Dependabot（gomod / Actions / セキュリティ更新） | ✅ 有効 · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository（`CITATION.cff`） | ✅ 準備完了 · [引用](#引用) |
@@ -434,7 +434,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `benchmarks/*` | jb · lab · wb · discovery · オフライン後: `make check` · [ベンチマーク](#ベンチマーク) |
 | `substrate` | OpenCode / Codex 面（ライブ；`make self-evolution` · `make check` の後） · [SETUP](docs/SETUP.md) |
 | `cmd/sculpt*` | CLI（既定 `--bench demo` = オフライン優先；`make check`） · [SETUP](docs/SETUP.md) |
-| [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
+| [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** · オフライン優先: `make check` |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
@@ -442,7 +442,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | コミュニティ関連 | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub「Cite this repository」 |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR テンプレート · CODEOWNERS · Dependabot |
-| [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · 論文ノート |
+| [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · 論文ノート · オフライン優先: `make check` |
 
 ## 国際化
 

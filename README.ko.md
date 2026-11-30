@@ -259,9 +259,9 @@ make check
 
 | 단계 · [EVAL](docs/EVAL.md) | 오프라인 계약 |
 |------|----------------|
-| 베이스 하네스 | **0%** · [EVAL](docs/EVAL.md) |
-| PPC 1회 후 | **100%** · [EVAL](docs/EVAL.md) |
-| Δ | **+100 pt** · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
+| 베이스 하네스 | **0%** · 오프라인 우선: `make check` · [EVAL](docs/EVAL.md) |
+| PPC 1회 후 | **100%** · 오프라인 우선: `make check` · [EVAL](docs/EVAL.md) |
+| Δ | **+100 pt** · 오프라인 우선: `make self-evolution` · `make check` · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
 
 라이브 벤치 논문 피크(정성 목표, CI 게이트 아님): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · `make check` · [SUPPORT · 오프라인 우선](SUPPORT.md#offline-first) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
@@ -278,7 +278,7 @@ make check
 | Live DeepSeek 수리 스모크 | ✅ **100/100** · 오프라인 우선: `make check` · [실증](#실증) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 준비됨 · 오프라인 우선: `make check` · [빠른 시작](#빠른-시작) |
 | JobBench / LAB / WorkBuddy 어댑터 | ✅ 연결됨 · 오프라인 후: `make check` · [벤치마크](#벤치마크) |
-| OpenCode / Codex Live Execute | ⏳ checkout + 자격 증명 필요 · [SETUP](docs/SETUP.md) |
+| OpenCode / Codex Live Execute | ⏳ checkout + 자격 증명 필요 · 오프라인 후: `make check` · [SETUP](docs/SETUP.md) |
 | 로컬 CI (`make ci-local` · sculpt-check · `scripts/ci-local.*`) | ✅ 준비됨 · 오프라인 우선: `make check` · [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / 보안 업데이트) | ✅ 활성 · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ 준비됨 · [인용](#인용) |
@@ -434,7 +434,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | `benchmarks/*` | jb · lab · wb · discovery · 오프라인 후: `make check` · [벤치마크](#벤치마크) |
 | `substrate` | OpenCode / Codex 표면 (라이브; `make self-evolution` · `make check` 이후) · [SETUP](docs/SETUP.md) |
 | `cmd/sculpt*` | CLI (기본 `--bench demo` = 오프라인 우선; `make check`) · [SETUP](docs/SETUP.md) |
-| [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
+| [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** · 오프라인 우선: `make check` |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
@@ -442,7 +442,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | 커뮤니티 메타 | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub 「Cite this repository」 |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR 템플릿 · CODEOWNERS · Dependabot |
-| [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · 논문 노트 |
+| [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · 논문 노트 · 오프라인 우선: `make check` |
 
 ## 국제화
 
