@@ -110,7 +110,7 @@ Comparer : [fine-tuning](#pourquoi-pas-seulement-du-fine-tuning-) · preuve : [P
 | Capacité · [Architecture](#architecture) | Pourquoi ça compte |
 |----------|--------------------|
 | **Poids gelés** | Tous les gains viennent du système *autour* du modèle · [fine-tuning](#pourquoi-pas-seulement-du-fine-tuning-) |
-| **Sélection aveugle** | L'improver ne voit pas le juge — pas de fuite GT · `core/selection` · [Structure](#structure) · [sélection aveugle](docs/API_CONTRACT.md#blind-selection) |
+| **Sélection aveugle** | L'improver ne voit pas le juge — pas de fuite de vérité terrain · `core/selection` · [Structure](#structure) · [sélection aveugle](docs/API_CONTRACT.md#blind-selection) |
 | **Natif Go** | Seams `BenchmarkAdapter`, CLIs mono-binaire, tests en secondes · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Démarrage rapide](#démarrage-rapide) · [Structure](#structure) |
 | **Deux modes de récursion** | Parallèle (`agg`) explore · séquentiel (`seq`) approfondit · [Architecture](#le-parallèle-explore--le-séquentiel-approfondit) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **Budgets explicites** | `R=4k` rollouts · `P=3k` sessions de l'improver · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |

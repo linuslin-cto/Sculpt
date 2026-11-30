@@ -78,7 +78,7 @@ fix; zwei verschachtelte Schleifen verbessern das Harness — dieselbe Methode w
 
 | Ebene · [Architektur](#architektur) | Was passiert |
 |-------|--------------|
-| **Aufgabe** | Kontrastives **Propose → Probe → Compose** auf derselben Aufgabe — **kein Ground-Truth-Feedback** im Improver · [Architektur](#architektur) · [Blindauswahl](docs/API_CONTRACT.md#blind-selection) |
+| **Aufgabe** | Kontrastives **Propose → Probe → Compose** auf derselben Aufgabe — **kein Wahrheitslabel-Feedback** im Improver · [Architektur](#architektur) · [Blindauswahl](docs/API_CONTRACT.md#blind-selection) |
 | **Harnessing-Stufe** | Speichert adoptiertes Harness + evidenzgestützte Lessons in einer domainweisen **library** · [Library](docs/API_CONTRACT.md#library) |
 
 ### Top-Ergebnisse
@@ -110,7 +110,7 @@ Vergleich: [Fine-Tuning](#warum-nicht-nur-fine-tuning) · Nachweis: [Nachweis](#
 | Fähigkeit · [Architektur](#architektur) | Warum es zählt |
 |-----------|----------------|
 | **Gewichte eingefroren** | Alle Gewinne kommen vom System *um* das Modell · [Fine-Tuning](#warum-nicht-nur-fine-tuning) |
-| **Blinde Auswahl** | Der Improver sieht den Judge nicht — kein GT-Leak · `core/selection` · [Struktur](#struktur) · [Blindauswahl](docs/API_CONTRACT.md#blind-selection) |
+| **Blinde Auswahl** | Der Improver sieht den Judge nicht — kein GT-Leck · `core/selection` · [Struktur](#struktur) · [Blindauswahl](docs/API_CONTRACT.md#blind-selection) |
 | **Go-nativ** | `BenchmarkAdapter`-Seams, Single-Binary-CLIs, Tests in Sekunden · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Schnellstart](#schnellstart) · [Struktur](#struktur) |
 | **Zwei Rekursionsmodi** | Parallel (`agg`) exploriert · sequenziell (`seq`) vertieft · [Architektur](#parallel-exploriert--sequenziell-vertieft) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **Explizite Budgets** | `R=4k` Rollouts · `P=3k` Improver-Sitzungen · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |

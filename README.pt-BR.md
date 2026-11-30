@@ -78,7 +78,7 @@ e melhora o harness com dois loops aninhados — o mesmo método de
 
 | Nível · [Arquitetura](#arquitetura) | O que acontece |
 |-------|----------------|
-| **Tarefa** | **Propose → Probe → Compose** contrastivo na *mesma* tarefa — **sem feedback de ground truth** no improver · [Arquitetura](#arquitetura) · [seleção cega](docs/API_CONTRACT.md#blind-selection) |
+| **Tarefa** | **Propose → Probe → Compose** contrastivo na *mesma* tarefa — **sem feedback de verdade de base** no improver · [Arquitetura](#arquitetura) · [seleção cega](docs/API_CONTRACT.md#blind-selection) |
 | **Nível harness** | Persiste o harness adotado + lições com evidência numa **library** por domínio · [Library](docs/API_CONTRACT.md#library) |
 
 ### Resultados em destaque
@@ -110,7 +110,7 @@ Comparar: [fine-tuning](#por-que-não-só-fine-tuning) · prova: [Prova](#prova)
 | Capacidade · [Arquitetura](#arquitetura) | Por que importa |
 |------------|-----------------|
 | **Pesos congelados** | Todos os ganhos vêm do sistema *ao redor* do modelo · [fine-tuning](#por-que-não-só-fine-tuning) |
-| **Seleção cega** | O improver não vê o juiz — sem vazamento de GT · `core/selection` · [Estrutura](#estrutura) · [seleção cega](docs/API_CONTRACT.md#blind-selection) |
+| **Seleção cega** | O improver não vê o juiz — sem vazamento de verdade de base · `core/selection` · [Estrutura](#estrutura) · [seleção cega](docs/API_CONTRACT.md#blind-selection) |
 | **Nativo em Go** | Seams `BenchmarkAdapter`, CLIs mono-binário, testes em segundos · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Início rápido](#início-rápido) · [Estrutura](#estrutura) |
 | **Dois modos de recursão** | Paralelo (`agg`) explora · sequencial (`seq`) aprofunda · [Arquitetura](#paralelo-explora--sequencial-aprofunda) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **Orçamentos explícitos** | `R=4k` rollouts · `P=3k` sessões do improver · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |

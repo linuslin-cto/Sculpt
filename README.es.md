@@ -78,7 +78,7 @@ y mejora el harness con dos bucles anidados — el mismo método que
 
 | Nivel · [Arquitectura](#arquitectura) | Qué ocurre |
 |-------|------------|
-| **Tarea** | **Propose → Probe → Compose** contrastivo en la *misma* tarea — **sin feedback de ground truth** en el improver · [Arquitectura](#arquitectura) · [selección ciega](docs/API_CONTRACT.md#blind-selection) |
+| **Tarea** | **Propose → Probe → Compose** contrastivo en la *misma* tarea — **sin feedback de verdad base** en el improver · [Arquitectura](#arquitectura) · [selección ciega](docs/API_CONTRACT.md#blind-selection) |
 | **Nivel harness** | Persiste el harness adoptado + lecciones con evidencia en una **library** por dominio · [Library](docs/API_CONTRACT.md#library) |
 
 ### Resultados destacados
@@ -110,7 +110,7 @@ Comparar: [fine-tuning](#por-qué-no-solo-fine-tuning) · prueba: [Prueba](#prue
 | Capacidad · [Arquitectura](#arquitectura) | Por qué importa |
 |-----------|-----------------|
 | **Pesos congelados** | Todas las ganancias vienen del sistema *alrededor* del modelo · [fine-tuning](#por-qué-no-solo-fine-tuning) |
-| **Selección ciega** | El improver no ve al juez — sin fuga de GT · `core/selection` · [Estructura](#estructura) · [selección ciega](docs/API_CONTRACT.md#blind-selection) |
+| **Selección ciega** | El improver no ve al juez — sin fuga de verdad base · `core/selection` · [Estructura](#estructura) · [selección ciega](docs/API_CONTRACT.md#blind-selection) |
 | **Nativo en Go** | Seams `BenchmarkAdapter`, CLIs mono-binario, tests en segundos · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Inicio rápido](#inicio-rápido) · [Estructura](#estructura) |
 | **Dos modos de recursión** | Paralelo (`agg`) explora · secuencial (`seq`) profundiza · [Arquitectura](#paralelo-explora--secuencial-profundiza) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **Presupuestos explícitos** | `R=4k` rollouts · `P=3k` sesiones del improver · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
@@ -376,7 +376,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 | Opción · [SETUP](docs/SETUP.md) | Significado |
 |------|-------------|
-| `--k K` | Presupuesto de recursión (`R=4k` rollouts, `P=3k` sesiones improver) · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
+| `--k K` | Presupuesto de recursión (`R=4k` rollouts, `P=3k` sesiones del improver) · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
 | `--modes parallel,sequential` | Espacios de nombres `agg` / `seq` · [Arquitectura](#arquitectura) |
 | `--substrate oc \| cx` | OpenCode o Codex · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | Restringir dominios · [Arquitectura](#arquitectura) |
