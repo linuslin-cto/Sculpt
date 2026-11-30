@@ -1,6 +1,6 @@
-# Security Policy
+﻿# Security Policy
 
-Private advisories only — never public issues. Support routes: [SUPPORT.md](SUPPORT.md) · Offline: `make self-evolution` · docs: [docs/README.md](docs/README.md) · [papers](docs/papers/README.md).
+Private advisories only — never public issues. Support routes: [SUPPORT.md](SUPPORT.md) · Offline: `make self-evolution` · docs: [docs/README.md](docs/README.md) · [papers](docs/papers/README.md#sculpt--harness²).
 
 ## Supported versions
 

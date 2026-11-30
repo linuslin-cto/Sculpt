@@ -168,7 +168,7 @@ Flag `--modes` · namespaces `agg` / `seq` · [FAQ · Parallel vs sequential](do
 
 ### Package map
 
-Tree ↔ dirs: [Layout](#layout) · module: [`go.mod`](go.mod) · [papers](docs/papers/README.md).
+Tree ↔ dirs: [Layout](#layout) · module: [`go.mod`](go.mod) · [papers](docs/papers/README.md#sculpt--harness²).
 
 ```mermaid
 flowchart TB
@@ -239,7 +239,7 @@ Docs hub: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers](doc
 
 ## Proof
 
-Reproduce offline: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · tables: [Benchmarks](#benchmarks).
+Reproduce offline: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · tables: [Benchmarks](#benchmarks).
 
 Same evaluation shape as the research demo · [Proof](#proof) · [EVAL](docs/EVAL.md):
 
@@ -286,7 +286,7 @@ Local gate: `make ci-local` · [scripts/README](scripts/README.md) · [Offline f
 
 ## Install
 
-Full guide: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md) · targets: `make help` · [Makefile](Makefile).
+Full guide: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · targets: `make help` · [Makefile](Makefile).
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
@@ -353,7 +353,7 @@ Zero-key path: `make self-evolution` · [Proof](#proof) · [SUPPORT · Offline f
 
 ## Benchmarks
 
-Scoring + Δ: [EVAL](docs/EVAL.md) · live setup: [SETUP](docs/SETUP.md) · peaks: [Proof](#proof) · [papers](docs/papers/README.md).
+Scoring + Δ: [EVAL](docs/EVAL.md) · live setup: [SETUP](docs/SETUP.md) · peaks: [Proof](#proof) · [papers](docs/papers/README.md#sculpt--harness²).
 
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Focus |
 |-----------|-------|--------|
@@ -436,7 +436,7 @@ Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tre
 
 ## Internationalization
 
-Locales and translation rules: [docs/i18n](docs/i18n/README.md) · [glossary](docs/i18n/glossary.md) · [papers](docs/papers/README.md) · coverage: [Status](#status).
+Locales and translation rules: [docs/i18n](docs/i18n/README.md) · [glossary](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · coverage: [Status](#status).
 
 | Locale · [i18n](docs/i18n/README.md) | Entry |
 |--------|--------|
