@@ -23,7 +23,7 @@
 | dry-run | dry-run（空跑预览） | 标志名不译 |
 | judge | judge（评分） | CLI 名 `sculpt-judge` 不译 |
 | report | report（汇总报告） | CLI 名 `sculpt-report` 不译 |
-| self-evolution | 自进化 | `make self-evolution` · 测试 `TestSelfEvolution` |
+| self-evolution | 自进化 | `make self-evolution` · `make check` · 测试 `TestSelfEvolution` |
 | base / refined | base / refined（基线 / 精炼） | 报告中的 Δ 用「增益」 |
 | ledger | ledger | demo 任务数据形态 |
 | guardrails | guardrails（护栏） | 文件名不译 |

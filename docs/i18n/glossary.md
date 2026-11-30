@@ -23,7 +23,7 @@ Do **not** translate commands, paths, flags, or `SCULPT_*` names in localized do
 | dry-run | Stream preview only | Flag `--dry-run` untranslated |
 | judge | Scoring refined + bases | CLI `sculpt-judge` |
 | report | Emit Δ / summary report | CLI `sculpt-report` |
-| self-evolution | Offline demo proving base → refined Δ | `make self-evolution` · test `TestSelfEvolution` |
+| self-evolution | Offline demo proving base → refined Δ | `make self-evolution` · `make check` · test `TestSelfEvolution` |
 | base / refined | Baseline harness vs post-PPC harness | Report Δ as points or pp |
 | ledger | Demo task data shape under `core/ledger` | |
 | guardrails | Constraint files in the harness tree | Filename untranslated |

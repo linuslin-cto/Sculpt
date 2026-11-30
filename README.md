@@ -493,14 +493,14 @@ If you use the recursive harnessing method, please cite the original work ([arXi
 
 Support routes: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · maintainers: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
-If Sculpt helps your agent stack, [⭐ star the repo](https://github.com/linuslin-cto/Sculpt), open an [issue](https://github.com/linuslin-cto/Sculpt/issues) for bugs/ideas, or start a [Discussion](https://github.com/linuslin-cto/Sculpt/discussions) for questions (see [SUPPORT.md](SUPPORT.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first)). Translations welcome via [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md). Security reports: [SECURITY.md](SECURITY.md) (private advisories — not public issues).
+If Sculpt helps your agent stack, [⭐ star the repo](https://github.com/linuslin-cto/Sculpt), open an [issue](https://github.com/linuslin-cto/Sculpt/issues) for bugs/ideas, or start a [Discussion](https://github.com/linuslin-cto/Sculpt/discussions) for questions (see [SUPPORT.md](SUPPORT.md) · `make self-evolution` · `make check` · [Offline first](SUPPORT.md#offline-first)). Translations welcome via [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md). Security reports: [SECURITY.md](SECURITY.md) (private advisories — not public issues).
 
 ## Contributing
 
 Before a PR: `make ci-local` · guide: [CONTRIBUTING.md](CONTRIBUTING.md) · vulns: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). For translations, follow [docs/i18n/README.md](docs/i18n/README.md).
-First hour: `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order). Before a PR: `make ci-local` (or `scripts/ci-local.sh` / `.ps1`; see `make help`).
+First hour: `make self-evolution` · `make check` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order). Before a PR: `make ci-local` (or `scripts/ci-local.sh` / `.ps1`; see `make help`).
 
 ## License
 

@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- zh Arch + EN Community/Contributing + glossary self-evolution make check
 - ja Related + FAQ.zh + Architecture Offline make check
 - Related Offline first make check (×8) · FAQ paper/help notes
 - MAINTAINERS/SECURITY/NOTICE/editorconfig/RELEASING make check
