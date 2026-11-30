@@ -34,7 +34,7 @@ Canonical READMEs + dual-language supporting docs. New locale? see [How to add a
 | Glossary | [glossary.md](glossary.md) | [glossary.zh-CN.md](glossary.zh-CN.md) |
 | Paper notes | [papers/README.md](../papers/README.md#sculpt--harness²) | — (EN index + map + zh notes + [reading order](../papers/README.md#suggested-reading-order)) |
 
-Supporting docs for other locales may fall back to English until translated.
+FAQ stubs now cover all eight README locales (`FAQ.md` · `FAQ.zh-CN.md` · de · fr · es · ja · ko · pt-BR); deepen as translators land. Other supporting docs may still fall back to English until translated. Offline first: `make self-evolution` · `make check`.
 
 ## How to add a language
 

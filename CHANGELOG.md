@@ -11,20 +11,10 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
-- FAQ.pt-BR stub completes 8-locale FAQ set; ROADMAP FAQ stubs checked
-- FAQ.ko stub + hub/i18n/SUPPORT/README.ko locale cross-links
-- FAQ.ja stub + hub/i18n/SUPPORT/README.ja locale cross-links
-- FAQ.es stub + hub/i18n/SUPPORT/README.es locale cross-links
-- FAQ.fr stub + hub/i18n/SUPPORT/FAQ locale cross-links
-- FAQ.de stub + hub/i18n/README.de/FAQ locale cross-links; Makefile Offline target comments
-- CLI flag Offline make check tips; SETUP substrate rows; issue config Offline about
-- FAQ Actions Offline gate + bug_report repro; feature Alternatives Offline tip
-- .gitignore / ROADMAP CI Offline make check siblings
-- Layout CITATION · PR/MAINTAINERS · CONTRIBUTING/SECURITY · .env/RELEASING Offline mesh
-- CLI Usage Offline banners · Makefile/SUPPORT · locale Status/Proof/flags make check mesh (×8)
+- FAQ locale stubs ×6 (de · fr · es · ja · ko · pt-BR) complete 8-locale set with EN/zh-CN; hub/i18n/SUPPORT/README cross-links; ROADMAP checked
+- CLI Offline flag help · SETUP substrate rows · FAQ Actions Offline prose · issue templates · Makefile Offline target comments
+- Layout CITATION · PR/MAINTAINERS · CONTRIBUTING/SECURITY · .env/RELEASING · locale make check mesh (×8)
 - Prior Offline first / make check / locale discoverability pass (condensed; see git history since v0.1.0)
-
-
 #### Community & security
 
 - SECURITY private advisories linked from templates / SUPPORT / CoC / MAINTAINERS / CONTRIBUTING / FAQ / Community / hero
