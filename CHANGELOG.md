@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- locale Community Docs: prefix · live-bench peak blurbs
 - locale Local CI Status rows · docs-index / API-contract footer labels
 - locale scoring/redeploy fine-tune blurbs · API Offline-first wording
 - FAQ.zh Offline wording · EVAL offline+reading-order · README whitespace
