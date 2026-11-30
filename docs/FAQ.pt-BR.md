@@ -41,9 +41,11 @@ Orçamentos escalam com `--k`: cerca de **4k** rollouts e **3k** sessões improv
 ## Parallel vs sequential?
 
 `parallel` (agg) explora mais largo; `sequential` (seq) aprofunda. Offline primeiro: `make self-evolution` · `make check` · `make help`. Detalhe: [FAQ.md](FAQ.md#parallel-vs-sequential) (EN).
+<a id="where-are-the-method-paper-notes"></a>
 ## Onde estão as notas do paper de método?
 
 No repo: [docs/papers/README.md](papers/README.md) — [ordem de leitura](papers/README.md#suggested-reading-order) (mapa → notas → prova Offline → arXiv) · [Sculpt ↔ Harness²](papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224). Offline primeiro: `make self-evolution` · `make check` · `make help`.
+<a id="how-do-i-cite-sculpt--harness"></a>
 ## Como cito Sculpt / Harness²?
 
 GitHub **Cite this repository** ([CITATION.cff](../CITATION.cff)) · Offline primeiro: `make self-evolution` · `make check` · `make help` · [notas](papers/README.md) · [mapa](papers/README.md#sculpt--harness²) · [ordem de leitura](papers/README.md#suggested-reading-order). BibTeX: README Citation · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224).

@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
+- FAQ ×8 HTML anchors for method-paper-notes and cite sections.
 - Fix README.fr Harness/GitHub/Hub/Mermaid typos (`H` corruptions).
 - FAQ locale method-paper-notes sections · reading order / Offline proof.
 - FAQ locale cite sections (CITATION.cff · reading order) before ask-for-help.

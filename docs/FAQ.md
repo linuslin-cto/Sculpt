@@ -60,10 +60,12 @@ make ci-local
 # also: make help
 ```
 
+<a id="where-are-the-method-paper-notes"></a>
 ## Where are the method paper notes?
 
 In-repo index: [docs/papers/README.md](papers/README.md) — start with [Suggested reading order](papers/README.md#suggested-reading-order) (map → notes → Offline proof → arXiv) · English extract · 中文笔记 · [Sculpt ↔ Harness² map](papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224). Product docs stay on the [docs hub](README.md); Offline proof remains `make self-evolution` · `make check` · first hour: [Contributing](../CONTRIBUTING.md) · `make help`.
 
+<a id="how-do-i-cite-sculpt--harness"></a>
 ## How do I cite Sculpt / Harness²?
 
 Use GitHub **Cite this repository** ([CITATION.cff](../CITATION.cff) · Offline first: `make self-evolution` · `make check` · `make help` · [paper notes](papers/README.md) · [map](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order)) and the BibTeX block in the README Citation section for the method paper ([arXiv:2610.14224](https://arxiv.org/abs/2610.14224)).
