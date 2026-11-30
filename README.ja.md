@@ -221,7 +221,7 @@ flowchart LR
 
 ## 目次
 
-ドキュメント入口: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [オフライン優先](SUPPORT.md#offline-first) · `make self-evolution` · `make check`。
+ドキュメント入口: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.ja.md) · [FAQ EN](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [オフライン優先](SUPPORT.md#offline-first) · `make self-evolution` · `make check`。
 
 - [なぜファインチューンだけではないのか？](#なぜファインチューンだけではないのか)
 - [なぜ Sculpt か](#なぜ-sculpt-か)
@@ -291,7 +291,7 @@ make check
 
 ## インストール
 
-詳細: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · オフライン優先: `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · ターゲット: `make help` · [Makefile](Makefile)。
+詳細: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.ja.md) · [FAQ EN](docs/FAQ.md) · オフライン優先: `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · ターゲット: `make help` · [Makefile](Makefile)。
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
@@ -316,7 +316,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 - `PATH` 上の Python **3.x**（demo は **各 run の harness 内**に `scripts/summarize.py` を生成。リポジトリ直下ではない · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)）
 - 任意のライブ経路：OpenCode または Codex、データセット、`SCULPT_*` / プロバイダキー · [SETUP](docs/SETUP.md)
 
-詳細は [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · `make check` · [オフライン優先](SUPPORT.md#offline-first) · [読書順](docs/papers/README.md#suggested-reading-order)。[`.env.example`](.env.example) を `.env` にコピー — 秘密情報はコミットしないでください。
+詳細は [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.ja.md) · [FAQ EN](docs/FAQ.md) · `make self-evolution` · `make check` · [オフライン優先](SUPPORT.md#offline-first) · [読書順](docs/papers/README.md#suggested-reading-order)。[`.env.example`](.env.example) を `.env` にコピー — 秘密情報はコミットしないでください。
 
 ## クイックスタート
 
@@ -442,7 +442,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | コミュニティ関連 | オフライン優先: `make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub「Cite this repository」 · オフライン優先: `make check` |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR テンプレート · CODEOWNERS · Dependabot · オフライン優先: `make check` |
-| [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · 論文ノート · オフライン優先: `make check` |
+| [`docs/`](docs/README.md) | Setup · eval · [FAQ.ja](docs/FAQ.ja.md) · FAQ EN · roadmap · releasing · i18n · 論文ノート · オフライン優先: `make check` |
 
 ## 国際化
 
@@ -471,7 +471,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 - オフライン優先:  [SUPPORT · オフライン優先](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make ci-local` · [読書順](docs/papers/README.md#suggested-reading-order)
 - 手法研究: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
-- ドキュメント: [docs 索引](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API 契約](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [メンテナー](MAINTAINERS.md) · [ローカル CI](scripts/README.md)
+- ドキュメント: [docs 索引](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API 契約](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.ja.md) · [FAQ EN](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [メンテナー](MAINTAINERS.md) · [ローカル CI](scripts/README.md)
 
 ## 引用
 

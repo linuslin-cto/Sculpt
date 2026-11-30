@@ -1,0 +1,32 @@
+# FAQ（日本語）— 概要
+
+詳細（EN）: [FAQ.md](FAQ.md) · 中文: [FAQ.zh-CN.md](FAQ.zh-CN.md) · Deutsch: [FAQ.de.md](FAQ.de.md) · Francais: [FAQ.fr.md](FAQ.fr.md) · Espanol: [FAQ.es.md](FAQ.es.md) · Hub: [docs/README.md](README.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order).
+
+**Offline first**（API キー不要）: `make self-evolution` · `make check` · [SUPPORT · Offline first](../SUPPORT.md#offline-first).
+
+## API キーは必要ですか？
+
+オフライン demo と大半のユニットテストには **不要** です。可能な限り Offline 再現を優先してください:
+
+```bash
+make self-evolution
+make check
+# または: go test ./demo -run TestSelfEvolution -count=1
+# ほか: make help · make ci-local
+```
+
+ライブベンチ（`--substrate oc|cx`）は `.env` のプロバイダキーが必要です — Offline 実証のあとで · [.env.example](../.env.example).
+
+## fork で Actions CI が動かない理由は？
+
+`.github/workflows/` はトークンに `workflow` スコープが付くまでローカルのみのことがあります（[ROADMAP](ROADMAP.md)）。ローカルでは:
+
+```bash
+make ci-local
+# ほか: make check · make self-evolution
+# Windows: powershell -File scripts/ci-local.ps1
+```
+
+## その他
+
+キー、`summarize.py`、`R=4k`/`P=3k`、parallel vs sequential、引用 → [FAQ.md](FAQ.md)（EN）。ヘルプ: [SUPPORT](../SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions).
