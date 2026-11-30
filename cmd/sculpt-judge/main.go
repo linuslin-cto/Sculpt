@@ -28,6 +28,14 @@ func main() {
 	modesRaw := flag.String("modes", "parallel,sequential", "comma list: parallel | sequential")
 	modeAlias := flag.String("mode", "", "alias for --modes")
 	bases := flag.Bool("bases", false, "score reference executions into base_judged.json")
+	flag.Usage = func() {
+		fmt.Fprintf(os.Stderr, `Score Offline/live runs (default --bench demo = Offline first):
+  sculpt-judge --bench demo --output runs/demo --k 1 --modes parallel
+  # tip: make self-evolution · make check before live benches
+
+`)
+		flag.PrintDefaults()
+	}
 	flag.Parse()
 
 	seedSet := false

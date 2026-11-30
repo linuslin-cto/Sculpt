@@ -31,6 +31,14 @@ func main() {
 	seedFlag := flag.Int("seed", 0, "stream-order seed; omit for seedless namespace")
 	modesRaw := flag.String("modes", "parallel,sequential", "comma list: parallel | sequential")
 	modeAlias := flag.String("mode", "", "alias for --modes")
+	flag.Usage = func() {
+		fmt.Fprintf(os.Stderr, `Emit Δ report (default --bench demo = Offline first):
+  sculpt-report --bench demo --output runs/demo --k 1
+  # tip: make self-evolution · make check; run judge first
+
+`)
+		flag.PrintDefaults()
+	}
 	flag.Parse()
 
 	seedSet := false

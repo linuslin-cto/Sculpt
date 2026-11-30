@@ -38,7 +38,7 @@ Supporting docs for other locales may fall back to English until translated.
 
 ## How to add a language
 
-1. Copy `README.md` → `README.<locale>.md` (BCP-47, e.g. `it`, `ru`).
+1. Copy `README.md` → `README.<locale>.md` (BCP-47, e.g. `it`, `ru`). Keep Offline first beats (`make self-evolution` · `make check`).
 2. Translate prose only. **Do not** translate:
    - commands (`go run ./cmd/sculpt-demo`)
    - flags (`--k`, `--modes`, `--dry-run`)

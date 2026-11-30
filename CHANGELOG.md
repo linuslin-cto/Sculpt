@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- CLI Usage Offline tips (check/judge/report/demo); i18n add-language Offline beat
 - sculpt-demo Usage Offline tip; glossary modes/library/adoption Offline
 - Makefile help Offline siblings; ROADMAP/SUPPORT/NOTICE Offline make check tips
 - Locale tables · Dependabot · .github Layout Offline make check (×8)
