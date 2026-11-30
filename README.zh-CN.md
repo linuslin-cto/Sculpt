@@ -90,7 +90,7 @@
 
 ### 为什么不只微调？
 
-权重保持冻结——改装具而非模型 · [实证](#实证) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md)。
+权重保持冻结——改装具而非模型 · [实证](#实证) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md#sculpt--harness²)。
 
 | 路径 · [实证](#实证) | 动权重？ | 适配新领域的成本 |
 |------|----------|------------------|
@@ -102,7 +102,7 @@
 
 ## 为什么选 Sculpt
 
-对比路径：[微调对比](#为什么不只微调) · 离线证明：[实证](#实证) · 评分：[EVAL](docs/EVAL.zh-CN.md) · method: [papers](docs/papers/README.md)。
+对比路径：[微调对比](#为什么不只微调) · 离线证明：[实证](#实证) · 评分：[EVAL](docs/EVAL.zh-CN.md) · method: [papers](docs/papers/README.md#sculpt--harness²)。
 
 | 能力 · [架构](#架构) | 为什么重要 |
 |------|------------|
@@ -116,7 +116,7 @@
 
 ## 架构
 
-约定：[API](docs/API_CONTRACT.zh-CN.md) · 包树：[布局](#布局) · 流程：[端到端流水线](#端到端流水线) · method: [papers](docs/papers/README.md)。
+约定：[API](docs/API_CONTRACT.zh-CN.md) · 包树：[布局](#布局) · 流程：[端到端流水线](#端到端流水线) · method: [papers](docs/papers/README.md#sculpt--harness²)。
 
 ### 端到端流水线
 

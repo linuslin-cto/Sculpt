@@ -92,7 +92,7 @@
 
 ### なぜファインチューンだけではないのか？
 
-重みは凍結のまま——ハーネスを適応 · [実証](#実証) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md)。
+重みは凍結のまま——ハーネスを適応 · [実証](#実証) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md#sculpt--harness²)。
 
 | 手法 · [実証](#実証) | 重みを触る？ | 新ドメイン適応コスト |
 |------|--------------|----------------------|
@@ -104,7 +104,7 @@
 
 ## なぜ Sculpt か
 
-比較: [ファインチューン](#なぜファインチューンだけではないのか) · 実証: [実証](#実証) · 採点: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md)。
+比較: [ファインチューン](#なぜファインチューンだけではないのか) · 実証: [実証](#実証) · 採点: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md#sculpt--harness²)。
 
 | 能力 · [アーキテクチャ](#アーキテクチャ) | なぜ重要か |
 |------|------------|
@@ -118,7 +118,7 @@
 
 ## アーキテクチャ
 
-契約: [API](docs/API_CONTRACT.md) · パッケージ: [レイアウト](#レイアウト) · 流れ: [エンドツーエンド・パイプライン](#エンドツーエンドパイプライン) · method: [papers](docs/papers/README.md)。
+契約: [API](docs/API_CONTRACT.md) · パッケージ: [レイアウト](#レイアウト) · 流れ: [エンドツーエンド・パイプライン](#エンドツーエンドパイプライン) · method: [papers](docs/papers/README.md#sculpt--harness²)。
 
 ### エンドツーエンド・パイプライン
 
