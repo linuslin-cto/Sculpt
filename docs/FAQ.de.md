@@ -1,6 +1,6 @@
 # FAQ (Deutsch) — Kurzübersicht
 
-Vollständige Antworten (EN): [FAQ.md](FAQ.md) · 中文：[FAQ.zh-CN.md](FAQ.zh-CN.md) · Francais：[FAQ.fr.md](FAQ.fr.md) · Espanol：[FAQ.es.md](FAQ.es.md) · 日本語：[FAQ.ja.md](FAQ.ja.md) · 한국어：[FAQ.ko.md](FAQ.ko.md) · Hub: [docs/README.md](README.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order).
+Vollständige Antworten (EN): [FAQ.md](FAQ.md) · 中文：[FAQ.zh-CN.md](FAQ.zh-CN.md) · Francais：[FAQ.fr.md](FAQ.fr.md) · Espanol：[FAQ.es.md](FAQ.es.md) · 日本語：[FAQ.ja.md](FAQ.ja.md) · 한국어：[FAQ.ko.md](FAQ.ko.md) · pt-BR：[FAQ.pt-BR.md](FAQ.pt-BR.md) · Hub: [docs/README.md](README.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order).
 
 **Offline first** (keine API-Keys): `make self-evolution` · `make check` · [SUPPORT · Offline first](../SUPPORT.md#offline-first).
 

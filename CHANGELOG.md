@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- FAQ.pt-BR stub completes 8-locale FAQ set; ROADMAP FAQ stubs checked
 - FAQ.ko stub + hub/i18n/SUPPORT/README.ko locale cross-links
 - FAQ.ja stub + hub/i18n/SUPPORT/README.ja locale cross-links
 - FAQ.es stub + hub/i18n/SUPPORT/README.es locale cross-links
