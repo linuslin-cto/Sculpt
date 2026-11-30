@@ -414,7 +414,7 @@ Denselben Befehl wiederholen zum **Fortsetzen** ([API-Vertrag](docs/API_CONTRACT
 
 ## Struktur
 
-Modulwurzel: [go.mod](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum: [Paketkarte](#paketkarte) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Modulwurzel: [go.mod](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum: [Paketkarte](#paketkarte) · Offline-zuerst: `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 | Pfad · [Architektur](#architektur) | Rolle |
 |------|-------|
@@ -426,7 +426,7 @@ Modulwurzel: [go.mod](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum:
 | `core/schedule` | Namensräume · Streams · Domänen ·  [Architektur](#architektur) |
 | `core/library` | Domainweiser Erfahrungs-Store · [API-Vertrag](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Punktzahlen und Δ · [EVAL](docs/EVAL.md) |
-| `demo` | Deterministischer Adapter / Proposer · Offline-zuerst · [Nachweis](#nachweis) |
+| `demo` | Deterministischer Adapter / Proposer · Offline-zuerst (`make self-evolution` · `make check`) · [Nachweis](#nachweis) |
 | `runs/` | Lokale Ausgabe-Roots (gitignored — nie committen) · [API-Vertrag](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Anbieter-Keys + `SCULPT_*`-Vorlage (kopieren → `.env`) |
 | `benchmarks/*` | jb · lab · wb · discovery · [Messreihen](#messreihen) |

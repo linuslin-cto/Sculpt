@@ -413,7 +413,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## レイアウト
 
-モジュール根: [go.mod](go.mod) · 契約: [API](docs/API_CONTRACT.md) · ツリー: [パッケージマップ](#パッケージマップ) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
+モジュール根: [go.mod](go.mod) · 契約: [API](docs/API_CONTRACT.md) · ツリー: [パッケージマップ](#パッケージマップ) · オフライン優先: `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 | パス · [アーキテクチャ](#アーキテクチャ) | 役割 |
 |------|------|
@@ -425,7 +425,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `core/schedule` | 名前空間 · ストリーム · ドメイン · [アーキテクチャ](#アーキテクチャ) |
 | `core/library` | ドメイン別経験ストア · [API 契約](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | スコアと Δ · [EVAL](docs/EVAL.md) |
-| `demo` | 決定的アダプタ / proposer · オフライン優先 · [実証](#実証) |
+| `demo` | 決定的アダプタ / proposer · オフライン優先（`make self-evolution` · `make check`）· [実証](#実証) |
 | `runs/` | ローカル出力ルート（gitignored — コミット禁止） · [API 契約](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | プロバイダーキー + `SCULPT_*` 雛形（コピー → `.env`） |
 | `benchmarks/*` | jb · lab · wb · discovery · [ベンチマーク](#ベンチマーク) |

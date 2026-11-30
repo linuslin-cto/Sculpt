@@ -407,7 +407,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 布局
 
-模块根：[go.mod](go.mod) · 约定：[API](docs/API_CONTRACT.zh-CN.md) · 树：[包结构](#包结构) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+模块根：[go.mod](go.mod) · 约定：[API](docs/API_CONTRACT.zh-CN.md) · 树：[包结构](#包结构) · 离线优先：`make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 | 路径 · [架构](#架构) | 职责 |
 |------|------|
@@ -419,7 +419,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `core/schedule` | 命名空间 · 任务流 · 领域 · [架构](#架构) |
 | `core/library` | 按领域的经验库 · [API 契约](docs/API_CONTRACT.zh-CN.md#library) |
 | `core/judge` · `eval` · `report` | 打分与 Δ · [EVAL](docs/EVAL.zh-CN.md) |
-| `demo` | 确定性适配器 / 提出器 · 离线优先 · [实证](#实证) |
+| `demo` | 确定性适配器 / 提出器 · 离线优先（`make self-evolution` · `make check`）· [实证](#实证) |
 | `runs/` | 本地输出目录（已 gitignore — 勿提交） · [API 契约](docs/API_CONTRACT.zh-CN.md#env) |
 | [`.env.example`](.env.example) | 提供商密钥 + `SCULPT_*` 模板（复制为 `.env`） |
 | `benchmarks/*` | jb · lab · wb · 发现 · [基准](#基准) |

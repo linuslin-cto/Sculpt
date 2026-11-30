@@ -414,7 +414,7 @@ Repita o mesmo comando para **retomar** ([contrato da API](docs/API_CONTRACT.md#
 
 ## Estrutura
 
-Raiz do módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) · árvore: [Mapa de pacotes](#mapa-de-pacotes) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
+Raiz do módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) · árvore: [Mapa de pacotes](#mapa-de-pacotes) · Offline primeiro: `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
 
 | Caminho · [Arquitetura](#arquitetura) | Papel |
 |---------|-------|
@@ -426,7 +426,7 @@ Raiz do módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) · �
 | `core/schedule` | Espaços de nomes · streams · domínios ·  [Arquitetura](#arquitetura) |
 | `core/library` | Armazém de experiência por domínio · [contrato da API](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Pontuações e Δ · [EVAL](docs/EVAL.md) |
-| `demo` | Adapter / proposer determinístico · Offline primeiro · [Prova](#prova) |
+| `demo` | Adapter / proposer determinístico · Offline primeiro (`make self-evolution` · `make check`) · [Prova](#prova) |
 | `runs/` | Raízes de saída local (gitignored — nunca faça commit) · [contrato da API](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Chaves de provedor + modelo `SCULPT_*` (copiar → `.env`) |
 | `benchmarks/*` | jb · lab · wb · discovery · [Bancos](#bancos) |

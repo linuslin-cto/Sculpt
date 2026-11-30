@@ -413,7 +413,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 레이아웃
 
-모듈 루트: [go.mod](go.mod) · 계약: [API](docs/API_CONTRACT.md) · 트리: [패키지 맵](#패키지-맵) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+모듈 루트: [go.mod](go.mod) · 계약: [API](docs/API_CONTRACT.md) · 트리: [패키지 맵](#패키지-맵) · 오프라인 우선: `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 | 경로 · [아키텍처](#아키텍처) | 역할 |
 |------|------|
@@ -425,7 +425,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | `core/schedule` | 네임스페이스 · 스트림 · 도메인 · [아키텍처](#아키텍처) |
 | `core/library` | 도메인별 경험 저장소 · [API 계약](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | 점수와 Δ · [EVAL](docs/EVAL.md) |
-| `demo` | 결정적 어댑터 / proposer · 오프라인 우선 · [실증](#실증) |
+| `demo` | 결정적 어댑터 / proposer · 오프라인 우선(`make self-evolution` · `make check`) · [실증](#실증) |
 | `runs/` | 로컬 출력 루트(gitignored — 커밋 금지) · [API 계약](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | 프로바이더 키 + `SCULPT_*` 템플릿(복사 → `.env`) |
 | `benchmarks/*` | jb · lab · wb · discovery · [벤치마크](#벤치마크) |
