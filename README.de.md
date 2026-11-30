@@ -220,7 +220,7 @@ Umgesetzt unter `core/tree` — siehe [Layout](#layout) · Methodenfläche c1–
 
 ## Inhalt
 
-Dokumentation:   [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline-zuerst](SUPPORT.md#offline-first).
+Dokumentation: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline-zuerst](SUPPORT.md#offline-first).
 
 - [Warum nicht nur Fine-Tuning?](#warum-nicht-nur-fine-tuning)
 - [Warum Sculpt](#warum-sculpt)
@@ -317,7 +317,7 @@ Siehe [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evoluti
 
 ## Schnellstart
 
-Pfad ohne Keys:   [Nachweis](#nachweis) · [Offline-zuerst](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · live: [SETUP](docs/SETUP.md).
+Pfad ohne Keys: [Nachweis](#nachweis) · [Offline-zuerst](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · live: [SETUP](docs/SETUP.md).
 
 ```bash
 # Deterministisches Propose–Probe–Compose (keine Credentials)
@@ -356,7 +356,7 @@ Jeder CLI unterstützt `--help` für Flags und Resume-Semantik · [SETUP](docs/S
 
 Komfort-Targets (GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [Local CI](scripts/README.md) · [Nachweis](#nachweis).
 
-Pfad ohne Keys:   `make self-evolution` · [Nachweis](#nachweis) · [SUPPORT · Offline-zuerst](SUPPORT.md#offline-first) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Pfad ohne Keys: `make self-evolution` · [Nachweis](#nachweis) · [SUPPORT · Offline-zuerst](SUPPORT.md#offline-first) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 ## Benchmarks
 
@@ -465,7 +465,7 @@ Status führt dies als **Mehrsprachige READMEs · 8 Locales** · **Architektur-M
 
 Methode: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · Notizen: [docs/papers](docs/papers/README.md) · Lesereihenfolge: [empfohlene Reihenfolge](docs/papers/README.md#suggested-reading-order) · Docs: [docs/README.md](docs/README.md) · Plan: [ROADMAP](docs/ROADMAP.md).
 
-- Offline-zuerst:  [SUPPORT · Offline-zuerst](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order)
+- Offline-zuerst: [SUPPORT · Offline-zuerst](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order)
 - Methoden-Forschung: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
 - Docs: [docs index](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API contract](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [Local CI](scripts/README.md)

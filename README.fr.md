@@ -114,7 +114,7 @@ Comparer : [fine-tuning](#pourquoi-pas-seulement-du-fine-tuning-) · preuve : [P
 | **Natif Go** | Seams `BenchmarkAdapter`, CLIs mono-binaire, tests en secondes · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Démarrage rapide](#démarrage-rapide) · [Layout](#layout) |
 | **Deux modes de récursion** | Parallèle (`agg`) explore · séquentiel (`seq`) approfondit · [Architecture](#le-parallèle-explore--le-séquentiel-approfondit) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **Budgets explicites** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
-| **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · demo offline · [Benchmarks](#benchmarks) · [EVAL](docs/EVAL.md) · [Preuve](#preuve) |
+| **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · demo offline · [Références](#benchmarks) · [EVAL](docs/EVAL.md) · [Preuve](#preuve) |
 | **Offline-first** | Prouve **+100 pt** sans clé API (`make self-evolution`) · [Preuve](#preuve) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) |
 
 ## Architecture
@@ -229,7 +229,7 @@ Hub docs : [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · 
 - [État](#état)
 - [Installation](#installation)
 - [Démarrage rapide](#démarrage-rapide)
-- [Benchmarks](#benchmarks)
+- [Références](#benchmarks)
 - [Expériences](#expériences)
 - [Layout](#layout)
 - [Internationalisation](#internationalisation)
@@ -242,7 +242,7 @@ Hub docs : [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · 
 
 ## Preuve
 
-Reproduire offline : `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline d'abord](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · tableaux : [Benchmarks](#benchmarks).
+Reproduire offline : `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline d'abord](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · tableaux : [Références](#benchmarks).
 
 Même forme d'évaluation que le demo / guide d'expériences de la recherche · [Preuve](#preuve) · [EVAL](docs/EVAL.md) :
 
@@ -275,7 +275,7 @@ Porte locale : `make ci-local` · [scripts/README](scripts/README.md) · [Offlin
 | Eval d'auto-évolution (`make self-evolution` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Preuve](#preuve) · [Adoption](docs/API_CONTRACT.md#adoption) |
 | Smoke Live DeepSeek | ✅ **100/100** · [Preuve](#preuve) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Prêt ·  [Démarrage rapide](#démarrage-rapide) |
-| Adapters JobBench / LAB / WorkBuddy | ✅ Wired · [Benchmarks](#benchmarks) |
+| Adapters JobBench / LAB / WorkBuddy | ✅ Wired · [Références](#benchmarks) |
 | Live Execute via OpenCode / Codex | ⏳ Checkouts + credentials requis · [SETUP](docs/SETUP.md) |
 | CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Prêt ·  [scripts](scripts/README.md) |
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
@@ -418,7 +418,7 @@ Racine du module : [go.mod](go.mod) · contrats : [API](docs/API_CONTRACT.md) ·
 | Chemin · [Architecture](#architecture) | Rôle |
 |--------|------|
 | `core/tree` | Surface harness c1–c8 · [Architecture](#architecture) |
-| `core/spec` | BenchSpec + seam adapter · [Benchmarks](#benchmarks) |
+| `core/spec` | BenchSpec + seam adapter · [Références](#benchmarks) |
 | `core/ledger` | Identité `R=4k` / `P=3k` · [API contract](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | PPC parallèle + séquentielle · [Architecture](#architecture) |
 | `core/selection` | Choix aveugle + réflexion · [API contract](docs/API_CONTRACT.md#blind-selection) |
@@ -428,7 +428,7 @@ Racine du module : [go.mod](go.mod) · contrats : [API](docs/API_CONTRACT.md) ·
 | `demo` | Adapter / proposer déterministe · [Preuve](#preuve) |
 | `runs/` | Local output roots (gitignored — never commit) · [API contract](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) |
-| `benchmarks/*` | jb · lab · wb · discovery · [Benchmarks](#benchmarks) |
+| `benchmarks/*` | jb · lab · wb · discovery · [Références](#benchmarks) |
 | `substrate` | Surfaces OpenCode / Codex · [SETUP](docs/SETUP.md) |
 | `cmd/sculpt*` | CLIs · [SETUP](docs/SETUP.md) |
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
@@ -459,13 +459,13 @@ Locales et règles de traduction : [docs/i18n](docs/i18n/README.md) · [glossair
 Guide : [docs/i18n/README.md](docs/i18n/README.md) · glossaire : [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 
 **Règle :** ne traduisez pas commandes, chemins, flags ni noms `SCULPT_*` · [i18n](docs/i18n/README.md).
-L'état le suit comme **READMEs multilingues · 8 locales** · **Mermaid d'architecture (×4)** · Offline-first (make self-evolution) · [État](#état) · [Architecture](#architecture) · [Preuve](#preuve).
+L'état le suit comme **READMEs multilingues · 8 locales** · **Mermaid d'architecture (×4)** · Offline d'abord (make self-evolution) · [État](#état) · [Architecture](#architecture) · [Preuve](#preuve).
 
 ## Liens
 
 Méthode : [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notes : [docs/papers](docs/papers/README.md) · ordre de lecture : [ordre suggéré](docs/papers/README.md#suggested-reading-order) · docs : [docs/README.md](docs/README.md) · plan : [ROADMAP](docs/ROADMAP.md).
 
-- Offline d'abord :  [SUPPORT · Offline d'abord](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [ordre de lecture](docs/papers/README.md#suggested-reading-order)
+- Offline d'abord : [SUPPORT · Offline d'abord](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [ordre de lecture](docs/papers/README.md#suggested-reading-order)
 - Recherche méthode : [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
 - Docs : [docs index](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API contract](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [Local CI](scripts/README.md)
