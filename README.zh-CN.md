@@ -374,7 +374,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | 参数 · [SETUP](docs/SETUP.zh-CN.md) | 含义 |
 |------|------|
 | `--k K` | 递归预算（`R=4k` 次 rollout，`P=3k` 次改进会话） · 离线优先：`make self-evolution` · `make check` · [FAQ](docs/FAQ.zh-CN.md#r4k--p3k-是什么意思) |
-| `--modes parallel,sequential` | `agg` / `seq` 命名空间 · 离线优先：`make self-evolution` · `make check` · [架构](#架构) |
+| `--modes parallel,sequential` | `agg` / `seq` 命名空间 · 离线优先：`make self-evolution` · `make check` · [FAQ](docs/FAQ.zh-CN.md) · [架构](#架构) |
 | `--substrate oc \| cx` | OpenCode 或 Codex · 离线后：`make check` · [SETUP](docs/SETUP.zh-CN.md) |
 | `--only-domains …` | 限制领域 · 离线优先：`make self-evolution` · `make check` · [架构](#架构) |
 | `--max-tasks N` | 每领域上限 · 离线优先：`make self-evolution` · `make check` · [架构](#架构) |

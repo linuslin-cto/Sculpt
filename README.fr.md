@@ -381,7 +381,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | Option · [SETUP](docs/SETUP.md) | Signification |
 |------|---------------|
 | `--k K` | Budget de récursion (`R=4k` rollouts, `P=3k` sessions de l'improver) · Offline d'abord : `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
-| `--modes parallel,sequential` | Espaces de noms `agg` / `seq` · Offline d'abord : `make self-evolution` · `make check` · [Architecture](#architecture) |
+| `--modes parallel,sequential` | Espaces de noms `agg` / `seq` · Offline d'abord : `make self-evolution` · `make check` · [FAQ](docs/FAQ.fr.md) · [Architecture](#architecture) |
 | `--substrate oc \| cx` | OpenCode ou Codex · après Offline : `make check` · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | Restreindre les domaines · Offline d'abord : `make self-evolution` · `make check` · [Architecture](#architecture) |
 | `--max-tasks N` | Plafond par domaine · Offline d'abord : `make self-evolution` · `make check` · [Architecture](#architecture) |

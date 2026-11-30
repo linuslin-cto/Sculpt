@@ -380,7 +380,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | 플래그 · [SETUP](docs/SETUP.md) | 의미 |
 |--------|------|
 | `--k K` | 재귀 예산 (`R=4k` rollouts, `P=3k` improver 세션) · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
-| `--modes parallel,sequential` | `agg` / `seq` 네임스페이스 · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) |
+| `--modes parallel,sequential` | `agg` / `seq` 네임스페이스 · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ko.md) · [아키텍처](#아키텍처) |
 | `--substrate oc \| cx` | OpenCode 또는 Codex · 오프라인 후: `make check` · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | 도메인 제한 · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) |
 | `--max-tasks N` | 도메인당 상한 · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) |
