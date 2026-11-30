@@ -27,14 +27,17 @@ make ci-local
 # Windows : powershell -File scripts/ci-local.ps1
 ```
 
+<a id="what-is---dry-run-----seed"></a>
 ## Que sont `--dry-run` / `--seed` ?
 
 `--dry-run` affiche le flux prévu sans substrate live. `--seed` fixe le RNG (ex. `--seed 7`). Défaut Offline d'abord : `--bench demo`. Détail : [FAQ.md](FAQ.md#what-is---dry-run-----seed) (EN) · [SETUP](SETUP.md) · `make help`.
 
+<a id="what-does-r4k--p3k-mean"></a>
 ## Que signifient `R=4k` / `P=3k` ?
 
 Les budgets scalent avec `--k` : environ **4k** rollouts et **3k** sessions improver pour la profondeur `k`. `--k 1` = une étape Propose–Probe–Compose. Offline d'abord : `make self-evolution` · `make check` · `make help`. Détail : [FAQ.md](FAQ.md#what-does-r4k--p3k-mean) (EN).
 
+<a id="parallel-vs-sequential"></a>
 ## Parallel vs sequential ?
 
 `parallel` (agg) explore plus large ; `sequential` (seq) approfondit. Offline d'abord : `make self-evolution` · `make check` · `make help`. Détail : [FAQ.md](FAQ.md#parallel-vs-sequential) (EN).

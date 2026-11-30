@@ -114,7 +114,7 @@ Vergleich: [Fine-Tuning](#warum-nicht-nur-fine-tuning) · Nachweis: [Nachweis](#
 | **Gewichte eingefroren** | Alle Gewinne kommen vom System *um* das Modell · Offline-zuerst: `make check` · [Fine-Tuning](#warum-nicht-nur-fine-tuning) |
 | **Blinde Auswahl** | Der Improver sieht den Bewerter (Judge) nicht — kein GT-Leck · `core/selection` · Offline-zuerst: `make check` · [Struktur](#struktur) · [Blindauswahl](docs/API_CONTRACT.md#blind-selection) |
 | **Go-nativ** | `BenchmarkAdapter`-Seams, Single-Binary-CLIs, Tests in Sekunden · Offline-zuerst: `make check` · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Schnellstart](#schnellstart) · [Struktur](#struktur) |
-| **Zwei Rekursionsmodi** | Parallel (`agg`) exploriert · sequenziell (`seq`) vertieft · Offline-zuerst: `make check` · [Architektur](#parallel-exploriert--sequenziell-vertieft) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
+| **Zwei Rekursionsmodi** | Parallel (`agg`) exploriert · sequenziell (`seq`) vertieft · Offline-zuerst: `make check` · [Architektur](#parallel-exploriert--sequenziell-vertieft) · [FAQ](docs/FAQ.de.md#parallel-vs-sequential) |
 | **Explizite Budgets** | `R=4k` Rollouts · `P=3k` Improver-Sitzungen · Offline-zuerst: `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
 | **Bench-bereit** | JobBench · LAB · WorkBuddy-Bench · Offline-Demo · [Messreihen](#messreihen) · [EVAL](docs/EVAL.md) · [Nachweis](#nachweis) |
 | **Offline-zuerst** | Beweist **+100 pt** ohne API-Keys (`make self-evolution` · `make check` · `make help`) · [FAQ](docs/FAQ.de.md) · [Nachweis](#nachweis) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) |

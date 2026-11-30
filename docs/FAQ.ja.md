@@ -27,14 +27,17 @@ make ci-local
 # Windows: powershell -File scripts/ci-local.ps1
 ```
 
+<a id="what-is---dry-run-----seed"></a>
 ## `--dry-run` / `--seed` とは？
 
 `--dry-run` はライブ substrate なしで予定ストリームを表示します。`--seed` は RNG を固定（例 `--seed 7`）。デフォルトはオフライン優先：`--bench demo`。詳細：[FAQ.md](FAQ.md#what-is---dry-run-----seed)（EN）· [SETUP](SETUP.md) · `make help`。
 
+<a id="what-does-r4k--p3k-mean"></a>
 ## `R=4k` / `P=3k` とは？
 
 予算は `--k` に比例：深さ `k` でおおよそ **4k** ロールアウトと **3k** improver セッション。`--k 1` は 1 回の Propose–Probe–Compose。オフライン優先: `make self-evolution` · `make check` · `make help`。詳細: [FAQ.md](FAQ.md#what-does-r4k--p3k-mean) (EN)。
 
+<a id="parallel-vs-sequential"></a>
 ## Parallel vs sequential？
 
 `parallel` (agg) は広く探索、`sequential` (seq) は深く洗練。オフライン優先: `make self-evolution` · `make check` · `make help`。詳細: [FAQ.md](FAQ.md#parallel-vs-sequential) (EN)。

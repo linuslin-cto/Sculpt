@@ -113,7 +113,7 @@
 | **가중치 동결** | 이득은 모두 모델 *주변*에서 · 오프라인 우선: `make check` · [파인튜닝](#왜-파인튜닝만-하지-않나) |
 | **맹목 선택** | Improver(개선기)는 채점기를 보지 않음 — 참값 누수 없음 · `core/selection` · 오프라인 우선: `make check` · [레이아웃](#레이아웃) · [블라인드 선택](docs/API_CONTRACT.md#blind-selection) |
 | **Go 네이티브** | `BenchmarkAdapter` 시임, 단일 바이너리 CLI, 초 단위 테스트 · 오프라인 우선: `make check` · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [빠른 시작](#빠른-시작) · [레이아웃](#레이아웃) |
-| **두 가지 재귀 모드** | 병렬(`agg`)은 더 넓게 · 순차(`seq`)는 더 깊게 · 오프라인 우선: `make check` · [아키텍처](#병렬은-넓게--순차는-깊게) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
+| **두 가지 재귀 모드** | 병렬(`agg`)은 더 넓게 · 순차(`seq`)는 더 깊게 · 오프라인 우선: `make check` · [아키텍처](#병렬은-넓게--순차는-깊게) · [FAQ](docs/FAQ.ko.md#parallel-vs-sequential) |
 | **명시적 예산** | `R=4k` rollouts · `P=3k` improver 세션 · 오프라인 우선: `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
 | **벤치 준비** | JobBench · LAB · WorkBuddy-Bench · 오프라인 demo · [벤치마크](#벤치마크) · [EVAL](docs/EVAL.md) · [실증](#실증) |
 | **오프라인 우선** | API 키 없이 **+100 pt** 입증 (`make self-evolution` · `make check` · `make help`) · [FAQ](docs/FAQ.ko.md) · [실증](#실증) · [읽는 순서](docs/papers/README.md#suggested-reading-order) |
