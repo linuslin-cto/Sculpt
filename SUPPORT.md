@@ -35,10 +35,11 @@ Most demos and unit tests need **no API keys** (prove the **+100 pt** contract b
 
 ```bash
 make self-evolution
+make check
 # or: go test ./demo -run TestSelfEvolution -count=1
 make demo
 # or: go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
-# also: make check · make help · make ci-local
+# also: make help · make ci-local
 ```
 
-CLI defaults (`sculpt* --bench demo`) stay Offline first. See [README.md](README.md#proof) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · glossary term [Offline-first](docs/i18n/glossary.md).
+CLI defaults (`sculpt* --bench demo`) stay Offline first · `make self-evolution` · `make check`. See [README.md](README.md#proof) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · glossary term [Offline-first](docs/i18n/glossary.md).

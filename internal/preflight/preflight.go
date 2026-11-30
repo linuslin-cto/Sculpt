@@ -60,7 +60,7 @@ func Check(adapter spec.BenchmarkAdapter, live bool) []string {
 	return errors
 }
 
-// DemoReady runs offline checks that need no cloud credentials / OpenCode checkout.
+// DemoReady runs offline checks that need no cloud credentials / OpenCode checkout (make check · sculpt-check --bench demo).
 func DemoReady(adapter spec.BenchmarkAdapter) []string {
 	return Check(adapter, false)
 }
