@@ -125,7 +125,7 @@ Contratos: [API](docs/API_CONTRACT.md) · árbol: [Estructura](#estructura) · O
 
 ### Pipeline de extremo a extremo
 
-Flujo Propose→Probe→Compose: [Arquitectura](#arquitectura) · Offline primero: `make self-evolution` · `make check` · contratos: [API](docs/API_CONTRACT.md) · mapa del método: [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
+Flujo Propose→Probe→Compose: [Arquitectura](#arquitectura) · Offline primero: `make self-evolution` · `make check` · `make help` · contratos: [API](docs/API_CONTRACT.md) · mapa del método: [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart LR

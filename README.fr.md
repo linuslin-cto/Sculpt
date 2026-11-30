@@ -125,7 +125,7 @@ Contrats : [API](docs/API_CONTRACT.md) · arbre : [Structure](#structure) · Off
 
 ### Pipeline de bout en bout
 
-Flux Propose→Probe→Compose : [Architecture](#architecture) · Offline d'abord : `make self-evolution` · `make check` · contrats : [API](docs/API_CONTRACT.md) · carte méthode : [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
+Flux Propose→Probe→Compose : [Architecture](#architecture) · Offline d'abord : `make self-evolution` · `make check` · `make help` · contrats : [API](docs/API_CONTRACT.md) · carte méthode : [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart LR

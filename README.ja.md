@@ -124,7 +124,7 @@
 
 ### エンドツーエンド・パイプライン
 
-Propose→Probe→Compose の流れ: [アーキテクチャ](#アーキテクチャ) · オフライン優先: `make self-evolution` · `make check` · 契約: [API](docs/API_CONTRACT.md) · 手法マップ: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
+Propose→Probe→Compose の流れ: [アーキテクチャ](#アーキテクチャ) · オフライン優先: `make self-evolution` · `make check` · `make help` · 契約: [API](docs/API_CONTRACT.md) · 手法マップ: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 ```mermaid
 flowchart LR

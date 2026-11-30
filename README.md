@@ -122,7 +122,7 @@ Contracts: [API](docs/API_CONTRACT.md) · package tree: [Layout](#layout) · Off
 
 ### End-to-end pipeline
 
-Propose→Probe→Compose flow: [Architecture](#architecture) · Offline first: `make self-evolution` · `make check` · contracts: [API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Propose→Probe→Compose flow: [Architecture](#architecture) · Offline first: `make self-evolution` · `make check` · `make help` · contracts: [API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart LR
