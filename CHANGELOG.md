@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Locale Community support lines → FAQ
 - Locale Related/Liens Offline bullets → FAQ
 - README Internationalization/Related FAQ tips (EN + locales); self_evolution_test FAQ
 - Docs hub FAQ row `--dry-run`/`--seed`; seed namespace test Offline FAQ tip

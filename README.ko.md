@@ -499,7 +499,7 @@ GitHub 「Cite this repository」는 [CITATION.cff](CITATION.cff).
 
 ## 커뮤니티
 
-지원 경로: [SUPPORT.md](SUPPORT.md) · 오프라인 우선: `make self-evolution` · `make check` · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · 유지보수: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+지원 경로: [SUPPORT.md](SUPPORT.md) · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ko.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · 유지보수: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 Sculpt가 도움이 되었다면 [⭐ Star](https://github.com/linuslin-cto/Sculpt) 해 주시고, 버그/아이디어는 [Issues](https://github.com/linuslin-cto/Sculpt/issues), 질문은 [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) ([SUPPORT.md](SUPPORT.md) · `make self-evolution` · `make check` · [오프라인 우선](SUPPORT.md#offline-first)). 번역은 [docs/i18n](docs/i18n/README.md). 메인터너: [MAINTAINERS.md](MAINTAINERS.md). 보안 보고: [SECURITY.md](SECURITY.md) (private advisory — 공개 이슈 금지).
 
