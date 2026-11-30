@@ -1,4 +1,4 @@
-# Sculpt — Offline first: make self-evolution · make check · Local CI: make ci-local · scripts/README.md · docs/README.md · docs/papers/README.md#sculpt--harness² · docs/papers/README.md#suggested-reading-order
+# Sculpt — Offline first: make self-evolution · make check · Local CI: make ci-local · scripts/README.md · docs/README.md · docs/FAQ.md · docs/papers/README.md#sculpt--harness² · docs/papers/README.md#suggested-reading-order
 .PHONY: help test demo check self-evolution fmt vet ci-local
 
 help:
