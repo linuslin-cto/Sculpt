@@ -509,7 +509,7 @@ Wenn Sculpt deinem Agent-Stack hilft, [⭐ gib dem Repo einen Stern](https://git
 Vor einem PR: `make ci-local` · `make check` · [FAQ](docs/FAQ.de.md) · Leitfaden: [CONTRIBUTING.md](CONTRIBUTING.md) · Vulns: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 Siehe [CONTRIBUTING.md](CONTRIBUTING.md). Übersetzungen: [docs/i18n/README.md](docs/i18n/README.md).
-Erste Stunde: `make self-evolution` · `make check` · [Offline-zuerst](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order). Vor dem PR: `make ci-local` (oder `scripts/ci-local.sh` / `.ps1`; siehe `make help`).
+Erste Stunde: `make self-evolution` · `make check` · `make help` · [Offline-zuerst](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order). Vor dem PR: `make ci-local` (oder `scripts/ci-local.sh` / `.ps1`; siehe `make help`).
 
 ## Lizenz
 
@@ -522,6 +522,6 @@ Der [harness2](https://github.com/google-research/harness2)-Forschungsbaum wird 
 
 ## Haftungsausschluss
 
-Sculpt ist ein unabhängiges Open-Source-Projekt, inspiriert von veröffentlichter Forschung · Offline-zuerst: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [FAQ](docs/FAQ.de.md) · [Verwandtes](#verwandtes) · [Zitation](#zitation) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Sculpt ist ein unabhängiges Open-Source-Projekt, inspiriert von veröffentlichter Forschung · Offline-zuerst: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.de.md) · [Verwandtes](#verwandtes) · [Zitation](#zitation) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 Es ist **kein** offizielles Google-Produkt und nicht mit Google Research affiliert · [Zitation](#zitation).
 Siehe [NOTICE](NOTICE) und [LICENSE](LICENSE) (`Apache-2.0`).
