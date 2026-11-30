@@ -2,7 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package schedule names runs, orders the continual-learning stream, and drives tasks.
-// Offline first demos (`make self-evolution` · `make check`) schedule agg/seq namespaces under runs/ without live keys. See docs/FAQ.md (seed/stream).
+// Offline first demos (`make self-evolution` · `make check` · `make help`) schedule agg/seq namespaces under runs/ without live keys. See docs/FAQ.md (seed/stream).
 package schedule
 
 import (

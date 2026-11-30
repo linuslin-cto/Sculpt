@@ -2,7 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package recursion implements parallel (agg) and sequential (seq) task-level recursion.
-// Offline first demos exercise agg/seq under runs/ via make self-evolution · make check. See docs/FAQ.md (parallel vs sequential).
+// Offline first demos exercise agg/seq under runs/ via make self-evolution · make check · make help. See docs/FAQ.md (parallel vs sequential).
 package recursion
 
 import (

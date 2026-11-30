@@ -2,7 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package runmark fingerprints harnesses and task inputs for resume safety.
-// Offline first resume marks are covered by make self-evolution · make check. See docs/FAQ.md.
+// Offline first resume marks are covered by make self-evolution · make check · make help. See docs/FAQ.md.
 // Resume-safe marks; Offline first demos reuse fingerprints under runs/.
 package runmark
 

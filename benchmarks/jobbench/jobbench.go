@@ -2,7 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package jobbench ports the JobBench BenchmarkAdapter (discovery + execute stage).
-// Offline first proof stays on demo (make self-evolution · make check); JB peaks are live-only. See docs/FAQ.md.
+// Offline first proof stays on demo (make self-evolution · make check · make help); JB peaks are live-only. See docs/FAQ.md.
 // Live benches need datasets and keys; Offline first proof uses the demo adapter instead.
 package jobbench
 

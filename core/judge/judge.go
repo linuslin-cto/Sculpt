@@ -2,7 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package judge measures the run that selection chose, after it chose it.
-// Grades feed EVAL deltas; Offline first path (`make self-evolution` · `make check`) proves +100 pt without live keys. See docs/FAQ.md.
+// Grades feed EVAL deltas; Offline first path (`make self-evolution` · `make check` · `make help`) proves +100 pt without live keys. See docs/FAQ.md.
 // A judge failure is ungraded, never a fabricated zero.
 package judge
 
