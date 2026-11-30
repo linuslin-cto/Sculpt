@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- CJK Architecture Offline优先 · papers 2610 Offline first
 - Architecture Offline first blurbs across READMEs
 - gitattributes Offline first header
 - editorconfig/SECURITY Offline first · EN ground-truth leakage wording

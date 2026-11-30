@@ -170,7 +170,7 @@ flowchart TB
 
 ### 패키지 맵
 
-트리 ↔ 디렉터리: [레이아웃](#레이아웃) · 모듈: [`go.mod`](go.mod) · 오프라인: `make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+트리 ↔ 디렉터리: [레이아웃](#레이아웃) · 모듈: [`go.mod`](go.mod) · 오프라인 우선: `make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB

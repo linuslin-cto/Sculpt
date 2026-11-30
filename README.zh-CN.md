@@ -168,7 +168,7 @@ flowchart TB
 
 ### 包结构
 
-树 ↔ 目录：[布局](#布局) · 模块：[`go.mod`](go.mod) · 离线：`make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+树 ↔ 目录：[布局](#布局) · 模块：[`go.mod`](go.mod) · 离线优先：`make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 ```mermaid
 flowchart TB
