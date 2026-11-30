@@ -12,7 +12,7 @@ Respostas completas (EN): [FAQ.md](FAQ.md) · 中文: [FAQ.zh-CN.md](FAQ.zh-CN.m
 make self-evolution
 make check
 # ou: go test ./demo -run TestSelfEvolution -count=1
-# tambem: make help · make ci-local
+# também: make help · make ci-local
 ```
 
 Benches live (`--substrate oc|cx`) precisam de chaves em `.env` — so depois da prova Offline · [.env.example](../.env.example).
@@ -23,10 +23,10 @@ Benches live (`--substrate oc|cx`) precisam de chaves em `.env` — so depois da
 
 ```bash
 make ci-local
-# tambem: make check · make self-evolution
+# também: make check · make self-evolution
 # Windows: powershell -File scripts/ci-local.ps1
 ```
 
 ## Mais perguntas
 
-Chaves, `summarize.py`, `R=4k`/`P=3k`, `--dry-run`/`--seed`, parallel vs sequential, citacao → [FAQ.md](FAQ.md) (EN). Ajuda: [SUPPORT](../SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions).
+Chaves, `summarize.py`, `R=4k`/`P=3k`, `--dry-run`/`--seed`, parallel vs sequential, citação → [FAQ.md](FAQ.md) (EN). Ajuda: [SUPPORT](../SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions).

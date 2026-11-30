@@ -1,4 +1,4 @@
-# FAQ (Espanol) — resumen
+# FAQ (Español) — resumen
 
 Respuestas completas (EN): [FAQ.md](FAQ.md) · 中文: [FAQ.zh-CN.md](FAQ.zh-CN.md) · Deutsch: [FAQ.de.md](FAQ.de.md) · Francais: [FAQ.fr.md](FAQ.fr.md) · 日本語: [FAQ.ja.md](FAQ.ja.md) · 한국어: [FAQ.ko.md](FAQ.ko.md) · pt-BR: [FAQ.pt-BR.md](FAQ.pt-BR.md) · Hub: [docs/README.md](README.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order).
 
@@ -12,7 +12,7 @@ Respuestas completas (EN): [FAQ.md](FAQ.md) · 中文: [FAQ.zh-CN.md](FAQ.zh-CN.
 make self-evolution
 make check
 # o: go test ./demo -run TestSelfEvolution -count=1
-# tambien: make help · make ci-local
+# también: make help · make ci-local
 ```
 
 Los benches live (`--substrate oc|cx`) requieren claves en `.env` — solo despues de la prueba Offline · [.env.example](../.env.example).
@@ -23,10 +23,10 @@ Los benches live (`--substrate oc|cx`) requieren claves en `.env` — solo despu
 
 ```bash
 make ci-local
-# tambien: make check · make self-evolution
+# también: make check · make self-evolution
 # Windows: powershell -File scripts/ci-local.ps1
 ```
 
-## Mas preguntas
+## Más preguntas
 
 Claves, `summarize.py`, `R=4k`/`P=3k`, `--dry-run`/`--seed`, parallel vs sequential, cita → [FAQ.md](FAQ.md) (EN). Ayuda: [SUPPORT](../SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions).

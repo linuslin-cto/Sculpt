@@ -11,14 +11,8 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
-- CLI Usage/seed tips → FAQ (demo/check/judge/report); CITATION/`.gitignore` FAQ tips
-- Glossary dry-run/seed; SUPPORT/EVAL.zh/API.zh/RELEASING/dependabot/sculpt flags FAQ tips
-- README/CLI `--dry-run` → FAQ; PR/CONTRIBUTING/API/`.env`/feature tips
-- Cross-link FAQ `--dry-run`/`--seed` from EVAL/SETUP/papers/scripts/bug template
-- FAQ `--dry-run`/`--seed`; NOTICE/CODEOWNERS/Makefile/ISSUE FAQ×8 tips
-- i18n Status FAQ stub ×7; howto FAQ.<locale>; glossary.zh Offline FAQ×8; COC/SECURITY FAQ tip
-- Locale Status Multilingual+FAQ ×7; glossary Offline-first FAQ×8 tip
-- FAQ locale stubs ×6 (de · fr · es · ja · ko · pt-BR) complete 8-locale set with EN/zh-CN; hub/i18n/SUPPORT/README cross-links; ROADMAP checked
+- FAQ stubs ×8 + Status/i18n Multilingual+FAQ; `--dry-run`/`--seed` FAQ + cross-links (README/CLI/EVAL/SETUP/papers/scripts/templates/glossary)
+- FAQ fr/es accent polish; demo package FAQ tip; prior Offline/locale mesh (condensed; see git history)
 - CLI Offline flag help · SETUP substrate rows · FAQ Actions Offline prose · issue templates · Makefile Offline target comments
 - Layout CITATION · PR/MAINTAINERS · CONTRIBUTING/SECURITY · .env/RELEASING · locale make check mesh (×8)
 - Prior Offline first / make check / locale discoverability pass (condensed; see git history since v0.1.0)
