@@ -2,7 +2,7 @@
 
 [English](FAQ.md) · [简体中文](FAQ.zh-CN.md)
 
-Short answers for first-hour setup. Deeper detail: [SETUP](SETUP.md) · [EVAL](EVAL.md) · [SUPPORT](../SUPPORT.md) · [docs hub](README.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order). Local gate: `make ci-local`.
+Short answers for first-hour setup. Deeper detail: [SETUP](SETUP.md) · [EVAL](EVAL.md) · [SUPPORT](../SUPPORT.md) · [docs hub](README.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order). Local gate: `make ci-local` · Offline: `make self-evolution` · `make check`.
 
 ## Do I need API keys?
 
@@ -10,10 +10,11 @@ Short answers for first-hour setup. Deeper detail: [SETUP](SETUP.md) · [EVAL](E
 
 ```bash
 make self-evolution
+make check
 # or: go test ./demo -run TestSelfEvolution -count=1
 make demo
 # or: go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
-# also: make check · make help · make ci-local
+# also: make help · make ci-local
 ```
 
 Live benches (`--substrate oc|cx`, paid models) need provider keys in `.env` — start from [`.env.example`](../.env.example) only after Offline proof · [reading order](papers/README.md#suggested-reading-order).

@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- FAQ Offline code block make check · eval/judge/report/config godoc
 - SUPPORT Offline block make check · judge/report/DemoReady tips
 - sculpt/demo CLI tips · PR/bug Offline make check
 - SETUP/glossary/i18n + preflight godoc Offline make check
