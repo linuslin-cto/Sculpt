@@ -2,7 +2,7 @@
 
 [English](FAQ.md) · [简体中文](FAQ.zh-CN.md)
 
-Short answers for first-hour setup. Locales: [zh-CN](FAQ.zh-CN.md) · [de](FAQ.de.md) · [fr](FAQ.fr.md) · [es](FAQ.es.md) · [ja](FAQ.ja.md) · [ko](FAQ.ko.md) · [pt-BR](FAQ.pt-BR.md). Deeper detail: [SETUP](SETUP.md) · [EVAL](EVAL.md) · [SUPPORT](../SUPPORT.md) · [docs hub](README.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order). Local gate: `make ci-local` · Offline: `make self-evolution` · `make check`.
+Short answers for first-hour setup. Locales: [zh-CN](FAQ.zh-CN.md) · [de](FAQ.de.md) · [fr](FAQ.fr.md) · [es](FAQ.es.md) · [ja](FAQ.ja.md) · [ko](FAQ.ko.md) · [pt-BR](FAQ.pt-BR.md). Deeper detail: [SETUP](SETUP.md) · [EVAL](EVAL.md) · [SUPPORT](../SUPPORT.md) · [docs hub](README.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order). Local gate: `make ci-local` · Offline: `make self-evolution` · `make check` · `make help`.
 
 ## Do I need API keys?
 
@@ -17,7 +17,7 @@ make demo
 # also: make help · make ci-local
 ```
 
-Live benches (`--substrate oc|cx`, paid models) need provider keys in `.env` — start from [`.env.example`](../.env.example) only after Offline proof (`make self-evolution` · `make check`) · [reading order](papers/README.md#suggested-reading-order).
+Live benches (`--substrate oc|cx`, paid models) need provider keys in `.env` — start from [`.env.example`](../.env.example) only after Offline proof (`make self-evolution` · `make check` · `make help`) · [reading order](papers/README.md#suggested-reading-order).
 
 Install CLIs with `go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0` (and `sculpt`, `sculpt-judge`, `sculpt-report`, `sculpt-check` the same way — or use `@latest`). Defaults use `--bench demo` (Offline first).
 
@@ -25,15 +25,18 @@ Install CLIs with `go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.
 
 It is **not** at the repo root. The offline demo materializes it under each run’s harness tree (e.g. `runs/demo/.../harness/scripts/summarize.py`). The base harness uses a positive-only sum; PPC rewrites it so credits are included — that is the +100 pt contract — prove with `make self-evolution` · `make check` · `make help`.
 
+<a id="what-does-r4k--p3k-mean"></a>
 ## What does `R=4k` / `P=3k` mean?
 
 Budgets scale with `--k`: roughly **4k** rollouts and **3k** improver sessions for recursion depth `k`. Use `--k 1` for a single Propose–Probe–Compose step. Offline first: `make self-evolution` · `make check` · `make help`.
 See the Architecture budget line and Mermaid pipeline in [README](../README.md#architecture) · [API contract](API_CONTRACT.md).
 
+<a id="what-is---dry-run-----seed"></a>
 ## What is `--dry-run` / `--seed`?
 
 `--dry-run` prints the planned harness steps without calling a live substrate (safe after Offline first). `--seed` fixes RNG for reproducible demo paths (FAQ example uses `--seed 7`). Defaults stay Offline first: `--bench demo`. See [SETUP](SETUP.md) · CLI Usage in the README · `make help`.
 
+<a id="parallel-vs-sequential"></a>
 ## Parallel vs sequential?
 
 Start Offline first (make self-evolution · make check) before live --modes runs · [reading order](papers/README.md#suggested-reading-order) · `make help`.
