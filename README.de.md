@@ -131,7 +131,7 @@ flowchart LR
     H0["Basis-Harness H₀"] --> EXE["Executor A"]
     EXE --> E0["Referenzausführung e⁰"]
     E0 --> PROP["Propose<br/>invariante + Domain-Edits"]
-    PROP --> PROBE["Probe<br/>gleiche Task, kein GT"]
+    PROP --> PROBE["Probe<br/>gleiche Task, kein Wahrheitslabel"]
     PROBE --> COMP["Compose<br/>Verhaltenskontraste"]
     COMP --> Hstar["Adoptiertes Harness H*"]
   end

@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- locale Mermaid Probe GT labels · CITATION reading-order keyword
 - locale ground-truth / GT blurbs · es improver session consistency
 - locale improver sessions blurbs · Makefile help wording
 - i18n/FAQ Offline first wording · CONTRIBUTING Offline-first demo
