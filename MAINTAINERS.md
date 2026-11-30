@@ -1,6 +1,6 @@
 # Maintainers
 
-Primary contact for reviews and releases. Offline first: `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.md) (paper-notes/cite/ask-for-help anchors). Issues vs security: [SUPPORT.md](SUPPORT.md) · [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Primary contact for reviews and releases. Offline first: `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.md#where-should-i-ask-for-help) (paper-notes/cite/ask-for-help anchors). Issues vs security: [SUPPORT.md](SUPPORT.md) · [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | GitHub | Role |
 |--------|------|
