@@ -32,4 +32,6 @@ make ci-local
 `--dry-run` zeigt die geplante Stream-Reihenfolge ohne Live-Substrate. `--seed` fixiert RNG (Beispiel `--seed 7`). Defaults bleiben Offline first: `--bench demo`. Details: englische [FAQ.md](FAQ.md#what-is---dry-run-----seed) · [SETUP](SETUP.md) · `make help`.
 ## Weitere Fragen
 
-Keys, `summarize.py`, `R=4k`/`P=3k`, `--dry-run`/`--seed`, Parallel vs Sequential, Zitation → englische [FAQ.md](FAQ.md). Hilfe: [SUPPORT](../SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions).
+Keys, `summarize.py`, `R=4k`/`P=3k`, `--dry-run`/`--seed`, Parallel vs Sequential, Zitation → englische [FAQ.md](FAQ.md). ## Wo finde ich Hilfe?
+
+Siehe [SUPPORT.md](../SUPPORT.md) (Checkliste vor Issues: Go / OS / Python / `make self-evolution` · `make check` · `make ci-local` · `make help`). Fragen in [Discussions](https://github.com/linuslin-cto/Sculpt/discussions), Bugs/Features in [Issues](https://github.com/linuslin-cto/Sculpt/issues). Sicherheit: [SECURITY.md](../SECURITY.md).

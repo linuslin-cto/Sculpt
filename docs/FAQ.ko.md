@@ -32,4 +32,6 @@ make ci-local
 `--dry-run`은 라이브 substrate 없이 예정 스트림을 보여 줍니다. `--seed`는 RNG를 고정합니다(예: `--seed 7`). 기본값은 오프라인 우선: `--bench demo`. 자세한 내용: [FAQ.md](FAQ.md#what-is---dry-run-----seed)(EN) · [SETUP](SETUP.md) · `make help`.
 ## 그 밖의 질문
 
-키, `summarize.py`, `R=4k`/`P=3k`, `--dry-run`/`--seed`, parallel vs sequential, 인용 → [FAQ.md](FAQ.md)(EN). 도움: [SUPPORT](../SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions).
+키, `summarize.py`, `R=4k`/`P=3k`, `--dry-run`/`--seed`, parallel vs sequential, 인용 → [FAQ.md](FAQ.md)(EN). ## 어디에 도움을 요청해야 하나요?
+
+[SUPPORT.md](../SUPPORT.md)를 보세요 (이슈 전 체크: Go / OS / Python / `make self-evolution` · `make check` · `make ci-local` · `make help`). 질문은 [Discussions](https://github.com/linuslin-cto/Sculpt/discussions), 버그/기능은 [Issues](https://github.com/linuslin-cto/Sculpt/issues). 보안은 [SECURITY.md](../SECURITY.md).
