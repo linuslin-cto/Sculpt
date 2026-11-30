@@ -1,3 +1,5 @@
+// Offline first: seed namespaces are covered without API keys (make self-evolution · make check). See docs/FAQ.md.
+
 package demo_test
 
 import (

@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Docs hub FAQ row `--dry-run`/`--seed`; seed test + md_to_pdf_zh/pdf-zh.css Offline FAQ tips
 - FAQ stubs ×8 + `--dry-run`/`--seed` deepen/cross-links; core/jobbench/lab Offline FAQ tips; i18n keep-beats; ROADMAP/go.mod (condensed; see git history)
 - CLI Offline flag help · SETUP substrate rows · FAQ Actions Offline prose · issue templates · Makefile Offline target comments
 - Layout CITATION · PR/MAINTAINERS · CONTRIBUTING/SECURITY · .env/RELEASING · locale make check mesh (×8)
