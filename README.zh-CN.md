@@ -88,7 +88,7 @@
 |------|------|
 | 离线自进化（确定性） | **基线 0% → 精炼 100%（+100 pt）** · 100/100 · [实证](#实证) |
 | Live DeepSeek 修复冒烟 | 同 Δ 约定下 **100/100** · [实证](#实证) |
-| 方法论文峰值（定性） | WorkBuddy **+11.5** · JobBench **+4.5** · LAB Partial **+11.8 pp** · [EVAL](docs/EVAL.zh-CN.md) |
+| 方法论文峰值（定性） | WorkBuddy **+11.5** · JobBench **+4.5** · LAB Partial **+11.8 pp** · 离线优先：`make check` · [EVAL](docs/EVAL.zh-CN.md) |
 
 ### 为什么不只微调？
 
@@ -273,7 +273,7 @@ make check
 | tree · ledger · recursion · selection · schedule · library · judge | ✅ 可用 · 离线优先：`make check` · [布局](#布局) |
 | 断点续跑 / 选择失败 / rejudge-merge | ✅ 有测试 · 离线优先：`make check` · [API 契约](docs/API_CONTRACT.zh-CN.md#resume断点续跑) |
 | 自进化评测（`make self-evolution` · `make check` · `TestSelfEvolution*`） | ✅ 离线 **+100 pt** · [实证](#实证) · [Adoption](docs/API_CONTRACT.zh-CN.md#adoption) |
-| Live DeepSeek 修复冒烟 | ✅ **100/100** · [实证](#实证) |
+| Live DeepSeek 修复冒烟 | ✅ **100/100** · 离线优先：`make check` · [实证](#实证) |
 | CLI：`sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 可用 · 离线优先：`make check` · [快速开始](#快速开始) |
 | JobBench / LAB / WorkBuddy 适配器 | ✅ 已接线 · 离线后：`make check` · [基准](#基准) |
 | OpenCode / Codex 在线 Execute | ⏳ 需 checkout + 凭证 · [SETUP](docs/SETUP.zh-CN.md) |
@@ -283,8 +283,8 @@ make check
 | 多语言 README | ✅ 8 种语言 · 离线优先：`make check` · （[i18n](docs/i18n/README.md)） |
 | Method paper notes | ✅ 离线优先：`make check` · [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | 架构 Mermaid（×4） | ✅ PPC · modes · packages · c1–c8 · 离线优先：`make check` · [架构](#架构) |
-| Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
-| Discussions · 安全策略 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
+| Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · 离线优先：`make check` |
+| Discussions · 安全策略 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · 离线优先：`make check` · [SECURITY](SECURITY.md) |
 | GitHub Actions workflow | ⏳ 等待 token `workflow` 权限 · [FAQ](docs/FAQ.zh-CN.md#为什么我-fork-上的-actions-ci-不跑) · 本地：`make ci-local` |
 
 ## 安装
@@ -432,7 +432,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist：优先统计 Go，而非 Markdown 文档 |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
-| [`scripts/`](scripts/README.md) | 本地 CI（`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`） |
+| [`scripts/`](scripts/README.md) | 本地 CI（`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`） · 离线优先：`make check` |
 | 社区元文件 | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub「Cite this repository」 |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR 模板 · CODEOWNERS · Dependabot |

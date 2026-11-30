@@ -91,7 +91,7 @@ Pics et Δ : [Preuve](#preuve) · Offline d'abord : `make self-evolution` · `ma
 |--------|--------|
 | Auto-évolution offline (déterministe) | **base 0% → refined 100% (+100 pt)** · 100/100 · [Preuve](#preuve) |
 | Smoke Live DeepSeek | **100/100** sur le même contrat Δ · [Preuve](#preuve) |
-| Pics du paper (qualitatifs) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** · [EVAL](docs/EVAL.md) |
+| Pics du paper (qualitatifs) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** · Offline d'abord : `make check` · [EVAL](docs/EVAL.md) |
 
 ### Pourquoi pas seulement du fine-tuning ?
 
@@ -276,7 +276,7 @@ Porte locale : `make ci-local` · `make self-evolution` · `make check` · [scri
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Prêt · Offline d'abord : `make check` · [Structure](#structure) |
 | Resume / échec de sélection / rejudge-merge | ✅ Testé · Offline d'abord : `make check` · [contrat API](docs/API_CONTRACT.md#resume) |
 | Eval d'auto-évolution (`make self-evolution` · `make check` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Preuve](#preuve) · [Adoption](docs/API_CONTRACT.md#adoption) |
-| Smoke Live DeepSeek | ✅ **100/100** · [Preuve](#preuve) |
+| Smoke Live DeepSeek | ✅ **100/100** · Offline d'abord : `make check` · [Preuve](#preuve) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Prêt · Offline d'abord : `make check` · [Démarrage rapide](#démarrage-rapide) |
 | Adapters JobBench / LAB / WorkBuddy | ✅ Branché · après Offline : `make check` · [Bancs](#bancs) |
 | Live Execute via OpenCode / Codex | ⏳ Checkouts + credentials requis · [SETUP](docs/SETUP.md) |
@@ -286,8 +286,8 @@ Porte locale : `make ci-local` · `make self-evolution` · `make check` · [scri
 | READMEs multilingues | ✅ 8 langues · Offline d'abord : `make check` · ([i18n](docs/i18n/README.md)) |
 | Method paper notes | ✅ Offline d'abord : `make check` · [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | Mermaid d'architecture (×4) | ✅ PPC · modes · packages · c1–c8 · Offline d'abord : `make check` · [Architecture](#architecture) |
-| Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
-| Discussions · politique de sécurité | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
+| Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · Offline d'abord : `make check` |
+| Discussions · politique de sécurité | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · Offline d'abord : `make check` · [SECURITY](SECURITY.md) |
 | GitHub Actions workflow | ⏳ En attente du scope `workflow` du token · [FAQ](docs/FAQ.md#why-wont-ci-run-on-my-forks-actions) · Local : `make ci-local` |
 
 ## Installation
@@ -439,7 +439,7 @@ Racine du module : [go.mod](go.mod) · contrats : [API](docs/API_CONTRACT.md) ·
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
-| [`scripts/`](scripts/README.md) | CI local (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) |
+| [`scripts/`](scripts/README.md) | CI local (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) · Offline d'abord : `make check` |
 | Méta communauté | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub « Cite this repository » |
 | [`.github/`](.github/CODEOWNERS) | Modèles Issue / PR · CODEOWNERS · Dependabot |

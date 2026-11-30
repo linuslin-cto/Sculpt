@@ -88,7 +88,7 @@ Peaks & Δ: [Proof](#proof) · Offline first: `make self-evolution` · `make che
 |--------|-------|
 | Offline self-evolution (deterministic) | **base 0% → refined 100% (+100 pt)** · 100/100 · [Proof](#proof) |
 | Live DeepSeek repair smoke | **100/100** on the same Δ contract · [Proof](#proof) |
-| Method paper peaks (qualitative) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** · [EVAL](docs/EVAL.md) |
+| Method paper peaks (qualitative) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** · Offline first: `make check` · [EVAL](docs/EVAL.md) |
 
 ### Why not just fine-tune?
 
@@ -274,7 +274,7 @@ Local gate: `make ci-local` · `make self-evolution` · `make check` · [scripts
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Ready · Offline first: `make check` · [Layout](#layout) |
 | Resume / selection failure / rejudge-merge | ✅ Tested · Offline first: `make check` · [API contract](docs/API_CONTRACT.md#resume) |
 | Self-evolution eval (`make self-evolution` · `make check` · `TestSelfEvolution*`) | ✅ **+100 pt** offline · [Proof](#proof) · [Adoption](docs/API_CONTRACT.md#adoption) |
-| Live DeepSeek repair smoke | ✅ **100/100** · [Proof](#proof) |
+| Live DeepSeek repair smoke | ✅ **100/100** · Offline first: `make check` · [Proof](#proof) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Ready · Offline first: `make check` · [Quick start](#quick-start) |
 | JobBench / LAB / WorkBuddy adapters | ✅ Wired · after Offline: `make check` · [Benchmarks](#benchmarks) |
 | Live Execute via OpenCode / Codex | ⏳ Needs checkouts + credentials · [SETUP](docs/SETUP.md) |
@@ -284,8 +284,8 @@ Local gate: `make ci-local` · `make self-evolution` · `make check` · [scripts
 | Multilingual READMEs | ✅ 8 locales · Offline first: `make check` · ([i18n](docs/i18n/README.md)) |
 | Method paper notes | ✅ Offline first: `make check` · [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | Architecture Mermaid (×4) | ✅ PPC · modes · packages · c1–c8 · Offline first: `make check` · [Architecture](#architecture) |
-| Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
-| Discussions · security policy | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
+| Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · Offline first: `make check` |
+| Discussions · security policy | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · Offline first: `make check` · [SECURITY](SECURITY.md) |
 | GitHub Actions workflow | ⏳ Awaits token `workflow` scope · [FAQ](docs/FAQ.md#why-wont-ci-run-on-my-forks-actions) · Local: `make ci-local` |
 
 ## Install
@@ -433,7 +433,7 @@ Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tre
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
-| [`scripts/`](scripts/README.md) | Local CI (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) |
+| [`scripts/`](scripts/README.md) | Local CI (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) · Offline first: `make check` |
 | Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub “Cite this repository” |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR templates · CODEOWNERS · Dependabot |

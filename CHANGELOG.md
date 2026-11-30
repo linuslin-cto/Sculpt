@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Headline peaks · Status DeepSeek/Tagged/Discussions · Layout scripts Offline (×8)
 - Status Resume/CI/i18n/papers · Tree/CLI/adapters/Mermaid Offline make check (×8)
 - Flags/SCULPT/env/runs · Layout core·spec·schedule·modes · API Budget/Blind Offline mesh
 - SETUP Substrates/adapters · EVAL Live peaks · FAQ R=4k · papers map Offline tips

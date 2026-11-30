@@ -91,7 +91,7 @@ Picos y Δ: [Prueba](#prueba) · Offline primero: `make self-evolution` · `make
 |-------|-------|
 | Autoevolución offline (determinista) | **base 0% → refined 100% (+100 pt)** · 100/100 · [Prueba](#prueba) |
 | Smoke Live DeepSeek | **100/100** con el mismo contrato Δ · [Prueba](#prueba) |
-| Picos del paper (cualitativos) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** · [EVAL](docs/EVAL.md) |
+| Picos del paper (cualitativos) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** · Offline primero: `make check` · [EVAL](docs/EVAL.md) |
 
 ### ¿Por qué no solo fine-tuning?
 
@@ -276,7 +276,7 @@ Puerta local: `make ci-local` · `make self-evolution` · `make check` · [scrip
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ Listo · Offline primero: `make check` · [Estructura](#estructura) |
 | Resume / fallo de selección / rejudge-merge | ✅ Probado · Offline primero: `make check` · [contrato API](docs/API_CONTRACT.md#resume) |
 | Eval de autoevolución (`make self-evolution` · `make check` · `TestSelfEvolution*`) | ✅ Offline **+100 pt** · [Prueba](#prueba) · [Adoption](docs/API_CONTRACT.md#adoption) |
-| Smoke Live DeepSeek | ✅ **100/100** · [Prueba](#prueba) |
+| Smoke Live DeepSeek | ✅ **100/100** · Offline primero: `make check` · [Prueba](#prueba) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ Listo · Offline primero: `make check` · [Inicio rápido](#inicio-rápido) |
 | Adapters JobBench / LAB / WorkBuddy | ✅ Cableado · tras Offline: `make check` · [Bancos](#bancos) |
 | Live Execute vía OpenCode / Codex | ⏳ Necesita checkouts + credenciales · [SETUP](docs/SETUP.md) |
@@ -286,8 +286,8 @@ Puerta local: `make ci-local` · `make self-evolution` · `make check` · [scrip
 | READMEs multilingües | ✅ 8 idiomas · Offline primero: `make check` · ([i18n](docs/i18n/README.md)) |
 | Method paper notes | ✅ Offline primero: `make check` · [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | Mermaid de arquitectura (×4) | ✅ PPC · modes · packages · c1–c8 · Offline primero: `make check` · [Arquitectura](#arquitectura) |
-| Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
-| Discussions · política de seguridad | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
+| Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · Offline primero: `make check` |
+| Discussions · política de seguridad | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · Offline primero: `make check` · [SECURITY](SECURITY.md) |
 | GitHub Actions workflow | ⏳ Espera alcance `workflow` del token · [FAQ](docs/FAQ.md#why-wont-ci-run-on-my-forks-actions) · Local: `make ci-local` |
 
 ## Instalación
@@ -439,7 +439,7 @@ Raíz del módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) ·
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
-| [`scripts/`](scripts/README.md) | CI local (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) |
+| [`scripts/`](scripts/README.md) | CI local (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) · Offline primero: `make check` |
 | Meta de comunidad | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub “Cite this repository” |
 | [`.github/`](.github/CODEOWNERS) | Plantillas Issue / PR · CODEOWNERS · Dependabot |

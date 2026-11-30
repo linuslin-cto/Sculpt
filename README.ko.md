@@ -90,7 +90,7 @@
 |------|-----|
 | 오프라인 자기 진화(결정적) | **base 0% → refined 100% (+100 pt)** · 100/100 · [실증](#실증) |
 | Live DeepSeek 수리 스모크 | 동일 Δ 계약에서 **100/100** · [실증](#실증) |
-| 방법 논문 피크(정성) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** · [EVAL](docs/EVAL.md) |
+| 방법 논문 피크(정성) | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** · 오프라인 우선: `make check` · [EVAL](docs/EVAL.md) |
 
 ### 왜 파인튜닝만 하지 않나?
 
@@ -275,7 +275,7 @@ make check
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ 준비됨 · 오프라인 우선: `make check` · [레이아웃](#레이아웃) |
 | Resume / 선택 실패 / rejudge-merge | ✅ 검증됨 · 오프라인 우선: `make check` · [API 계약](docs/API_CONTRACT.md#resume) |
 | 자기 진화 평가(`make self-evolution` · `make check` · `TestSelfEvolution*`) | ✅ 오프라인 **+100 pt** · [실증](#실증) · [Adoption](docs/API_CONTRACT.md#adoption) |
-| Live DeepSeek 수리 스모크 | ✅ **100/100** · [실증](#실증) |
+| Live DeepSeek 수리 스모크 | ✅ **100/100** · 오프라인 우선: `make check` · [실증](#실증) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 준비됨 · 오프라인 우선: `make check` · [빠른 시작](#빠른-시작) |
 | JobBench / LAB / WorkBuddy 어댑터 | ✅ 연결됨 · 오프라인 후: `make check` · [벤치마크](#벤치마크) |
 | OpenCode / Codex Live Execute | ⏳ checkout + 자격 증명 필요 · [SETUP](docs/SETUP.md) |
@@ -285,8 +285,8 @@ make check
 | 다국어 README | ✅ 8개 언어 · 오프라인 우선: `make check` · ([i18n](docs/i18n/README.md)) |
 | Method paper notes | ✅ 오프라인 우선: `make check` · [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | 아키텍처 Mermaid (×4) | ✅ PPC · modes · packages · c1–c8 · 오프라인 우선: `make check` · [아키텍처](#아키텍처) |
-| Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
-| Discussions · 보안 정책 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
+| Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · 오프라인 우선: `make check` |
+| Discussions · 보안 정책 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · 오프라인 우선: `make check` · [SECURITY](SECURITY.md) |
 | GitHub Actions workflow | ⏳ token `workflow` scope 대기 · [FAQ](docs/FAQ.md#why-wont-ci-run-on-my-forks-actions) · 로컬: `make ci-local` |
 
 ## 설치
@@ -438,7 +438,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
-| [`scripts/`](scripts/README.md) | 로컬 CI (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) |
+| [`scripts/`](scripts/README.md) | 로컬 CI (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) · 오프라인 우선: `make check` |
 | 커뮤니티 메타 | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub 「Cite this repository」 |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR 템플릿 · CODEOWNERS · Dependabot |

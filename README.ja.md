@@ -90,7 +90,7 @@
 |----------|-----|
 | オフライン自己進化（決定的） | **base 0% → refined 100%（+100 pt）** · 100/100 · [実証](#実証) |
 | Live DeepSeek 修復スモーク | 同じ Δ 契約で **100/100** · [実証](#実証) |
-| 方法論文ピーク（定性） | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** · [EVAL](docs/EVAL.md) |
+| 方法論文ピーク（定性） | WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** · オフライン優先: `make check` · [EVAL](docs/EVAL.md) |
 
 ### なぜファインチューンだけではないのか？
 
@@ -275,7 +275,7 @@ make check
 | Tree · ledger · recursion · selection · schedule · library · judge | ✅ 準備完了 · オフライン優先: `make check` · [レイアウト](#レイアウト) |
 | Resume / 選択失敗 / rejudge-merge | ✅ 検証済 · オフライン優先: `make check` · [API 契約](docs/API_CONTRACT.md#resume) |
 | 自己進化評価（`make self-evolution` · `make check` · `TestSelfEvolution*`） | ✅ オフライン **+100 pt** · [実証](#実証) · [Adoption](docs/API_CONTRACT.md#adoption) |
-| Live DeepSeek 修復スモーク | ✅ **100/100** · [実証](#実証) |
+| Live DeepSeek 修復スモーク | ✅ **100/100** · オフライン優先: `make check` · [実証](#実証) |
 | CLI: `sculpt` · `sculpt-demo` · `sculpt-judge` · `sculpt-report` · `sculpt-check` | ✅ 準備完了 · オフライン優先: `make check` · [クイックスタート](#クイックスタート) |
 | JobBench / LAB / WorkBuddy アダプタ | ✅ 接続済 · オフライン後: `make check` · [ベンチマーク](#ベンチマーク) |
 | OpenCode / Codex による Live Execute | ⏳ checkout + 資格情報が必要 · [SETUP](docs/SETUP.md) |
@@ -285,8 +285,8 @@ make check
 | 多言語 README | ✅ 8 言語 · オフライン優先: `make check` · （[i18n](docs/i18n/README.md)） |
 | Method paper notes | ✅ オフライン優先: `make check` · [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | アーキテクチャ Mermaid（×4） | ✅ PPC · modes · packages · c1–c8 · オフライン優先: `make check` · [アーキテクチャ](#アーキテクチャ) |
-| Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
-| Discussions · セキュリティ方針 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |
+| Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · オフライン優先: `make check` |
+| Discussions · セキュリティ方針 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · オフライン優先: `make check` · [SECURITY](SECURITY.md) |
 | GitHub Actions workflow | ⏳ token の `workflow` scope 待ち · [FAQ](docs/FAQ.md#why-wont-ci-run-on-my-forks-actions) · ローカル：`make ci-local` |
 
 ## インストール
@@ -438,7 +438,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
-| [`scripts/`](scripts/README.md) | ローカル CI (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) |
+| [`scripts/`](scripts/README.md) | ローカル CI (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) · オフライン優先: `make check` |
 | コミュニティ関連 | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub「Cite this repository」 |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR テンプレート · CODEOWNERS · Dependabot |
