@@ -17,7 +17,7 @@ func deepSeekConfigured() bool {
 
 func TestLiveDeepSeekPing(t *testing.T) {
 	if !deepSeekConfigured() {
-		t.Skip("DEEPSEEK_API_KEY not set")
+		t.Skip("DEEPSEEK_API_KEY not set") // see docs/FAQ.md
 	}
 	ch, err := spec.NewChannelSpec("opencode", "deepseek/deepseek-chat", "high", 32, 120)
 	if err != nil {
@@ -40,7 +40,7 @@ func TestLiveDeepSeekPing(t *testing.T) {
 // buggy base summarizer, then scores base vs repaired (live self-evolution smoke).
 func TestLiveSelfEvolutionDeepSeek(t *testing.T) {
 	if !deepSeekConfigured() {
-		t.Skip("DEEPSEEK_API_KEY not set")
+		t.Skip("DEEPSEEK_API_KEY not set") // see docs/FAQ.md
 	}
 	root := t.TempDir()
 	adapter, err := demo.NewAdapter(root)
