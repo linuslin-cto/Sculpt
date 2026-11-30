@@ -2,7 +2,7 @@
 
 [English](EVAL.md) · [简体中文](EVAL.zh-CN.md)
 
-判分 → 报告 → Δ。离线契约：`make self-evolution`（+100 pt）· CLI 默认 `--bench demo` · [实证](../README.zh-CN.md#实证) · [FAQ](FAQ.zh-CN.md) · [论文笔记 · Sculpt ↔ Harness²](papers/README.md#sculpt--harness²) · [阅读顺序](papers/README.md#suggested-reading-order)。
+判分 → 报告 → Δ。离线契约：`make self-evolution` · `make check`（+100 pt）· CLI 默认 `--bench demo` · [实证](../README.zh-CN.md#实证) · [FAQ](FAQ.zh-CN.md) · [论文笔记 · Sculpt ↔ Harness²](papers/README.md#sculpt--harness²) · [阅读顺序](papers/README.md#suggested-reading-order)。
 
 Sculpt 对齐上游实验管线：
 
@@ -23,12 +23,12 @@ Sculpt 对齐上游实验管线：
 | 一轮 PPC 之后 | 100% |
 | Δ | **+100 pt** |
 
-`make self-evolution`（或 `go test ./demo -run TestSelfEvolution`）覆盖采纳与 library；
+`make self-evolution` · `make check`（或 `go test ./demo -run TestSelfEvolution`）覆盖采纳与 library；
 `TestSelfEvolutionScored` 覆盖 judge → bases → report 计分。
 完整本地门禁：`make ci-local`（fmt · vet · test · self-evolution · sculpt-check；见 `make help`）。
 
 基线 harness 的正数-only `scripts/summarize.py` 位于 run 的 harness 树下（不在仓库根目录）。见 [FAQ.zh-CN.md](FAQ.zh-CN.md) ·
-[SUPPORT · 离线优先](../SUPPORT.md#offline-first)。
+[SUPPORT · 离线优先](../SUPPORT.md#offline-first) · `make check`。
 
 ## 论文线上峰值（参考）
 

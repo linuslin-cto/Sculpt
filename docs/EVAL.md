@@ -2,7 +2,7 @@
 
 [English](EVAL.md) · [简体中文](EVAL.zh-CN.md)
 
-Judge → report → Δ. Offline contract: `make self-evolution` (+100 pt) · CLIs default `--bench demo` · [Proof](../README.md#proof) · [FAQ](FAQ.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order).
+Judge → report → Δ. Offline contract: `make self-evolution` · `make check` (+100 pt) · CLIs default `--bench demo` · [Proof](../README.md#proof) · [FAQ](FAQ.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order).
 
 Sculpt follows the upstream experiment pipeline:
 
@@ -26,13 +26,13 @@ The deterministic ledger demo is exact-match graded (`n_passed` / `n_criteria`):
 | After one PPC step | 100% |
 | Δ | **+100 pt** |
 
-`make self-evolution` (or `go test ./demo -run TestSelfEvolution`) covers
+`make self-evolution` · `make check` (or `go test ./demo -run TestSelfEvolution`) covers
 adoption/library; `TestSelfEvolutionScored` covers judge → bases → report scoring.
 Full local gates: `make ci-local` (fmt · vet · test · self-evolution · sculpt-check; see `make help`).
 
 The base harness’s positive-only `scripts/summarize.py` lives under the run
 harness tree (not the repo root). See [FAQ.md](FAQ.md) ·
-[SUPPORT · Offline first](../SUPPORT.md#offline-first) · [reading order](papers/README.md#suggested-reading-order).
+[SUPPORT · Offline first](../SUPPORT.md#offline-first) · `make check` · [reading order](papers/README.md#suggested-reading-order).
 
 ## Live paper reference peaks
 

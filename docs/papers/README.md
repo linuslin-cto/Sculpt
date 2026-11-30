@@ -25,7 +25,7 @@ How the Go product surfaces the method (weights stay frozen):
 
 | Method idea | Sculpt surface |
 |-------------|----------------|
-| Propose–Probe–Compose (task-level) | `core/recursion` · offline [Proof](../../README.md#proof) · `make self-evolution` |
+| Propose–Probe–Compose (task-level) | `core/recursion` · offline [Proof](../../README.md#proof) · `make self-evolution` · `make check` |
 | Parallel / sequential recursion | `--modes` · FAQ [Parallel vs sequential](../FAQ.md#parallel-vs-sequential) · [Architecture Mermaid ×4](../../README.md#architecture) |
 | Budgets `R` / `P` | `R=4k` · `P=3k` · [API · Budget identity](../API_CONTRACT.md#budget-identity) |
 | Harness components c1–c8 | `core/tree` · [Architecture](../../README.md#architecture) · [EVAL](../EVAL.md) |

@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- EVAL/SECURITY/MAINTAINERS/papers-map Offline make check
 - Locale zero-key seconds · API/papers/CoC/CITATION make check
 - Docs hub + remaining locale zero-key paths make check
 - Quick start / zero-key paths Offline make check (×8)
