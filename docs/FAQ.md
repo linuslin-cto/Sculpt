@@ -36,7 +36,7 @@ See the Architecture budget line and Mermaid pipeline in [README](../README.md#a
 
 ## Parallel vs sequential?
 
-Start Offline first (make self-evolution · make check) before live --modes runs · [reading order](papers/README.md#suggested-reading-order).
+Start Offline first (make self-evolution · make check) before live --modes runs · [reading order](papers/README.md#suggested-reading-order) · `make help`.
 
 | Mode | Flag | Behavior |
 |------|------|----------|
