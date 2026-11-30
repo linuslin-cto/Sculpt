@@ -170,7 +170,7 @@ Flag `--modes` · 名前空間 `agg` / `seq` · [FAQ · Parallel vs sequential](
 
 ### パッケージマップ
 
-ツリー ↔ ディレクトリ: [レイアウト](#レイアウト) · モジュール: [`go.mod`](go.mod) · [papers](docs/papers/README.md)。
+ツリー ↔ ディレクトリ: [レイアウト](#レイアウト) · モジュール: [`go.mod`](go.mod) · [papers](docs/papers/README.md#sculpt--harness²)。
 
 ```mermaid
 flowchart TB
@@ -219,7 +219,7 @@ flowchart LR
 
 ## 目次
 
-ドキュメント入口: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md) · [Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline first](SUPPORT.md#offline-first)。
+ドキュメント入口: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline first](SUPPORT.md#offline-first)。
 
 - [なぜファインチューンだけではないのか？](#なぜファインチューンだけではないのか)
 - [なぜ Sculpt か](#なぜ-sculpt-か)
@@ -241,7 +241,7 @@ flowchart LR
 
 ## 実証
 
-オフライン再現: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · 表: [ベンチマーク](#ベンチマーク)。
+オフライン再現: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · 表: [ベンチマーク](#ベンチマーク)。
 
 研究デモ / 実験ガイドと同じ評価形 · [実証](#実証) · [EVAL](docs/EVAL.md)：
 
@@ -264,7 +264,7 @@ make self-evolution
 
 ## ステータス
 
-ローカルゲート: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · 出荷: [CHANGELOG](CHANGELOG.md)。
+ローカルゲート: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · 出荷: [CHANGELOG](CHANGELOG.md)。
 
 | 領域 · [実証](#実証) | 状態 |
 |------|------|
@@ -288,7 +288,7 @@ make self-evolution
 
 ## インストール
 
-詳細: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md) · ターゲット: `make help` · [Makefile](Makefile)。
+詳細: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · ターゲット: `make help` · [Makefile](Makefile)。
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
@@ -316,7 +316,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
 ## クイックスタート
 
-ゼロキー経路: [実証](#実証) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · ライブ: [SETUP](docs/SETUP.md)。
+ゼロキー経路: [実証](#実証) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · ライブ: [SETUP](docs/SETUP.md)。
 
 ```bash
 # 決定的 Propose–Probe–Compose（資格情報不要）
@@ -359,7 +359,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 ## ベンチマーク
 
-採点と Δ: [EVAL](docs/EVAL.md) · ライブ設定: [SETUP](docs/SETUP.md) · ピーク: [実証](#実証) · [papers](docs/papers/README.md)。
+採点と Δ: [EVAL](docs/EVAL.md) · ライブ設定: [SETUP](docs/SETUP.md) · ピーク: [実証](#実証) · [papers](docs/papers/README.md#sculpt--harness²)。
 
 | ベンチマーク · [EVAL](docs/EVAL.md) | 別名 | 焦点 |
 |--------------|------|------|
@@ -386,7 +386,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## 実験
 
-モード FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [アーキテクチャ](#アーキテクチャ) · 図: [並列は広く · 直列は深く](#並列は広く--直列は深く) · [papers](docs/papers/README.md)。
+モード FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [アーキテクチャ](#アーキテクチャ) · 図: [並列は広く · 直列は深く](#並列は広く--直列は深く) · [papers](docs/papers/README.md#sculpt--harness²)。
 
 | オプション · [アーキテクチャ](#アーキテクチャ) | 挙動 |
 |------------|------|
@@ -412,7 +412,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## レイアウト
 
-モジュール根: [`go.mod`](go.mod) · 契約: [API](docs/API_CONTRACT.md) · ツリー: [パッケージマップ](#パッケージマップ) · [papers](docs/papers/README.md)。
+モジュール根: [`go.mod`](go.mod) · 契約: [API](docs/API_CONTRACT.md) · ツリー: [パッケージマップ](#パッケージマップ) · [papers](docs/papers/README.md#sculpt--harness²)。
 
 | パス · [アーキテクチャ](#アーキテクチャ) | 役割 |
 |------|------|
@@ -435,14 +435,14 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | Local CI (`make ci-local` · `ci-local.sh` / `.ps1`) |
-| Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
+| Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub「Cite this repository」 |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR templates · CODEOWNERS · Dependabot |
 | [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · 論文ノート |
 
 ## 国際化
 
-ロケールと翻訳ルール: [docs/i18n](docs/i18n/README.md) · [用語集](docs/i18n/glossary.md) · [papers](docs/papers/README.md) · カバレッジ: [ステータス](#ステータス)。
+ロケールと翻訳ルール: [docs/i18n](docs/i18n/README.md) · [用語集](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · カバレッジ: [ステータス](#ステータス)。
 
 | ロケール · [i18n](docs/i18n/README.md) | 入口 |
 |----------|------|
@@ -467,7 +467,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 - Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local`
 - 手法研究: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
-- ドキュメント: [docs index](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API contract](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [Local CI](scripts/README.md)
+- ドキュメント: [docs index](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API contract](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [Local CI](scripts/README.md)
 
 ## 引用
 
@@ -495,20 +495,20 @@ GitHub「Cite this repository」は [CITATION.cff](CITATION.cff)。
 
 ## コミュニティ
 
-サポート: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · メンテナ: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md)。
+サポート: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · メンテナ: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²)。
 
 Sculpt が役に立ったら [⭐ Star](https://github.com/linuslin-cto/Sculpt) を、不具合・提案は [Issues](https://github.com/linuslin-cto/Sculpt/issues)、質問は [Discussions](https://github.com/linuslin-cto/Sculpt/discussions)（[SUPPORT.md](SUPPORT.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first)）。翻訳は [docs/i18n](docs/i18n/README.md)。Maintainers: [MAINTAINERS.md](MAINTAINERS.md)。セキュリティ報告: [SECURITY.md](SECURITY.md)（private advisory、公開 Issue は不可）。
 
 ## 貢献
 
-PR 前: `make ci-local` · ガイド: [CONTRIBUTING.md](CONTRIBUTING.md) · 脆弱性: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md)。
+PR 前: `make ci-local` · ガイド: [CONTRIBUTING.md](CONTRIBUTING.md) · 脆弱性: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²)。
 
 [CONTRIBUTING.md](CONTRIBUTING.md) を参照。翻訳は [docs/i18n/README.md](docs/i18n/README.md)。
-最初の 1 時間: `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md)。PR 前: `make ci-local`（または `scripts/ci-local.sh` / `.ps1`；`make help` 参照）。
+最初の 1 時間: `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²)。PR 前: `make ci-local`（または `scripts/ci-local.sh` / `.ps1`；`make help` 参照）。
 
 ## ライセンス
 
-条件: [LICENSE](LICENSE) · サードパーティ: [NOTICE](NOTICE) · method notes: [papers](docs/papers/README.md)。
+条件: [LICENSE](LICENSE) · サードパーティ: [NOTICE](NOTICE) · method notes: [papers](docs/papers/README.md#sculpt--harness²)。
 
 Apache **2.0**（`Apache-2.0`）— [LICENSE](LICENSE) · [NOTICE](NOTICE)。
 

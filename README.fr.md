@@ -171,7 +171,7 @@ Flag `--modes` · namespaces `agg` / `seq` · [FAQ · Parallel vs sequential](do
 
 ### Carte des packages
 
-Arbre ↔ dossiers : [Layout](#layout) · module : [`go.mod`](go.mod) · [papers](docs/papers/README.md).
+Arbre ↔ dossiers : [Layout](#layout) · module : [`go.mod`](go.mod) · [papers](docs/papers/README.md#sculpt--harness²).
 
 ```mermaid
 flowchart TB
@@ -220,7 +220,7 @@ Implémenté sous `core/tree` — voir [Layout](#layout) · surface méthode c1�
 
 ## Sommaire
 
-Hub docs : [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md) · [Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline first](SUPPORT.md#offline-first).
+Hub docs : [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline first](SUPPORT.md#offline-first).
 
 - [Pourquoi pas seulement du fine-tuning ?](#pourquoi-pas-seulement-du-fine-tuning-)
 - [Pourquoi Sculpt](#pourquoi-sculpt)
@@ -242,7 +242,7 @@ Hub docs : [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers](do
 
 ## Preuve
 
-Reproduire offline : `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · tableaux : [Benchmarks](#benchmarks).
+Reproduire offline : `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · tableaux : [Benchmarks](#benchmarks).
 
 Même forme d'évaluation que le demo / guide d'expériences de la recherche · [Preuve](#preuve) · [EVAL](docs/EVAL.md) :
 
@@ -265,7 +265,7 @@ Pics du paper sur benches live (cibles qualitatives, pas des gates CI) : WorkBud
 
 ## État
 
-Gate local : `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · livré : [CHANGELOG](CHANGELOG.md).
+Gate local : `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · livré : [CHANGELOG](CHANGELOG.md).
 
 | Domaine · [Preuve](#preuve) | État |
 |---------|------|
@@ -289,7 +289,7 @@ Gate local : `make ci-local` · [scripts/README](scripts/README.md) · [Offline 
 
 ## Installation
 
-Guide complet : [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md) · cibles : `make help` · [Makefile](Makefile).
+Guide complet : [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · cibles : `make help` · [Makefile](Makefile).
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
@@ -317,7 +317,7 @@ Voir [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolutio
 
 ## Démarrage rapide
 
-Chemin zéro clé : [Preuve](#preuve) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · live : [SETUP](docs/SETUP.md).
+Chemin zéro clé : [Preuve](#preuve) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · live : [SETUP](docs/SETUP.md).
 
 ```bash
 # Propose–Probe–Compose déterministe (sans credentials)
@@ -360,7 +360,7 @@ Chemin sans clé : `make self-evolution` · [Preuve](#preuve) · [SUPPORT · Off
 
 ## Benchmarks
 
-Scoring + Δ : [EVAL](docs/EVAL.md) · setup live : [SETUP](docs/SETUP.md) · pics : [Preuve](#preuve) · [papers](docs/papers/README.md).
+Scoring + Δ : [EVAL](docs/EVAL.md) · setup live : [SETUP](docs/SETUP.md) · pics : [Preuve](#preuve) · [papers](docs/papers/README.md#sculpt--harness²).
 
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Focus |
 |-----------|-------|-------|
@@ -387,7 +387,7 @@ Judge et report doivent réutiliser le même bench, substrate, `--k`, modes et s
 
 ## Expériences
 
-FAQ modes : [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [Architecture](#architecture) · schéma : [Le parallèle explore](#le-parallèle-explore--le-séquentiel-approfondit) · [papers](docs/papers/README.md).
+FAQ modes : [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [Architecture](#architecture) · schéma : [Le parallèle explore](#le-parallèle-explore--le-séquentiel-approfondit) · [papers](docs/papers/README.md#sculpt--harness²).
 
 | Option · [Architecture](#architecture) | Comportement |
 |--------|--------------|
@@ -413,7 +413,7 @@ Répétez la même commande pour **reprendre** ([API contract](docs/API_CONTRACT
 
 ## Layout
 
-Racine du module : [`go.mod`](go.mod) · contrats : [API](docs/API_CONTRACT.md) · arbre : [Carte des packages](#carte-des-packages) · [papers](docs/papers/README.md).
+Racine du module : [`go.mod`](go.mod) · contrats : [API](docs/API_CONTRACT.md) · arbre : [Carte des packages](#carte-des-packages) · [papers](docs/papers/README.md#sculpt--harness²).
 
 | Chemin · [Architecture](#architecture) | Rôle |
 |--------|------|
@@ -436,14 +436,14 @@ Racine du module : [`go.mod`](go.mod) · contrats : [API](docs/API_CONTRACT.md) 
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | CI local (`make ci-local` · `ci-local.sh` / `.ps1`) |
-| Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
+| Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub « Cite this repository » |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR templates · CODEOWNERS · Dependabot |
 | [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · notes paper |
 
 ## Internationalisation
 
-Locales et règles de traduction : [docs/i18n](docs/i18n/README.md) · [glossaire](docs/i18n/glossary.md) · [papers](docs/papers/README.md) · couverture : [État](#état).
+Locales et règles de traduction : [docs/i18n](docs/i18n/README.md) · [glossaire](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · couverture : [État](#état).
 
 | Locale · [i18n](docs/i18n/README.md) | Entrée |
 |--------|--------|
@@ -468,7 +468,7 @@ Méthode : [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notes : [docs
 - Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local`
 - Recherche méthode : [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
-- Docs : [docs index](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API contract](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [Local CI](scripts/README.md)
+- Docs : [docs index](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API contract](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [Local CI](scripts/README.md)
 
 ## Citation
 
@@ -496,20 +496,20 @@ Si vous utilisez la méthode de harnessing récursif, citez l'œuvre originale (
 
 ## Communauté
 
-Voies de support : [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · mainteneurs : [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md).
+Voies de support : [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · mainteneurs : [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²).
 
 Si Sculpt aide votre stack d'agents, [⭐ mettez une étoile](https://github.com/linuslin-cto/Sculpt) ouvrez une [issue](https://github.com/linuslin-cto/Sculpt/issues) pour bugs/idées ou une [Discussion](https://github.com/linuslin-cto/Sculpt/discussions) pour les questions ([SUPPORT.md](SUPPORT.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first)). Traductions : [docs/i18n](docs/i18n/README.md). Maintainers : [MAINTAINERS.md](MAINTAINERS.md). Sécurité : [SECURITY.md](SECURITY.md) (advisories privés — pas d'issues publiques).
 
 ## Contribuer
 
-Avant une PR : `make ci-local` · guide : [CONTRIBUTING.md](CONTRIBUTING.md) · vulns : [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md).
+Avant une PR : `make ci-local` · guide : [CONTRIBUTING.md](CONTRIBUTING.md) · vulns : [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²).
 
 Voir [CONTRIBUTING.md](CONTRIBUTING.md). Traductions : [docs/i18n/README.md](docs/i18n/README.md).
-Première heure : `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md). Avant une PR : `make ci-local` (ou `scripts/ci-local.sh` / `.ps1` ; voir `make help`).
+Première heure : `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²). Avant une PR : `make ci-local` (ou `scripts/ci-local.sh` / `.ps1` ; voir `make help`).
 
 ## Licence
 
-Conditions : [LICENSE](LICENSE) · tiers : [NOTICE](NOTICE) · method notes: [papers](docs/papers/README.md).
+Conditions : [LICENSE](LICENSE) · tiers : [NOTICE](NOTICE) · method notes: [papers](docs/papers/README.md#sculpt--harness²).
 
 Apache **2.0** (`Apache-2.0`) — voir [LICENSE](LICENSE) · [NOTICE](NOTICE).
 

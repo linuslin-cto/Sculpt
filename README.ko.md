@@ -170,7 +170,7 @@ Flag `--modes` · 네임스페이스 `agg` / `seq` · [FAQ · Parallel vs sequen
 
 ### 패키지 맵
 
-트리 ↔ 디렉터리: [레이아웃](#레이아웃) · 모듈: [`go.mod`](go.mod) · [papers](docs/papers/README.md).
+트리 ↔ 디렉터리: [레이아웃](#레이아웃) · 모듈: [`go.mod`](go.mod) · [papers](docs/papers/README.md#sculpt--harness²).
 
 ```mermaid
 flowchart TB
@@ -219,7 +219,7 @@ flowchart LR
 
 ## 목차
 
-문서 허브: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md) · [Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline first](SUPPORT.md#offline-first).
+문서 허브: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline first](SUPPORT.md#offline-first).
 
 - [왜 파인튜닝만 하지 않나?](#왜-파인튜닝만-하지-않나)
 - [왜 Sculpt인가](#왜-sculpt인가)
@@ -241,7 +241,7 @@ flowchart LR
 
 ## 실증
 
-오프라인 재현: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · 표: [벤치마크](#벤치마크).
+오프라인 재현: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · 표: [벤치마크](#벤치마크).
 
 연구 데모 / 실험 가이드와 같은 평가 형태 · [실증](#실증) · [EVAL](docs/EVAL.md):
 
@@ -264,7 +264,7 @@ make self-evolution
 
 ## 상태
 
-로컬 게이트: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · 출시: [CHANGELOG](CHANGELOG.md).
+로컬 게이트: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · 출시: [CHANGELOG](CHANGELOG.md).
 
 | 영역 · [실증](#실증) | 상태 |
 |------|------|
@@ -288,7 +288,7 @@ make self-evolution
 
 ## 설치
 
-전체 가이드: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md) · 타깃: `make help` · [Makefile](Makefile).
+전체 가이드: [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · 타깃: `make help` · [Makefile](Makefile).
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
@@ -316,7 +316,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
 ## 빠른 시작
 
-제로 키 경로: [실증](#실증) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · 라이브: [SETUP](docs/SETUP.md).
+제로 키 경로: [실증](#실증) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · 라이브: [SETUP](docs/SETUP.md).
 
 ```bash
 # 결정적 Propose–Probe–Compose (자격 증명 불필요)
@@ -359,7 +359,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 ## 벤치마크
 
-채점과 Δ: [EVAL](docs/EVAL.md) · 라이브 설정: [SETUP](docs/SETUP.md) · 피크: [실증](#실증) · [papers](docs/papers/README.md).
+채점과 Δ: [EVAL](docs/EVAL.md) · 라이브 설정: [SETUP](docs/SETUP.md) · 피크: [실증](#실증) · [papers](docs/papers/README.md#sculpt--harness²).
 
 | 벤치마크 · [EVAL](docs/EVAL.md) | 별칭 | 초점 |
 |----------|------|------|
@@ -386,7 +386,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 실험
 
-모드 FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [아키텍처](#아키텍처) · 다이어그램: [병렬은 넓게 · 순차는 깊게](#병렬은-넓게--순차는-깊게) · [papers](docs/papers/README.md).
+모드 FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [아키텍처](#아키텍처) · 다이어그램: [병렬은 넓게 · 순차는 깊게](#병렬은-넓게--순차는-깊게) · [papers](docs/papers/README.md#sculpt--harness²).
 
 | 옵션 · [아키텍처](#아키텍처) | 동작 |
 |------|------|
@@ -412,7 +412,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 레이아웃
 
-모듈 루트: [`go.mod`](go.mod) · 계약: [API](docs/API_CONTRACT.md) · 트리: [패키지 맵](#패키지-맵) · [papers](docs/papers/README.md).
+모듈 루트: [`go.mod`](go.mod) · 계약: [API](docs/API_CONTRACT.md) · 트리: [패키지 맵](#패키지-맵) · [papers](docs/papers/README.md#sculpt--harness²).
 
 | 경로 · [아키텍처](#아키텍처) | 역할 |
 |------|------|
@@ -435,14 +435,14 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | Local CI (`make ci-local` · `ci-local.sh` / `.ps1`) |
-| Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
+| Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub 「Cite this repository」 |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR templates · CODEOWNERS · Dependabot |
 | [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · 논문 노트 |
 
 ## 국제화
 
-로케일과 번역 규칙: [docs/i18n](docs/i18n/README.md) · [용어집](docs/i18n/glossary.md) · [papers](docs/papers/README.md) · 범위: [상태](#상태).
+로케일과 번역 규칙: [docs/i18n](docs/i18n/README.md) · [용어집](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · 범위: [상태](#상태).
 
 | 로케일 · [i18n](docs/i18n/README.md) | 진입점 |
 |--------|--------|
@@ -467,7 +467,7 @@ Status는 **다국어 README · 8 locales** · **아키텍처 Mermaid (×4)** ·
 - Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local`
 - 방법 연구: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
-- 문서: [docs index](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API contract](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [Local CI](scripts/README.md)
+- 문서: [docs index](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API contract](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [Local CI](scripts/README.md)
 
 ## 인용
 
@@ -495,20 +495,20 @@ GitHub 「Cite this repository」는 [CITATION.cff](CITATION.cff).
 
 ## 커뮤니티
 
-지원 경로: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · 유지보수: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md).
+지원 경로: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · 유지보수: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²).
 
 Sculpt가 도움이 되었다면 [⭐ Star](https://github.com/linuslin-cto/Sculpt) 해 주시고, 버그/아이디어는 [Issues](https://github.com/linuslin-cto/Sculpt/issues), 질문은 [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) ([SUPPORT.md](SUPPORT.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first)). 번역은 [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md). 보안 보고: [SECURITY.md](SECURITY.md) (private advisory — 공개 이슈 금지).
 
 ## 기여
 
-PR 전: `make ci-local` · 가이드: [CONTRIBUTING.md](CONTRIBUTING.md) · 취약점: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md).
+PR 전: `make ci-local` · 가이드: [CONTRIBUTING.md](CONTRIBUTING.md) · 취약점: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²).
 
 [CONTRIBUTING.md](CONTRIBUTING.md) 참고. 번역은 [docs/i18n/README.md](docs/i18n/README.md).
-첫 시간: `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md). PR 전: `make ci-local` (또는 `scripts/ci-local.sh` / `.ps1`; `make help` 참고).
+첫 시간: `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²). PR 전: `make ci-local` (또는 `scripts/ci-local.sh` / `.ps1`; `make help` 참고).
 
 ## 라이선스
 
-조건: [LICENSE](LICENSE) · 서드파티: [NOTICE](NOTICE) · method notes: [papers](docs/papers/README.md).
+조건: [LICENSE](LICENSE) · 서드파티: [NOTICE](NOTICE) · method notes: [papers](docs/papers/README.md#sculpt--harness²).
 
 Apache **2.0** (`Apache-2.0`) — [LICENSE](LICENSE) · [NOTICE](NOTICE).
 

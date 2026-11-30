@@ -168,7 +168,7 @@ Flag `--modes` · 命名空间 `agg` / `seq` · [FAQ · 并行和串行](docs/FA
 
 ### 包结构
 
-树 ↔ 目录：[布局](#布局) · 模块：[`go.mod`](go.mod) · [papers](docs/papers/README.md)。
+树 ↔ 目录：[布局](#布局) · 模块：[`go.mod`](go.mod) · [papers](docs/papers/README.md#sculpt--harness²)。
 
 ```mermaid
 flowchart TB
@@ -239,7 +239,7 @@ flowchart LR
 
 ## 实证
 
-离线复现：`make self-evolution` · [EVAL](docs/EVAL.zh-CN.md) · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · 表：[基准](#基准)。
+离线复现：`make self-evolution` · [EVAL](docs/EVAL.zh-CN.md) · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · 表：[基准](#基准)。
 
 评测形态对齐研究 demo · [实证](#实证) · [EVAL](docs/EVAL.zh-CN.md)：
 
@@ -262,7 +262,7 @@ make self-evolution
 
 ## 状态
 
-本地门禁：`make ci-local` · [scripts/README](scripts/README.md) · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · 已发布：[CHANGELOG](CHANGELOG.md)。
+本地门禁：`make ci-local` · [scripts/README](scripts/README.md) · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · 已发布：[CHANGELOG](CHANGELOG.md)。
 
 | 能力 · [实证](#实证) | 状态 |
 |------|------|
@@ -286,7 +286,7 @@ make self-evolution
 
 ## 安装
 
-完整指南：[docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md) · [papers](docs/papers/README.md) · 目标：`make help` · [Makefile](Makefile)。
+完整指南：[docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md) · [papers](docs/papers/README.md#sculpt--harness²) · 目标：`make help` · [Makefile](Makefile)。
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git
@@ -310,7 +310,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
 ## 快速开始
 
-零 Key 路径：[实证](#实证) · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md) · 线上：[SETUP](docs/SETUP.zh-CN.md)。
+零 Key 路径：[实证](#实证) · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · 线上：[SETUP](docs/SETUP.zh-CN.md)。
 
 ```bash
 # 确定性 Propose–Probe–Compose（无需凭证）
@@ -353,7 +353,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 ## 基准
 
-评分与 Δ：[EVAL](docs/EVAL.zh-CN.md) · 线上配置：[SETUP](docs/SETUP.zh-CN.md) · 峰值：[实证](#实证) · [papers](docs/papers/README.md)。
+评分与 Δ：[EVAL](docs/EVAL.zh-CN.md) · 线上配置：[SETUP](docs/SETUP.zh-CN.md) · 峰值：[实证](#实证) · [papers](docs/papers/README.md#sculpt--harness²)。
 
 | 基准 · [EVAL](docs/EVAL.zh-CN.md) | 别名 | 侧重 |
 |------|------|------|
@@ -380,7 +380,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 实验
 
-模式 FAQ：[并行和串行](docs/FAQ.zh-CN.md#并行和串行有何区别) · [架构](#架构) · 图示：[并行更宽 · 串行更深](#并行更宽--串行更深) · [papers](docs/papers/README.md)。
+模式 FAQ：[并行和串行](docs/FAQ.zh-CN.md#并行和串行有何区别) · [架构](#架构) · 图示：[并行更宽 · 串行更深](#并行更宽--串行更深) · [papers](docs/papers/README.md#sculpt--harness²)。
 
 | 选项 · [架构](#架构) | 行为 |
 |------|------|
@@ -406,7 +406,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 布局
 
-模块根：[`go.mod`](go.mod) · 约定：[API](docs/API_CONTRACT.zh-CN.md) · 树：[包结构](#包结构) · [papers](docs/papers/README.md)。
+模块根：[`go.mod`](go.mod) · 约定：[API](docs/API_CONTRACT.zh-CN.md) · 树：[包结构](#包结构) · [papers](docs/papers/README.md#sculpt--harness²)。
 
 | 路径 · [架构](#架构) | 职责 |
 |------|------|
@@ -429,14 +429,14 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | [`.gitattributes`](.gitattributes) | Linguist：优先统计 Go，而非 Markdown 文档 |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | 本地 CI（`make ci-local` · `ci-local.sh` / `.ps1`） |
-| 社区元文件 | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
+| 社区元文件 | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub「Cite this repository」 |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR 模板 · CODEOWNERS · Dependabot |
 | [`docs/`](docs/README.md) | 安装 · 评测 · FAQ · 路线图 · 发版 · i18n · 论文笔记 |
 
 ## 国际化
 
-语言与翻译规则：[docs/i18n](docs/i18n/README.md) · [术语表](docs/i18n/glossary.md) · [papers](docs/papers/README.md) · 覆盖面：[状态](#状态)。
+语言与翻译规则：[docs/i18n](docs/i18n/README.md) · [术语表](docs/i18n/glossary.md) · [papers](docs/papers/README.md#sculpt--harness²) · 覆盖面：[状态](#状态)。
 
 | 语言 · [i18n](docs/i18n/README.md) | 入口 |
 |------|------|
@@ -490,20 +490,20 @@ GitHub「Cite this repository」见 [CITATION.cff](CITATION.cff)。
 
 ## 社区
 
-支持入口：[SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · 维护者：[MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md)。
+支持入口：[SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · 维护者：[MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²)。
 
 若 Sculpt 对你的智能体栈有帮助，欢迎 [⭐ Star](https://github.com/linuslin-cto/Sculpt)；缺陷/想法用 [Issues](https://github.com/linuslin-cto/Sculpt/issues)，提问用 [Discussions](https://github.com/linuslin-cto/Sculpt/discussions)（见 [SUPPORT.md](SUPPORT.md) · `make self-evolution` · [离线优先](SUPPORT.md#offline-first)）。翻译贡献见 [docs/i18n](docs/i18n/README.md)。维护者：[MAINTAINERS.md](MAINTAINERS.md)。安全报告：[SECURITY.md](SECURITY.md)（私密 advisory，勿开公开 Issue）。
 
 ## 贡献
 
-提 PR 前：`make ci-local` · 指南：[CONTRIBUTING.md](CONTRIBUTING.md) · 漏洞：[SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md)。
+提 PR 前：`make ci-local` · 指南：[CONTRIBUTING.md](CONTRIBUTING.md) · 漏洞：[SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²)。
 
 见 [CONTRIBUTING.md](CONTRIBUTING.md)。文档翻译请遵循 [docs/i18n/README.md](docs/i18n/README.md)。
-第一小时：`make self-evolution` · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md)。提 PR 前：`make ci-local`（或 `scripts/ci-local.sh` / `.ps1`；见 `make help`）。
+第一小时：`make self-evolution` · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²)。提 PR 前：`make ci-local`（或 `scripts/ci-local.sh` / `.ps1`；见 `make help`）。
 
 ## 许可证
 
-条款：[LICENSE](LICENSE) · 第三方：[NOTICE](NOTICE) · method notes: [papers](docs/papers/README.md)。
+条款：[LICENSE](LICENSE) · 第三方：[NOTICE](NOTICE) · method notes: [papers](docs/papers/README.md#sculpt--harness²)。
 
 Apache **2.0**（`Apache-2.0`）—— 见 [LICENSE](LICENSE) · [NOTICE](NOTICE)。
 

@@ -38,7 +38,7 @@ Contracts, locales, paper notes — after the Offline path works.
 |-----|-----|
 | [API_CONTRACT.md](API_CONTRACT.md) · [API_CONTRACT.zh-CN.md](API_CONTRACT.zh-CN.md) | Runtime invariants (`R=4k`, resume, library) |
 | [i18n/README.md](i18n/README.md) | Locale guide + [glossary](i18n/glossary.md) |
-| [papers/](papers/README.md) · [2610.14224_en.md](papers/2610.14224_en.md) · [Harness2_zh-CN.md](papers/Harness2_zh-CN.md) | Method notes + [Sculpt ↔ Harness² map](papers/README.md#sculpt--harness²) · [arXiv](https://arxiv.org/abs/2610.14224) |
+| [papers/](papers/README.md) · [2610.14224_en.md](papers/2610.14224_en.md) · [Harness2_zh-CN.md](papers/Harness2_zh-CN.md) | Method notes + [map](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order) · [arXiv](https://arxiv.org/abs/2610.14224) |
 
 ## Project ops
 
