@@ -30,14 +30,18 @@ make ci-local
 ## Was ist `--dry-run` / `--seed`?
 
 `--dry-run` zeigt die geplante Stream-Reihenfolge ohne Live-Substrate. `--seed` fixiert RNG (Beispiel `--seed 7`). Defaults bleiben Offline first: `--bench demo`. Details: englische [FAQ.md](FAQ.md#what-is---dry-run-----seed) · [SETUP](SETUP.md) · `make help`.
-## Weitere Fragen
-
-Keys, `summarize.py`, `R=4k`/`P=3k`, `--dry-run`/`--seed`, Parallel vs Sequential, Zitation → englische [FAQ.md](FAQ.md).
 
 ## Was bedeuten `R=4k` / `P=3k`?
 
 Budgets skalieren mit `--k`: grob **4k** Rollouts und **3k** Improver-Sessions bei Rekursionstiefe `k`. `--k 1` = ein Propose–Probe–Compose-Schritt. Offline first: `make self-evolution` · `make check` · `make help`. Detail: [FAQ.md](FAQ.md#what-does-r4k--p3k-mean) (EN).
 
+## Parallel vs Sequential?
+
+`parallel` (agg) erkundet breiter; `sequential` (seq) vertieft. Offline first: `make self-evolution` · `make check` · `make help`. Detail: [FAQ.md](FAQ.md#parallel-vs-sequential) (EN).
 ## Wo finde ich Hilfe?
 
 Siehe [SUPPORT.md](../SUPPORT.md) (Checkliste vor Issues: Go / OS / Python / `make self-evolution` · `make check` · `make ci-local` · `make help`). Fragen in [Discussions](https://github.com/linuslin-cto/Sculpt/discussions), Bugs/Features in [Issues](https://github.com/linuslin-cto/Sculpt/issues). Sicherheit: [SECURITY.md](../SECURITY.md).
+
+## Weitere Fragen
+
+Keys, `summarize.py`, Zitation und weitere Themen → englische [FAQ.md](FAQ.md).
