@@ -1,6 +1,6 @@
 ﻿# Internationalization (i18n)
 
-Eight locales share one English source of truth. Start Offline: `make self-evolution` · [docs hub](../README.md) · [glossary](glossary.md) · [papers](../papers/README.md#sculpt--harness²).
+Eight locales share one English source of truth. Start Offline: `make self-evolution` · [docs hub](../README.md) · [glossary](glossary.md) · [papers](../papers/README.md#sculpt--harness²) · [reading order](../papers/README.md#suggested-reading-order).
 
 Sculpt documentation is maintained with a **primary English tree** and
 locale-specific entry points that stay in sync for user-facing pages.
@@ -32,7 +32,7 @@ Canonical READMEs + dual-language supporting docs. New locale? see [How to add a
 | Roadmap | [ROADMAP.md](../ROADMAP.md) | — (English) |
 | Releasing | [RELEASING.md](../RELEASING.md) | — (English) |
 | Glossary | [glossary.md](glossary.md) | [glossary.zh-CN.md](glossary.zh-CN.md) |
-| Paper notes | [papers/README.md](../papers/README.md#sculpt--harness²) | — (EN index + map + zh notes) |
+| Paper notes | [papers/README.md](../papers/README.md#sculpt--harness²) | — (EN index + map + zh notes + [reading order](../papers/README.md#suggested-reading-order)) |
 
 Supporting docs for other locales may fall back to English until translated.
 

@@ -1,6 +1,6 @@
 ﻿# Scripts
 
-Prefer `make ci-local` before a PR · [CONTRIBUTING](../CONTRIBUTING.md) · Offline: `make self-evolution` · [papers](../docs/papers/README.md#sculpt--harness²).
+Prefer `make ci-local` before a PR · [CONTRIBUTING](../CONTRIBUTING.md) · Offline: `make self-evolution` · [papers](../docs/papers/README.md#sculpt--harness²) · [reading order](../docs/papers/README.md#suggested-reading-order).
 
 Helper scripts that are **not** part of the demo harness tree
 (`scripts/summarize.py` is materialized per-run under `runs/.../harness/`).
@@ -29,5 +29,5 @@ Exit `0` only when all gates pass; non-zero on gofmt drift, vet/test failures, o
 Self-evolution gate proves the offline **+100 pt** contract — see [SUPPORT · Offline first](../SUPPORT.md#offline-first) · [README Proof](../README.md#proof).
 Also: `make help` · `make self-evolution` · `make ci-local`.
 
-See [CONTRIBUTING.md](../CONTRIBUTING.md) and [docs/FAQ.md](../docs/FAQ.md).
+See [CONTRIBUTING.md](../CONTRIBUTING.md) · [docs/FAQ.md](../docs/FAQ.md) · method: [papers reading order](../docs/papers/README.md#suggested-reading-order).
 Actions publish still needs a token with `workflow` scope ([docs/ROADMAP.md](../docs/ROADMAP.md)).

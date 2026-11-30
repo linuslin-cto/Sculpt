@@ -1,6 +1,6 @@
 ﻿# Maintainers
 
-Primary contact for reviews and releases. Issues vs security: [SUPPORT.md](SUPPORT.md) · [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²).
+Primary contact for reviews and releases. Issues vs security: [SUPPORT.md](SUPPORT.md) · [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | GitHub | Role |
 |--------|------|
@@ -14,6 +14,6 @@ Primary contact for reviews and releases. Issues vs security: [SUPPORT.md](SUPPO
 
 Pull requests are welcome. Prefer focused changes and the local CI gate
 (`make ci-local` / `scripts/ci-local.sh` / `scripts/ci-local.ps1`; see `make help`).
-First-hour path: `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²).
+First-hour path: `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 Cutting a release: follow [docs/RELEASING.md](docs/RELEASING.md).
