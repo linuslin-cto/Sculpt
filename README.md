@@ -98,7 +98,7 @@ Weights stay frozen — adapt the harness instead · [Proof](#proof) · [Library
 |----------|------------------|-------------------------------|
 | Fine-tuning / RL | Yes | High — data, GPUs, redeploy · Offline first: `make check` · [Proof](#proof) |
 | Prompt-only edits | No | Low — but brittle, no memory · Offline first: `make check` · [Library](docs/API_CONTRACT.md#library) |
-| **Sculpt harnessing** | **No** | **Recycle evidence into a domain library** · Offline first: `make check` · [Proof](#proof) · [Library](docs/API_CONTRACT.md#library) |
+| **Sculpt harnessing** | **No** | **Recycle evidence into a domain library** · Offline first: `make check` · [Proof](#proof) · [Library](docs/API_CONTRACT.md#library)  · [FAQ](docs/FAQ.md) |
 
 Harnessing column, offline: [Proof](#proof) · `make self-evolution` · `make check` · **+100 pt** without touching weights.
 
