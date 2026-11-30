@@ -43,6 +43,8 @@
 <p align="center">
   <a href="#proof"><code>make self-evolution</code></a>
   &nbsp;·&nbsp;
+  <a href="#proof"><code>make check</code></a>
+  &nbsp;·&nbsp;
   <a href="#proof"><code>go test ./demo -run TestSelfEvolution</code></a>
   &nbsp;·&nbsp;
   <a href="#proof"><code>go run ./cmd/sculpt-demo --k 2</code></a>
@@ -259,7 +261,7 @@ make self-evolution
 | After one PPC step | **100%** · [EVAL](docs/EVAL.md) |
 | Δ | **+100 pt** · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
 
-Method-paper peaks on live benches (qualitative targets, not CI gates): WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [reading order](docs/papers/README.md#suggested-reading-order).
+Method-paper peaks on live benches (qualitative targets, not CI gates): WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · `make check` · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ## Status
 
@@ -294,6 +296,7 @@ git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt
 make help
 make self-evolution
+make check
 # or: go test ./...
 # also: make ci-local
 
@@ -307,7 +310,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
 **Requirements:** Go **1.22+** · Python **3.x** on `PATH` (demo materializes `scripts/summarize.py` **inside each run harness**, not at repo root · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)) · optional live path: OpenCode / Codex + `SCULPT_*` / provider keys · [SETUP](docs/SETUP.md).
 
-See [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [reading order](docs/papers/README.md#suggested-reading-order). Copy [`.env.example`](.env.example) → `.env` — never commit secrets.
+See [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · `make check` · [Offline first](SUPPORT.md#offline-first) · [reading order](docs/papers/README.md#suggested-reading-order). Copy [`.env.example`](.env.example) → `.env` — never commit secrets.
 
 ## Quick start
 
@@ -401,7 +404,7 @@ Diagram + FAQ: [Architecture · modes](#parallel-explores--sequential-deepens) �
 | `SCULPT_JUDGE_MODEL` | Live judge model id · [SETUP](docs/SETUP.md) |
 | `SCULPT_RUNS_DIR` | Override runs root · [API contract](docs/API_CONTRACT.md#env) |
 
-Full list + provider keys: [docs/SETUP.md](docs/SETUP.md) · starter [`.env.example`](.env.example). Live keys only after `make self-evolution` · [Offline first](SUPPORT.md#offline-first).
+Full list + provider keys: [docs/SETUP.md](docs/SETUP.md) · starter [`.env.example`](.env.example). Live keys only after `make self-evolution` · `make check` · [Offline first](SUPPORT.md#offline-first).
 
 Repeat the same command to **resume** ([API contract](docs/API_CONTRACT.md#resume)). Use a fresh output root when changing models or task selection · [Env](docs/API_CONTRACT.md#env).
 

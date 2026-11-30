@@ -44,6 +44,8 @@
 <p align="center">
   <a href="#実証"><code>make self-evolution</code></a>
   &nbsp;·&nbsp;
+  <a href="#実証"><code>make check</code></a>
+  &nbsp;·&nbsp;
   <a href="#実証"><code>go test ./demo -run TestSelfEvolution</code></a>
   &nbsp;·&nbsp;
   <a href="#実証"><code>go run ./cmd/sculpt-demo --k 2</code></a>
@@ -251,6 +253,7 @@ flowchart LR
 
 ```bash
 make self-evolution
+make check
 # or: go test ./demo -run TestSelfEvolution -count=1
 # also: make check  # Offline first sculpt-check --bench demo
 ```
@@ -261,7 +264,7 @@ make self-evolution
 | 1 回の PPC 後 | **100%** · [EVAL](docs/EVAL.md) |
 | Δ | **+100 pt** · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
 
-ライブベンチの論文ピーク（定性目標、CI ゲートではない）：WorkBuddy **+11.5**、JobBench **+4.5**、LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · オフライン優先](SUPPORT.md#offline-first)。
+ライブベンチの論文ピーク（定性目標、CI ゲートではない）：WorkBuddy **+11.5**、JobBench **+4.5**、LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · `make check` · [SUPPORT · オフライン優先](SUPPORT.md#offline-first)。
 
 ## ステータス
 
@@ -296,6 +299,7 @@ git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt
 make help
 make self-evolution
+make check
 # or: go test ./...
 # also: make ci-local
 
@@ -313,7 +317,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 - `PATH` 上の Python **3.x**（demo は **各 run の harness 内**に `scripts/summarize.py` を生成。リポジトリ直下ではない · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)）
 - 任意のライブ経路：OpenCode または Codex、データセット、`SCULPT_*` / プロバイダキー · [SETUP](docs/SETUP.md)
 
-詳細は [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [オフライン優先](SUPPORT.md#offline-first) · [読書順](docs/papers/README.md#suggested-reading-order)。[`.env.example`](.env.example) を `.env` にコピー — 秘密情報はコミットしないでください。
+詳細は [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · `make check` · [オフライン優先](SUPPORT.md#offline-first) · [読書順](docs/papers/README.md#suggested-reading-order)。[`.env.example`](.env.example) を `.env` にコピー — 秘密情報はコミットしないでください。
 
 ## クイックスタート
 
@@ -407,7 +411,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `SCULPT_JUDGE_MODEL` | Live judge モデル id · [SETUP](docs/SETUP.md) |
 | `SCULPT_RUNS_DIR` | runs ルートの上書き · [API 契約](docs/API_CONTRACT.md#env) |
 
-一覧と プロバイダーキー：[docs/SETUP.md](docs/SETUP.md) · 雛形 [`.env.example`](.env.example)。ライブキーは `make self-evolution` · [オフライン優先](SUPPORT.md#offline-first) の後で。
+一覧と プロバイダーキー：[docs/SETUP.md](docs/SETUP.md) · 雛形 [`.env.example`](.env.example)。ライブキーは `make self-evolution` · `make check` · [オフライン優先](SUPPORT.md#offline-first) の後で。
 
 同じコマンドを繰り返すと **再開** します（[API 契約](docs/API_CONTRACT.md#resume)）。モデルやタスク選択を変えるときは新しい出力ルートを使ってください · [Env](docs/API_CONTRACT.md#env)。
 

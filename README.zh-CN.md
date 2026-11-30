@@ -43,6 +43,8 @@
 <p align="center">
   <a href="#实证"><code>make self-evolution</code></a>
   &nbsp;·&nbsp;
+  <a href="#实证"><code>make check</code></a>
+  &nbsp;·&nbsp;
   <a href="#实证"><code>go test ./demo -run TestSelfEvolution</code></a>
   &nbsp;·&nbsp;
   <a href="#实证"><code>go run ./cmd/sculpt-demo --k 2</code></a>
@@ -249,6 +251,7 @@ flowchart LR
 
 ```bash
 make self-evolution
+make check
 # or: go test ./demo -run TestSelfEvolution -count=1
 # also: make check  # Offline first sculpt-check --bench demo
 ```
@@ -259,7 +262,7 @@ make self-evolution
 | 一次 PPC 之后 | **100%** · [EVAL](docs/EVAL.zh-CN.md) |
 | Δ | **+100 pt** · [EVAL](docs/EVAL.zh-CN.md) · [Adoption](docs/API_CONTRACT.zh-CN.md#adoption) |
 
-方法论文 live 峰值（定性目标，非 CI 门禁）：WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** — [EVAL](docs/EVAL.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md) · `make self-evolution` · [SUPPORT · 离线优先](SUPPORT.md#offline-first)。
+方法论文 live 峰值（定性目标，非 CI 门禁）：WorkBuddy **+11.5** · JobBench **+4.5** · LAB partial **+11.8 pp** — [EVAL](docs/EVAL.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md) · `make self-evolution` · `make check` · [SUPPORT · 离线优先](SUPPORT.md#offline-first)。
 
 ## 状态
 
@@ -294,6 +297,7 @@ git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt
 make help
 make self-evolution
+make check
 # or: go test ./...
 # also: make ci-local
 
@@ -307,7 +311,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
 **依赖：** Go **1.22+** · `PATH` 上的 Python **3.x**（demo 会在**每次 run 的 harness 内**生成 `scripts/summarize.py`，不在仓库根目录 · [FAQ](docs/FAQ.zh-CN.md#scriptssummarizepy-在哪里)） · 可选在线路径：OpenCode / Codex + `SCULPT_*` / 供应商密钥 · [SETUP](docs/SETUP.zh-CN.md)。
 
-详见 [docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md) · `make self-evolution` · [离线优先](SUPPORT.md#offline-first) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。复制 [`.env.example`](.env.example) → `.env` —— 切勿提交密钥。
+详见 [docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md) · `make self-evolution` · `make check` · [离线优先](SUPPORT.md#offline-first) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。复制 [`.env.example`](.env.example) → `.env` —— 切勿提交密钥。
 
 ## 快速开始
 
@@ -401,7 +405,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | `SCULPT_JUDGE_MODEL` | Live judge 模型 id · [SETUP](docs/SETUP.zh-CN.md) |
 | `SCULPT_RUNS_DIR` | 覆盖 runs 根目录 · [API 契约](docs/API_CONTRACT.zh-CN.md#env) |
 
-完整列表与 提供商密钥：[docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · 模板 [`.env.example`](.env.example)。线上密钥请先走 `make self-evolution` · [离线优先](SUPPORT.md#offline-first)。
+完整列表与 提供商密钥：[docs/SETUP.zh-CN.md](docs/SETUP.zh-CN.md) · 模板 [`.env.example`](.env.example)。线上密钥请先走 `make self-evolution` · `make check` · [离线优先](SUPPORT.md#offline-first)。
 
 重复同一命令即可 **续跑**（[API 契约](docs/API_CONTRACT.zh-CN.md#resume断点续跑)）。更换模型或任务选择时请换新的输出目录 · [Env](docs/API_CONTRACT.zh-CN.md#env)。
 

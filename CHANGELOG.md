@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Hero/install/peaks/env Offline make check (×8)
 - E2E budget Offline make check (×8); condensed Unreleased docs bullets
 - Package-map / Layout CLI·substrate / ROADMAP·SUPPORT Offline make check mesh
 - FAQ summarize/live/cite · CONTRIBUTING/RELEASING · Internationalization · Disclaimer · Citation/License

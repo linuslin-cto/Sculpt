@@ -44,6 +44,8 @@
 <p align="center">
   <a href="#실증"><code>make self-evolution</code></a>
   &nbsp;·&nbsp;
+  <a href="#실증"><code>make check</code></a>
+  &nbsp;·&nbsp;
   <a href="#실증"><code>go test ./demo -run TestSelfEvolution</code></a>
   &nbsp;·&nbsp;
   <a href="#실증"><code>go run ./cmd/sculpt-demo --k 2</code></a>
@@ -251,6 +253,7 @@ flowchart LR
 
 ```bash
 make self-evolution
+make check
 # or: go test ./demo -run TestSelfEvolution -count=1
 # also: make check  # Offline first sculpt-check --bench demo
 ```
@@ -261,7 +264,7 @@ make self-evolution
 | PPC 1회 후 | **100%** · [EVAL](docs/EVAL.md) |
 | Δ | **+100 pt** · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
 
-라이브 벤치 논문 피크(정성 목표, CI 게이트 아님): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · 오프라인 우선](SUPPORT.md#offline-first) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+라이브 벤치 논문 피크(정성 목표, CI 게이트 아님): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · `make check` · [SUPPORT · 오프라인 우선](SUPPORT.md#offline-first) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 ## 상태
 
@@ -296,6 +299,7 @@ git clone https://github.com/linuslin-cto/Sculpt.git
 cd Sculpt
 make help
 make self-evolution
+make check
 # or: go test ./...
 # also: make ci-local
 
@@ -313,7 +317,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 - `PATH`의 Python **3.x** (demo가 **각 run harness 안**에 `scripts/summarize.py`를 생성. 저장소 루트 아님 · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy))
 - 선택적 라이브 경로: OpenCode 또는 Codex, 데이터셋, `SCULPT_*` / 프로바이더 키 · [SETUP](docs/SETUP.md)
 
-[docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [오프라인 우선](SUPPORT.md#offline-first) · [읽는 순서](docs/papers/README.md#suggested-reading-order) 참고. [`.env.example`](.env.example) → `.env` 로 복사 — 비밀은 커밋하지 마세요.
+[docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · `make check` · [오프라인 우선](SUPPORT.md#offline-first) · [읽는 순서](docs/papers/README.md#suggested-reading-order) 참고. [`.env.example`](.env.example) → `.env` 로 복사 — 비밀은 커밋하지 마세요.
 
 ## 빠른 시작
 
@@ -407,7 +411,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | `SCULPT_JUDGE_MODEL` | Live judge 모델 id · [SETUP](docs/SETUP.md) |
 | `SCULPT_RUNS_DIR` | runs 루트 재정의 · [API 계약](docs/API_CONTRACT.md#env) |
 
-전체 목록과 프로바이더 키:  [docs/SETUP.md](docs/SETUP.md) · 템플릿 [`.env.example`](.env.example). 라이브 키는 `make self-evolution` · [오프라인 우선](SUPPORT.md#offline-first) 이후.
+전체 목록과 프로바이더 키:  [docs/SETUP.md](docs/SETUP.md) · 템플릿 [`.env.example`](.env.example). 라이브 키는 `make self-evolution` · `make check` · [오프라인 우선](SUPPORT.md#offline-first) 이후.
 
 같은 명령을 반복하면 **재개**됩니다 ([API 계약](docs/API_CONTRACT.md#resume)). 모델이나 과제 선택을 바꿀 때는 새 출력 루트를 쓰세요 · [Env](docs/API_CONTRACT.md#env).
 
