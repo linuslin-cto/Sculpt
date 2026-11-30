@@ -96,7 +96,7 @@
 
 | 路径 · [实证](#实证) | 动权重？ | 适配新领域的成本 |
 |------|----------|------------------|
-| 微调 / RL | 是 | 高 — 数据、算力、重新部署 · 离线优先：`make check` · [实证](#实证) |
+| 微调 / RL | 是 | 高 — 数据、算力、重新部署 · 离线优先：`make check` · `make help` · [实证](#实证) |
 | 只改 Prompt | 否 | 低 — 但脆弱、无记忆 · 离线优先：`make check` · [Library](docs/API_CONTRACT.zh-CN.md#library) |
 | **Sculpt 装具化** | **否** | **把证据折进领域 library 复用** · 离线优先：`make check` · [实证](#实证) · [Library](docs/API_CONTRACT.zh-CN.md#library)  · [FAQ](docs/FAQ.zh-CN.md) |
 
@@ -104,11 +104,11 @@
 
 ## 为什么选 Sculpt
 
-对比路径：[微调对比](#为什么不只微调) · 离线证明：[实证](#实证) · `make self-evolution` · `make check` · 评分：[EVAL](docs/EVAL.zh-CN.md) · 方法：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+对比路径：[微调对比](#为什么不只微调) · 离线证明：[实证](#实证) · `make self-evolution` · `make check` · `make help` · 评分：[EVAL](docs/EVAL.zh-CN.md) · 方法：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 | 能力 · [架构](#架构) | 为什么重要 |
 |------|------------|
-| **权重冻结** | 增益全部来自模型*外围*系统 · 离线优先：`make check` · [微调对比](#为什么不只微调) |
+| **权重冻结** | 增益全部来自模型*外围*系统 · 离线优先：`make check` · `make help` · [微调对比](#为什么不只微调) |
 | **盲选** | 改进器不见阅卷器 —— 无真值泄漏 · `core/selection` · 离线优先：`make check` · [FAQ](docs/FAQ.zh-CN.md) · [布局](#布局) · [盲选择](docs/API_CONTRACT.zh-CN.md#盲选择) |
 | **Go 原生** | `BenchmarkAdapter` 缝合面、单二进制 CLI、秒级测试 · 离线优先：`make check` · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [快速开始](#快速开始) · [布局](#布局) |
 | **双递归模式** | 并行（`agg`）更宽探索 · 串行（`seq`）更深精炼 · 离线优先：`make check` · [架构](#并行更宽--串行更深) · [FAQ](docs/FAQ.zh-CN.md#并行和串行有何区别) |
@@ -357,7 +357,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 ## 基准
 
-评分与 Δ：[EVAL](docs/EVAL.zh-CN.md) · 离线优先：`make self-evolution` · `make check` · 线上配置：[SETUP](docs/SETUP.zh-CN.md) · 峰值：[实证](#实证) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+评分与 Δ：[EVAL](docs/EVAL.zh-CN.md) · 离线优先：`make self-evolution` · `make check` · `make help` · 线上配置：[SETUP](docs/SETUP.zh-CN.md) · 峰值：[实证](#实证) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 | 基准 · [EVAL](docs/EVAL.zh-CN.md) | 别名 | 侧重 |
 |------|------|------|

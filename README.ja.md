@@ -106,7 +106,7 @@
 
 ## なぜ Sculpt か
 
-比較: [ファインチューン](#なぜファインチューンだけではないのか) · 実証: [実証](#実証) · `make self-evolution` · `make check` · 採点: [EVAL](docs/EVAL.md) · 手法: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
+比較: [ファインチューン](#なぜファインチューンだけではないのか) · 実証: [実証](#実証) · `make self-evolution` · `make check` · `make help` · 採点: [EVAL](docs/EVAL.md) · 手法: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 | 能力 · [アーキテクチャ](#アーキテクチャ) | なぜ重要か |
 |------|------------|
@@ -363,7 +363,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 ## ベンチマーク
 
-採点と Δ: [EVAL](docs/EVAL.md) · オフライン優先: `make self-evolution` · `make check` · ライブ設定: [SETUP](docs/SETUP.md) · ピーク: [実証](#実証) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
+採点と Δ: [EVAL](docs/EVAL.md) · オフライン優先: `make self-evolution` · `make check` · `make help` · ライブ設定: [SETUP](docs/SETUP.md) · ピーク: [実証](#実証) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 | ベンチマーク · [EVAL](docs/EVAL.md) | 別名 | 焦点 |
 |--------------|------|------|

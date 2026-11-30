@@ -107,7 +107,7 @@ Colonne harnessing, offline : [Preuve](#preuve) · `make self-evolution` · `mak
 
 ## Pourquoi Sculpt
 
-Comparer : [fine-tuning](#pourquoi-pas-seulement-du-fine-tuning-) · preuve : [Preuve](#preuve) · `make self-evolution` · `make check` · notation : [EVAL](docs/EVAL.md) · méthode : [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
+Comparer : [fine-tuning](#pourquoi-pas-seulement-du-fine-tuning-) · preuve : [Preuve](#preuve) · `make self-evolution` · `make check` · `make help` · notation : [EVAL](docs/EVAL.md) · méthode : [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
 
 | Capacité · [Architecture](#architecture) | Pourquoi ça compte |
 |----------|--------------------|
@@ -364,7 +364,7 @@ Chemin sans clé : `make self-evolution` · `make check` · [Preuve](#preuve) ·
 
 ## Bancs
 
-Score + Δ : [EVAL](docs/EVAL.md) · Offline d'abord : `make self-evolution` · `make check` · installation live : [SETUP](docs/SETUP.md) · pics : [Preuve](#preuve) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
+Score + Δ : [EVAL](docs/EVAL.md) · Offline d'abord : `make self-evolution` · `make check` · `make help` · installation live : [SETUP](docs/SETUP.md) · pics : [Preuve](#preuve) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
 
 | Banc · [EVAL](docs/EVAL.md) | Alias | Cible |
 |-----------|-------|-------|

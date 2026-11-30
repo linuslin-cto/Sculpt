@@ -107,7 +107,7 @@ Harnessing-Spalte offline: [Nachweis](#nachweis) · `make self-evolution` · `ma
 
 ## Warum Sculpt
 
-Vergleich: [Fine-Tuning](#warum-nicht-nur-fine-tuning) · Nachweis: [Nachweis](#nachweis) · `make self-evolution` · `make check` · Bewertung: [EVAL](docs/EVAL.md) · Methode: [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Vergleich: [Fine-Tuning](#warum-nicht-nur-fine-tuning) · Nachweis: [Nachweis](#nachweis) · `make self-evolution` · `make check` · `make help` · Bewertung: [EVAL](docs/EVAL.md) · Methode: [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 | Fähigkeit · [Architektur](#architektur) | Warum es zählt |
 |-----------|----------------|
@@ -364,7 +364,7 @@ Pfad ohne Keys: `make self-evolution` · `make check` · [Nachweis](#nachweis) �
 
 ## Messreihen
 
-Bewertung + Δ: [EVAL](docs/EVAL.md) · Offline-zuerst: `make self-evolution` · `make check` · Live-Setup: [SETUP](docs/SETUP.md) · Peaks: [Nachweis](#nachweis) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Bewertung + Δ: [EVAL](docs/EVAL.md) · Offline-zuerst: `make self-evolution` · `make check` · `make help` · Live-Setup: [SETUP](docs/SETUP.md) · Peaks: [Nachweis](#nachweis) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 | Messreihe · [EVAL](docs/EVAL.md) | Alias | Fokus |
 |-----------|-------|-------|

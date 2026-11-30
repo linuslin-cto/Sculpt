@@ -104,7 +104,7 @@ Harnessing column, offline: [Proof](#proof) · `make self-evolution` · `make ch
 
 ## Why teams pick Sculpt
 
-Compare approaches: [fine-tune](#why-not-just-fine-tune) · prove offline: [Proof](#proof) · `make self-evolution` · `make check` · scoring: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Compare approaches: [fine-tune](#why-not-just-fine-tune) · prove offline: [Proof](#proof) · `make self-evolution` · `make check` · `make help` · scoring: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | Capability · [Architecture](#architecture) | Why it matters |
 |------------|----------------|
@@ -358,7 +358,7 @@ Zero-key path: `make self-evolution` · `make check` · [Proof](#proof) · [SUPP
 
 ## Benchmarks
 
-Scoring + Δ: [EVAL](docs/EVAL.md) · Offline first: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md) · live setup: [SETUP](docs/SETUP.md) · peaks: [Proof](#proof) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Scoring + Δ: [EVAL](docs/EVAL.md) · Offline first: `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.md) · live setup: [SETUP](docs/SETUP.md) · peaks: [Proof](#proof) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Focus |
 |-----------|-------|--------|

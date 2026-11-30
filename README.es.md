@@ -107,7 +107,7 @@ Columna harnessing, offline: [Prueba](#prueba) · `make self-evolution` · `make
 
 ## Por qué Sculpt
 
-Comparar: [fine-tuning](#por-qué-no-solo-fine-tuning) · prueba: [Prueba](#prueba) · `make self-evolution` · `make check` · puntuación: [EVAL](docs/EVAL.md) · método: [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
+Comparar: [fine-tuning](#por-qué-no-solo-fine-tuning) · prueba: [Prueba](#prueba) · `make self-evolution` · `make check` · `make help` · puntuación: [EVAL](docs/EVAL.md) · método: [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 | Capacidad · [Arquitectura](#arquitectura) | Por qué importa |
 |-----------|-----------------|
@@ -364,7 +364,7 @@ Ruta sin claves: `make self-evolution` · `make check` · [Prueba](#prueba) · [
 
 ## Bancos
 
-Puntuación + Δ: [EVAL](docs/EVAL.md) · Offline primero: `make self-evolution` · `make check` · setup en vivo: [SETUP](docs/SETUP.md) · picos: [Prueba](#prueba) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
+Puntuación + Δ: [EVAL](docs/EVAL.md) · Offline primero: `make self-evolution` · `make check` · `make help` · setup en vivo: [SETUP](docs/SETUP.md) · picos: [Prueba](#prueba) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 | Banco · [EVAL](docs/EVAL.md) | Alias | Enfoque |
 |-----------|-------|---------|

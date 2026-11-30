@@ -106,11 +106,11 @@
 
 ## 왜 Sculpt인가
 
-비교: [파인튜닝](#왜-파인튜닝만-하지-않나) · 실증: [실증](#실증) · `make self-evolution` · `make check` · 채점: [EVAL](docs/EVAL.md) · 방법: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+비교: [파인튜닝](#왜-파인튜닝만-하지-않나) · 실증: [실증](#실증) · `make self-evolution` · `make check` · `make help` · 채점: [EVAL](docs/EVAL.md) · 방법: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 | 역량 · [아키텍처](#아키텍처) | 왜 중요한가 |
 |------|-------------|
-| **가중치 동결** | 이득은 모두 모델 *주변*에서 · 오프라인 우선: `make check` · [파인튜닝](#왜-파인튜닝만-하지-않나) |
+| **가중치 동결** | 이득은 모두 모델 *주변*에서 · 오프라인 우선: `make check` · `make help` · [파인튜닝](#왜-파인튜닝만-하지-않나) |
 | **맹목 선택** | Improver(개선기)는 채점기를 보지 않음 — 참값 누수 없음 · `core/selection` · 오프라인 우선: `make check` · [레이아웃](#레이아웃) · [블라인드 선택](docs/API_CONTRACT.md#blind-selection) |
 | **Go 네이티브** | `BenchmarkAdapter` 시임, 단일 바이너리 CLI, 초 단위 테스트 · 오프라인 우선: `make check` · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [빠른 시작](#빠른-시작) · [레이아웃](#레이아웃) |
 | **두 가지 재귀 모드** | 병렬(`agg`)은 더 넓게 · 순차(`seq`)는 더 깊게 · 오프라인 우선: `make check` · [아키텍처](#병렬은-넓게--순차는-깊게) · [FAQ](docs/FAQ.ko.md#parallel-vs-sequential) |
@@ -363,7 +363,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 ## 벤치마크
 
-채점과 Δ: [EVAL](docs/EVAL.md) · 오프라인 우선: `make self-evolution` · `make check` · 라이브 설정: [SETUP](docs/SETUP.md) · 피크: [실증](#실증) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+채점과 Δ: [EVAL](docs/EVAL.md) · 오프라인 우선: `make self-evolution` · `make check` · `make help` · 라이브 설정: [SETUP](docs/SETUP.md) · 피크: [실증](#실증) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 | 벤치마크 · [EVAL](docs/EVAL.md) | 별칭 | 초점 |
 |----------|------|------|
