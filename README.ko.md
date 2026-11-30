@@ -122,7 +122,7 @@
 
 ### 엔드투엔드 파이프라인
 
-Propose→Probe→Compose 흐름: [아키텍처](#아키텍처) · 계약: [API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Propose→Probe→Compose 흐름: [아키텍처](#아키텍처) · 계약: [API](docs/API_CONTRACT.md) · 방법 맵: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart LR
@@ -149,7 +149,7 @@ flowchart LR
 
 ### 병렬은 넓게 · 순차는 깊게
 
-모드 FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · 레시피: [실험](#실험) · map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+모드 FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · 레시피: [실험](#실험) · 맵: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB
@@ -170,7 +170,7 @@ Flag `--modes` · 네임스페이스 `agg` / `seq` · [FAQ · Parallel vs sequen
 
 ### 패키지 맵
 
-트리 ↔ 디렉터리: [레이아웃](#레이아웃) · 모듈: [`go.mod`](go.mod) · Offline: `make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+트리 ↔ 디렉터리: [레이아웃](#레이아웃) · 모듈: [`go.mod`](go.mod) · 오프라인: `make self-evolution` · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB
@@ -215,7 +215,7 @@ flowchart LR
   C --- T --- O
 ```
 
-구현은 `core/tree` — [레이아웃](#레이아웃) · 방법 표면 c1–c8 · [EVAL](docs/EVAL.md) · map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+구현은 `core/tree` — [레이아웃](#레이아웃) · 방법 표면 c1–c8 · [EVAL](docs/EVAL.md) · 맵: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ## 목차
 
@@ -508,7 +508,7 @@ PR 전: `make ci-local` · 가이드: [CONTRIBUTING.md](CONTRIBUTING.md) · 취�
 
 ## 라이선스
 
-조건: [LICENSE](LICENSE) · 서드파티: [NOTICE](NOTICE) · method notes: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+조건: [LICENSE](LICENSE) · 서드파티: [NOTICE](NOTICE) · 방법 노트: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 Apache **2.0** (`Apache-2.0`) — [LICENSE](LICENSE) · [NOTICE](NOTICE).
 

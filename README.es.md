@@ -123,7 +123,7 @@ Contratos: [API](docs/API_CONTRACT.md) · árbol: [Layout](#layout) · flujo: [P
 
 ### Pipeline de extremo a extremo
 
-Flujo Propose→Probe→Compose: [Arquitectura](#arquitectura) · contratos: [API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Flujo Propose→Probe→Compose: [Arquitectura](#arquitectura) · contratos: [API](docs/API_CONTRACT.md) · mapa del método: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart LR
@@ -150,7 +150,7 @@ Los presupuestos escalan con `--k`: **R=4k** rollouts · **P=3k** improver sessi
 
 ### Paralelo explora · secuencial profundiza
 
-FAQ de modos: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · recetas: [Experimentos](#experimentos) · map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+FAQ de modos: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · recetas: [Experimentos](#experimentos) · mapa: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB
@@ -216,7 +216,7 @@ flowchart LR
   C --- T --- O
 ```
 
-Implementado en `core/tree` — ver [Layout](#layout) · superficie del método c1–c8 · [EVAL](docs/EVAL.md) · map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Implementado en `core/tree` — ver [Layout](#layout) · superficie del método c1–c8 · [EVAL](docs/EVAL.md) · mapa: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ## Contenidos
 
@@ -509,7 +509,7 @@ Primera hora: `make self-evolution` · [Offline first](SUPPORT.md#offline-first)
 
 ## Licencia
 
-Términos: [LICENSE](LICENSE) · terceros: [NOTICE](NOTICE) · method notes: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Términos: [LICENSE](LICENSE) · terceros: [NOTICE](NOTICE) · notas del método: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 Apache **2.0** (`Apache-2.0`) — ver [LICENSE](LICENSE) · [NOTICE](NOTICE).
 

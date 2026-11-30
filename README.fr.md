@@ -123,7 +123,7 @@ Contrats : [API](docs/API_CONTRACT.md) · arbre : [Layout](#layout) · flux : [P
 
 ### Pipeline de bout en bout
 
-Flux Propose→Probe→Compose : [Architecture](#architecture) · contrats : [API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Flux Propose→Probe→Compose : [Architecture](#architecture) · contrats : [API](docs/API_CONTRACT.md) · carte méthode : [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart LR
@@ -150,7 +150,7 @@ Les budgets suivent `--k` : **R=4k** rollouts · **P=3k** improver sessions ([AP
 
 ### Le parallèle explore · le séquentiel approfondit
 
-FAQ modes : [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · recettes : [Expériences](#expériences) · map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+FAQ modes : [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · recettes : [Expériences](#expériences) · carte : [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB
@@ -216,7 +216,7 @@ flowchart LR
   C --- T --- O
 ```
 
-Implémenté sous `core/tree` — voir [Layout](#layout) · surface méthode c1–c8 · [EVAL](docs/EVAL.md) · map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Implémenté sous `core/tree` — voir [Layout](#layout) · surface méthode c1–c8 · [EVAL](docs/EVAL.md) · carte : [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ## Sommaire
 
@@ -509,7 +509,7 @@ Première heure : `make self-evolution` · [Offline first](SUPPORT.md#offline-fi
 
 ## Licence
 
-Conditions : [LICENSE](LICENSE) · tiers : [NOTICE](NOTICE) · method notes: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Conditions : [LICENSE](LICENSE) · tiers : [NOTICE](NOTICE) · notes méthode : [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 Apache **2.0** (`Apache-2.0`) — voir [LICENSE](LICENSE) · [NOTICE](NOTICE).
 

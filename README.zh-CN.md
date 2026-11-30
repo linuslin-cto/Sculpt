@@ -120,7 +120,7 @@
 
 ### 端到端流水线
 
-Propose→Probe→Compose 流程：[架构](#架构) · 契约：[API](docs/API_CONTRACT.md) · method map: [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+Propose→Probe→Compose 流程：[架构](#架构) · 契约：[API](docs/API_CONTRACT.md) · 方法对照：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 ```mermaid
 flowchart LR
@@ -213,7 +213,7 @@ flowchart LR
   C --- T --- O
 ```
 
-实现位于 `core/tree` — 见 [布局](#布局) · 方法面 c1–c8 · [EVAL](docs/EVAL.md) · map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order)。
+实现位于 `core/tree` — 见 [布局](#布局) · 方法面 c1–c8 · [EVAL](docs/EVAL.md) · 对照：[papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order)。
 
 ## 目录
 
@@ -503,7 +503,7 @@ GitHub「Cite this repository」见 [CITATION.cff](CITATION.cff)。
 
 ## 许可证
 
-条款：[LICENSE](LICENSE) · 第三方：[NOTICE](NOTICE) · method notes: [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+条款：[LICENSE](LICENSE) · 第三方：[NOTICE](NOTICE) · 方法笔记：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 Apache **2.0**（`Apache-2.0`）—— 见 [LICENSE](LICENSE) · [NOTICE](NOTICE)。
 
