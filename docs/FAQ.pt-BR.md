@@ -41,6 +41,9 @@ Orçamentos escalam com `--k`: cerca de **4k** rollouts e **3k** sessões improv
 ## Parallel vs sequential?
 
 `parallel` (agg) explora mais largo; `sequential` (seq) aprofunda. Offline primeiro: `make self-evolution` · `make check` · `make help`. Detalhe: [FAQ.md](FAQ.md#parallel-vs-sequential) (EN).
+## Como cito Sculpt / Harness²?
+
+GitHub **Cite this repository** ([CITATION.cff](../CITATION.cff)) · Offline primeiro: `make self-evolution` · `make check` · `make help` · [notas](papers/README.md) · [mapa](papers/README.md#sculpt--harness²) · [ordem de leitura](papers/README.md#suggested-reading-order). BibTeX: README Citation · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224).
 ## Onde pedir ajuda?
 
 Veja [SUPPORT.md](../SUPPORT.md) (checklist antes de issues: Go / OS / Python / `make self-evolution` · `make check` · `make ci-local` · `make help`). Perguntas → [Discussions](https://github.com/linuslin-cto/Sculpt/discussions); bugs/features → [Issues](https://github.com/linuslin-cto/Sculpt/issues). Segurança: [SECURITY.md](../SECURITY.md).

@@ -41,6 +41,9 @@ make ci-local
 ## Parallel vs sequential?
 
 `parallel` (agg)는 넓게 탐색, `sequential` (seq)는 깊게 정제. 오프라인 우선: `make self-evolution` · `make check` · `make help`. 상세: [FAQ.md](FAQ.md#parallel-vs-sequential) (EN).
+## Sculpt / Harness²는 어떻게 인용하나요?
+
+GitHub **Cite this repository**([CITATION.cff](../CITATION.cff)) · 오프라인 우선: `make self-evolution` · `make check` · `make help` · [notes](papers/README.md) · [map](papers/README.md#sculpt--harness²) · [읽는 순서](papers/README.md#suggested-reading-order). BibTeX는 README Citation · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224).
 ## 어디에 도움을 요청해야 하나요?
 
 [SUPPORT.md](../SUPPORT.md)를 보세요 (이슈 전 체크: Go / OS / Python / `make self-evolution` · `make check` · `make ci-local` · `make help`). 질문은 [Discussions](https://github.com/linuslin-cto/Sculpt/discussions), 버그/기능은 [Issues](https://github.com/linuslin-cto/Sculpt/issues). 보안은 [SECURITY.md](../SECURITY.md).
