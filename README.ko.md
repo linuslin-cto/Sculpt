@@ -472,7 +472,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 인용
 
-기계 가독: [CITATION.cff](CITATION.cff) · 오프라인 우선: [SUPPORT](SUPPORT.md#offline-first) · 노트: [docs/papers](docs/papers/README.md) · 읽는 순서: [권장 읽는 순서](docs/papers/README.md#suggested-reading-order) · 태그: [RELEASING](docs/RELEASING.md).
+기계 가독: [CITATION.cff](CITATION.cff) · 오프라인 우선: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · 노트: [docs/papers](docs/papers/README.md) · 읽는 순서: [권장 읽는 순서](docs/papers/README.md#suggested-reading-order) · 태그: [RELEASING](docs/RELEASING.md).
 
 논문 노트: [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
 GitHub 「Cite this repository」는 [CITATION.cff](CITATION.cff).
@@ -509,7 +509,7 @@ PR 전: `make ci-local` · 가이드: [CONTRIBUTING.md](CONTRIBUTING.md) · 취�
 
 ## 라이선스
 
-조건: [LICENSE](LICENSE) · 서드파티: [NOTICE](NOTICE) · 오프라인 우선: [SUPPORT](SUPPORT.md#offline-first) · 방법 노트: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+조건: [LICENSE](LICENSE) · 서드파티: [NOTICE](NOTICE) · 오프라인 우선: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · 방법 노트: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 Apache **2.0** (`Apache-2.0`) — [LICENSE](LICENSE) · [NOTICE](NOTICE).
 

@@ -473,7 +473,7 @@ Método: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notas: [docs/pa
 
 ## Cita
 
-Legible por máquina: [CITATION.cff](CITATION.cff) · Offline primero: [SUPPORT](SUPPORT.md#offline-first) · notas: [docs/papers](docs/papers/README.md) · orden de lectura: [orden sugerido](docs/papers/README.md#suggested-reading-order) · tags: [RELEASING](docs/RELEASING.md).
+Legible por máquina: [CITATION.cff](CITATION.cff) · Offline primero: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · notas: [docs/papers](docs/papers/README.md) · orden de lectura: [orden sugerido](docs/papers/README.md#suggested-reading-order) · tags: [RELEASING](docs/RELEASING.md).
 
 Notas del paper: [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
 GitHub “Cite this repository” usa [CITATION.cff](CITATION.cff).
@@ -510,7 +510,7 @@ Primera hora: `make self-evolution` · `make check` · [Offline primero](SUPPORT
 
 ## Licencia
 
-Términos: [LICENSE](LICENSE) · terceros: [NOTICE](NOTICE) · Offline primero: [SUPPORT](SUPPORT.md#offline-first) · notas del método: [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
+Términos: [LICENSE](LICENSE) · terceros: [NOTICE](NOTICE) · Offline primero: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · notas del método: [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 Apache **2.0** (`Apache-2.0`) — ver [LICENSE](LICENSE) · [NOTICE](NOTICE).
 

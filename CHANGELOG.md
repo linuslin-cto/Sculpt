@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Locale Citation/License Offline make check (×7)
 - FAQ/SUPPORT Offline blocks · sculpt/demo/judge/report tips · PR/bug checklists
 - SETUP/glossary/i18n · EVAL/SECURITY/MAINTAINERS/papers-map · docs hub zero-key paths
 - Locale zero-key / Proof / Why-teams / Install / Status Offline make check (×8)

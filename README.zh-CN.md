@@ -467,7 +467,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 引用
 
-机器可读：[CITATION.cff](CITATION.cff) · 离线优先：[SUPPORT](SUPPORT.md#offline-first) · 笔记：[docs/papers](docs/papers/README.md) · 阅读顺序：[建议阅读顺序](docs/papers/README.md#suggested-reading-order) · 发版：[RELEASING](docs/RELEASING.md)。
+机器可读：[CITATION.cff](CITATION.cff) · 离线优先：[SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · 笔记：[docs/papers](docs/papers/README.md) · 阅读顺序：[建议阅读顺序](docs/papers/README.md#suggested-reading-order) · 发版：[RELEASING](docs/RELEASING.md)。
 
 仓库内论文笔记：[英文 Markdown](docs/papers/2610.14224_en.md) · [中文整理](docs/papers/Harness2_zh-CN.md)。
 GitHub「Cite this repository」见 [CITATION.cff](CITATION.cff)。
@@ -504,7 +504,7 @@ GitHub「Cite this repository」见 [CITATION.cff](CITATION.cff)。
 
 ## 许可证
 
-条款：[LICENSE](LICENSE) · 第三方：[NOTICE](NOTICE) · 离线优先：[SUPPORT](SUPPORT.md#offline-first) · 方法笔记：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+条款：[LICENSE](LICENSE) · 第三方：[NOTICE](NOTICE) · 离线优先：[SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · 方法笔记：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 Apache **2.0**（`Apache-2.0`）—— 见 [LICENSE](LICENSE) · [NOTICE](NOTICE)。
 
