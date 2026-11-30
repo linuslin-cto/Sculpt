@@ -28,7 +28,7 @@ make help
 make self-evolution   # offline +100 pt · no API keys
 make demo             # sculpt-demo --k 1 --seed 7
 make check            # sculpt-check demo bench
-# also: make test · make fmt · make vet · make ci-local
+# also: make check · make test · make fmt · make vet · make ci-local
 # or without Make:
 #   go test ./...
 #   go run ./cmd/sculpt-check --bench demo --output runs/check-demo
