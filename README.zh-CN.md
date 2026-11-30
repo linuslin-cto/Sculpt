@@ -440,12 +440,12 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 国际化
 
-语言与翻译规则：[docs/i18n](docs/i18n/README.md) · [术语表](docs/i18n/glossary.md) · FAQ 概要 ×8 · 离线优先：[SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · 覆盖面：[状态](#状态)。
+语言与翻译规则：[docs/i18n](docs/i18n/README.md) · [术语表](docs/i18n/glossary.md) · FAQ 概要 ×8 · 离线优先：[SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help` · [papers](docs/papers/README.md#sculpt--harness²) · 覆盖面：[状态](#状态)。
 
 | 语言 · [i18n](docs/i18n/README.md) | 入口 |
 |------|------|
-| English | 离线优先：`make check` · [README.md](README.md) |
-| 简体中文 | 离线优先：`make check` · [README.zh-CN.md](README.zh-CN.md) |
+| English | 离线优先：`make check` · `make help` · [README.md](README.md) |
+| 简体中文 | 离线优先：`make check` · `make help` · [README.zh-CN.md](README.zh-CN.md) |
 | 日本語 | 离线优先：`make check` · [README.ja.md](README.ja.md) |
 | 한국어 | 离线优先：`make check` · [README.ko.md](README.ko.md) |
 | Español | 离线优先：`make check` · [README.es.md](README.es.md) |
@@ -507,9 +507,9 @@ GitHub「Cite this repository」见 [CITATION.cff](CITATION.cff)。
 
 ## 许可证
 
-条款：[LICENSE](LICENSE) · 第三方：[NOTICE](NOTICE) · 离线优先：[SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · 方法笔记：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+条款：[LICENSE](LICENSE) · 第三方：[NOTICE](NOTICE) · 离线优先：[SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help` · 方法笔记：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
-Apache **2.0**（`Apache-2.0`）—— 见 [LICENSE](LICENSE) · [NOTICE](NOTICE)。离线优先：`make check` · [FAQ](docs/FAQ.zh-CN.md)。
+Apache **2.0**（`Apache-2.0`）—— 见 [LICENSE](LICENSE) · [NOTICE](NOTICE)。离线优先：`make check` · `make help` · [FAQ](docs/FAQ.zh-CN.md)。
 
 上游方法、基准与第三方 runner 保留各自许可证 · [NOTICE](NOTICE) · [相关链接](#相关链接)。
 [harness2](https://github.com/google-research/harness2) 研究代码**不**作为 Sculpt 产品表面再分发 · [相关链接](#相关链接) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)。

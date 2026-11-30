@@ -446,11 +446,11 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 국제화
 
-로케일과 번역 규칙: [docs/i18n](docs/i18n/README.md) · [용어집](docs/i18n/glossary.md) · FAQ 요약 ×8 · 오프라인 우선: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · 범위: [상태](#상태).
+로케일과 번역 규칙: [docs/i18n](docs/i18n/README.md) · [용어집](docs/i18n/glossary.md) · FAQ 요약 ×8 · 오프라인 우선: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help` · [papers](docs/papers/README.md#sculpt--harness²) · 범위: [상태](#상태).
 
 | 로케일 · [i18n](docs/i18n/README.md) | 진입점 |
 |--------|--------|
-| English | 오프라인 우선: `make check` · [README.md](README.md) |
+| English | 오프라인 우선: `make check` · `make help` · [README.md](README.md) |
 | 简体中文 | 오프라인 우선: `make check` · [README.zh-CN.md](README.zh-CN.md) |
 | 日本語 | 오프라인 우선: `make check` · [README.ja.md](README.ja.md) |
 | 한국어 | 오프라인 우선: `make check` · [README.ko.md](README.ko.md) |
@@ -505,16 +505,16 @@ Sculpt가 도움이 되었다면 [⭐ Star](https://github.com/linuslin-cto/Scul
 
 ## 기여
 
-PR 전: `make ci-local` · `make check` · [FAQ](docs/FAQ.ko.md) · 가이드: [CONTRIBUTING.md](CONTRIBUTING.md) · 취약점: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+PR 전: `make ci-local` · `make check` · `make help` · [FAQ](docs/FAQ.ko.md) · 가이드: [CONTRIBUTING.md](CONTRIBUTING.md) · 취약점: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 [CONTRIBUTING.md](CONTRIBUTING.md) 참고. 번역은 [docs/i18n/README.md](docs/i18n/README.md).
-첫 시간: `make self-evolution` · `make check` · [오프라인 우선](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order). PR 전: `make ci-local` (또는 `scripts/ci-local.sh` / `.ps1`; `make help` 참고).
+첫 시간: `make self-evolution` · `make check` · `make help` · [오프라인 우선](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order). PR 전: `make ci-local` (또는 `scripts/ci-local.sh` / `.ps1`; `make help` 참고).
 
 ## 라이선스
 
-조건: [LICENSE](LICENSE) · 서드파티: [NOTICE](NOTICE) · 오프라인 우선: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · 방법 노트: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+조건: [LICENSE](LICENSE) · 서드파티: [NOTICE](NOTICE) · 오프라인 우선: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help` · 방법 노트: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
-Apache **2.0** (`Apache-2.0`) — [LICENSE](LICENSE) · [NOTICE](NOTICE). 오프라인 우선: `make check` · [FAQ](docs/FAQ.ko.md).
+Apache **2.0** (`Apache-2.0`) — [LICENSE](LICENSE) · [NOTICE](NOTICE). 오프라인 우선: `make check` · `make help` · [FAQ](docs/FAQ.ko.md).
 
 업스트림 방법·벤치·서드파티 runner는 각자의 라이선스를 유지합니다 · [NOTICE](NOTICE) · [관련](#관련).
 [harness2](https://github.com/google-research/harness2) 연구 트리는 Sculpt 제품 면으로 재배포하지 않습니다 · [관련](#관련) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224).

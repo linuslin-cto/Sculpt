@@ -447,7 +447,7 @@ Modulwurzel: [go.mod](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum:
 
 ## Internationalisierung
 
-Locales und Übersetzungsregeln: [docs/i18n](docs/i18n/README.md) · [Glossar](docs/i18n/glossary.md) · FAQ stubs ×8 · Offline-zuerst: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · Abdeckung: [Stand](#stand).
+Locales und Übersetzungsregeln: [docs/i18n](docs/i18n/README.md) · [Glossar](docs/i18n/glossary.md) · FAQ stubs ×8 · Offline-zuerst: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help` · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · Abdeckung: [Stand](#stand).
 
 | Locale · [i18n](docs/i18n/README.md) | Einstieg |
 |--------|----------|
@@ -506,14 +506,14 @@ Wenn Sculpt deinem Agent-Stack hilft, [⭐ gib dem Repo einen Stern](https://git
 
 ## Mitwirken
 
-Vor einem PR: `make ci-local` · `make check` · [FAQ](docs/FAQ.de.md) · Leitfaden: [CONTRIBUTING.md](CONTRIBUTING.md) · Vulns: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Vor einem PR: `make ci-local` · `make check` · `make help` · [FAQ](docs/FAQ.de.md) · Leitfaden: [CONTRIBUTING.md](CONTRIBUTING.md) · Vulns: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 Siehe [CONTRIBUTING.md](CONTRIBUTING.md). Übersetzungen: [docs/i18n/README.md](docs/i18n/README.md).
 Erste Stunde: `make self-evolution` · `make check` · `make help` · [Offline-zuerst](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order). Vor dem PR: `make ci-local` (oder `scripts/ci-local.sh` / `.ps1`; siehe `make help`).
 
 ## Lizenz
 
-Bedingungen: [LICENSE](LICENSE) · Drittanbieter: [NOTICE](NOTICE) · Offline-zuerst: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · Methodnotiz: [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Bedingungen: [LICENSE](LICENSE) · Drittanbieter: [NOTICE](NOTICE) · Offline-zuerst: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help` · Methodnotiz: [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 Apache **2.0** (`Apache-2.0`) — siehe [LICENSE](LICENSE) · [NOTICE](NOTICE). Offline-zuerst: `make check` · [FAQ](docs/FAQ.de.md).
 

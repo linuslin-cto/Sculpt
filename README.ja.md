@@ -446,7 +446,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## 国際化
 
-ロケールと翻訳ルール: [docs/i18n](docs/i18n/README.md) · [用語集](docs/i18n/glossary.md) · FAQ 概要 ×8 · オフライン優先: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · カバレッジ: [ステータス](#ステータス)。
+ロケールと翻訳ルール: [docs/i18n](docs/i18n/README.md) · [用語集](docs/i18n/glossary.md) · FAQ 概要 ×8 · オフライン優先: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help` · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · カバレッジ: [ステータス](#ステータス)。
 
 | ロケール · [i18n](docs/i18n/README.md) | 入口 |
 |----------|------|
@@ -505,16 +505,16 @@ Sculpt が役に立ったら [⭐ Star](https://github.com/linuslin-cto/Sculpt) 
 
 ## 貢献
 
-PR 前: `make ci-local` · `make check` · [FAQ](docs/FAQ.ja.md) · ガイド: [CONTRIBUTING.md](CONTRIBUTING.md) · 脆弱性: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
+PR 前: `make ci-local` · `make check` · `make help` · [FAQ](docs/FAQ.ja.md) · ガイド: [CONTRIBUTING.md](CONTRIBUTING.md) · 脆弱性: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 [CONTRIBUTING.md](CONTRIBUTING.md) を参照。翻訳は [docs/i18n/README.md](docs/i18n/README.md)。
-最初の 1 時間: `make self-evolution` · `make check` · [オフライン優先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。PR 前: `make ci-local`（または `scripts/ci-local.sh` / `.ps1`；`make help` 参照）。
+最初の 1 時間: `make self-evolution` · `make check` · `make help` · [オフライン優先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。PR 前: `make ci-local`（または `scripts/ci-local.sh` / `.ps1`；`make help` 参照）。
 
 ## ライセンス
 
-条件: [LICENSE](LICENSE) · サードパーティ: [NOTICE](NOTICE) · オフライン優先: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · 手法ノート: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
+条件: [LICENSE](LICENSE) · サードパーティ: [NOTICE](NOTICE) · オフライン優先: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help` · 手法ノート: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
-Apache **2.0**（`Apache-2.0`）— [LICENSE](LICENSE) · [NOTICE](NOTICE)。オフライン優先: `make check` · [FAQ](docs/FAQ.ja.md)。
+Apache **2.0**（`Apache-2.0`）— [LICENSE](LICENSE) · [NOTICE](NOTICE)。オフライン優先: `make check` · `make help` · [FAQ](docs/FAQ.ja.md)。
 
 上流の手法・ベンチ・サードパーティ runner は各自のライセンスを保持します · [NOTICE](NOTICE) · [関連](#関連)。
 [harness2](https://github.com/google-research/harness2) 研究ツリーは Sculpt の製品面として再配布しません · [関連](#関連) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)。

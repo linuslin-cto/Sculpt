@@ -441,7 +441,7 @@ Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tre
 
 ## Internationalization
 
-Locales and translation rules: [docs/i18n](docs/i18n/README.md) · [glossary](docs/i18n/glossary.md) · FAQ stubs ×8 · Offline first: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · coverage: [Status](#status).
+Locales and translation rules: [docs/i18n](docs/i18n/README.md) · [glossary](docs/i18n/glossary.md) · FAQ stubs ×8 · Offline first: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help` · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · coverage: [Status](#status).
 
 | Locale · [i18n](docs/i18n/README.md) | Entry |
 |--------|--------|
@@ -501,16 +501,16 @@ If Sculpt helps your agent stack, [⭐ star the repo](https://github.com/linusli
 
 ## Contributing
 
-Before a PR: `make ci-local` · `make check` · guide: [CONTRIBUTING.md](CONTRIBUTING.md) · [FAQ](docs/FAQ.md) · vulns: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Before a PR: `make ci-local` · `make check` · `make help` · guide: [CONTRIBUTING.md](CONTRIBUTING.md) · [FAQ](docs/FAQ.md) · vulns: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). For translations, follow [docs/i18n/README.md](docs/i18n/README.md).
 First hour: `make self-evolution` · `make check` · `make help` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order). Before a PR: `make ci-local` (or `scripts/ci-local.sh` / `.ps1`; see `make help`).
 
 ## License
 
-Terms: [LICENSE](LICENSE) · third-party: [NOTICE](NOTICE) · Offline first: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · method notes: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Terms: [LICENSE](LICENSE) · third-party: [NOTICE](NOTICE) · Offline first: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help` · method notes: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
-Apache **2.0** (`Apache-2.0`) — see [LICENSE](LICENSE) · [NOTICE](NOTICE). Offline first: `make check` · [FAQ](docs/FAQ.md).
+Apache **2.0** (`Apache-2.0`) — see [LICENSE](LICENSE) · [NOTICE](NOTICE). Offline first: `make check` · `make help` · [FAQ](docs/FAQ.md).
 
 Upstream method, benchmarks, and third-party runners keep their own licenses · [NOTICE](NOTICE) · [Related](#related).
 The [harness2](https://github.com/google-research/harness2) research tree is **not** redistributed as Sculpt’s product surface · [Related](#related) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224).
