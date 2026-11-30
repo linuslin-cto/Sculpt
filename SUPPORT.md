@@ -31,7 +31,7 @@ Issues vs Discussions · Offline first (`make self-evolution` · `make check`) �
 
 ## Offline first
 
-Most demos and unit tests need **no API keys** (prove the **+100 pt** contract with `make self-evolution` · `make check` before live benches):
+Most demos and unit tests need **no API keys** (prove the **+100 pt** contract with `make self-evolution` · `make check` · `make help` before live benches):
 
 ```bash
 make self-evolution
@@ -42,4 +42,4 @@ make demo
 # also: make help · make ci-local
 ```
 
-CLI defaults (`sculpt* --bench demo`) stay Offline first · `make self-evolution` · `make check`. Prefer `--dry-run` / `--seed` before live substrates ([FAQ](docs/FAQ.md#what-is---dry-run-----seed)). See [README.md](README.md#proof) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · glossary term [Offline-first](docs/i18n/glossary.md) · `make help`.
+CLI defaults (`sculpt* --bench demo`) stay Offline first · `make self-evolution` · `make check` · `make help`. Prefer `--dry-run` / `--seed` before live substrates ([FAQ](docs/FAQ.md#what-is---dry-run-----seed)). See [README.md](README.md#proof) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · glossary term [Offline-first](docs/i18n/glossary.md) · `make help`.
