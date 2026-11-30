@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- FAQ dry-run sections → `make help` (EN/zh + stubs)
 - Locale Architecture contracts lines → FAQ; FAQ dry-run → make help
 - Architecture/Experiments modes → FAQ; CHANGELOG FAQ mesh condense
 - FAQ ×8 + `--dry-run`/`--seed` discoverability across README (Proof/Layout/Bench/Quick start/License/…), EVAL/papers, CLIs, core packages (condensed; see git history since v0.1.0)

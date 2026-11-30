@@ -29,7 +29,7 @@ make ci-local
 
 ## Qué son `--dry-run` / `--seed`?
 
-`--dry-run` muestra el flujo previsto sin substrate en vivo. `--seed` fija el RNG (ej. `--seed 7`). Default Offline primero: `--bench demo`. Detalle: [FAQ.md](FAQ.md#what-is---dry-run-----seed) (EN) · [SETUP](SETUP.md).
+`--dry-run` muestra el flujo previsto sin substrate en vivo. `--seed` fija el RNG (ej. `--seed 7`). Default Offline primero: `--bench demo`. Detalle: [FAQ.md](FAQ.md#what-is---dry-run-----seed) (EN) · [SETUP](SETUP.md) · `make help`.
 ## Más preguntas
 
 Claves, `summarize.py`, `R=4k`/`P=3k`, `--dry-run`/`--seed`, parallel vs sequential, cita → [FAQ.md](FAQ.md) (EN). Ayuda: [SUPPORT](../SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions).

@@ -29,7 +29,7 @@ make ci-local
 
 ## `--dry-run` / `--seed`란?
 
-`--dry-run`은 라이브 substrate 없이 예정 스트림을 보여 줍니다. `--seed`는 RNG를 고정합니다(예: `--seed 7`). 기본값은 오프라인 우선: `--bench demo`. 자세한 내용: [FAQ.md](FAQ.md#what-is---dry-run-----seed)(EN) · [SETUP](SETUP.md).
+`--dry-run`은 라이브 substrate 없이 예정 스트림을 보여 줍니다. `--seed`는 RNG를 고정합니다(예: `--seed 7`). 기본값은 오프라인 우선: `--bench demo`. 자세한 내용: [FAQ.md](FAQ.md#what-is---dry-run-----seed)(EN) · [SETUP](SETUP.md) · `make help`.
 ## 그 밖의 질문
 
 키, `summarize.py`, `R=4k`/`P=3k`, `--dry-run`/`--seed`, parallel vs sequential, 인용 → [FAQ.md](FAQ.md)(EN). 도움: [SUPPORT](../SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions).

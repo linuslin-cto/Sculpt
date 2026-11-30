@@ -32,7 +32,7 @@ make demo
 
 ## `--dry-run` / `--seed` 是什么？
 
-`--dry-run` 打印计划中的 harness 步骤，不调用线上 substrate（Offline first 之后更安全）。`--seed` 固定随机种子以便复现（示例常用 `--seed 7`）。默认仍是 Offline first：`--bench demo`。详见 [SETUP](SETUP.zh-CN.md) · README CLI Usage。
+`--dry-run` 打印计划中的 harness 步骤，不调用线上 substrate（Offline first 之后更安全）。`--seed` 固定随机种子以便复现（示例常用 `--seed 7`）。默认仍是 Offline first：`--bench demo`。详见 [SETUP](SETUP.zh-CN.md) · README CLI Usage · `make help`。
 
 ## 并行和串行有何区别？
 
