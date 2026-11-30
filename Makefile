@@ -25,11 +25,11 @@ demo:  # Offline first local adapter · docs/FAQ.md
 check:  # Offline first readiness (no API keys; docs/FAQ.md)
 	go run ./cmd/sculpt-check --bench demo --output runs/check-demo
 
-fmt:
+fmt:  # Offline first sibling · docs/FAQ.md
 	go fmt ./...
 
-vet:
+vet:  # Offline first sibling · docs/FAQ.md
 	go vet ./...
 
-ci-local:
+ci-local:  # includes Offline first sculpt-check · docs/FAQ.md
 	bash scripts/ci-local.sh
