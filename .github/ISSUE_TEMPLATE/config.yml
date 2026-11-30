@@ -14,7 +14,7 @@ contact_links:
     about: Privately report vulnerabilities — do not file a public issue
   - name: FAQ (8 locales)
     url: https://github.com/linuslin-cto/Sculpt/blob/main/docs/FAQ.md
-    about: First-hour Q&A · stubs de/fr/es/ja/ko/pt-BR/zh-CN · anchors dry-run/R=4k/parallel/paper-notes/cite · Offline: make check · make help
+    about: First-hour Q&A · stubs de/fr/es/ja/ko/pt-BR/zh-CN · anchors dry-run/R=4k/parallel/paper-notes/cite/ask-for-help · Offline: make check · make help
   - name: Local CI
     url: https://github.com/linuslin-cto/Sculpt/blob/main/scripts/README.md
     about: Prefer make ci-local before filing — fmt · vet · test · self-evolution · sculpt-check
