@@ -468,7 +468,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 방법: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · 노트: [docs/papers](docs/papers/README.md) · 읽는 순서: [권장 읽는 순서](docs/papers/README.md#suggested-reading-order) · docs: [docs/README.md](docs/README.md) · 계획: [ROADMAP](docs/ROADMAP.md).
 
-- 오프라인 우선:  [SUPPORT · 오프라인 우선](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help` · `make ci-local` · [FAQ](docs/FAQ.ko.md) · [읽는 순서](docs/papers/README.md#suggested-reading-order)
+- 오프라인 우선:  [SUPPORT · 오프라인 우선](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help` · `make ci-local` · [FAQ](docs/FAQ.ko.md#where-are-the-method-paper-notes) · [읽는 순서](docs/papers/README.md#suggested-reading-order)
 - 방법 연구: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
 - 문서: [docs 색인](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API 계약](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.ko.md) · [FAQ EN](docs/FAQ.md) · [FAQ.pt-BR](docs/FAQ.pt-BR.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [메인터너](MAINTAINERS.md) · [로컬 CI](scripts/README.md)
