@@ -278,7 +278,7 @@ make check
 | JobBench / LAB / WorkBuddy 适配器 | ✅ 已接线 · 离线后：`make check` · [基准](#基准) |
 | OpenCode / Codex 在线 Execute | ⏳ 需 checkout + 凭证 · 离线后：`make check` · [SETUP](docs/SETUP.zh-CN.md) |
 | 本地 CI（`make ci-local` · sculpt-check · `scripts/ci-local.*`） | ✅ 可用 · 离线优先：`make check` · [scripts](scripts/README.md) |
-| Dependabot（gomod / Actions / 安全更新） | ✅ 已启用 · [dependabot.yml](.github/dependabot.yml) |
+| Dependabot（gomod / Actions / 安全更新） | ✅ 已启用 · 离线优先：`make check` · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository（`CITATION.cff`） | ✅ 可用 · [引用](#引用) |
 | 多语言 README | ✅ 8 种语言 · 离线优先：`make check` · （[i18n](docs/i18n/README.md)） |
 | Method paper notes | ✅ 离线优先：`make check` · [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
@@ -435,7 +435,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | [`scripts/`](scripts/README.md) | 本地 CI（`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`） · 离线优先：`make check` |
 | 社区元文件 | 离线优先：`make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub「Cite this repository」 |
-| [`.github/`](.github/CODEOWNERS) | Issue / PR 模板 · CODEOWNERS · Dependabot |
+| [`.github/`](.github/CODEOWNERS) | Issue / PR 模板 · CODEOWNERS · Dependabot · 离线优先：`make check` |
 | [`docs/`](docs/README.md) | 安装 · 评测 · FAQ · 路线图 · 发版 · i18n · 论文笔记 · 离线优先：`make check` |
 
 ## 国际化
@@ -444,14 +444,14 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 | 语言 · [i18n](docs/i18n/README.md) | 入口 |
 |------|------|
-| English | [README.md](README.md) |
-| 简体中文 | [README.zh-CN.md](README.zh-CN.md) |
-| 日本語 | [README.ja.md](README.ja.md) |
-| 한국어 | [README.ko.md](README.ko.md) |
-| Español | [README.es.md](README.es.md) |
-| Français | [README.fr.md](README.fr.md) |
-| Deutsch | [README.de.md](README.de.md) |
-| Português (BR) | [README.pt-BR.md](README.pt-BR.md) |
+| English | 离线优先：`make check` · [README.md](README.md) |
+| 简体中文 | 离线优先：`make check` · [README.zh-CN.md](README.zh-CN.md) |
+| 日本語 | 离线优先：`make check` · [README.ja.md](README.ja.md) |
+| 한국어 | 离线优先：`make check` · [README.ko.md](README.ko.md) |
+| Español | 离线优先：`make check` · [README.es.md](README.es.md) |
+| Français | 离线优先：`make check` · [README.fr.md](README.fr.md) |
+| Deutsch | 离线优先：`make check` · [README.de.md](README.de.md) |
+| Português (BR) | 离线优先：`make check` · [README.pt-BR.md](README.pt-BR.md) |
 
 贡献指南：[docs/i18n/README.md](docs/i18n/README.md) · 术语表：[glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md)。
 

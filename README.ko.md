@@ -280,7 +280,7 @@ make check
 | JobBench / LAB / WorkBuddy 어댑터 | ✅ 연결됨 · 오프라인 후: `make check` · [벤치마크](#벤치마크) |
 | OpenCode / Codex Live Execute | ⏳ checkout + 자격 증명 필요 · 오프라인 후: `make check` · [SETUP](docs/SETUP.md) |
 | 로컬 CI (`make ci-local` · sculpt-check · `scripts/ci-local.*`) | ✅ 준비됨 · 오프라인 우선: `make check` · [scripts](scripts/README.md) |
-| Dependabot (gomod / Actions / 보안 업데이트) | ✅ 활성 · [dependabot.yml](.github/dependabot.yml) |
+| Dependabot (gomod / Actions / 보안 업데이트) | ✅ 활성 · 오프라인 우선: `make check` · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ 준비됨 · [인용](#인용) |
 | 다국어 README | ✅ 8개 언어 · 오프라인 우선: `make check` · ([i18n](docs/i18n/README.md)) |
 | Method paper notes | ✅ 오프라인 우선: `make check` · [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
@@ -441,7 +441,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | [`scripts/`](scripts/README.md) | 로컬 CI (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) · 오프라인 우선: `make check` |
 | 커뮤니티 메타 | 오프라인 우선: `make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub 「Cite this repository」 |
-| [`.github/`](.github/CODEOWNERS) | Issue / PR 템플릿 · CODEOWNERS · Dependabot |
+| [`.github/`](.github/CODEOWNERS) | Issue / PR 템플릿 · CODEOWNERS · Dependabot · 오프라인 우선: `make check` |
 | [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · 논문 노트 · 오프라인 우선: `make check` |
 
 ## 국제화
@@ -450,14 +450,14 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 | 로케일 · [i18n](docs/i18n/README.md) | 진입점 |
 |--------|--------|
-| English | [README.md](README.md) |
-| 简体中文 | [README.zh-CN.md](README.zh-CN.md) |
-| 日本語 | [README.ja.md](README.ja.md) |
-| 한국어 | [README.ko.md](README.ko.md) |
-| Español | [README.es.md](README.es.md) |
-| Français | [README.fr.md](README.fr.md) |
-| Deutsch | [README.de.md](README.de.md) |
-| Português (BR) | [README.pt-BR.md](README.pt-BR.md) |
+| English | 오프라인 우선: `make check` · [README.md](README.md) |
+| 简体中文 | 오프라인 우선: `make check` · [README.zh-CN.md](README.zh-CN.md) |
+| 日本語 | 오프라인 우선: `make check` · [README.ja.md](README.ja.md) |
+| 한국어 | 오프라인 우선: `make check` · [README.ko.md](README.ko.md) |
+| Español | 오프라인 우선: `make check` · [README.es.md](README.es.md) |
+| Français | 오프라인 우선: `make check` · [README.fr.md](README.fr.md) |
+| Deutsch | 오프라인 우선: `make check` · [README.de.md](README.de.md) |
+| Português (BR) | 오프라인 우선: `make check` · [README.pt-BR.md](README.pt-BR.md) |
 
 가이드: [docs/i18n/README.md](docs/i18n/README.md) · 용어집: [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 

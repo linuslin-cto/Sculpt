@@ -279,7 +279,7 @@ Local gate: `make ci-local` · `make self-evolution` · `make check` · [scripts
 | JobBench / LAB / WorkBuddy adapters | ✅ Wired · after Offline: `make check` · [Benchmarks](#benchmarks) |
 | Live Execute via OpenCode / Codex | ⏳ Needs checkouts + credentials · after Offline: `make check` · [SETUP](docs/SETUP.md) |
 | Local CI (`make ci-local` · sculpt-check · `scripts/ci-local.*`) | ✅ Ready · Offline first: `make check` · [scripts](scripts/README.md) |
-| Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
+| Dependabot (gomod / Actions / security updates) | ✅ Enabled · Offline first: `make check` · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Ready · [Citation](#citation) |
 | Multilingual READMEs | ✅ 8 locales · Offline first: `make check` · ([i18n](docs/i18n/README.md)) |
 | Method paper notes | ✅ Offline first: `make check` · [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
@@ -436,7 +436,7 @@ Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tre
 | [`scripts/`](scripts/README.md) | Local CI (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) · Offline first: `make check` |
 | Community meta | Offline first: `make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub “Cite this repository” |
-| [`.github/`](.github/CODEOWNERS) | Issue / PR templates · CODEOWNERS · Dependabot |
+| [`.github/`](.github/CODEOWNERS) | Issue / PR templates · CODEOWNERS · Dependabot · Offline first: `make check` |
 | [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · paper notes · Offline first: `make check` |
 
 ## Internationalization

@@ -11,12 +11,9 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
-- Headline DeepSeek · i18n locale rows Offline; judge/report tip make check
-- c1–c8 · editorconfig/gitattributes Offline tips; sculpt Usage readiness Offline
-- Level Task/Harnessing · GitHub Actions · i18n English Offline tips (×8)
-- Fine-tune comparison · Community meta · Why-teams capabilities Offline make check (×8)
-- Proof Δ · Live Execute · Layout go.mod/docs/scripts · Status/Headline Offline mesh (×8)
-- Flags/SCULPT/env · Layout core·modes · API/SETUP/EVAL/FAQ Offline discoverability
+- Locale tables · Dependabot · .github Layout Offline make check (×8)
+- Headline DeepSeek · c1–c8 · editor meta · Task/Harnessing · Status/Proof Offline mesh
+- Fine-tune/Why-teams · flags/SCULPT · API/SETUP/EVAL · CLI Usage Offline tips
 - Prior Offline first / make check / locale pass (condensed; see git history since v0.1.0)
 
 

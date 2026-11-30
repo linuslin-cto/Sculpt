@@ -281,7 +281,7 @@ Porte locale : `make ci-local` · `make self-evolution` · `make check` · [scri
 | Adapters JobBench / LAB / WorkBuddy | ✅ Branché · après Offline : `make check` · [Bancs](#bancs) |
 | Live Execute via OpenCode / Codex | ⏳ Checkouts + credentials requis · après Offline : `make check` · [SETUP](docs/SETUP.md) |
 | CI local (`make ci-local` · sculpt-check · `scripts/ci-local.*`) | ✅ Prêt · Offline d'abord : `make check` · [scripts](scripts/README.md) |
-| Dependabot (gomod / Actions / mises à jour de sécurité) | ✅ Actif · [dependabot.yml](.github/dependabot.yml) |
+| Dependabot (gomod / Actions / mises à jour de sécurité) | ✅ Actif · Offline d'abord : `make check` · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Prêt · [Citation](#citation) |
 | READMEs multilingues | ✅ 8 langues · Offline d'abord : `make check` · ([i18n](docs/i18n/README.md)) |
 | Method paper notes | ✅ Offline d'abord : `make check` · [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
@@ -442,7 +442,7 @@ Racine du module : [go.mod](go.mod) · contrats : [API](docs/API_CONTRACT.md) ·
 | [`scripts/`](scripts/README.md) | CI local (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) · Offline d'abord : `make check` |
 | Méta communauté | Offline d'abord : `make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub « Cite this repository » |
-| [`.github/`](.github/CODEOWNERS) | Modèles Issue / PR · CODEOWNERS · Dependabot |
+| [`.github/`](.github/CODEOWNERS) | Modèles Issue / PR · CODEOWNERS · Dependabot · Offline d'abord : `make check` |
 | [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · notes paper · Offline d'abord : `make check` |
 
 ## Internationalisation
@@ -451,14 +451,14 @@ Locales et règles de traduction : [docs/i18n](docs/i18n/README.md) · [glossair
 
 | Locale · [i18n](docs/i18n/README.md) | Entrée |
 |--------|--------|
-| English | [README.md](README.md) |
-| 简体中文 | [README.zh-CN.md](README.zh-CN.md) |
-| 日本語 | [README.ja.md](README.ja.md) |
-| 한국어 | [README.ko.md](README.ko.md) |
-| Español | [README.es.md](README.es.md) |
-| Français | [README.fr.md](README.fr.md) |
-| Deutsch | [README.de.md](README.de.md) |
-| Português (BR) | [README.pt-BR.md](README.pt-BR.md) |
+| English | Offline d'abord : `make check` · [README.md](README.md) |
+| 简体中文 | Offline d'abord : `make check` · [README.zh-CN.md](README.zh-CN.md) |
+| 日本語 | Offline d'abord : `make check` · [README.ja.md](README.ja.md) |
+| 한국어 | Offline d'abord : `make check` · [README.ko.md](README.ko.md) |
+| Español | Offline d'abord : `make check` · [README.es.md](README.es.md) |
+| Français | Offline d'abord : `make check` · [README.fr.md](README.fr.md) |
+| Deutsch | Offline d'abord : `make check` · [README.de.md](README.de.md) |
+| Português (BR) | Offline d'abord : `make check` · [README.pt-BR.md](README.pt-BR.md) |
 
 Guide : [docs/i18n/README.md](docs/i18n/README.md) · glossaire : [glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md).
 

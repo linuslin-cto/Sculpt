@@ -280,7 +280,7 @@ make check
 | JobBench / LAB / WorkBuddy アダプタ | ✅ 接続済 · オフライン後: `make check` · [ベンチマーク](#ベンチマーク) |
 | OpenCode / Codex による Live Execute | ⏳ checkout + 資格情報が必要 · オフライン後: `make check` · [SETUP](docs/SETUP.md) |
 | ローカル CI（`make ci-local` · sculpt-check · `scripts/ci-local.*`） | ✅ 準備完了 · オフライン優先: `make check` · [scripts](scripts/README.md) |
-| Dependabot（gomod / Actions / セキュリティ更新） | ✅ 有効 · [dependabot.yml](.github/dependabot.yml) |
+| Dependabot（gomod / Actions / セキュリティ更新） | ✅ 有効 · オフライン優先: `make check` · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository（`CITATION.cff`） | ✅ 準備完了 · [引用](#引用) |
 | 多言語 README | ✅ 8 言語 · オフライン優先: `make check` · （[i18n](docs/i18n/README.md)） |
 | Method paper notes | ✅ オフライン優先: `make check` · [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
@@ -441,7 +441,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | [`scripts/`](scripts/README.md) | ローカル CI (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) · オフライン優先: `make check` |
 | コミュニティ関連 | オフライン優先: `make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub「Cite this repository」 |
-| [`.github/`](.github/CODEOWNERS) | Issue / PR テンプレート · CODEOWNERS · Dependabot |
+| [`.github/`](.github/CODEOWNERS) | Issue / PR テンプレート · CODEOWNERS · Dependabot · オフライン優先: `make check` |
 | [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · 論文ノート · オフライン優先: `make check` |
 
 ## 国際化
@@ -450,14 +450,14 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 | ロケール · [i18n](docs/i18n/README.md) | 入口 |
 |----------|------|
-| English | [README.md](README.md) |
-| 简体中文 | [README.zh-CN.md](README.zh-CN.md) |
-| 日本語 | [README.ja.md](README.ja.md) |
-| 한국어 | [README.ko.md](README.ko.md) |
-| Español | [README.es.md](README.es.md) |
-| Français | [README.fr.md](README.fr.md) |
-| Deutsch | [README.de.md](README.de.md) |
-| Português (BR) | [README.pt-BR.md](README.pt-BR.md) |
+| English | オフライン優先: `make check` · [README.md](README.md) |
+| 简体中文 | オフライン優先: `make check` · [README.zh-CN.md](README.zh-CN.md) |
+| 日本語 | オフライン優先: `make check` · [README.ja.md](README.ja.md) |
+| 한국어 | オフライン優先: `make check` · [README.ko.md](README.ko.md) |
+| Español | オフライン優先: `make check` · [README.es.md](README.es.md) |
+| Français | オフライン優先: `make check` · [README.fr.md](README.fr.md) |
+| Deutsch | オフライン優先: `make check` · [README.de.md](README.de.md) |
+| Português (BR) | オフライン優先: `make check` · [README.pt-BR.md](README.pt-BR.md) |
 
 ガイド：[docs/i18n/README.md](docs/i18n/README.md) · 用語集：[glossary.md](docs/i18n/glossary.md) · [glossary.zh-CN.md](docs/i18n/glossary.zh-CN.md)。
 
