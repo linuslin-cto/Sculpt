@@ -10,9 +10,9 @@ Clone → Offline proof (`make self-evolution` · `make check`) → then [SETUP]
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git && cd Sculpt
 make self-evolution
+make check
 # or: go test ./demo -run TestSelfEvolution -count=1
-# also: make check  # Offline first sculpt-check --bench demo
-# also: make check · make help · make ci-local
+# also: make help · make ci-local
 # or install: go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0
 ```
 

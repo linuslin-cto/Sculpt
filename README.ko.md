@@ -255,7 +255,6 @@ flowchart LR
 make self-evolution
 make check
 # or: go test ./demo -run TestSelfEvolution -count=1
-# also: make check  # Offline first sculpt-check --bench demo
 ```
 
 | 단계 · [EVAL](docs/EVAL.md) | 오프라인 계약 |

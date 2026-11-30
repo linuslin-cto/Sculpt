@@ -256,7 +256,6 @@ Même forme d'évaluation que le demo / guide d'expériences de la recherche · 
 make self-evolution
 make check
 # or: go test ./demo -run TestSelfEvolution -count=1
-# also: make check  # Offline first sculpt-check --bench demo
 ```
 
 | Étape · [EVAL](docs/EVAL.md) | Contrat offline |

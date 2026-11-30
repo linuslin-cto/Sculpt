@@ -251,8 +251,9 @@ Same evaluation shape as the research demo · [Proof](#proof) · [EVAL](docs/EVA
 
 ```bash
 make self-evolution
+make check
 # or: go test ./demo -run TestSelfEvolution -count=1
-# also: make check  # Offline first sculpt-check --bench demo
+# Offline first: sculpt-check --bench demo
 ```
 
 | Stage · [EVAL](docs/EVAL.md) | Offline contract |
