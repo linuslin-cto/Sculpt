@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- MAINTAINERS/SECURITY/NOTICE/editorconfig/RELEASING make check
 - docs hub/SETUP/.env/glossary make check Offline first
 - SUPPORT/FAQ/scripts/CONTRIBUTING make check beside Offline first
 - papers reading order/map make check · Makefile check Offline note · i18n hero strip
