@@ -1,4 +1,4 @@
-﻿# Contributing to Sculpt
+# Contributing to Sculpt
 
 First hour: `make self-evolution` · before a PR: `make ci-local` · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [scripts](scripts/README.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
@@ -18,7 +18,7 @@ make self-evolution
 # also: make ci-local
 ```
 
-Go module path: `github.com/linuslin-cto/Sculpt`. Offline demo and most unit
+Go module path: `github.com/linuslin-cto/Sculpt`. Offline-first demo and most unit
 tests need Go + Python 3 on `PATH` — start [Offline first](SUPPORT.md#offline-first)
 before live substrates. Do not commit `.env`, API keys, or run artifacts under
 `runs/`.

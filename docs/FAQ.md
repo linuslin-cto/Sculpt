@@ -6,7 +6,7 @@ Short answers for first-hour setup. Deeper detail: [SETUP](SETUP.md) · [EVAL](E
 
 ## Do I need API keys?
 
-**No** for the offline demo and most unit tests — [Offline first](../SUPPORT.md#offline-first) / glossary [Offline-first](i18n/glossary.md):
+**No** for the offline demo and most unit tests — [Offline first](../SUPPORT.md#offline-first) / glossary [Offline first](i18n/glossary.md):
 
 ```bash
 make self-evolution
