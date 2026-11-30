@@ -2,7 +2,7 @@
 
 [English](FAQ.md) · [简体中文](FAQ.zh-CN.md)
 
-上手一小时内的短答。更细说明见 [SETUP](SETUP.zh-CN.md) · [EVAL](EVAL.zh-CN.md) · [SUPPORT](../SUPPORT.md) · [文档入口](README.md) · [论文笔记](papers/README.md#sculpt--harness²)。本地门禁：`make ci-local`。
+上手一小时内的短答。更细说明见 [SETUP](SETUP.zh-CN.md) · [EVAL](EVAL.zh-CN.md) · [SUPPORT](../SUPPORT.md) · [文档入口](README.md) · [论文笔记](papers/README.md#sculpt--harness²) · [阅读顺序](papers/README.md#suggested-reading-order)。本地门禁：`make ci-local`。
 
 ## 需要 API Key 吗？
 
