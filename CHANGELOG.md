@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- ci-local reading-order header · .env.example EVAL link
 - i18n badge 8 idiomas/Sprachen · API.zh Offline优先验证 · papers RO+EVAL
 - locale 8 idiomas/Sprachen/言語 Status coverage · fr Offline backticks
 - EVAL.zh Proof→实证 anchor · Mermaid badge alts
