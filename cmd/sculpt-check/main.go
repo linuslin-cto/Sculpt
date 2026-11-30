@@ -17,7 +17,7 @@ import (
 )
 
 func main() {
-	bench := flag.String("bench", "demo", "jb | lab | wb | demo")
+	bench := flag.String("bench", "demo", "jb | lab | wb | demo (default demo = Offline first)")
 	substrate := flag.String("substrate", "oc", "oc | cx")
 	output := flag.String("output", "runs/check", "workspace for demo / jb store root")
 	live := flag.Bool("live", false, "also check OpenCode/Codex binaries")
@@ -79,7 +79,7 @@ func report(name, sub string, n int, errors []string) {
 		fmt.Printf("Setup incomplete: %d issue(s). %s/%s; discovered %d tasks.\n", len(errors), name, sub, n)
 		os.Exit(1)
 	}
-	fmt.Printf("Ready: %s/%s; %d tasks. Model access is not exercised.\n", name, sub, n)
+	fmt.Printf("Ready (Offline first when --bench=demo): %s/%s; %d tasks. Model access is not exercised.\n", name, sub, n)
 }
 
 func uniq(in []string) []string {

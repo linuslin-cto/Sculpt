@@ -4,6 +4,7 @@
 // Package runnerenv holds env-var names expected by optional third-party
 // JobBench launch scripts. Sculpt itself uses SCULPT_*; these aliases are set
 // only when spawning those external runners.
+// Offline first demos never set these; they apply only when spawning live jb runners.
 package runnerenv
 
 const (

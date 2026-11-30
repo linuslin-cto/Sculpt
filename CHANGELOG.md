@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- preflight/runnerenv offline first godoc · sculpt-check Offline first UX
 - recursion/report/proposer offline first godoc
 - substrate Offline first godoc · sculpt-demo Offline first UX strings
 - schedule/config Offline first godoc
