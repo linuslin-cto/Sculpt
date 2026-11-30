@@ -518,6 +518,6 @@ Apache **2.0** (`Apache-2.0`) — [LICENSE](LICENSE) · [NOTICE](NOTICE).
 
 ## 면책
 
-Sculpt는 공개 연구에서 영감을 받은 독립 오픈소스 프로젝트입니다 · [관련](#관련) · [인용](#인용) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+Sculpt는 공개 연구에서 영감을 받은 독립 오픈소스 프로젝트입니다 · 오프라인 우선: [SUPPORT](SUPPORT.md#offline-first) · [관련](#관련) · [인용](#인용) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 Google 공식 제품이 아니며 Google Research와 제휴 관계도 없습니다 · [인용](#인용).
 [NOTICE](NOTICE) 및 [LICENSE](LICENSE)(`Apache-2.0`)를 참고하세요.

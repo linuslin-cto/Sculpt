@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- Disclaimer Offline first (×8) · feature_request/gitattributes Offline tips
 - locale License Offline first (×7) · bug_report Offline tip
 - PR template/i18n package-map caption/EN License/Dependabot Offline tips
 - package-map Offline first caption (×8) · issues/ROADMAP Offline tips

@@ -513,6 +513,6 @@ Apache **2.0**（`Apache-2.0`）—— 见 [LICENSE](LICENSE) · [NOTICE](NOTICE
 
 ## 免责声明
 
-Sculpt 是受已发表研究启发的独立开源项目 · [相关链接](#相关链接) · [引用](#引用) · [论文笔记](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+Sculpt 是受已发表研究启发的独立开源项目 · 离线优先：[SUPPORT](SUPPORT.md#offline-first) · [相关链接](#相关链接) · [引用](#引用) · [论文笔记](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 它**不是** Google 官方产品，亦与 Google Research 无隶属关系 · [引用](#引用)。
 见 [NOTICE](NOTICE) 与 [LICENSE](LICENSE)（`Apache-2.0`）。
