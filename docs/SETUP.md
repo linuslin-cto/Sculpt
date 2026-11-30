@@ -47,7 +47,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 # powershell -File scripts/ci-local.ps1
 ```
 
-Module path: `github.com/linuslin-cto/Sculpt`. No cloud login is required for the deterministic demo
+Module path: `github.com/linuslin-cto/Sculpt`. CLI defaults use `--bench demo` (Offline first). No cloud login is required for the deterministic demo
 ([Offline first](../SUPPORT.md#offline-first)).
 
 ## Environment variables

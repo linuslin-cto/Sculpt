@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- demo Offline first test godoc · SETUP CLI defaults note
 - glossary Offline first Layout/CLI notes (EN + zh-CN)
 - locale Layout Offline first blurbs (zh/ja/ko/es/fr/de/pt)
 - EN Layout Offline first blurbs · NOTICE Offline first pointer
