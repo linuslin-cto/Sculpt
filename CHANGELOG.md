@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- locale API-contract deep links · Local CI links · runs/ never-commit blurbs
 - locale Sculpt harnessing fine-tune rows · Tested / Resume Status labels
 - locale Why harness-level keys · ROADMAP Offline first + locale-pass checkbox
 - de Forschungsspitzen/CI-Tore · docs hub Offline first wording

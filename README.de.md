@@ -354,7 +354,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 Jeder CLI unterstützt `--help` für Flags und Resume-Semantik · [SETUP](docs/SETUP.md) · [Resume](docs/API_CONTRACT.md#resume).
 
-Komfort-Targets (GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [Local CI](scripts/README.md) · [Nachweis](#nachweis).
+Komfort-Targets (GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [Lokale CI](scripts/README.md) · [Nachweis](#nachweis).
 
 Pfad ohne Keys: `make self-evolution` · [Nachweis](#nachweis) · [SUPPORT · Offline-zuerst](SUPPORT.md#offline-first) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
@@ -400,12 +400,12 @@ Diagramm + FAQ: [Architektur · Modi](#parallel-exploriert--sequenziell-vertieft
 
 | Env · [API](docs/API_CONTRACT.md#env) | Rolle |
 |-----|-------|
-| `SCULPT_PHASE_WIDTH` | Propose/Rollout-Concurrency (Default `2`) · [API contract](docs/API_CONTRACT.md#env) |
+| `SCULPT_PHASE_WIDTH` | Propose/Rollout-Concurrency (Default `2`) · [API-Vertrag](docs/API_CONTRACT.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | Transport-Retries (Default `2`) · [SETUP](docs/SETUP.md) |
 | `SCULPT_IMPROVER_MODEL` | Improver-Modell-ID (Provider-Präfix für OpenCode) · [SETUP](docs/SETUP.md) |
 | `SCULPT_SOLVER_MODEL` | Solver-Modell für Live-Execute · [SETUP](docs/SETUP.md) |
 | `SCULPT_JUDGE_MODEL` | Live-Judge-Modell-ID · [SETUP](docs/SETUP.md) |
-| `SCULPT_RUNS_DIR` | Überschreibt Runs-Root · [API contract](docs/API_CONTRACT.md#env) |
+| `SCULPT_RUNS_DIR` | Überschreibt Runs-Root · [API-Vertrag](docs/API_CONTRACT.md#env) |
 
 Volle Liste + Anbieter-Keys: [docs/SETUP.md](docs/SETUP.md) · Vorlage [`.env.example`](.env.example). Live-Schlüssel erst nach `make self-evolution` · [Offline-zuerst](SUPPORT.md#offline-first).
 
@@ -419,14 +419,14 @@ Modulwurzel: [go.mod](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum:
 |------|-------|
 | `core/tree` | c1–c8 Harness-Oberfläche · [Architektur](#architektur) |
 | `core/spec` | BenchSpec + Adapter-Seam · [Messreihen](#messreihen) |
-| `core/ledger` | `R=4k` / `P=3k`-Identität · [API contract](docs/API_CONTRACT.md#budget-identity) |
+| `core/ledger` | `R=4k` / `P=3k`-Identität · [API-Vertrag](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | Paralleles + sequenzielles PPC · [Architektur](#architektur) |
-| `core/selection` | Blinde Wahl + Reflection · [API contract](docs/API_CONTRACT.md#blind-selection) |
+| `core/selection` | Blinde Wahl + Reflection · [API-Vertrag](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | Namespaces · Streams · Domains · [Architektur](#architektur) |
-| `core/library` | Domainweise Experience-Store · [API contract](docs/API_CONTRACT.md#library) |
+| `core/library` | Domainweise Experience-Store · [API-Vertrag](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Scores und Δ · [EVAL](docs/EVAL.md) |
 | `demo` | Deterministischer Adapter / Proposer · [Nachweis](#nachweis) |
-| `runs/` | Local output roots (gitignored — never commit) · [API contract](docs/API_CONTRACT.md#env) |
+| `runs/` | Lokale Ausgabe-Roots (gitignored — nie committen) · [API-Vertrag](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | Anbieter-Keys + `SCULPT_*`-Vorlage (kopieren → `.env`) |
 | `benchmarks/*` | jb · lab · wb · discovery · [Messreihen](#messreihen) |
 | `substrate` | OpenCode- / Codex-Oberflächen · [SETUP](docs/SETUP.md) |
@@ -468,7 +468,7 @@ Methode: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · Notizen: [docs/
 - Offline-zuerst: [SUPPORT · Offline-zuerst](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order)
 - Methoden-Forschung: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
-- Dokumentation: [Docs-Index](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API-Vertrag](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [Local CI](scripts/README.md)
+- Dokumentation: [Docs-Index](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API-Vertrag](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [Lokale CI](scripts/README.md)
 
 ## Zitation
 

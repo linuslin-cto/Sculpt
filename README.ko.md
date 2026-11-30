@@ -353,7 +353,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 모든 CLI는 `--help`로 플래그와 재개 의미를 확인할 수 있습니다 · [SETUP](docs/SETUP.md) · [Resume](docs/API_CONTRACT.md#resume).
 
-편의 타깃(GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [Local CI](scripts/README.md) · [실증](#실증).
+편의 타깃(GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [로컬 CI](scripts/README.md) · [실증](#실증).
 
 제로 키 경로: `make self-evolution` · [실증](#실증) · [SUPPORT · 오프라인 우선](SUPPORT.md#offline-first) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
@@ -399,12 +399,12 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 | 환경 변수 · [API](docs/API_CONTRACT.md#env) | 역할 |
 |-----------|------|
-| `SCULPT_PHASE_WIDTH` | Propose/rollout 동시성 (기본 `2`) · [API contract](docs/API_CONTRACT.md#env) |
+| `SCULPT_PHASE_WIDTH` | Propose/rollout 동시성 (기본 `2`) · [API 계약](docs/API_CONTRACT.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | 전송 재시도 (기본 `2`) · [SETUP](docs/SETUP.md) |
 | `SCULPT_IMPROVER_MODEL` | 개선기 모델 id (OpenCode는 provider 접두사) · [SETUP](docs/SETUP.md) |
 | `SCULPT_SOLVER_MODEL` | 라이브 실행 솔버 모델 · [SETUP](docs/SETUP.md) |
 | `SCULPT_JUDGE_MODEL` | Live judge 모델 id · [SETUP](docs/SETUP.md) |
-| `SCULPT_RUNS_DIR` | runs 루트 재정의 · [API contract](docs/API_CONTRACT.md#env) |
+| `SCULPT_RUNS_DIR` | runs 루트 재정의 · [API 계약](docs/API_CONTRACT.md#env) |
 
 전체 목록과 프로바이더 키:  [docs/SETUP.md](docs/SETUP.md) · 템플릿 [`.env.example`](.env.example). 라이브 키는 `make self-evolution` · [오프라인 우선](SUPPORT.md#offline-first) 이후.
 
@@ -418,14 +418,14 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 |------|------|
 | `core/tree` | c1–c8 하네스 표면 · [아키텍처](#아키텍처) |
 | `core/spec` | BenchSpec + 어댑터 시임 · [벤치마크](#벤치마크) |
-| `core/ledger` | `R=4k` / `P=3k` 항등식 · [API contract](docs/API_CONTRACT.md#budget-identity) |
+| `core/ledger` | `R=4k` / `P=3k` 항등식 · [API 계약](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | 병렬 + 순차 PPC · [아키텍처](#아키텍처) |
-| `core/selection` | 맹목 선택 + 성찰 · [API contract](docs/API_CONTRACT.md#blind-selection) |
+| `core/selection` | 맹목 선택 + 성찰 · [API 계약](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | 네임스페이스 · 스트림 · 도메인 · [아키텍처](#아키텍처) |
-| `core/library` | 도메인별 경험 저장소 · [API contract](docs/API_CONTRACT.md#library) |
+| `core/library` | 도메인별 경험 저장소 · [API 계약](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | 점수와 Δ · [EVAL](docs/EVAL.md) |
 | `demo` | 결정적 어댑터 / proposer · [실증](#실증) |
-| `runs/` | Local output roots (gitignored — never commit) · [API contract](docs/API_CONTRACT.md#env) |
+| `runs/` | 로컬 출력 루트(gitignored — 커밋 금지) · [API 계약](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | 프로바이더 키 + `SCULPT_*` 템플릿(복사 → `.env`) |
 | `benchmarks/*` | jb · lab · wb · discovery · [벤치마크](#벤치마크) |
 | `substrate` | OpenCode / Codex 표면 · [SETUP](docs/SETUP.md) |
@@ -467,7 +467,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 - 오프라인 우선:  [SUPPORT · 오프라인 우선](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [읽는 순서](docs/papers/README.md#suggested-reading-order)
 - 방법 연구: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
-- 문서: [docs 색인](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API 계약](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [Local CI](scripts/README.md)
+- 문서: [docs 색인](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API 계약](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [로컬 CI](scripts/README.md)
 
 ## 인용
 

@@ -353,7 +353,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 各 CLI は `--help` でフラグと再開セマンティクスを確認できます · [SETUP](docs/SETUP.md) · [Resume](docs/API_CONTRACT.md#resume)。
 
-便利ターゲット（GNU Make）: `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [Local CI](scripts/README.md) · [実証](#実証)。
+便利ターゲット（GNU Make）: `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [ローカル CI](scripts/README.md) · [実証](#実証)。
 
 ゼロキー経路：`make self-evolution` · [実証](#実証) · [SUPPORT · オフライン優先](SUPPORT.md#offline-first) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
@@ -399,12 +399,12 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 | 環境変数 · [API](docs/API_CONTRACT.md#env) | 役割 |
 |----------|------|
-| `SCULPT_PHASE_WIDTH` | Propose/rollout 並列度（既定 `2`） · [API contract](docs/API_CONTRACT.md#env) |
+| `SCULPT_PHASE_WIDTH` | Propose/rollout 並列度（既定 `2`） · [API 契約](docs/API_CONTRACT.md#env) |
 | `SCULPT_TRANSPORT_ATTEMPTS` | 転送リトライ（既定 `2`） · [SETUP](docs/SETUP.md) |
 | `SCULPT_IMPROVER_MODEL` | 改善器モデル id（OpenCode は provider 接頭辞） · [SETUP](docs/SETUP.md) |
 | `SCULPT_SOLVER_MODEL` | ライブ実行のソルバモデル · [SETUP](docs/SETUP.md) |
 | `SCULPT_JUDGE_MODEL` | Live judge モデル id · [SETUP](docs/SETUP.md) |
-| `SCULPT_RUNS_DIR` | runs ルートの上書き · [API contract](docs/API_CONTRACT.md#env) |
+| `SCULPT_RUNS_DIR` | runs ルートの上書き · [API 契約](docs/API_CONTRACT.md#env) |
 
 一覧と プロバイダーキー：[docs/SETUP.md](docs/SETUP.md) · 雛形 [`.env.example`](.env.example)。ライブキーは `make self-evolution` · [オフライン優先](SUPPORT.md#offline-first) の後で。
 
@@ -418,14 +418,14 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 |------|------|
 | `core/tree` | c1–c8 ハーネス面 · [アーキテクチャ](#アーキテクチャ) |
 | `core/spec` | BenchSpec + アダプタシーム · [ベンチマーク](#ベンチマーク) |
-| `core/ledger` | `R=4k` / `P=3k` 恒等式 · [API contract](docs/API_CONTRACT.md#budget-identity) |
+| `core/ledger` | `R=4k` / `P=3k` 恒等式 · [API 契約](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | 並列 + 直列 PPC · [アーキテクチャ](#アーキテクチャ) |
-| `core/selection` | 盲目選択 + 反省 · [API contract](docs/API_CONTRACT.md#blind-selection) |
+| `core/selection` | 盲目選択 + 反省 · [API 契約](docs/API_CONTRACT.md#blind-selection) |
 | `core/schedule` | 名前空間 · ストリーム · ドメイン · [アーキテクチャ](#アーキテクチャ) |
-| `core/library` | ドメイン別経験ストア · [API contract](docs/API_CONTRACT.md#library) |
+| `core/library` | ドメイン別経験ストア · [API 契約](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | スコアと Δ · [EVAL](docs/EVAL.md) |
 | `demo` | 決定的アダプタ / proposer · [実証](#実証) |
-| `runs/` | Local output roots (gitignored — never commit) · [API contract](docs/API_CONTRACT.md#env) |
+| `runs/` | ローカル出力ルート（gitignored — コミット禁止） · [API 契約](docs/API_CONTRACT.md#env) |
 | [`.env.example`](.env.example) | プロバイダーキー + `SCULPT_*` 雛形（コピー → `.env`） |
 | `benchmarks/*` | jb · lab · wb · discovery · [ベンチマーク](#ベンチマーク) |
 | `substrate` | OpenCode / Codex 面 · [SETUP](docs/SETUP.md) |
@@ -467,7 +467,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 - オフライン優先:  [SUPPORT · オフライン優先](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [読書順](docs/papers/README.md#suggested-reading-order)
 - 手法研究: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
-- ドキュメント: [docs 索引](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API 契約](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [Local CI](scripts/README.md)
+- ドキュメント: [docs 索引](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API 契約](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [ローカル CI](scripts/README.md)
 
 ## 引用
 
