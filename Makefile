@@ -1,4 +1,4 @@
-# Sculpt — Offline first: make self-evolution · Local CI: make ci-local · scripts/README.md · docs/README.md
+﻿# Sculpt — Offline first: make self-evolution · Local CI: make ci-local · scripts/README.md · docs/README.md · docs/papers/README.md#sculpt--harness²
 .PHONY: help test demo check self-evolution fmt vet ci-local
 
 help:
@@ -11,7 +11,7 @@ help:
 	@echo "  make fmt             - go fmt ./..."
 	@echo "  make vet             - go vet ./..."
 	@echo "  make ci-local        - fmt · vet · test · self-evolution (bash; Windows: scripts/ci-local.ps1)"
-	@echo "Offline first: SUPPORT.md#offline-first · docs/FAQ.md · docs/papers/README.md · make self-evolution"
+	@echo "Offline first: SUPPORT.md#offline-first · docs/FAQ.md · docs/papers/README.md#sculpt--harness² · make self-evolution"
 
 test:
 	go test ./...

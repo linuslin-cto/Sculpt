@@ -8,6 +8,7 @@ Method notes for **Harness²** (Sculpt’s inspiration). Product docs: [docs hub
 | [Harness2_zh-CN.md](Harness2_zh-CN.md) | 简体中文笔记 |
 | [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) | Canonical preprint |
 | [CITATION.cff](../../CITATION.cff) | Cite this repository |
+| [Suggested reading order](#suggested-reading-order) | Map → notes → Offline proof → arXiv |
 | [Related](../../README.md#related) | Upstream · releases · Local CI |
 
 ## Suggested reading order
@@ -24,7 +25,7 @@ How the Go product surfaces the method (weights stay frozen):
 | Method idea | Sculpt surface |
 |-------------|----------------|
 | Propose–Probe–Compose (task-level) | `core/recursion` · offline [Proof](../../README.md#proof) · `make self-evolution` |
-| Parallel / sequential recursion | `--modes` · FAQ [Parallel vs sequential](../FAQ.md#parallel-vs-sequential) · Mermaid ×4 |
+| Parallel / sequential recursion | `--modes` · FAQ [Parallel vs sequential](../FAQ.md#parallel-vs-sequential) · [Architecture Mermaid ×4](../../README.md#architecture) |
 | Budgets `R` / `P` | `R=4k` · `P=3k` · [API · Budget identity](../API_CONTRACT.md#budget-identity) |
 | Harness components c1–c8 | `core/tree` · [Architecture](../../README.md#architecture) · [EVAL](../EVAL.md) |
 | Experience / library | `core/library` · [API · Library](../API_CONTRACT.md#library) |
