@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- gitattributes Offline first header
 - editorconfig/SECURITY Offline first · EN ground-truth leakage wording
 - FAQ.zh parallel Offline note · glossary Offline Ready hint
 - ja Mermaid 真値 · MAINTAINERS Offline first · FAQ parallel Offline note
