@@ -27,6 +27,9 @@ make ci-local
 # Windows: powershell -File scripts/ci-local.ps1
 ```
 
+## O que são `--dry-run` / `--seed`?
+
+`--dry-run` mostra o fluxo planejado sem substrate ao vivo. `--seed` fixa o RNG (ex. `--seed 7`). Padrão Offline primeiro: `--bench demo`. Detalhe: [FAQ.md](FAQ.md#what-is---dry-run-----seed) (EN) · [SETUP](SETUP.md).
 ## Mais perguntas
 
 Chaves, `summarize.py`, `R=4k`/`P=3k`, `--dry-run`/`--seed`, parallel vs sequential, citação → [FAQ.md](FAQ.md) (EN). Ajuda: [SUPPORT](../SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions).

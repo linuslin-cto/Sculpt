@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Deepen FAQ.ja/ko/pt-BR dry-run; fr polish; tree/recursion package FAQ tips
 - Deepen FAQ.de/fr/es `--dry-run`/`--seed`; editorconfig/gitattributes/papers/ledger FAQ tips
 - FAQ stubs ×8 + Status/i18n Multilingual+FAQ; `--dry-run`/`--seed` FAQ + cross-links (README/CLI/EVAL/SETUP/papers/scripts/templates/glossary)
 - FAQ fr/es accent polish; demo package FAQ tip; prior Offline/locale mesh (condensed; see git history)

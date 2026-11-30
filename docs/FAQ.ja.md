@@ -27,6 +27,9 @@ make ci-local
 # Windows: powershell -File scripts/ci-local.ps1
 ```
 
+## `--dry-run` / `--seed` とは？
+
+`--dry-run` はライブ substrate なしで予定ストリームを表示します。`--seed` は RNG を固定（例 `--seed 7`）。デフォルトはオフライン優先：`--bench demo`。詳細：[FAQ.md](FAQ.md#what-is---dry-run-----seed)（EN）· [SETUP](SETUP.md)。
 ## その他
 
 キー、`summarize.py`、`R=4k`/`P=3k`、`--dry-run`/`--seed`、parallel vs sequential、引用 → [FAQ.md](FAQ.md)（EN）。ヘルプ: [SUPPORT](../SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions).

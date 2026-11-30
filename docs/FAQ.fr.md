@@ -6,7 +6,7 @@ Reponses completes (EN) : [FAQ.md](FAQ.md) · 中文 : [FAQ.zh-CN.md](FAQ.zh-CN.
 
 ## Ai-je besoin de clés API ?
 
-**Non** pour la demo hors ligne et la plupart des tests unitaires. Preferer les repros Offline :
+**Non** pour la demo hors ligne et la plupart des tests unitaires. Préférer les repros Offline :
 
 ```bash
 make self-evolution
@@ -15,7 +15,7 @@ make check
 # aussi : make help · make ci-local
 ```
 
-Les benches live (`--substrate oc|cx`) exigent des clés dans `.env` — seulement apres la preuve Offline · [.env.example](../.env.example).
+Les benches live (`--substrate oc|cx`) exigent des clés dans `.env` — seulement après la preuve Offline · [.env.example](../.env.example).
 
 ## Pourquoi Actions CI ne tourne pas sur mon fork ?
 
