@@ -152,7 +152,7 @@ Orçamentos escalam com `--k`: **R=4k** rollouts · **P=3k** sessões do improve
 
 ### Paralelo explora · sequencial aprofunda
 
-FAQ de modos: [paralelo vs sequencial](docs/FAQ.md#parallel-vs-sequential) · receitas: [Experimentos](#experimentos) · mapa: [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
+FAQ de modos: [paralelo vs sequencial](docs/FAQ.md#parallel-vs-sequential) · Offline primeiro: `make self-evolution` · `make check` · receitas: [Experimentos](#experimentos) · mapa: [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB
@@ -169,7 +169,7 @@ flowchart TB
   end
 ```
 
-Opção `--modes` · espaços de nomes `agg` / `seq` · [FAQ · paralelo vs sequencial](docs/FAQ.md#parallel-vs-sequential) · [Contrato da API](docs/API_CONTRACT.md).
+Opção `--modes` · espaços de nomes `agg` / `seq` · Offline primeiro: `make self-evolution` · `make check` · [FAQ · paralelo vs sequencial](docs/FAQ.md#parallel-vs-sequential) · [Contrato da API](docs/API_CONTRACT.md).
 
 ### Mapa de pacotes
 

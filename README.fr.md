@@ -152,7 +152,7 @@ Les budgets suivent `--k` : **R=4k** rollouts · **P=3k** sessions de l'improver
 
 ### Le parallèle explore · le séquentiel approfondit
 
-FAQ modes : [parallèle vs séquentiel](docs/FAQ.md#parallel-vs-sequential) · recettes : [Expériences](#expériences) · carte : [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
+FAQ modes : [parallèle vs séquentiel](docs/FAQ.md#parallel-vs-sequential) · Offline d'abord : `make self-evolution` · `make check` · recettes : [Expériences](#expériences) · carte : [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB
@@ -169,7 +169,7 @@ flowchart TB
   end
 ```
 
-Option `--modes` · espaces de noms `agg` / `seq` · [FAQ · parallèle vs séquentiel](docs/FAQ.md#parallel-vs-sequential) · [Contrat API](docs/API_CONTRACT.md).
+Option `--modes` · espaces de noms `agg` / `seq` · Offline d'abord : `make self-evolution` · `make check` · [FAQ · parallèle vs séquentiel](docs/FAQ.md#parallel-vs-sequential) · [Contrat API](docs/API_CONTRACT.md).
 
 ### Carte des packages
 

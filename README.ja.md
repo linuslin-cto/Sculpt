@@ -151,7 +151,7 @@ flowchart LR
 
 ### 並列は広く · 直列は深く
 
-モード FAQ: [並列 vs 直列](docs/FAQ.md#parallel-vs-sequential) · レシピ: [実験](#実験) · 対照: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
+モード FAQ: [並列 vs 直列](docs/FAQ.md#parallel-vs-sequential) · オフライン優先: `make self-evolution` · `make check` · レシピ: [実験](#実験) · 対照: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 ```mermaid
 flowchart TB
@@ -168,7 +168,7 @@ flowchart TB
   end
 ```
 
-フラグ `--modes` · 名前空間 `agg` / `seq` · [FAQ · 並列 vs 直列](docs/FAQ.md#parallel-vs-sequential) · [API 契約](docs/API_CONTRACT.md)。
+フラグ `--modes` · 名前空間 `agg` / `seq` · オフライン優先: `make self-evolution` · `make check` · [FAQ · 並列 vs 直列](docs/FAQ.md#parallel-vs-sequential) · [API 契約](docs/API_CONTRACT.md)。
 
 ### パッケージマップ
 

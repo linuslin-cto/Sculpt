@@ -1,6 +1,6 @@
 # Changelog
 
-Release how-to: [RELEASING.md](docs/RELEASING.md) · cite: [CITATION.cff](CITATION.cff) · docs hub: [docs/README.md](docs/README.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Release how-to: [RELEASING.md](docs/RELEASING.md) · Offline first: `make self-evolution` · `make check` · cite: [CITATION.cff](CITATION.cff) · docs hub: [docs/README.md](docs/README.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
@@ -11,13 +11,10 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
-- Proof bash promote make check (×8) · docs hub/SETUP cleanup
-- Hero/install/peaks/env Offline make check (×8)
-- E2E budget Offline make check (×8); condensed Unreleased docs bullets
-- Package-map / Layout CLI·substrate / ROADMAP·SUPPORT Offline make check mesh
-- FAQ summarize/live/cite · CONTRIBUTING/RELEASING · Internationalization · Disclaimer · Citation/License
-- Locale Layout intros · zero-key/Proof/Status Offline make check (×8)
-- core/benchmarks Offline make check godocs · ci-local sculpt-check gate
+- Parallel Mermaid captions Offline make check (×8); CHANGELOG header Offline tip
+- Proof/hero/install/E2E Offline make check mesh (×8) · docs hub/SETUP cleanup
+- Package-map / Layout / ROADMAP·SUPPORT · FAQ/CONTRIBUTING · Citation/License/Disclaimer
+- Locale Layout/zero-key/Proof/Status Offline make check · core godocs · ci-local sculpt-check
 - Prior Offline first / make check / Layout / locale discoverability pass (condensed; see git history since v0.1.0)
 
 
