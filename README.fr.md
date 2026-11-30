@@ -278,7 +278,7 @@ Porte locale : `make ci-local` · [scripts/README](scripts/README.md) · [Offlin
 | Adapters JobBench / LAB / WorkBuddy | ✅ Branché ·  [Références](#benchmarks) |
 | Live Execute via OpenCode / Codex | ⏳ Checkouts + credentials requis · [SETUP](docs/SETUP.md) |
 | CI local (`make ci-local` · `scripts/ci-local.*`) | ✅ Prêt ·  [scripts](scripts/README.md) |
-| Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
+| Dependabot (gomod / Actions / security updates) | ✅ Actif ·  [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Prêt ·  [Citation](#citation) |
 | READMEs multilingues | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
 | Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
@@ -427,7 +427,7 @@ Racine du module : [go.mod](go.mod) · contrats : [API](docs/API_CONTRACT.md) ·
 | `core/judge` · `eval` · `report` | Scores et Δ · [EVAL](docs/EVAL.md) |
 | `demo` | Adapter / proposer déterministe · [Preuve](#preuve) |
 | `runs/` | Local output roots (gitignored — never commit) · [API contract](docs/API_CONTRACT.md#env) |
-| [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) |
+| [`.env.example`](.env.example) | Clés fournisseur + modèle `SCULPT_*` (copier → `.env`) |
 | `benchmarks/*` | jb · lab · wb · discovery · [Références](#benchmarks) |
 | `substrate` | Surfaces OpenCode / Codex · [SETUP](docs/SETUP.md) |
 | `cmd/sculpt*` | CLIs · [SETUP](docs/SETUP.md) |
@@ -436,7 +436,7 @@ Racine du module : [go.mod](go.mod) · contrats : [API](docs/API_CONTRACT.md) ·
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | CI local (`make ci-local` · `ci-local.sh` / `.ps1`) |
-| Community meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
+| Méta communauté |  [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub « Cite this repository » |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR templates · CODEOWNERS · Dependabot |
 | [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · notes paper |
