@@ -114,7 +114,7 @@
 | **맹목 선택** | Improver(개선기)는 채점기를 보지 않음 — 참값 누수 없음 · `core/selection` · 오프라인 우선: `make check` · [레이아웃](#레이아웃) · [블라인드 선택](docs/API_CONTRACT.md#blind-selection) |
 | **Go 네이티브** | `BenchmarkAdapter` 시임, 단일 바이너리 CLI, 초 단위 테스트 · 오프라인 우선: `make check` · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [빠른 시작](#빠른-시작) · [레이아웃](#레이아웃) |
 | **두 가지 재귀 모드** | 병렬(`agg`)은 더 넓게 · 순차(`seq`)는 더 깊게 · 오프라인 우선: `make check` · [아키텍처](#병렬은-넓게--순차는-깊게) · [FAQ](docs/FAQ.ko.md#parallel-vs-sequential) |
-| **명시적 예산** | `R=4k` rollouts · `P=3k` improver 세션 · 오프라인 우선: `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
+| **명시적 예산** | `R=4k` rollouts · `P=3k` improver 세션 · 오프라인 우선: `make check` · [FAQ](docs/FAQ.ko.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
 | **벤치 준비** | JobBench · LAB · WorkBuddy-Bench · 오프라인 demo · [벤치마크](#벤치마크) · [EVAL](docs/EVAL.md) · [실증](#실증) |
 | **오프라인 우선** | API 키 없이 **+100 pt** 입증 (`make self-evolution` · `make check` · `make help`) · [FAQ](docs/FAQ.ko.md) · [실증](#실증) · [읽는 순서](docs/papers/README.md#suggested-reading-order) |
 
@@ -151,7 +151,7 @@ flowchart LR
 
 ### 병렬은 넓게 · 순차는 깊게
 
-모드 FAQ: [병렬 vs 순차](docs/FAQ.md#parallel-vs-sequential) · 오프라인 우선: `make self-evolution` · `make check` · 레시피: [실험](#실험) · 대조: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+모드 FAQ: [병렬 vs 순차](docs/FAQ.ko.md#parallel-vs-sequential) · 오프라인 우선: `make self-evolution` · `make check` · 레시피: [실험](#실험) · 대조: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB
@@ -168,7 +168,7 @@ flowchart TB
   end
 ```
 
-플래그 `--modes` · 네임스페이스 `agg` / `seq` · 오프라인 우선: `make self-evolution` · `make check` · [FAQ · 병렬 vs 순차](docs/FAQ.md#parallel-vs-sequential) · [API 계약](docs/API_CONTRACT.md).
+플래그 `--modes` · 네임스페이스 `agg` / `seq` · 오프라인 우선: `make self-evolution` · `make check` · [FAQ · 병렬 vs 순차](docs/FAQ.ko.md#parallel-vs-sequential) · [API 계약](docs/API_CONTRACT.md).
 
 ### 패키지 맵
 
@@ -379,7 +379,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 | 플래그 · [SETUP](docs/SETUP.md) | 의미 |
 |--------|------|
-| `--k K` | 재귀 예산 (`R=4k` rollouts, `P=3k` improver 세션) · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
+| `--k K` | 재귀 예산 (`R=4k` rollouts, `P=3k` improver 세션) · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ko.md#what-does-r4k--p3k-mean) |
 | `--modes parallel,sequential` | `agg` / `seq` 네임스페이스 · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ko.md) · [아키텍처](#아키텍처) |
 | `--substrate oc \| cx` | OpenCode 또는 Codex · 오프라인 후: `make check` · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | 도메인 제한 · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) |
@@ -390,16 +390,16 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 실험
 
-모드 FAQ: [병렬 vs 순차](docs/FAQ.md#parallel-vs-sequential) · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) · 다이어그램: [병렬은 넓게 · 순차는 깊게](#병렬은-넓게--순차는-깊게) · [papers](docs/papers/README.md#sculpt--harness²).
+모드 FAQ: [병렬 vs 순차](docs/FAQ.ko.md#parallel-vs-sequential) · 오프라인 우선: `make self-evolution` · `make check` · [아키텍처](#아키텍처) · 다이어그램: [병렬은 넓게 · 순차는 깊게](#병렬은-넓게--순차는-깊게) · [papers](docs/papers/README.md#sculpt--harness²).
 
 | 옵션 · [아키텍처](#아키텍처) | 동작 |
 |------|------|
-| `--k 1` | Propose–Probe–Compose 1회 · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
+| `--k 1` | Propose–Probe–Compose 1회 · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ko.md#what-does-r4k--p3k-mean) |
 | `--k K --modes parallel` | 더 넓은 후보를 탐침한 뒤 합성 · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ko.md) · [아키텍처](#아키텍처) |
 | `--k K --modes sequential` | `K`번 연속으로 더 깊게 정제 · 오프라인 우선: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ko.md) · [아키텍처](#아키텍처) |
 | `--substrate cx` | Codex 사용 · 오프라인 후: `make check` · [SETUP](docs/SETUP.md) |
 
-다이어그램 + FAQ: [아키텍처 · 모드](#병렬은-넓게--순차는-깊게) · [병렬 vs 순차](docs/FAQ.md#parallel-vs-sequential).
+다이어그램 + FAQ: [아키텍처 · 모드](#병렬은-넓게--순차는-깊게) · [병렬 vs 순차](docs/FAQ.ko.md#parallel-vs-sequential).
 
 | 환경 변수 · [API](docs/API_CONTRACT.md#env) | 역할 |
 |-----------|------|

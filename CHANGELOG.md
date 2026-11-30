@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
+- Locale FAQ anchors (incl. zh-CN); retarget README parallel/R=4k links to local FAQ.
 - FAQ locale HTML anchors (dry-run / R=4k / parallel); locale READMEs link local parallel FAQ.
 - Tip core/bench package Offline comments with `make help`.
 - FAQ locales: reorder sections; add Parallel vs sequential; slim other-questions pointers.

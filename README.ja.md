@@ -114,7 +114,7 @@
 | **盲目選択** | Improver（改善器）は採点器を見ない — 真値リークなし · `core/selection` · オフライン優先: `make check` · [レイアウト](#レイアウト) · [ブラインド選択](docs/API_CONTRACT.md#blind-selection) |
 | **Go ネイティブ** | `BenchmarkAdapter` シーム、単一バイナリ CLI、秒単位のテスト · オフライン優先: `make check` · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [クイックスタート](#クイックスタート) · [レイアウト](#レイアウト) |
 | **2 つの再帰モード** | 並列（`agg`）は広く · 直列（`seq`）は深く · オフライン優先: `make check` · [アーキテクチャ](#並列は広く--直列は深く) · [FAQ](docs/FAQ.ja.md#parallel-vs-sequential) |
-| **明示的予算** | `R=4k` rollouts · `P=3k` improver セッション · オフライン優先: `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
+| **明示的予算** | `R=4k` rollouts · `P=3k` improver セッション · オフライン優先: `make check` · [FAQ](docs/FAQ.ja.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
 | **ベンチ対応** | JobBench · LAB · WorkBuddy-Bench · オフライン demo · [ベンチマーク](#ベンチマーク) · [EVAL](docs/EVAL.md) · [実証](#実証) |
 | **オフライン優先** | API キーなしで **+100 pt** を実証（`make self-evolution` · `make check` · `make help`） · [FAQ](docs/FAQ.ja.md) · [実証](#実証) · [読書順](docs/papers/README.md#suggested-reading-order) |
 
@@ -151,7 +151,7 @@ flowchart LR
 
 ### 並列は広く · 直列は深く
 
-モード FAQ: [並列 vs 直列](docs/FAQ.md#parallel-vs-sequential) · オフライン優先: `make self-evolution` · `make check` · レシピ: [実験](#実験) · 対照: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
+モード FAQ: [並列 vs 直列](docs/FAQ.ja.md#parallel-vs-sequential) · オフライン優先: `make self-evolution` · `make check` · レシピ: [実験](#実験) · 対照: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 ```mermaid
 flowchart TB
@@ -168,7 +168,7 @@ flowchart TB
   end
 ```
 
-フラグ `--modes` · 名前空間 `agg` / `seq` · オフライン優先: `make self-evolution` · `make check` · [FAQ · 並列 vs 直列](docs/FAQ.md#parallel-vs-sequential) · [API 契約](docs/API_CONTRACT.md)。
+フラグ `--modes` · 名前空間 `agg` / `seq` · オフライン優先: `make self-evolution` · `make check` · [FAQ · 並列 vs 直列](docs/FAQ.ja.md#parallel-vs-sequential) · [API 契約](docs/API_CONTRACT.md)。
 
 ### パッケージマップ
 
@@ -379,7 +379,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 | フラグ · [SETUP](docs/SETUP.md) | 意味 |
 |--------|------|
-| `--k K` | 再帰予算（`R=4k` rollouts、`P=3k` improver セッション） · オフライン優先: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
+| `--k K` | 再帰予算（`R=4k` rollouts、`P=3k` improver セッション） · オフライン優先: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ja.md#what-does-r4k--p3k-mean) |
 | `--modes parallel,sequential` | `agg` / `seq` 名前空間 · オフライン優先: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ja.md) · [アーキテクチャ](#アーキテクチャ) |
 | `--substrate oc \| cx` | OpenCode または Codex · オフライン後: `make check` · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | ドメイン制限 · オフライン優先: `make self-evolution` · `make check` · [アーキテクチャ](#アーキテクチャ) |
@@ -390,16 +390,16 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## 実験
 
-モード FAQ: [並列 vs 直列](docs/FAQ.md#parallel-vs-sequential) · オフライン優先: `make self-evolution` · `make check` · [アーキテクチャ](#アーキテクチャ) · 図: [並列は広く · 直列は深く](#並列は広く--直列は深く) · [papers](docs/papers/README.md#sculpt--harness²)。
+モード FAQ: [並列 vs 直列](docs/FAQ.ja.md#parallel-vs-sequential) · オフライン優先: `make self-evolution` · `make check` · [アーキテクチャ](#アーキテクチャ) · 図: [並列は広く · 直列は深く](#並列は広く--直列は深く) · [papers](docs/papers/README.md#sculpt--harness²)。
 
 | オプション · [アーキテクチャ](#アーキテクチャ) | 挙動 |
 |------------|------|
-| `--k 1` | 1 回の Propose–Probe–Compose · オフライン優先: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
+| `--k 1` | 1 回の Propose–Probe–Compose · オフライン優先: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ja.md#what-does-r4k--p3k-mean) |
 | `--k K --modes parallel` | より広い候補を探り、合成 · オフライン優先: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ja.md) · [アーキテクチャ](#アーキテクチャ) |
 | `--k K --modes sequential` | `K` 連続ステップでより深く精錬 · オフライン優先: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ja.md) · [アーキテクチャ](#アーキテクチャ) |
 | `--substrate cx` | Codex を使用 · オフライン後: `make check` · [SETUP](docs/SETUP.md) |
 
-図 + FAQ：[アーキテクチャ · モード](#並列は広く--直列は深く) · [並列 vs 直列](docs/FAQ.md#parallel-vs-sequential)。
+図 + FAQ：[アーキテクチャ · モード](#並列は広く--直列は深く) · [並列 vs 直列](docs/FAQ.ja.md#parallel-vs-sequential)。
 
 | 環境変数 · [API](docs/API_CONTRACT.md#env) | 役割 |
 |----------|------|

@@ -115,7 +115,7 @@ Comparar: [fine-tuning](#por-que-não-só-fine-tuning) · prova: [Prova](#prova)
 | **Seleção cega** | O improver (melhorador) não vê o juiz — sem vazamento de verdade de base · `core/selection` · Offline primeiro: `make check` · [Estrutura](#estrutura) · [seleção cega](docs/API_CONTRACT.md#blind-selection) |
 | **Nativo em Go** | Seams `BenchmarkAdapter`, CLIs mono-binário, testes em segundos · Offline primeiro: `make check` · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Início rápido](#início-rápido) · [Estrutura](#estrutura) |
 | **Dois modos de recursão** | Paralelo (`agg`) explora · sequencial (`seq`) aprofunda · Offline primeiro: `make check` · [Arquitetura](#paralelo-explora--sequencial-aprofunda) · [FAQ](docs/FAQ.pt-BR.md#parallel-vs-sequential) |
-| **Orçamentos explícitos** | `R=4k` rollouts · `P=3k` sessões do improver · Offline primeiro: `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
+| **Orçamentos explícitos** | `R=4k` rollouts · `P=3k` sessões do improver · Offline primeiro: `make check` · [FAQ](docs/FAQ.pt-BR.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
 | **Pronto para benches** | JobBench · LAB · WorkBuddy-Bench · demo offline · [Bancos](#bancos) · [EVAL](docs/EVAL.md) · [Prova](#prova) |
 | **Offline primeiro** | Prova **+100 pt** sem API keys (`make self-evolution` · `make check` · `make help`) · [FAQ](docs/FAQ.pt-BR.md) · [Prova](#prova) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) |
 
@@ -152,7 +152,7 @@ Orçamentos escalam com `--k`: **R=4k** rollouts · **P=3k** sessões do improve
 
 ### Paralelo explora · sequencial aprofunda
 
-FAQ de modos: [paralelo vs sequencial](docs/FAQ.md#parallel-vs-sequential) · Offline primeiro: `make self-evolution` · `make check` · receitas: [Experimentos](#experimentos) · mapa: [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
+FAQ de modos: [paralelo vs sequencial](docs/FAQ.pt-BR.md#parallel-vs-sequential) · Offline primeiro: `make self-evolution` · `make check` · receitas: [Experimentos](#experimentos) · mapa: [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB
@@ -169,7 +169,7 @@ flowchart TB
   end
 ```
 
-Opção `--modes` · espaços de nomes `agg` / `seq` · Offline primeiro: `make self-evolution` · `make check` · [FAQ · paralelo vs sequencial](docs/FAQ.md#parallel-vs-sequential) · [Contrato da API](docs/API_CONTRACT.md).
+Opção `--modes` · espaços de nomes `agg` / `seq` · Offline primeiro: `make self-evolution` · `make check` · [FAQ · paralelo vs sequencial](docs/FAQ.pt-BR.md#parallel-vs-sequential) · [Contrato da API](docs/API_CONTRACT.md).
 
 ### Mapa de pacotes
 
@@ -380,7 +380,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 | Flag · [SETUP](docs/SETUP.md) | Significado |
 |------|-------------|
-| `--k K` | Orçamento de recursão (`R=4k` rollouts, `P=3k` sessões improver) · Offline primeiro: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
+| `--k K` | Orçamento de recursão (`R=4k` rollouts, `P=3k` sessões improver) · Offline primeiro: `make self-evolution` · `make check` · [FAQ](docs/FAQ.pt-BR.md#what-does-r4k--p3k-mean) |
 | `--modes parallel,sequential` | Espaços de nomes `agg` / `seq` · Offline primeiro: `make self-evolution` · `make check` · [FAQ](docs/FAQ.pt-BR.md) · [Arquitetura](#arquitetura) |
 | `--substrate oc \| cx` | OpenCode ou Codex · após Offline: `make check` · [SETUP](docs/SETUP.md) |
 | `--only-domains …` | Restringir domínios · Offline primeiro: `make self-evolution` · `make check` · [Arquitetura](#arquitetura) |
@@ -391,16 +391,16 @@ Judge e report devem reutilizar o mesmo bench, substrate, `--k`, modes e seed ·
 
 ## Experimentos
 
-FAQ de modos: [paralelo vs sequencial](docs/FAQ.md#parallel-vs-sequential) · Offline primeiro: `make self-evolution` · `make check` · [Arquitetura](#arquitetura) · diagrama: [Paralelo explora](#paralelo-explora--sequencial-aprofunda) · [papers](docs/papers/README.md#sculpt--harness²).
+FAQ de modos: [paralelo vs sequencial](docs/FAQ.pt-BR.md#parallel-vs-sequential) · Offline primeiro: `make self-evolution` · `make check` · [Arquitetura](#arquitetura) · diagrama: [Paralelo explora](#paralelo-explora--sequencial-aprofunda) · [papers](docs/papers/README.md#sculpt--harness²).
 
 | Opção · [Arquitetura](#arquitetura) | Comportamento |
 |-------|---------------|
-| `--k 1` | Um passo Propose–Probe–Compose · Offline primeiro: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) |
+| `--k 1` | Um passo Propose–Probe–Compose · Offline primeiro: `make self-evolution` · `make check` · [FAQ](docs/FAQ.pt-BR.md#what-does-r4k--p3k-mean) |
 | `--k K --modes parallel` | Explora pools mais largos, depois compõe · Offline primeiro: `make self-evolution` · `make check` · [FAQ](docs/FAQ.pt-BR.md) · [Arquitetura](#arquitetura) |
 | `--k K --modes sequential` | Refina mais fundo em `K` passos sucessivos · Offline primeiro: `make self-evolution` · `make check` · [FAQ](docs/FAQ.pt-BR.md) · [Arquitetura](#arquitetura) |
 | `--substrate cx` | Codex em vez de OpenCode · após Offline: `make check` · [SETUP](docs/SETUP.md) |
 
-Diagrama + FAQ: [Arquitetura · modos](#paralelo-explora--sequencial-aprofunda) · [paralelo vs sequencial](docs/FAQ.md#parallel-vs-sequential).
+Diagrama + FAQ: [Arquitetura · modos](#paralelo-explora--sequencial-aprofunda) · [paralelo vs sequencial](docs/FAQ.pt-BR.md#parallel-vs-sequential).
 
 | Env · [API](docs/API_CONTRACT.md#env) | Papel |
 |-----|-------|
