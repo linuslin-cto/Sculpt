@@ -424,7 +424,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | [`.env.example`](.env.example) | 提供商密钥 + `SCULPT_*` 模板（复制为 `.env`） |
 | `benchmarks/*` | jb · lab · wb · 发现 · [基准](#基准) |
 | `substrate` | OpenCode / Codex 表面（直播；`make self-evolution` · `make check` 之后） · [SETUP](docs/SETUP.zh-CN.md) |
-| `cmd/sculpt*` | CLI（默认 `--bench demo` = 离线优先） · [SETUP](docs/SETUP.zh-CN.md) |
+| `cmd/sculpt*` | CLI（默认 `--bench demo` = 离线优先；`make check`） · [SETUP](docs/SETUP.zh-CN.md) |
 | [`go.mod`](go.mod) | 模块 `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist：优先统计 Go，而非 Markdown 文档 |

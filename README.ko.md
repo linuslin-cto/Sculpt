@@ -430,7 +430,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | [`.env.example`](.env.example) | 프로바이더 키 + `SCULPT_*` 템플릿(복사 → `.env`) |
 | `benchmarks/*` | jb · lab · wb · discovery · [벤치마크](#벤치마크) |
 | `substrate` | OpenCode / Codex 표면 (라이브; `make self-evolution` · `make check` 이후) · [SETUP](docs/SETUP.md) |
-| `cmd/sculpt*` | CLI (기본 `--bench demo` = 오프라인 우선) · [SETUP](docs/SETUP.md) |
+| `cmd/sculpt*` | CLI (기본 `--bench demo` = 오프라인 우선; `make check`) · [SETUP](docs/SETUP.md) |
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |

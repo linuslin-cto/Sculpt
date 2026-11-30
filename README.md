@@ -424,7 +424,7 @@ Module root: [`go.mod`](go.mod) · contracts: [API](docs/API_CONTRACT.md) · tre
 | [`.env.example`](.env.example) | Provider keys + `SCULPT_*` starter (copy → `.env`) |
 | `benchmarks/*` | jb · lab · wb · discovery · [Benchmarks](#benchmarks) |
 | `substrate` | OpenCode / Codex surfaces (live; after `make self-evolution` · `make check`) · [SETUP](docs/SETUP.md) |
-| `cmd/sculpt*` | CLIs (default `--bench demo` = Offline first) · [SETUP](docs/SETUP.md) |
+| `cmd/sculpt*` | CLIs (default `--bench demo` = Offline first; `make check`) · [SETUP](docs/SETUP.md) |
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |

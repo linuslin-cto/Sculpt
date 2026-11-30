@@ -12,7 +12,7 @@ import (
 	"github.com/linuslin-cto/Sculpt/demo"
 )
 
-// Offline first scored path (judge + bases).
+// Offline first scored path (judge + bases; make self-evolution · make check).
 // TestSelfEvolutionScored mirrors the experiment-guide pipeline:
 // refine → judge selections → judge --bases → compare base vs refined scores.
 func TestSelfEvolutionScored(t *testing.T) {

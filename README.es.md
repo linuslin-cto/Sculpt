@@ -431,7 +431,7 @@ Raíz del módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) ·
 | [`.env.example`](.env.example) | Claves de proveedor + plantilla `SCULPT_*` (copiar → `.env`) |
 | `benchmarks/*` | jb · lab · wb · discovery · [Bancos](#bancos) |
 | `substrate` | Superficies OpenCode / Codex (live; tras `make self-evolution` · `make check`) · [SETUP](docs/SETUP.md) |
-| `cmd/sculpt*` | CLIs (por defecto `--bench demo` = Offline primero) · [SETUP](docs/SETUP.md) |
+| `cmd/sculpt*` | CLIs (por defecto `--bench demo` = Offline primero; `make check`) · [SETUP](docs/SETUP.md) |
 | [`go.mod`](go.mod) | Module `github.com/linuslin-cto/Sculpt` · Go **1.22** |
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |

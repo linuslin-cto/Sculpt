@@ -12,7 +12,7 @@ import (
 	"github.com/linuslin-cto/Sculpt/demo"
 )
 
-// Offline first +100 pt round (forced multi-round stress).
+// Offline first +100 pt round (forced multi-round stress; make self-evolution · make check).
 // TestSelfEvolutionEvalRound is one offline self-evolution scored round:
 // base fails → PPC refines → judge selected + base → Δ = +100 pt.
 // Designed for forced multi-round stress: go test -run TestSelfEvolutionEvalRound -count=N
