@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <img src="https://img.shields.io/badge/Sculpt-Harnessing%20r%C3%A9cursif%20d%27agents-0F766E?style=for-the-badge" alt="Sculpt" />
 </p>
 
@@ -505,7 +505,7 @@ Si Sculpt aide votre stack d'agents, [⭐ mettez une étoile](https://github.com
 Avant une PR : `make ci-local` · guide : [CONTRIBUTING.md](CONTRIBUTING.md) · vulns : [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²).
 
 Voir [CONTRIBUTING.md](CONTRIBUTING.md). Traductions : [docs/i18n/README.md](docs/i18n/README.md).
-Première heure : `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²). Avant une PR : `make ci-local` (ou `scripts/ci-local.sh` / `.ps1` ; voir `make help`).
+Première heure : `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order). Avant une PR : `make ci-local` (ou `scripts/ci-local.sh` / `.ps1` ; voir `make help`).
 
 ## Licence
 
@@ -518,6 +518,6 @@ L'arbre de recherche [harness2](https://github.com/google-research/harness2) n'e
 
 ## Avertissement
 
-Sculpt est un projet open-source indépendant inspiré par de la recherche publiée · [Liens](#liens) · [Citation](#citation) · [papers](docs/papers/README.md#sculpt--harness²).
+Sculpt est un projet open-source indépendant inspiré par de la recherche publiée · [Liens](#liens) · [Citation](#citation) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 Ce n'est **pas** un produit officiel Google et il n'est pas affilié à Google Research · [Citation](#citation).
 Voir [NOTICE](NOTICE) et [LICENSE](LICENSE) (`Apache-2.0`).

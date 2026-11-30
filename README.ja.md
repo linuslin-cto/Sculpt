@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <img src="https://img.shields.io/badge/Sculpt-%E5%86%8D%E5%B8%B0%E7%9A%84%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%83%BB%E3%83%8F%E3%83%BC%E3%83%8D%E3%82%B9%E5%8C%96-0F766E?style=for-the-badge" alt="Sculpt" />
 </p>
 
@@ -504,11 +504,11 @@ Sculpt が役に立ったら [⭐ Star](https://github.com/linuslin-cto/Sculpt) 
 PR 前: `make ci-local` · ガイド: [CONTRIBUTING.md](CONTRIBUTING.md) · 脆弱性: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²)。
 
 [CONTRIBUTING.md](CONTRIBUTING.md) を参照。翻訳は [docs/i18n/README.md](docs/i18n/README.md)。
-最初の 1 時間: `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²)。PR 前: `make ci-local`（または `scripts/ci-local.sh` / `.ps1`；`make help` 参照）。
+最初の 1 時間: `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order)。PR 前: `make ci-local`（または `scripts/ci-local.sh` / `.ps1`；`make help` 参照）。
 
 ## ライセンス
 
-条件: [LICENSE](LICENSE) · サードパーティ: [NOTICE](NOTICE) · method notes: [papers](docs/papers/README.md#sculpt--harness²)。
+条件: [LICENSE](LICENSE) · サードパーティ: [NOTICE](NOTICE) · method notes: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order)。
 
 Apache **2.0**（`Apache-2.0`）— [LICENSE](LICENSE) · [NOTICE](NOTICE)。
 
@@ -517,6 +517,6 @@ Apache **2.0**（`Apache-2.0`）— [LICENSE](LICENSE) · [NOTICE](NOTICE)。
 
 ## 免責
 
-Sculpt は公開研究に着想を得た独立のオープンソースプロジェクトです · [関連](#関連) · [引用](#引用) · [papers](docs/papers/README.md#sculpt--harness²)。
+Sculpt は公開研究に着想を得た独立のオープンソースプロジェクトです · [関連](#関連) · [引用](#引用) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order)。
 Google の公式製品ではなく、Google Research との提携もありません · [引用](#引用)。
 [NOTICE](NOTICE) と [LICENSE](LICENSE)（`Apache-2.0`）を参照。

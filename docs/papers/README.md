@@ -1,4 +1,4 @@
-﻿# Paper notes
+# Paper notes
 
 Method notes for **Harness²** (Sculpt’s inspiration). Product docs: [docs hub](../README.md) · Offline proof: `make self-evolution` · [SUPPORT · Offline first](../../SUPPORT.md#offline-first) · contracts: [EVAL](../EVAL.md) · [API](../API_CONTRACT.md) · [FAQ](../FAQ.md) · start: [Suggested reading order](#suggested-reading-order).
 
@@ -32,7 +32,7 @@ How the Go product surfaces the method (weights stay frozen):
 | Experience / library | `core/library` · [API · Library](../API_CONTRACT.md#library) |
 | Live benches (qualitative peaks) | JobBench · LAB · WorkBuddy · [EVAL](../EVAL.md) · not CI gates |
 | Offline proof / local CI | `make self-evolution` · `make ci-local` · [SUPPORT · Offline first](../../SUPPORT.md#offline-first) |
-| Discoverability | Status papers row · Package-map Offline tip · [docs hub](../README.md) · FAQ [paper notes](../FAQ.md#where-are-the-method-paper-notes) · [reading order](#suggested-reading-order) |
+| Discoverability | Status papers row · Package-map Offline tip · Contributing first-hour · License blurbs (×8) · [docs hub](../README.md) · FAQ [paper notes](../FAQ.md#where-are-the-method-paper-notes) · [reading order](#suggested-reading-order) |
 
 PDFs under this folder are convenience copies; prefer arXiv for the authoritative text.
 Upstream method code is **not** redistributed as Sculpt’s product surface · [NOTICE](../../NOTICE).

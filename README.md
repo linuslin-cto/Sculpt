@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <img src="https://img.shields.io/badge/Sculpt-Recursive%20Agent%20Harnessing-0F766E?style=for-the-badge" alt="Sculpt" />
 </p>
 
@@ -512,6 +512,6 @@ The [harness2](https://github.com/google-research/harness2) research tree is **n
 
 ## Disclaimer
 
-Sculpt is an independent open-source project inspired by published research · [Related](#related) · [Citation](#citation) · [papers](docs/papers/README.md#sculpt--harness²).
+Sculpt is an independent open-source project inspired by published research · [Related](#related) · [Citation](#citation) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 It is **not** an official Google product and is not affiliated with Google Research · [Citation](#citation).
 See [NOTICE](NOTICE) and [LICENSE](LICENSE) (`Apache-2.0`).

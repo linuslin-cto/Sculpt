@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <img src="https://img.shields.io/badge/Sculpt-%EC%9E%AC%EA%B7%80%EC%A0%81%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%20%ED%95%98%EB%84%A4%EC%8B%B1-0F766E?style=for-the-badge" alt="Sculpt" />
 </p>
 
@@ -504,7 +504,7 @@ Sculpt가 도움이 되었다면 [⭐ Star](https://github.com/linuslin-cto/Scul
 PR 전: `make ci-local` · 가이드: [CONTRIBUTING.md](CONTRIBUTING.md) · 취약점: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²).
 
 [CONTRIBUTING.md](CONTRIBUTING.md) 참고. 번역은 [docs/i18n/README.md](docs/i18n/README.md).
-첫 시간: `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²). PR 전: `make ci-local` (또는 `scripts/ci-local.sh` / `.ps1`; `make help` 참고).
+첫 시간: `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order). PR 전: `make ci-local` (또는 `scripts/ci-local.sh` / `.ps1`; `make help` 참고).
 
 ## 라이선스
 
@@ -517,6 +517,6 @@ Apache **2.0** (`Apache-2.0`) — [LICENSE](LICENSE) · [NOTICE](NOTICE).
 
 ## 면책
 
-Sculpt는 공개 연구에서 영감을 받은 독립 오픈소스 프로젝트입니다 · [관련](#관련) · [인용](#인용) · [papers](docs/papers/README.md#sculpt--harness²).
+Sculpt는 공개 연구에서 영감을 받은 독립 오픈소스 프로젝트입니다 · [관련](#관련) · [인용](#인용) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 Google 공식 제품이 아니며 Google Research와 제휴 관계도 없습니다 · [인용](#인용).
 [NOTICE](NOTICE) 및 [LICENSE](LICENSE)(`Apache-2.0`)를 참고하세요.
