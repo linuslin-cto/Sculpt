@@ -23,7 +23,7 @@ Live-Benchmarks (`--substrate oc|cx`) brauchen Provider-Keys in `.env` — erst 
 
 ```bash
 make ci-local
-# auch: make check · make self-evolution · FAQ dry-run/seed
+# auch: make check · make self-evolution · make help · FAQ dry-run/seed
 # Windows: powershell -File scripts/ci-local.ps1
 ```
 

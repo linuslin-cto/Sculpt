@@ -23,7 +23,7 @@ make check
 
 ```bash
 make ci-local
-# 또한: make check · make self-evolution · FAQ dry-run/seed
+# 또한: make check · make self-evolution · make help · FAQ dry-run/seed
 # Windows: powershell -File scripts/ci-local.ps1
 ```
 
