@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- EVAL.zh ci-local gates → FAQ; Makefile demo → FAQ
 - EVAL Offline demo + FAQ.zh cite + Makefile test → FAQ/help tips
 - Makefile self-evolution/check target comments → FAQ
 - FAQ ×8 + `--dry-run`/`--seed` + `make help` discoverability across docs/READMEs/Status/CLIs (condensed; see git history since v0.1.0)
