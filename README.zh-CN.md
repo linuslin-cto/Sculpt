@@ -357,7 +357,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 ## 基准
 
-评分与 Δ：[EVAL](docs/EVAL.zh-CN.md) · 线上配置：[SETUP](docs/SETUP.zh-CN.md) · 峰值：[实证](#实证) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+评分与 Δ：[EVAL](docs/EVAL.zh-CN.md) · 离线优先：`make self-evolution` · `make check` · 线上配置：[SETUP](docs/SETUP.zh-CN.md) · 峰值：[实证](#实证) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 | 基准 · [EVAL](docs/EVAL.zh-CN.md) | 别名 | 侧重 |
 |------|------|------|

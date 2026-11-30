@@ -358,7 +358,7 @@ Zero-key path: `make self-evolution` · `make check` · [Proof](#proof) · [SUPP
 
 ## Benchmarks
 
-Scoring + Δ: [EVAL](docs/EVAL.md) · live setup: [SETUP](docs/SETUP.md) · peaks: [Proof](#proof) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Scoring + Δ: [EVAL](docs/EVAL.md) · Offline first: `make self-evolution` · `make check` · live setup: [SETUP](docs/SETUP.md) · peaks: [Proof](#proof) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Focus |
 |-----------|-------|--------|

@@ -364,7 +364,7 @@ Ruta sin claves: `make self-evolution` · `make check` · [Prueba](#prueba) · [
 
 ## Bancos
 
-Puntuación + Δ: [EVAL](docs/EVAL.md) · setup en vivo: [SETUP](docs/SETUP.md) · picos: [Prueba](#prueba) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
+Puntuación + Δ: [EVAL](docs/EVAL.md) · Offline primero: `make self-evolution` · `make check` · setup en vivo: [SETUP](docs/SETUP.md) · picos: [Prueba](#prueba) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 | Banco · [EVAL](docs/EVAL.md) | Alias | Enfoque |
 |-----------|-------|---------|

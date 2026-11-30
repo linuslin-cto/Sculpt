@@ -363,7 +363,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 ## 벤치마크
 
-채점과 Δ: [EVAL](docs/EVAL.md) · 라이브 설정: [SETUP](docs/SETUP.md) · 피크: [실증](#실증) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+채점과 Δ: [EVAL](docs/EVAL.md) · 오프라인 우선: `make self-evolution` · `make check` · 라이브 설정: [SETUP](docs/SETUP.md) · 피크: [실증](#실증) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 | 벤치마크 · [EVAL](docs/EVAL.md) | 별칭 | 초점 |
 |----------|------|------|

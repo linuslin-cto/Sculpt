@@ -11,11 +11,8 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
-- Experiments Offline make check intros (×8)
-- Contents Offline make check intros (×7)
-- c1–c8 Mermaid captions + Contents Offline make check (×8)
-- Parallel Mermaid captions Offline make check (×8); CHANGELOG header Offline tip
-- Proof/hero/install/E2E Offline make check mesh (×8) · docs hub/SETUP cleanup
+- Benchmarks/Experiments Offline make check intros (×8)
+- Contents · c1–c8 · Parallel Mermaid · Proof/hero/install/E2E Offline mesh (×8)
 - Package-map / Layout / ROADMAP·SUPPORT · FAQ/CONTRIBUTING · Citation/License/Disclaimer
 - Locale Layout/zero-key/Proof/Status Offline make check · core godocs · ci-local sculpt-check
 - Prior Offline first / make check / Layout / locale discoverability pass (condensed; see git history since v0.1.0)

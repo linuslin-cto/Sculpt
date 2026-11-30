@@ -364,7 +364,7 @@ Chemin sans clé : `make self-evolution` · `make check` · [Preuve](#preuve) ·
 
 ## Bancs
 
-Score + Δ : [EVAL](docs/EVAL.md) · installation live : [SETUP](docs/SETUP.md) · pics : [Preuve](#preuve) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
+Score + Δ : [EVAL](docs/EVAL.md) · Offline d'abord : `make self-evolution` · `make check` · installation live : [SETUP](docs/SETUP.md) · pics : [Preuve](#preuve) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
 
 | Banc · [EVAL](docs/EVAL.md) | Alias | Cible |
 |-----------|-------|-------|

@@ -364,7 +364,7 @@ Caminho sem chaves: `make self-evolution` · `make check` · [Prova](#prova) · 
 
 ## Bancos
 
-Pontuação + Δ: [EVAL](docs/EVAL.md) · setup ao vivo: [SETUP](docs/SETUP.md) · picos: [Prova](#prova) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
+Pontuação + Δ: [EVAL](docs/EVAL.md) · Offline primeiro: `make self-evolution` · `make check` · setup ao vivo: [SETUP](docs/SETUP.md) · picos: [Prova](#prova) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
 
 | Banco · [EVAL](docs/EVAL.md) | Apelido | Foco |
 |-----------|-------|------|

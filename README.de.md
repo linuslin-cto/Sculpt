@@ -364,7 +364,7 @@ Pfad ohne Keys: `make self-evolution` · `make check` · [Nachweis](#nachweis) �
 
 ## Messreihen
 
-Bewertung + Δ: [EVAL](docs/EVAL.md) · Live-Setup: [SETUP](docs/SETUP.md) · Peaks: [Nachweis](#nachweis) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Bewertung + Δ: [EVAL](docs/EVAL.md) · Offline-zuerst: `make self-evolution` · `make check` · Live-Setup: [SETUP](docs/SETUP.md) · Peaks: [Nachweis](#nachweis) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 | Messreihe · [EVAL](docs/EVAL.md) | Alias | Fokus |
 |-----------|-------|-------|
