@@ -268,7 +268,7 @@ Forschungsspitzen auf Live-Messreihen (qualitative Ziele, keine CI-Tore): WorkBu
 
 ## Stand
 
-Lokales Gate: `make ci-local` · `make self-evolution` · `make check` · [scripts/README](scripts/README.md) · [Offline-zuerst](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · shipped: [CHANGELOG](CHANGELOG.md).
+Lokales Gate: `make ci-local` · `make self-evolution` · `make check` · `make help` · [scripts/README](scripts/README.md) · [Offline-zuerst](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · shipped: [CHANGELOG](CHANGELOG.md).
 
 | Bereich · [Nachweis](#nachweis) | Zustand |
 |---------|---------|

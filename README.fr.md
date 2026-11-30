@@ -268,7 +268,7 @@ Pics du paper sur bancs live (cibles qualitatives, pas des portes CI) : WorkBudd
 
 ## État
 
-Porte locale : `make ci-local` · `make self-evolution` · `make check` · [scripts/README](scripts/README.md) · [Offline d'abord](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · livré : [CuANGELOG](CuANGELOG.md).
+Porte locale : `make ci-local` · `make self-evolution` · `make check` · `make help` · [scripts/README](scripts/README.md) · [Offline d'abord](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · livré : [CuANGELOG](CuANGELOG.md).
 
 | Domaine · [Preuve](#preuve) | État |
 |---------|------|

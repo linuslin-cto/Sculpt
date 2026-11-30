@@ -266,7 +266,7 @@ Method-paper peaks on live benches (qualitative targets, not CI gates): WorkBudd
 
 ## Status
 
-Local gate: `make ci-local` · `make self-evolution` · `make check` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · shipped: [CHANGELOG](CHANGELOG.md).
+Local gate: `make ci-local` · `make self-evolution` · `make check` · `make help` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · shipped: [CHANGELOG](CHANGELOG.md).
 
 | Area · [Proof](#proof) | State |
 |------|--------|
@@ -504,7 +504,7 @@ If Sculpt helps your agent stack, [⭐ star the repo](https://github.com/linusli
 Before a PR: `make ci-local` · `make check` · guide: [CONTRIBUTING.md](CONTRIBUTING.md) · [FAQ](docs/FAQ.md) · vulns: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). For translations, follow [docs/i18n/README.md](docs/i18n/README.md).
-First hour: `make self-evolution` · `make check` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order). Before a PR: `make ci-local` (or `scripts/ci-local.sh` / `.ps1`; see `make help`).
+First hour: `make self-evolution` · `make check` · `make help` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order). Before a PR: `make ci-local` (or `scripts/ci-local.sh` / `.ps1`; see `make help`).
 
 ## License
 

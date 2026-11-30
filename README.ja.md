@@ -267,7 +267,7 @@ make check
 
 ## ステータス
 
-ローカルゲート: `make ci-local` · `make self-evolution` · `make check` · [scripts/README](scripts/README.md) · [オフライン優先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · 出荷: [CHANGELOG](CHANGELOG.md)。
+ローカルゲート: `make ci-local` · `make self-evolution` · `make check` · `make help` · [scripts/README](scripts/README.md) · [オフライン優先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · 出荷: [CHANGELOG](CHANGELOG.md)。
 
 | 領域 · [実証](#実証) | 状態 |
 |------|------|

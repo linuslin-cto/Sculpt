@@ -265,7 +265,7 @@ make check
 
 ## 状态
 
-本地门禁：`make ci-local` · `make self-evolution` · `make check` · [scripts/README](scripts/README.md) · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · 已发布：[CHANGELOG](CHANGELOG.md)。
+本地门禁：`make ci-local` · `make self-evolution` · `make check` · `make help` · [scripts/README](scripts/README.md) · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · 已发布：[CHANGELOG](CHANGELOG.md)。
 
 | 能力 · [实证](#实证) | 状态 |
 |------|------|
