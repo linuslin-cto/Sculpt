@@ -150,7 +150,7 @@ Budgets skalieren mit `--k`: **R=4k** Rollouts · **P=3k** Improver-Sessions ([A
 
 ### Parallel exploriert · sequenziell vertieft
 
-Modi-FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · Rezepte: [Experimente](#experimente) · map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Modi-FAQ: [parallel vs sequenziell](docs/FAQ.md#parallel-vs-sequential) · Rezepte: [Experimente](#experimente) · Karte: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB
@@ -167,7 +167,7 @@ flowchart TB
   end
 ```
 
-Flag `--modes` · Namespaces `agg` / `seq` · [FAQ · Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [API-Vertrag](docs/API_CONTRACT.md).
+Flag `--modes` · Namespaces `agg` / `seq` · [FAQ · parallel vs sequenziell](docs/FAQ.md#parallel-vs-sequential) · [API-Vertrag](docs/API_CONTRACT.md).
 
 ### Package-Map
 
@@ -216,7 +216,7 @@ flowchart LR
   C --- T --- O
 ```
 
-Umgesetzt unter `core/tree` — siehe [Layout](#layout) · Methodenfläche c1–c8 · [EVAL](docs/EVAL.md) · map: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Umgesetzt unter `core/tree` — siehe [Layout](#layout) · Methodenfläche c1–c8 · [EVAL](docs/EVAL.md) · Karte: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ## Inhalt
 
@@ -387,7 +387,7 @@ Judge und Report müssen denselben Bench, Substrate, `--k`, Modes und Seed wiede
 
 ## Experimente
 
-Modi-FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [Architektur](#architektur) · Diagramm: [Parallel exploriert](#parallel-exploriert--sequenziell-vertieft) · [papers](docs/papers/README.md#sculpt--harness²).
+Modi-FAQ: [parallel vs sequenziell](docs/FAQ.md#parallel-vs-sequential) · [Architektur](#architektur) · Diagramm: [Parallel exploriert](#parallel-exploriert--sequenziell-vertieft) · [papers](docs/papers/README.md#sculpt--harness²).
 
 | Option · [Architektur](#architektur) | Verhalten |
 |--------|-----------|
@@ -396,7 +396,7 @@ Modi-FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [Archi
 | `--k K --modes sequential` | Tiefer über `K` aufeinanderfolgende Schritte · [Architektur](#architektur) |
 | `--substrate cx` | Codex statt OpenCode · [SETUP](docs/SETUP.md) |
 
-Diagramm + FAQ: [Architektur · modes](#parallel-exploriert--sequenziell-vertieft) · [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential).
+Diagramm + FAQ: [Architektur · Modi](#parallel-exploriert--sequenziell-vertieft) · [parallel vs sequenziell](docs/FAQ.md#parallel-vs-sequential).
 
 | Env · [API](docs/API_CONTRACT.md#env) | Rolle |
 |-----|-------|

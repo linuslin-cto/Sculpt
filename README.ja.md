@@ -149,7 +149,7 @@ flowchart LR
 
 ### 並列は広く · 直列は深く
 
-モード FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · レシピ: [実験](#実験) · マップ: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order)。
+モード FAQ: [並列 vs 直列](docs/FAQ.md#parallel-vs-sequential) · レシピ: [実験](#実験) · 対照: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order)。
 
 ```mermaid
 flowchart TB
@@ -166,7 +166,7 @@ flowchart TB
   end
 ```
 
-Flag `--modes` · 名前空間 `agg` / `seq` · [FAQ · Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [API 契約](docs/API_CONTRACT.md)。
+Flag `--modes` · 名前空間 `agg` / `seq` · [FAQ · 並列 vs 直列](docs/FAQ.md#parallel-vs-sequential) · [API 契約](docs/API_CONTRACT.md)。
 
 ### パッケージマップ
 
@@ -215,7 +215,7 @@ flowchart LR
   C --- T --- O
 ```
 
-実装は `core/tree` — [レイアウト](#レイアウト) · 手法面 c1–c8 · [EVAL](docs/EVAL.md) · マップ: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order)。
+実装は `core/tree` — [レイアウト](#レイアウト) · 手法面 c1–c8 · [EVAL](docs/EVAL.md) · 対照: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order)。
 
 ## 目次
 
@@ -386,7 +386,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## 実験
 
-モード FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [アーキテクチャ](#アーキテクチャ) · 図: [並列は広く · 直列は深く](#並列は広く--直列は深く) · [papers](docs/papers/README.md#sculpt--harness²)。
+モード FAQ: [並列 vs 直列](docs/FAQ.md#parallel-vs-sequential) · [アーキテクチャ](#アーキテクチャ) · 図: [並列は広く · 直列は深く](#並列は広く--直列は深く) · [papers](docs/papers/README.md#sculpt--harness²)。
 
 | オプション · [アーキテクチャ](#アーキテクチャ) | 挙動 |
 |------------|------|
@@ -395,7 +395,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `--k K --modes sequential` | `K` 連続ステップでより深く精錬 · [アーキテクチャ](#アーキテクチャ) |
 | `--substrate cx` | Codex を使用 · [SETUP](docs/SETUP.md) |
 
-図 + FAQ：[アーキテクチャ · modes](#並列は広く--直列は深く) · [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential)。
+図 + FAQ：[アーキテクチャ · モード](#並列は広く--直列は深く) · [並列 vs 直列](docs/FAQ.md#parallel-vs-sequential)。
 
 | 環境変数 · [API](docs/API_CONTRACT.md#env) | 役割 |
 |----------|------|

@@ -149,7 +149,7 @@ flowchart LR
 
 ### 병렬은 넓게 · 순차는 깊게
 
-모드 FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · 레시피: [실험](#실험) · 맵: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+모드 FAQ: [병렬 vs 순차](docs/FAQ.md#parallel-vs-sequential) · 레시피: [실험](#실험) · 대조: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB
@@ -166,7 +166,7 @@ flowchart TB
   end
 ```
 
-Flag `--modes` · 네임스페이스 `agg` / `seq` · [FAQ · Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [API 계약](docs/API_CONTRACT.md).
+Flag `--modes` · 네임스페이스 `agg` / `seq` · [FAQ · 병렬 vs 순차](docs/FAQ.md#parallel-vs-sequential) · [API 계약](docs/API_CONTRACT.md).
 
 ### 패키지 맵
 
@@ -215,7 +215,7 @@ flowchart LR
   C --- T --- O
 ```
 
-구현은 `core/tree` — [레이아웃](#레이아웃) · 방법 표면 c1–c8 · [EVAL](docs/EVAL.md) · 맵: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+구현은 `core/tree` — [레이아웃](#레이아웃) · 방법 표면 c1–c8 · [EVAL](docs/EVAL.md) · 대조: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ## 목차
 
@@ -386,7 +386,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 
 ## 실험
 
-모드 FAQ: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [아키텍처](#아키텍처) · 다이어그램: [병렬은 넓게 · 순차는 깊게](#병렬은-넓게--순차는-깊게) · [papers](docs/papers/README.md#sculpt--harness²).
+모드 FAQ: [병렬 vs 순차](docs/FAQ.md#parallel-vs-sequential) · [아키텍처](#아키텍처) · 다이어그램: [병렬은 넓게 · 순차는 깊게](#병렬은-넓게--순차는-깊게) · [papers](docs/papers/README.md#sculpt--harness²).
 
 | 옵션 · [아키텍처](#아키텍처) | 동작 |
 |------|------|
@@ -395,7 +395,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | `--k K --modes sequential` | `K`번 연속으로 더 깊게 정제 · [아키텍처](#아키텍처) |
 | `--substrate cx` | Codex 사용 · [SETUP](docs/SETUP.md) |
 
-다이어그램 + FAQ: [아키텍처 · modes](#병렬은-넓게--순차는-깊게) · [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential).
+다이어그램 + FAQ: [아키텍처 · 모드](#병렬은-넓게--순차는-깊게) · [병렬 vs 순차](docs/FAQ.md#parallel-vs-sequential).
 
 | 환경 변수 · [API](docs/API_CONTRACT.md#env) | 역할 |
 |-----------|------|

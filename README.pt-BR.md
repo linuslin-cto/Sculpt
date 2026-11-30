@@ -150,7 +150,7 @@ Orçamentos escalam com `--k`: **R=4k** rollouts · **P=3k** improver sessions (
 
 ### Paralelo explora · sequencial aprofunda
 
-FAQ de modos: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · receitas: [Experimentos](#experimentos) · mapa: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+FAQ de modos: [paralelo vs sequencial](docs/FAQ.md#parallel-vs-sequential) · receitas: [Experimentos](#experimentos) · mapa: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ```mermaid
 flowchart TB
@@ -167,7 +167,7 @@ flowchart TB
   end
 ```
 
-Flag `--modes` · namespaces `agg` / `seq` · [FAQ · Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [Contrato da API](docs/API_CONTRACT.md).
+Flag `--modes` · namespaces `agg` / `seq` · [FAQ · paralelo vs sequencial](docs/FAQ.md#parallel-vs-sequential) · [Contrato da API](docs/API_CONTRACT.md).
 
 ### Mapa de pacotes
 
@@ -387,7 +387,7 @@ Judge e report devem reutilizar o mesmo bench, substrate, `--k`, modes e seed ·
 
 ## Experimentos
 
-FAQ de modos: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [Arquitetura](#arquitetura) · diagrama: [Paralelo explora](#paralelo-explora--sequencial-aprofunda) · [papers](docs/papers/README.md#sculpt--harness²).
+FAQ de modos: [paralelo vs sequencial](docs/FAQ.md#parallel-vs-sequential) · [Arquitetura](#arquitetura) · diagrama: [Paralelo explora](#paralelo-explora--sequencial-aprofunda) · [papers](docs/papers/README.md#sculpt--harness²).
 
 | Opção · [Arquitetura](#arquitetura) | Comportamento |
 |-------|---------------|
@@ -396,7 +396,7 @@ FAQ de modos: [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential) · [A
 | `--k K --modes sequential` | Refina mais fundo em `K` passos sucessivos · [Arquitetura](#arquitetura) |
 | `--substrate cx` | Codex em vez de OpenCode · [SETUP](docs/SETUP.md) |
 
-Diagrama + FAQ: [Arquitetura · modes](#paralelo-explora--sequencial-aprofunda) · [Parallel vs sequential](docs/FAQ.md#parallel-vs-sequential).
+Diagrama + FAQ: [Arquitetura · modos](#paralelo-explora--sequencial-aprofunda) · [paralelo vs sequencial](docs/FAQ.md#parallel-vs-sequential).
 
 | Env · [API](docs/API_CONTRACT.md#env) | Papel |
 |-----|-------|
