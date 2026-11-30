@@ -11,16 +11,11 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
-- Locale Layout Offline make check intros/demo rows (×7)
-- Layout Offline demo row · ci-local OK banner · feature Offline checkbox
-- CONTRIBUTING Offline block make check · RELEASING install smoke · issue reading-order
-- Internationalization Offline make check (×8)
-- Disclaimer Offline make check (×8) · i18n Community CTA
-- Locale Citation/License Offline make check (×7)
-- FAQ/SUPPORT Offline blocks · sculpt/demo/judge/report tips · PR/bug checklists
-- SETUP/glossary/i18n · EVAL/SECURITY/MAINTAINERS/papers-map · docs hub zero-key paths
-- Locale zero-key / Proof / Why-teams / Install / Status Offline make check (×8)
-- core/benchmarks Offline make check godocs · CLI Ready tip · ci-local sculpt-check gate
+- Layout substrate Offline make check (×8); condensed Unreleased docs bullets
+- Locale Layout Offline intros/demo · EN Layout · ci-local OK · feature Offline checkbox
+- CONTRIBUTING/RELEASING/issue · Internationalization · Disclaimer · Citation/License Offline make check
+- FAQ/SUPPORT Offline blocks · CLI tips · SETUP/glossary · zero-key/Proof/Status (×8)
+- core/benchmarks Offline make check godocs · ci-local sculpt-check gate
 - Prior Offline first / make check / Layout / locale discoverability pass (condensed; see git history since v0.1.0)
 
 
