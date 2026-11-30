@@ -509,7 +509,7 @@ PR 前: `make ci-local` · ガイド: [CONTRIBUTING.md](CONTRIBUTING.md) · 脆�
 
 ## ライセンス
 
-条件: [LICENSE](LICENSE) · サードパーティ: [NOTICE](NOTICE) · 手法ノート: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
+条件: [LICENSE](LICENSE) · サードパーティ: [NOTICE](NOTICE) · オフライン優先: [SUPPORT](SUPPORT.md#offline-first) · 手法ノート: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 Apache **2.0**（`Apache-2.0`）— [LICENSE](LICENSE) · [NOTICE](NOTICE)。
 

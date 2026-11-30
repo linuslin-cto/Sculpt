@@ -509,7 +509,7 @@ PR 전: `make ci-local` · 가이드: [CONTRIBUTING.md](CONTRIBUTING.md) · 취�
 
 ## 라이선스
 
-조건: [LICENSE](LICENSE) · 서드파티: [NOTICE](NOTICE) · 방법 노트: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+조건: [LICENSE](LICENSE) · 서드파티: [NOTICE](NOTICE) · 오프라인 우선: [SUPPORT](SUPPORT.md#offline-first) · 방법 노트: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 Apache **2.0** (`Apache-2.0`) — [LICENSE](LICENSE) · [NOTICE](NOTICE).
 

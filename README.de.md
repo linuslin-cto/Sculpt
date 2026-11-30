@@ -510,7 +510,7 @@ Erste Stunde: `make self-evolution` · `make check` · [Offline-zuerst](SUPPORT.
 
 ## Lizenz
 
-Bedingungen: [LICENSE](LICENSE) · Drittanbieter: [NOTICE](NOTICE) · Methodnotiz: [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
+Bedingungen: [LICENSE](LICENSE) · Drittanbieter: [NOTICE](NOTICE) · Offline-zuerst: [SUPPORT](SUPPORT.md#offline-first) · Methodnotiz: [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order).
 
 Apache **2.0** (`Apache-2.0`) — siehe [LICENSE](LICENSE) · [NOTICE](NOTICE).
 

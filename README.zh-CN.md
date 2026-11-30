@@ -504,7 +504,7 @@ GitHub「Cite this repository」见 [CITATION.cff](CITATION.cff)。
 
 ## 许可证
 
-条款：[LICENSE](LICENSE) · 第三方：[NOTICE](NOTICE) · 方法笔记：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+条款：[LICENSE](LICENSE) · 第三方：[NOTICE](NOTICE) · 离线优先：[SUPPORT](SUPPORT.md#offline-first) · 方法笔记：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 Apache **2.0**（`Apache-2.0`）—— 见 [LICENSE](LICENSE) · [NOTICE](NOTICE)。
 
