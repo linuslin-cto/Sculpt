@@ -321,7 +321,7 @@ Veja [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.pt-BR.md) · [FAQ EN](docs
 
 ## Início rápido
 
-Caminho sem chaves: `make self-evolution` · `make check` · [Prova](#prova) · [Offline primeiro](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · live: [SETUP](docs/SETUP.md).
+Caminho sem chaves: `make self-evolution` · `make check` · [FAQ dry-run/seed](docs/FAQ.pt-BR.md) · [Prova](#prova) · [Offline primeiro](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · live: [SETUP](docs/SETUP.md).
 
 ```bash
 # Propose–Probe–Compose determinístico (Offline primeiro; padrão --bench demo)
