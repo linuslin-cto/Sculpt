@@ -12,7 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
-- docs/papers Sculpt ↔ Harness² map · deep-links from EVAL/API/SETUP/FAQ/Status · Offline/CI map rows · E2E/c1–c8 captions · glossary paper notes
+- docs/papers Sculpt ↔ Harness² map · deep-links from EVAL/API/SETUP/FAQ/Status/SUPPORT/Architecture · Offline/CI map rows · fix Status Method paper notes row · E2E/c1–c8 captions · glossary paper notes
 - Contributing / License / SUPPORT Offline · papers discoverability
 - Why-teams / Benchmarks / Experiments / Community / Quick start · Status papers row · SUPPORT / feature template
 - Status / Layout Community meta / CoC / SECURITY / i18n / make help · papers discoverability (×8 locales)

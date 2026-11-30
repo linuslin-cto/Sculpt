@@ -280,7 +280,7 @@ make self-evolution
 | Dependabot（gomod / Actions / security updates） | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository（`CITATION.cff`） | ✅ Ready · [引用](#引用) |
 | 多言語 README | ✅ 8 locales（[i18n](docs/i18n/README.md)） |
-| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) | · [ステータス](#ステータス) · [アーキテクチャ](#アーキテクチャ) · [実証](#実証)
+| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | アーキテクチャ Mermaid（×4） | ✅ PPC · modes · packages · c1–c8 · [アーキテクチャ](#アーキテクチャ) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · セキュリティ方針 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |

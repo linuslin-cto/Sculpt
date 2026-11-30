@@ -93,7 +93,7 @@ Picos y Δ: [Prueba](#prueba) · contrato de scoring: [EVAL](docs/EVAL.md).
 
 ### ¿Por qué no solo fine-tuning?
 
-Pesos congelados — adapta el harness · [Prueba](#prueba) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md).
+Pesos congelados — adapta el harness · [Prueba](#prueba) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md#sculpt--harness²).
 
 | Enfoque · [Prueba](#prueba) | ¿Toca pesos? | Coste de adaptar un dominio nuevo |
 |---------|--------------|-----------------------------------|
@@ -105,7 +105,7 @@ Columna harnessing, offline: [Prueba](#prueba) · **+100 pt** sin tocar pesos.
 
 ## Por qué Sculpt
 
-Comparar: [fine-tuning](#por-qué-no-solo-fine-tuning) · prueba: [Prueba](#prueba) · scoring: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md).
+Comparar: [fine-tuning](#por-qué-no-solo-fine-tuning) · prueba: [Prueba](#prueba) · scoring: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md#sculpt--harness²).
 
 | Capacidad · [Arquitectura](#arquitectura) | Por qué importa |
 |-----------|-----------------|
@@ -119,7 +119,7 @@ Comparar: [fine-tuning](#por-qué-no-solo-fine-tuning) · prueba: [Prueba](#prue
 
 ## Arquitectura
 
-Contratos: [API](docs/API_CONTRACT.md) · árbol: [Layout](#layout) · flujo: [Pipeline de extremo a extremo](#pipeline-de-extremo-a-extremo) · method: [papers](docs/papers/README.md).
+Contratos: [API](docs/API_CONTRACT.md) · árbol: [Layout](#layout) · flujo: [Pipeline de extremo a extremo](#pipeline-de-extremo-a-extremo) · method: [papers](docs/papers/README.md#sculpt--harness²).
 
 ### Pipeline de extremo a extremo
 
@@ -281,7 +281,7 @@ Gate local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline f
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Ready · [Cita](#cita) |
 | READMEs multilingües | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
-| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) | · [Estado](#estado) · [Arquitectura](#arquitectura) · [Prueba](#prueba)
+| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | Mermaid de arquitectura (×4) | ✅ PPC · modes · packages · c1–c8 · [Arquitectura](#arquitectura) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · política de seguridad | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |

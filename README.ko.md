@@ -92,7 +92,7 @@
 
 ### 왜 파인튜닝만 하지 않나?
 
-가중치는 동결 — 하네스를 적응 · [실증](#실증) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md).
+가중치는 동결 — 하네스를 적응 · [실증](#실증) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md#sculpt--harness²).
 
 | 접근 · [실증](#실증) | 가중치 변경? | 새 도메인 적응 비용 |
 |------|--------------|---------------------|
@@ -104,7 +104,7 @@
 
 ## 왜 Sculpt인가
 
-비교: [파인튜닝](#왜-파인튜닝만-하지-않나) · 실증: [실증](#실증) · 채점: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md).
+비교: [파인튜닝](#왜-파인튜닝만-하지-않나) · 실증: [실증](#실증) · 채점: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md#sculpt--harness²).
 
 | 역량 · [아키텍처](#아키텍처) | 왜 중요한가 |
 |------|-------------|
@@ -118,7 +118,7 @@
 
 ## 아키텍처
 
-계약: [API](docs/API_CONTRACT.md) · 패키지 트리: [레이아웃](#레이아웃) · 흐름: [엔드투엔드 파이프라인](#엔드투엔드-파이프라인) · method: [papers](docs/papers/README.md).
+계약: [API](docs/API_CONTRACT.md) · 패키지 트리: [레이아웃](#레이아웃) · 흐름: [엔드투엔드 파이프라인](#엔드투엔드-파이프라인) · method: [papers](docs/papers/README.md#sculpt--harness²).
 
 ### 엔드투엔드 파이프라인
 
@@ -280,7 +280,7 @@ make self-evolution
 | Dependabot (gomod / Actions / security updates) | ✅ Enabled · [dependabot.yml](.github/dependabot.yml) |
 | Cite this repository (`CITATION.cff`) | ✅ Ready · [인용](#인용) |
 | 다국어 README | ✅ 8 locales ([i18n](docs/i18n/README.md)) |
-| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) | · [상태](#상태) · [아키텍처](#아키텍처) · [실증](#실증)
+| Method paper notes | ✅ [docs/papers](docs/papers/README.md) · [map](docs/papers/README.md#sculpt--harness²) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) |
 | 아키텍처 Mermaid (×4) | ✅ PPC · modes · packages · c1–c8 · [아키텍처](#아키텍처) |
 | Tagged release | ✅ [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) |
 | Discussions · 보안 정책 | ✅ [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · [SECURITY](SECURITY.md) |

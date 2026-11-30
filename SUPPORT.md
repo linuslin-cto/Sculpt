@@ -1,6 +1,6 @@
 ﻿# Support
 
-Issues vs Discussions · Offline first · private security. Docs hub: [docs/README.md](docs/README.md) · [papers](docs/papers/README.md).
+Issues vs Discussions · Offline first · private security. Docs hub: [docs/README.md](docs/README.md) · [papers](docs/papers/README.md#sculpt--harness²).
 
 ## Where to get help
 
@@ -8,7 +8,7 @@ Issues vs Discussions · Offline first · private security. Docs hub: [docs/READ
 |------|--------|
 | Bugs, feature ideas | [GitHub Issues](https://github.com/linuslin-cto/Sculpt/issues) (bug / feature templates) |
 | Questions / show-and-tell | [GitHub Discussions](https://github.com/linuslin-cto/Sculpt/discussions) |
-| Docs / setup | [docs index](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [FAQ 中文](docs/FAQ.zh-CN.md) · [papers](docs/papers/README.md) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) |
+| Docs / setup | [docs index](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [FAQ 中文](docs/FAQ.zh-CN.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) |
 | Releases | [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all](https://github.com/linuslin-cto/Sculpt/releases) · [CHANGELOG](CHANGELOG.md) |
 | Translations | [docs/i18n/README.md](docs/i18n/README.md) — 8 README locales (en · zh-CN · ja · ko · es · fr · de · pt-BR) |
 | Contributing | [CONTRIBUTING.md](CONTRIBUTING.md) |
@@ -41,4 +41,4 @@ make demo
 # also: make help · make ci-local
 ```
 
-See [README.md](README.md#proof) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md) · glossary term [Offline-first](docs/i18n/glossary.md).
+See [README.md](README.md#proof) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · glossary term [Offline-first](docs/i18n/glossary.md).

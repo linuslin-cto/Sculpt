@@ -1,6 +1,6 @@
-# Contributing to Sculpt
+﻿# Contributing to Sculpt
 
-First hour: `make self-evolution` · before a PR: `make ci-local` · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [scripts](scripts/README.md) · [papers](docs/papers/README.md).
+First hour: `make self-evolution` · before a PR: `make ci-local` · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [scripts](scripts/README.md) · [papers](docs/papers/README.md#sculpt--harness²).
 
 Thanks for helping improve Sculpt. This project is a Go implementation of
 recursive agent harnessing ideas; keep the surface small, tested, and named
