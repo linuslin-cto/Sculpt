@@ -16,7 +16,7 @@ Method notes for **Harness²** (Sculpt’s inspiration). Product docs: [docs hub
 
 1. [Sculpt ↔ Harness²](#sculpt--harness²) — product surface for PPC, `R`/`P`, c1–c8, library, peaks · contracts: [API](../API_CONTRACT.md) · [EVAL](../EVAL.md) · [SETUP](../SETUP.md)
 2. [2610.14224_en.md](2610.14224_en.md) / [Harness2_zh-CN.md](Harness2_zh-CN.md) — method notes (PDFs are convenience copies)
-3. Offline proof — `make self-evolution` · `make check` · [SUPPORT · Offline first](../../SUPPORT.md#offline-first) · [README Proof](../../README.md#proof) · [EVAL](../EVAL.md) · first hour: [Contributing](../../README.md#contributing) · [Quick start](../../README.md#quick-start)
+3. Offline proof — `make self-evolution` · `make check` · [SUPPORT · Offline first](../../SUPPORT.md#offline-first) · [README Proof](../../README.md#proof) · [FAQ dry-run/seed](../FAQ.md#what-is---dry-run-----seed) · [EVAL](../EVAL.md) · first hour: [Contributing](../../README.md#contributing) · [Quick start](../../README.md#quick-start)
 4. Canonical preprint — [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · cite: [CITATION.cff](../../CITATION.cff)
 
 ## Sculpt ↔ Harness²

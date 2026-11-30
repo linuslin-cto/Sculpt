@@ -2,7 +2,7 @@
 
 [English](EVAL.md) · [简体中文](EVAL.zh-CN.md)
 
-Judge → report → Δ. Offline contract: `make self-evolution` · `make check` (+100 pt) · CLIs default `--bench demo` · [Proof](../README.md#proof) · [FAQ](FAQ.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order).
+Judge → report → Δ. Offline contract: `make self-evolution` · `make check` (+100 pt) · CLIs default `--bench demo` · [Proof](../README.md#proof) · [FAQ](FAQ.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order) · preview with `--dry-run` / `--seed` ([FAQ](FAQ.md#what-is---dry-run-----seed)).
 
 Sculpt follows the upstream experiment pipeline:
 
