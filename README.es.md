@@ -519,6 +519,6 @@ El árbol de investigación [harness2](https://github.com/google-research/harnes
 
 ## Aviso
 
-Sculpt es un proyecto open-source independiente inspirado en investigación publicada · Offline primero: [SUPPORT](SUPPORT.md#offline-first) · [Relacionado](#relacionado) · [Cita](#cita) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
+Sculpt es un proyecto open-source independiente inspirado en investigación publicada · Offline primero: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [Relacionado](#relacionado) · [Cita](#cita) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 **No** es un producto oficial de Google ni está afiliado a Google Research · [Cita](#cita).
 Ver [NOTICE](NOTICE) y [LICENSE](LICENSE) (`Apache-2.0`).

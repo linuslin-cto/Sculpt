@@ -513,6 +513,6 @@ The [harness2](https://github.com/google-research/harness2) research tree is **n
 
 ## Disclaimer
 
-Sculpt is an independent open-source project inspired by published research · Offline first: [SUPPORT](SUPPORT.md#offline-first) · [Related](#related) · [Citation](#citation) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Sculpt is an independent open-source project inspired by published research · Offline first: [SUPPORT](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · [Related](#related) · [Citation](#citation) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 It is **not** an official Google product and is not affiliated with Google Research · [Citation](#citation).
 See [NOTICE](NOTICE) and [LICENSE](LICENSE) (`Apache-2.0`).
