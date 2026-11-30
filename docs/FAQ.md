@@ -23,7 +23,7 @@ Install CLIs with `go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.
 
 ## Where is `scripts/summarize.py`?
 
-It is **not** at the repo root. The offline demo materializes it under each run’s harness tree (e.g. `runs/demo/.../harness/scripts/summarize.py`). The base harness uses a positive-only sum; PPC rewrites it so credits are included — that is the +100 pt contract — prove with `make self-evolution` · `make check`.
+It is **not** at the repo root. The offline demo materializes it under each run’s harness tree (e.g. `runs/demo/.../harness/scripts/summarize.py`). The base harness uses a positive-only sum; PPC rewrites it so credits are included — that is the +100 pt contract — prove with `make self-evolution` · `make check` · `make help`.
 
 ## What does `R=4k` / `P=3k` mean?
 

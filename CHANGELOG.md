@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- FAQ.zh R=4k + FAQ summarize + `.env` → make help tips
 - Makefile fmt/vet/ci-local comments → FAQ; FAQ R=4k → make help
 - EVAL.zh ci-local gates → FAQ; Makefile demo → FAQ
 - EVAL Offline demo + FAQ.zh cite + Makefile test → FAQ/help tips
