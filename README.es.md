@@ -110,7 +110,7 @@ Comparar: [fine-tuning](#por-qué-no-solo-fine-tuning) · prueba: [Prueba](#prue
 | Capacidad · [Arquitectura](#arquitectura) | Por qué importa |
 |-----------|-----------------|
 | **Pesos congelados** | Todas las ganancias vienen del sistema *alrededor* del modelo · [fine-tuning](#por-qué-no-solo-fine-tuning) |
-| **Selección ciega** | El improver no ve al juez — sin fuga de verdad base · `core/selection` · [Estructura](#estructura) · [selección ciega](docs/API_CONTRACT.md#blind-selection) |
+| **Selección ciega** | El improver (mejorador) no ve al juez — sin fuga de verdad base · `core/selection` · [Estructura](#estructura) · [selección ciega](docs/API_CONTRACT.md#blind-selection) |
 | **Nativo en Go** | Seams `BenchmarkAdapter`, CLIs mono-binario, tests en segundos · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Inicio rápido](#inicio-rápido) · [Estructura](#estructura) |
 | **Dos modos de recursión** | Paralelo (`agg`) explora · secuencial (`seq`) profundiza · [Arquitectura](#paralelo-explora--secuencial-profundiza) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **Presupuestos explícitos** | `R=4k` rollouts · `P=3k` sesiones del improver · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |

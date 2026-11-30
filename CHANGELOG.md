@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- locale Improver glosses · zh improver session · glossary.zh 实证节拍
 - go.mod Offline first · de Bewerter gloss · SUPPORT docs hub label
 - ci-local reading-order header · .env.example EVAL link
 - i18n badge 8 idiomas/Sprachen · API.zh Offline优先验证 · papers RO+EVAL
