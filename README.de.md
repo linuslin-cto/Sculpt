@@ -422,7 +422,7 @@ Modulwurzel: [go.mod](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum:
 | `core/ledger` | `R=4k` / `P=3k`-Identität · [API-Vertrag](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | Paralleles + sequenzielles PPC · [Architektur](#architektur) |
 | `core/selection` | Blinde Wahl + Reflexion · [API-Vertrag](docs/API_CONTRACT.md#blind-selection) |
-| `core/schedule` | Namespaces · Streams · Domänen · [Architektur](#architektur) |
+| `core/schedule` | Namensräume · Streams · Domänen ·  [Architektur](#architektur) |
 | `core/library` | Domainweiser Erfahrungs-Store · [API-Vertrag](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Punktzahlen und Δ · [EVAL](docs/EVAL.md) |
 | `demo` | Deterministischer Adapter / Proposer · [Nachweis](#nachweis) |

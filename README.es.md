@@ -422,7 +422,7 @@ Raíz del módulo: [go.mod](go.mod) · contratos: [API](docs/API_CONTRACT.md) ·
 | `core/ledger` | Identidad `R=4k` / `P=3k` · [contrato API](docs/API_CONTRACT.md#budget-identity) |
 | `core/recursion` | PPC paralelo + secuencial · [Arquitectura](#arquitectura) |
 | `core/selection` | Elección ciega + reflexión · [contrato API](docs/API_CONTRACT.md#blind-selection) |
-| `core/schedule` | Namespaces · streams · dominios · [Arquitectura](#arquitectura) |
+| `core/schedule` | Espacios de nombres · streams · dominios ·  [Arquitectura](#arquitectura) |
 | `core/library` | Almacén de experiencia por dominio · [contrato API](docs/API_CONTRACT.md#library) |
 | `core/judge` · `eval` · `report` | Puntuaciones y Δ · [EVAL](docs/EVAL.md) |
 | `demo` | Adapter / proposer determinista · [Prueba](#prueba) |
