@@ -32,7 +32,7 @@ func main() {
 	modesRaw := flag.String("modes", "parallel,sequential", "comma list: parallel | sequential")
 	modeAlias := flag.String("mode", "", "alias for --modes")
 	flag.Usage = func() {
-		fmt.Fprintf(os.Stderr, `Emit Δ report (default --bench demo = Offline first):
+		fmt.Fprintf(os.Stderr, `Emit Δ report (default --bench demo = Offline first · docs/FAQ.md):
   sculpt-report --bench demo --output runs/demo --k 1
   # tip: make self-evolution · make check; run judge first
 
