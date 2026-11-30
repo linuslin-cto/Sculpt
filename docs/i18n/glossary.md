@@ -15,7 +15,7 @@ Do **not** translate commands, paths, flags, or `SCULPT_*` names in localized do
 | improver | Agent that proposes / probes / composes harness edits | Not “improver person” |
 | proposer | Model or agent that drafts harness candidates | |
 | rollout | One execution attempt counted against the `R=4k` budget | |
-| substrate | Live execution backend | `oc` = OpenCode · `cx` = Codex |
+| substrate | Live execution backend | `oc` = OpenCode · `cx` = Codex · after Offline first (Layout) |
 | parallel / sequential | Recursion modes | Namespaces stay `agg` / `seq` |
 | experience library | Per-domain store of adopted harness evidence | Path remains `library/` |
 | adoption | Choosing a composed harness as `H*` | |
@@ -30,12 +30,12 @@ Do **not** translate commands, paths, flags, or `SCULPT_*` names in localized do
 | tool guidance | Tool-use instructions component | |
 | domain stream | Ordered tasks within a domain | |
 | resume | Continue a prior run root | |
-| preflight | Environment / dependency check | CLI `sculpt-check` |
+| preflight | Environment / dependency check | CLI `sculpt-check` · default `--bench demo` = Offline first |
 | transport attempts | Retry budget for substrate calls | `SCULPT_TRANSPORT_ATTEMPTS` |
 | dependencies | Third-party / dataset checkout root | `SCULPT_DEPENDENCIES` |
 | private advisory | GitHub Security Advisories form for vulnerability reports | Prefer over public issues; see [SECURITY.md](../../SECURITY.md) |
 | ci-local | Local CI matching draft Actions gates (fmt · vet · test · self-evolution) | `make ci-local` · `scripts/ci-local.*` · `make help` · hero badge → [scripts/README.md](../../scripts/README.md) |
-| Offline-first | Prove the +100 pt contract without API keys before live benches | `make self-evolution` · Why-teams / Status Ready / Proof beats |
+| Offline-first | Prove the +100 pt contract without API keys before live benches | `make self-evolution` · Layout demo/CLI · Why-teams / Status Ready / Proof beats |
 | Architecture Mermaid (×4) | Shared diagrams: E2E PPC · `--modes` · package map · c1–c8 | Status / Internationalization beat; keep Mermaid source in sync across locales |
 | paper notes / Harness² | In-repo method notes + Sculpt↔paper map · reading order | [docs/papers/README.md](../papers/README.md#sculpt--harness²) · [reading order](../papers/README.md#suggested-reading-order) · arXiv:2610.14224 · not redistributed upstream code |
 

@@ -15,7 +15,7 @@
 | improver | improver（改进器） | 不译成「改进者」以免歧义 |
 | proposer | proposer | |
 | rollout | rollout | |
-| substrate | substrate（执行基底） | `oc` = OpenCode，`cx` = Codex |
+| substrate | substrate（执行基底） | `oc` = OpenCode，`cx` = Codex · 离线优先之后（布局） |
 | parallel / sequential | 并行 / 串行 | 命名空间仍用 `agg` / `seq` |
 | experience library | 经验库 | 路径仍为 `library/` |
 | adoption | 采纳 | |
@@ -30,11 +30,11 @@
 | tool guidance | tool guidance（工具指引） | |
 | domain stream | 领域任务流 | |
 | resume | 断点续跑 / resume | |
-| preflight | 预检 | CLI `sculpt-check` |
+| preflight | 预检 | CLI `sculpt-check` · 默认 `--bench demo` = 离线优先 |
 | transport attempts | 传输重试 | `SCULPT_TRANSPORT_ATTEMPTS` |
 | dependencies | 依赖目录 | `SCULPT_DEPENDENCIES` |
 | private advisory | 私密安全报告（GitHub Advisories） | 优先于公开 Issue；见 [SECURITY.md](../../SECURITY.md) |
 | ci-local | 本地 CI（对齐草稿 Actions 门禁） | `make ci-local` · `scripts/ci-local.*` · `make help` · 徽章 → [scripts/README.md](../../scripts/README.md) |
-| Offline-first | 离线优先：零 API Key 先证明 +100 pt | `make self-evolution` · Why-teams / 状态 / 实证 节拍 |
+| Offline-first | 离线优先：零 API Key 先证明 +100 pt | `make self-evolution` · 布局 demo/CLI · Why-teams / 状态 / 实证 节拍 |
 | Architecture Mermaid (×4) | 共用图：E2E PPC · --modes · 包图 · c1–c8 | Status / Internationalization 节拍；各语言保持 Mermaid 源同步 |
 | paper notes / Harness² | 仓库内方法笔记 + Sculpt↔论文对照 · 阅读顺序 | [docs/papers/README.md](../papers/README.md#sculpt--harness²) · [阅读顺序](../papers/README.md#suggested-reading-order) · arXiv:2610.14224 · 不重新分发上游代码 |
