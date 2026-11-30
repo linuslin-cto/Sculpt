@@ -2,7 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package ledger tracks R=4k rollouts and P=3k improvement stages.
-// Offline first budgets are exercised by make self-evolution / TestSelfEvolution.
+// Offline first budgets are exercised by make self-evolution · make check / TestSelfEvolution.
 package ledger
 
 import (

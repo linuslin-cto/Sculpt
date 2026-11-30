@@ -2,6 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package tree implements the c1..c8 component tree: read, validate, write, diff.
+// Offline first demos mutate tree nodes under make self-evolution · make check.
 // Editable harness surface (c1–c8); Offline first demos mutate tree under runs/.
 package tree
 

@@ -12,7 +12,7 @@ import (
 	"github.com/linuslin-cto/Sculpt/demo"
 )
 
-// Offline first gate (make self-evolution).
+// Offline first gate (make self-evolution · make check).
 // TestSelfEvolutionProposeProbeCompose mirrors the upstream offline
 // evaluation contract: a buggy base harness is refined without ground-truth
 // feedback into a correct deliverable, then experience is stored for the

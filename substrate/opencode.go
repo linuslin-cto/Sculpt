@@ -2,6 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package substrate provides agent framework adapters (OpenCode, Codex).
+// Offline first demos do not require these adapters (make self-evolution · make check).
 // Live substrates need provider keys; Offline first demos use the local demo adapter instead.
 package substrate
 

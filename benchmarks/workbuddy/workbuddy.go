@@ -2,7 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package workbuddy is a stub for the WorkBuddy BenchmarkAdapter port.
-// Offline first proof stays on demo; WB peaks are live-only qualitative targets.
+// Offline first proof stays on demo (`make self-evolution` · `make check`); WB peaks are live-only qualitative targets.
 package workbuddy
 
 import (

@@ -2,7 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package lab is a stub for the LAB BenchmarkAdapter port.
-// Offline first CI does not require LAB data; use make self-evolution for the demo path.
+// Offline first CI does not require LAB data; use make self-evolution · make check for the demo path.
 package lab
 
 import (
