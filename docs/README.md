@@ -5,7 +5,7 @@ Language switchers on the root READMEs link here as **Docs**.
 
 ## 60-second start
 
-Clone → Offline proof (`make self-evolution` · `make check`) → then [SETUP](SETUP.md) / [FAQ](FAQ.md) · method: [reading order](papers/README.md#suggested-reading-order).
+Clone → Offline proof (`make self-evolution` · `make check` · `make help`) → then [SETUP](SETUP.md) / [FAQ](FAQ.md) · method: [reading order](papers/README.md#suggested-reading-order).
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git && cd Sculpt
