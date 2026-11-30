@@ -462,7 +462,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 方法：[arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · 笔记：[docs/papers](docs/papers/README.md) · 阅读顺序：[建议阅读顺序](docs/papers/README.md#suggested-reading-order) · 文档入口：[docs/README.md](docs/README.md) · 规划：[ROADMAP](docs/ROADMAP.md)。
 
-- 离线优先：[SUPPORT · 离线优先](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make ci-local` · [阅读顺序](docs/papers/README.md#suggested-reading-order)
+- 离线优先：[SUPPORT · 离线优先](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make ci-local` · [FAQ](docs/FAQ.zh-CN.md) · [阅读顺序](docs/papers/README.md#suggested-reading-order)
 - 方法研究：[Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - 发布：[v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [全部 releases](https://github.com/linuslin-cto/Sculpt/releases)
 - Go 文档：[pkg.go.dev/github.com/linuslin-cto/Sculpt](https://pkg.go.dev/github.com/linuslin-cto/Sculpt)
