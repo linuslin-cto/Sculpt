@@ -121,7 +121,7 @@ Expected offline Δ: **base 0% → refined 100% (+100 pt)**. See [EVAL.md](EVAL.
 
 ## Related
 
-- [FAQ.md](FAQ.md) — first-hour questions · locale stubs [de](FAQ.de.md) · [fr](FAQ.fr.md) · [es](FAQ.es.md) · [ja](FAQ.ja.md) · [ko](FAQ.ko.md) · [pt-BR](FAQ.pt-BR.md) · [zh-CN](FAQ.zh-CN.md) (anchors: dry-run / R=4k / parallel)
+- [FAQ.md](FAQ.md) — first-hour questions · locale stubs [de](FAQ.de.md) · [fr](FAQ.fr.md) · [es](FAQ.es.md) · [ja](FAQ.ja.md) · [ko](FAQ.ko.md) · [pt-BR](FAQ.pt-BR.md) · [zh-CN](FAQ.zh-CN.md) (anchors: dry-run / R=4k / parallel / paper-notes / cite)
 - [ROADMAP.md](ROADMAP.md) — near-term priorities
 - [RELEASING.md](RELEASING.md) — cut a tagged release
 - [API_CONTRACT.md](API_CONTRACT.md) — runtime invariants

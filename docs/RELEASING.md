@@ -1,6 +1,6 @@
 # Releasing
 
-SemVer tag after `make ci-local` (includes Offline-first `make self-evolution` · `make check` · `make help`) · update [CHANGELOG](../CHANGELOG.md) + [CITATION.cff](../CITATION.cff) · [ROADMAP](ROADMAP.md) · [FAQ](FAQ.md) (×8 locales · anchors) · [`--dry-run`/`--seed`](FAQ.md#what-is---dry-run-----seed) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order).
+SemVer tag after `make ci-local` (includes Offline-first `make self-evolution` · `make check` · `make help`) · update [CHANGELOG](../CHANGELOG.md) + [CITATION.cff](../CITATION.cff) · [ROADMAP](ROADMAP.md) · [FAQ](FAQ.md) (×8 locales · anchors: dry-run/R=4k/parallel/paper-notes/cite) · [`--dry-run`/`--seed`](FAQ.md#what-is---dry-run-----seed) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order).
 
 How to cut a Sculpt release after `v0.1.0`.
 
