@@ -146,7 +146,7 @@ flowchart LR
   Hstar --> OUT["Livrable + summary.json"]
 ```
 
-Les budgets suivent `--k` : **R=4k** rollouts · **P=3k** sessions de l'improver ([contrat API](docs/API_CONTRACT.md)) · vérifier hors ligne avec `make self-evolution` · [Preuve](#preuve).
+Les budgets suivent `--k` : **R=4k** rollouts · **P=3k** sessions de l'improver ([contrat API](docs/API_CONTRACT.md)) · vérifier hors ligne avec `make self-evolution` · `make check` · [Preuve](#preuve).
 
 ### Le parallèle explore · le séquentiel approfondit
 

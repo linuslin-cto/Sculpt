@@ -145,7 +145,7 @@ flowchart LR
   Hstar --> OUT["成果物 + summary.json"]
 ```
 
-予算は `--k` に比例：**R=4k** rollouts · **P=3k** improver セッション（[API 契約](docs/API_CONTRACT.md)）· オフライン検証：`make self-evolution` · [実証](#実証)。
+予算は `--k` に比例：**R=4k** rollouts · **P=3k** improver セッション（[API 契約](docs/API_CONTRACT.md)）· オフライン検証：`make self-evolution` · `make check` · [実証](#実証)。
 
 ### 並列は広く · 直列は深く
 

@@ -143,7 +143,7 @@ flowchart LR
   Hstar --> OUT["交付物 + summary.json"]
 ```
 
-预算随 `--k` 缩放：**R=4k** 次 rollout · **P=3k** 次改进器会话（[API 约定](docs/API_CONTRACT.zh-CN.md)）· 离线优先：`make self-evolution` · [实证](#实证)。
+预算随 `--k` 缩放：**R=4k** 次 rollout · **P=3k** 次改进器会话（[API 约定](docs/API_CONTRACT.zh-CN.md)）· 离线优先：`make self-evolution` · `make check` · [实证](#实证)。
 
 ### 并行更宽 · 串行更深
 

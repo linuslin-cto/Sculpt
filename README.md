@@ -143,7 +143,7 @@ flowchart LR
   Hstar --> OUT["Deliverable + summary.json"]
 ```
 
-Budgets scale with `--k`: **R=4k** rollouts · **P=3k** improver sessions ([API contract](docs/API_CONTRACT.md)) · verify offline with `make self-evolution` · [Proof](#proof).
+Budgets scale with `--k`: **R=4k** rollouts · **P=3k** improver sessions ([API contract](docs/API_CONTRACT.md)) · verify offline with `make self-evolution` · `make check` · [Proof](#proof).
 
 ### Parallel explores · sequential deepens
 

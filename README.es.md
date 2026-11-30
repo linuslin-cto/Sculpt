@@ -146,7 +146,7 @@ flowchart LR
   Hstar --> OUT["Entregable + summary.json"]
 ```
 
-Los presupuestos escalan con `--k`: **R=4k** rollouts · **P=3k** sesiones del improver ([contrato API](docs/API_CONTRACT.md)) · verifica offline con `make self-evolution` · [Prueba](#prueba).
+Los presupuestos escalan con `--k`: **R=4k** rollouts · **P=3k** sesiones del improver ([contrato API](docs/API_CONTRACT.md)) · verifica offline con `make self-evolution` · `make check` · [Prueba](#prueba).
 
 ### Paralelo explora · secuencial profundiza
 

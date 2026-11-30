@@ -11,14 +11,10 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
-- Package-map captions Offline make check (×8) · MAINTAINERS/API Adoption
-- ROADMAP/SUPPORT headers Offline make check · scripts exit notes sculpt-check
-- Layout cmd/sculpt* Offline make check (×8) · demo scored/round test notes
-- FAQ summarize/live/cite Offline make check (EN/zh)
-- Layout substrate Offline make check (×8); condensed Unreleased docs bullets
-- Locale Layout Offline intros/demo · EN Layout · ci-local OK · feature Offline checkbox
-- CONTRIBUTING/RELEASING/issue · Internationalization · Disclaimer · Citation/License Offline make check
-- FAQ/SUPPORT Offline blocks · CLI tips · SETUP/glossary · zero-key/Proof/Status (×8)
+- E2E budget Offline make check (×8); condensed Unreleased docs bullets
+- Package-map / Layout CLI·substrate / ROADMAP·SUPPORT Offline make check mesh
+- FAQ summarize/live/cite · CONTRIBUTING/RELEASING · Internationalization · Disclaimer · Citation/License
+- Locale Layout intros · zero-key/Proof/Status Offline make check (×8)
 - core/benchmarks Offline make check godocs · ci-local sculpt-check gate
 - Prior Offline first / make check / Layout / locale discoverability pass (condensed; see git history since v0.1.0)
 
