@@ -17,13 +17,13 @@ make demo
 # also: make help · make ci-local
 ```
 
-线上基准（`--substrate oc|cx`、付费模型）需要在 `.env` 配置提供商密钥——从 [`.env.example`](../.env.example) 复制，且须在 离线实证之后 · [阅读顺序](papers/README.md#suggested-reading-order)。
+线上基准（`--substrate oc|cx`、付费模型）需要在 `.env` 配置提供商密钥——从 [`.env.example`](../.env.example) 复制，且须在离线实证之后（`make self-evolution` · `make check`）· [阅读顺序](papers/README.md#suggested-reading-order)。
 
 安装 CLI：`go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0`（以及同方式的 `sculpt`、`sculpt-judge`、`sculpt-report`、`sculpt-check`；也可用 `@latest`）。默认 `--bench demo`（离线优先）。
 
 ## `scripts/summarize.py` 在哪里？
 
-**不在**仓库根目录。离线 demo 会在每次 run 的 harness 树下生成它（例如 `runs/demo/.../harness/scripts/summarize.py`）。基线 harness 使用正数-only 求和；PPC 会改写脚本以计入贷方——这就是 +100 pt 约定。
+**不在**仓库根目录。离线 demo 会在每次 run 的 harness 树下生成它（例如 `runs/demo/.../harness/scripts/summarize.py`）。基线 harness 使用正数-only 求和；PPC 会改写脚本以计入贷方——这就是 +100 pt 约定——用 `make self-evolution` · `make check` 验证。
 
 ## `R=4k` / `P=3k` 是什么意思？
 
@@ -58,7 +58,7 @@ make ci-local
 
 ## 如何引用 Sculpt / Harness²？
 
-用 GitHub **Cite this repository**（[CITATION.cff](../CITATION.cff) · [论文笔记](papers/README.md) · [对照](papers/README.md#sculpt--harness²) · [阅读顺序](papers/README.md#suggested-reading-order)），方法论文 BibTeX 见 README 引用区（[arXiv:2610.14224](https://arxiv.org/abs/2610.14224)）。
+用 GitHub **Cite this repository**（[CITATION.cff](../CITATION.cff) · 离线优先：`make self-evolution` · `make check` · [论文笔记](papers/README.md) · [对照](papers/README.md#sculpt--harness²) · [阅读顺序](papers/README.md#suggested-reading-order)），方法论文 BibTeX 见 README 引用区（[arXiv:2610.14224](https://arxiv.org/abs/2610.14224)）。
 
 ## 去哪里求助？
 

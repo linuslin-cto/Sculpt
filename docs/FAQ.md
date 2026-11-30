@@ -17,13 +17,13 @@ make demo
 # also: make help · make ci-local
 ```
 
-Live benches (`--substrate oc|cx`, paid models) need provider keys in `.env` — start from [`.env.example`](../.env.example) only after Offline proof · [reading order](papers/README.md#suggested-reading-order).
+Live benches (`--substrate oc|cx`, paid models) need provider keys in `.env` — start from [`.env.example`](../.env.example) only after Offline proof (`make self-evolution` · `make check`) · [reading order](papers/README.md#suggested-reading-order).
 
 Install CLIs with `go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@v0.1.0` (and `sculpt`, `sculpt-judge`, `sculpt-report`, `sculpt-check` the same way — or use `@latest`). Defaults use `--bench demo` (Offline first).
 
 ## Where is `scripts/summarize.py`?
 
-It is **not** at the repo root. The offline demo materializes it under each run’s harness tree (e.g. `runs/demo/.../harness/scripts/summarize.py`). The base harness uses a positive-only sum; PPC rewrites it so credits are included — that is the +100 pt contract.
+It is **not** at the repo root. The offline demo materializes it under each run’s harness tree (e.g. `runs/demo/.../harness/scripts/summarize.py`). The base harness uses a positive-only sum; PPC rewrites it so credits are included — that is the +100 pt contract — prove with `make self-evolution` · `make check`.
 
 ## What does `R=4k` / `P=3k` mean?
 
@@ -58,7 +58,7 @@ In-repo index: [docs/papers/README.md](papers/README.md) — start with [Suggest
 
 ## How do I cite Sculpt / Harness²?
 
-Use GitHub **Cite this repository** ([CITATION.cff](../CITATION.cff) · [paper notes](papers/README.md) · [map](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order)) and the BibTeX block in the README Citation section for the method paper ([arXiv:2610.14224](https://arxiv.org/abs/2610.14224)).
+Use GitHub **Cite this repository** ([CITATION.cff](../CITATION.cff) · Offline first: `make self-evolution` · `make check` · [paper notes](papers/README.md) · [map](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order)) and the BibTeX block in the README Citation section for the method paper ([arXiv:2610.14224](https://arxiv.org/abs/2610.14224)).
 
 ## Where should I ask for help?
 
