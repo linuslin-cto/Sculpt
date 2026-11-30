@@ -19,9 +19,9 @@ import (
 )
 
 func main() {
-	bench := flag.String("bench", "demo", "jb | lab | wb | demo (default demo = Offline first)")
+	bench := flag.String("bench", "demo", "jb | lab | wb | demo (default demo = Offline first · make check)")
 	substrate := flag.String("substrate", "oc", "oc | cx")
-	output := flag.String("output", "runs", "workspace / runs root (Offline first demo writes under runs/)")
+	output := flag.String("output", "runs", "workspace / runs root (Offline first · make check demo writes under runs/)")
 	k := flag.Int("k", 1, "scale: R=4k rollouts, P=3k improver sessions per task")
 	seedFlag := flag.Int("seed", 0, "stream-order seed; omit for sorted task order")
 	modesRaw := flag.String("modes", "parallel,sequential", "comma list: parallel | sequential (agg | seq)")
@@ -82,7 +82,7 @@ func main() {
 
   Offline Propose–Probe–Compose demo:
     sculpt-demo --output runs/demo --k 2
-    # or: make demo · make self-evolution
+    # or: make demo · make self-evolution · make check
 
   Readiness (Offline first · make check):
     sculpt-check --bench demo --output runs/check-demo

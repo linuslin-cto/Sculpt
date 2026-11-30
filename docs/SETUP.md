@@ -79,8 +79,8 @@ Offline first: `make self-evolution` · `make check` before live `--substrate` �
 
 | Flag | Name | Notes |
 |------|------|--------|
-| `--substrate oc` | OpenCode | Default |
-| `--substrate cx` | Codex | Use when Codex is installed and configured |
+| `--substrate oc` | OpenCode | Default · after Offline: `make check` |
+| `--substrate cx` | Codex | After Offline `make check`; use when Codex is installed and configured |
 
 Preflight with binaries:
 

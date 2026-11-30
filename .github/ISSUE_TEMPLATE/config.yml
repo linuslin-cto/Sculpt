@@ -2,10 +2,10 @@ blank_issues_enabled: true
 contact_links:
   - name: Ask a question
     url: https://github.com/linuslin-cto/Sculpt/discussions
-    about: Use GitHub Discussions for Q&A and show-and-tell
+    about: Use GitHub Discussions for Q&A and show-and-tell · Offline first: make self-evolution · make check
   - name: Setup & docs
     url: https://github.com/linuslin-cto/Sculpt/blob/main/SUPPORT.md
-    about: Where to get help before opening an issue
+    about: Where to get help before opening an issue · Offline: make self-evolution · make check
   - name: Offline first (+100 pt)
     url: https://github.com/linuslin-cto/Sculpt/blob/main/SUPPORT.md#offline-first
     about: Zero-key path — make self-evolution · make check before live substrates

@@ -17,7 +17,7 @@ import (
 )
 
 func main() {
-	bench := flag.String("bench", "demo", "jb | lab | wb | demo (default demo = Offline first)")
+	bench := flag.String("bench", "demo", "jb | lab | wb | demo (default demo = Offline first · make check)")
 	substrate := flag.String("substrate", "oc", "oc | cx")
 	output := flag.String("output", "runs/check", "workspace for demo / jb store root")
 	live := flag.Bool("live", false, "also check OpenCode/Codex binaries")

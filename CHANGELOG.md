@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- CLI flag Offline make check tips; SETUP substrate rows; issue config Offline about
 - FAQ Actions Offline gate + bug_report repro; feature Alternatives Offline tip
 - .gitignore / ROADMAP CI Offline make check siblings
 - Layout CITATION · PR/MAINTAINERS · CONTRIBUTING/SECURITY · .env/RELEASING Offline mesh

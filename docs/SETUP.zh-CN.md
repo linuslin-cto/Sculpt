@@ -77,8 +77,8 @@ Shell 中已导出的变量优先于文件。Provider 密钥仅用于**线上**�
 
 | 参数 | 名称 | 说明 |
 |------|------|------|
-| `--substrate oc` | OpenCode | 默认 |
-| `--substrate cx` | Codex | 已安装并配置 Codex 时使用 |
+| `--substrate oc` | OpenCode | 默认 · 离线之后：`make check` |
+| `--substrate cx` | Codex | 离线 `make check` 之后；已安装并配置 Codex 时使用 |
 
 带二进制的预检：
 
