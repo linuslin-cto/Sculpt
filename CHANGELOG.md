@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- EVAL Related/gates · Community Support routes Offline first (×8)
 - Layout scripts row · SECURITY: ci-local sculpt-check (verified locally)
 - Why-teams Offline first make check (×8)
 - RELEASING/SUPPORT/MAINTAINERS/papers: ci-local sculpt-check note

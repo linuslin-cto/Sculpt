@@ -25,7 +25,7 @@ Sculpt 对齐上游实验管线：
 
 `make self-evolution`（或 `go test ./demo -run TestSelfEvolution`）覆盖采纳与 library；
 `TestSelfEvolutionScored` 覆盖 judge → bases → report 计分。
-完整本地门禁：`make ci-local`（见 `make help`）。
+完整本地门禁：`make ci-local`（fmt · vet · test · self-evolution · sculpt-check；见 `make help`）。
 
 基线 harness 的正数-only `scripts/summarize.py` 位于 run 的 harness 树下（不在仓库根目录）。见 [FAQ.zh-CN.md](FAQ.zh-CN.md) ·
 [SUPPORT · 离线优先](../SUPPORT.md#offline-first)。
@@ -48,5 +48,5 @@ Sculpt 对齐上游实验管线：
 - [SETUP.zh-CN.md](SETUP.zh-CN.md) — 安装与环境变量
 - [API_CONTRACT.zh-CN.md](API_CONTRACT.zh-CN.md) — 预算 / resume 不变量
 - [papers/README.md](papers/README.md#sculpt--harness²) — 方法笔记 · 对照 · [阅读顺序](papers/README.md#suggested-reading-order)
-- [SUPPORT · 离线优先](../SUPPORT.md#offline-first) — 零 Key +100 pt 路径
+- [SUPPORT · 离线优先](../SUPPORT.md#offline-first) — 零 Key +100 pt 路径 · `make check` · `make ci-local`
 - 架构 Mermaid：[README](../README.zh-CN.md#架构)

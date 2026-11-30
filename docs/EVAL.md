@@ -28,7 +28,7 @@ The deterministic ledger demo is exact-match graded (`n_passed` / `n_criteria`):
 
 `make self-evolution` (or `go test ./demo -run TestSelfEvolution`) covers
 adoption/library; `TestSelfEvolutionScored` covers judge → bases → report scoring.
-Full local gates: `make ci-local` (see `make help`).
+Full local gates: `make ci-local` (fmt · vet · test · self-evolution · sculpt-check; see `make help`).
 
 The base harness’s positive-only `scripts/summarize.py` lives under the run
 harness tree (not the repo root). See [FAQ.md](FAQ.md) ·
@@ -53,5 +53,5 @@ bench name matches.
 - [SETUP.md](SETUP.md) — install and env
 - [API_CONTRACT.md](API_CONTRACT.md) — budget / resume invariants
 - [papers/README.md](papers/README.md) — method notes · [Sculpt ↔ Harness² map](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order)
-- [SUPPORT · Offline first](../SUPPORT.md#offline-first) — zero-key +100 pt path
+- [SUPPORT · Offline first](../SUPPORT.md#offline-first) — zero-key +100 pt · `make check` · `make ci-local`
 - Architecture Mermaid: [README](../README.md#architecture)
