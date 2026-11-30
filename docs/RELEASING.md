@@ -21,7 +21,7 @@ How to cut a Sculpt release after `v0.1.0`.
    ```
 
 7. **GitHub Release** — `gh release create vX.Y.Z --generate-notes` (or paste Changelog highlights).
-8. **Install smoke** — `go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@vX.Y.Z` (default `--bench demo` = Offline first).
+8. **Install smoke** — `go install github.com/linuslin-cto/Sculpt/cmd/sculpt-demo@vX.Y.Z` (default `--bench demo` = Offline first) · then `make self-evolution` · `make check` on a clean clone.
 
 ## Notes
 

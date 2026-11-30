@@ -14,12 +14,13 @@ cd Sculpt
 make help
 make test
 make self-evolution
+make check
 # or: go test ./... && go test ./demo -run TestSelfEvolution -count=1
-# also: make check · make ci-local
+# also: make ci-local
 ```
 
 Go module path: `github.com/linuslin-cto/Sculpt`. CLIs default to `--bench demo` (Offline first). Offline-first demo and most unit
-tests need Go + Python 3 on `PATH` — start [Offline first](SUPPORT.md#offline-first)
+tests need Go + Python 3 on `PATH` — start [Offline first](SUPPORT.md#offline-first) (`make self-evolution` · `make check`)
 before live substrates. Do not commit `.env`, API keys, or run artifacts under
 `runs/`.
 
