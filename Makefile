@@ -16,13 +16,13 @@ help:
 test:  # Offline first sibling of make check
 	go test ./...
 
-self-evolution:  # Offline +100 pt (no API keys); sibling: make check
+self-evolution:  # Offline +100 pt (no API keys); sibling: make check · docs/FAQ.md
 	go test ./demo -run TestSelfEvolution -count=1
 
 demo:  # Offline first local adapter
 	go run ./cmd/sculpt-demo --output runs/demo --k 1 --seed 7
 
-check:  # Offline first readiness (no API keys)
+check:  # Offline first readiness (no API keys; docs/FAQ.md)
 	go run ./cmd/sculpt-check --bench demo --output runs/check-demo
 
 fmt:
