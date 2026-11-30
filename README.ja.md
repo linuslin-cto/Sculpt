@@ -312,7 +312,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 - `PATH` 上の Python **3.x**（demo は **各 run の harness 内**に `scripts/summarize.py` を生成。リポジトリ直下ではない · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)）
 - 任意のライブ経路：OpenCode または Codex、データセット、`SCULPT_*` / プロバイダキー · [SETUP](docs/SETUP.md)
 
-詳細は [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first)。[`.env.example`](.env.example) を `.env` にコピー — 秘密情報はコミットしないでください。
+詳細は [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [読書順](docs/papers/README.md#suggested-reading-order)。[`.env.example`](.env.example) を `.env` にコピー — 秘密情報はコミットしないでください。
 
 ## クイックスタート
 

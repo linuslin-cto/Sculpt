@@ -1,4 +1,4 @@
-﻿# Scripts
+# Scripts
 
 Prefer `make ci-local` before a PR · [CONTRIBUTING](../CONTRIBUTING.md) · Offline: `make self-evolution` · [papers](../docs/papers/README.md#sculpt--harness²) · [reading order](../docs/papers/README.md#suggested-reading-order).
 
@@ -9,7 +9,7 @@ Helper scripts that are **not** part of the demo harness tree
 
 Run the same gates offline that the draft Actions workflow intends.
 
-Same gates as the draft GitHub Actions workflow (fmt check · vet · test · self-evolution).
+Same gates as the draft GitHub Actions workflow (fmt check · vet · test · self-evolution). After green: [reading order](../docs/papers/README.md#suggested-reading-order) for method context.
 
 | Entry | When to use |
 |-------|-------------|

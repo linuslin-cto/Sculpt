@@ -313,7 +313,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 - Python **3.x** sur `PATH` (le demo matérialise `scripts/summarize.py` **dans le harness de chaque run**, pas à la racine du dépôt · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy))
 - Chemin live optionnel : OpenCode ou Codex, datasets, `SCULPT_*` / clés fournisseur · [SETUP](docs/SETUP.md)
 
-Voir [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first). Copiez [`.env.example`](.env.example) → `.env` — ne committez jamais de secrets.
+Voir [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [ordre de lecture](docs/papers/README.md#suggested-reading-order). Copiez [`.env.example`](.env.example) → `.env` — ne committez jamais de secrets.
 
 ## Démarrage rapide
 

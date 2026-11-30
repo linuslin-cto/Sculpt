@@ -1,4 +1,4 @@
-﻿# Maintainers
+# Maintainers
 
 Primary contact for reviews and releases. Issues vs security: [SUPPORT.md](SUPPORT.md) · [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
@@ -8,7 +8,7 @@ Primary contact for reviews and releases. Issues vs security: [SUPPORT.md](SUPPO
 
 ## Contact
 
-- Bugs / features: [GitHub Issues](https://github.com/linuslin-cto/Sculpt/issues) (see [SUPPORT.md](SUPPORT.md))
+- Bugs / features: [GitHub Issues](https://github.com/linuslin-cto/Sculpt/issues) (see [SUPPORT.md](SUPPORT.md) · Offline: `make self-evolution`)
 - Security: [SECURITY.md](SECURITY.md) · [private advisories](https://github.com/linuslin-cto/Sculpt/security/advisories/new)
 - Conduct: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
 
