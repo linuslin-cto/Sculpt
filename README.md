@@ -313,7 +313,7 @@ See [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution
 Zero-key path: [Proof](#proof) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · live: [SETUP](docs/SETUP.md).
 
 ```bash
-# Deterministic Propose–Probe–Compose (no credentials)
+# Deterministic Propose–Probe–Compose (Offline first; defaults --bench demo)
 go run ./cmd/sculpt-demo --output runs/demo --k 2
 go run ./cmd/sculpt-demo --output runs/demo-s7 --k 1 --seed 7
 # or: make demo   # --k 1 --seed 7

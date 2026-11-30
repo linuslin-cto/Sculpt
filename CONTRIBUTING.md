@@ -18,7 +18,7 @@ make self-evolution
 # also: make ci-local
 ```
 
-Go module path: `github.com/linuslin-cto/Sculpt`. Offline-first demo and most unit
+Go module path: `github.com/linuslin-cto/Sculpt`. CLIs default to `--bench demo` (Offline first). Offline-first demo and most unit
 tests need Go + Python 3 on `PATH` — start [Offline first](SUPPORT.md#offline-first)
 before live substrates. Do not commit `.env`, API keys, or run artifacts under
 `runs/`.

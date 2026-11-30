@@ -53,4 +53,4 @@ Ship / support / security surfaces. Local gate: `make ci-local` · [scripts](../
 | [../SECURITY.md](../SECURITY.md) | Private vulnerability reports ([advisory form](https://github.com/linuslin-cto/Sculpt/security/advisories/new)) |
 | [../CONTRIBUTING.md](../CONTRIBUTING.md) · [../MAINTAINERS.md](../MAINTAINERS.md) · [CODEOWNERS](../.github/CODEOWNERS) | Contribute / maintain |
 
-Offline first: `make self-evolution`. Local CI: `make ci-local` · [`scripts/ci-local.sh`](../scripts/ci-local.sh) / [`.ps1`](../scripts/ci-local.ps1) · `make help`.
+Offline first: `make self-evolution` · CLIs default `--bench demo`. Local CI: `make ci-local` · [`scripts/ci-local.sh`](../scripts/ci-local.sh) / [`.ps1`](../scripts/ci-local.ps1) · `make help`.
