@@ -435,7 +435,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | [`.editorconfig`](.editorconfig) | UTF-8 · LF · Go tabs · Markdown/YAML spaces |
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
-| [`scripts/`](scripts/README.md) | ローカル CI (`make ci-local` · `ci-local.sh` / `.ps1`) |
+| [`scripts/`](scripts/README.md) | ローカル CI (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) |
 | コミュニティ関連 | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub「Cite this repository」 |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR テンプレート · CODEOWNERS · Dependabot |

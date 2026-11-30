@@ -1,6 +1,6 @@
 # Security Policy
 
-Private advisories only — never public issues. Support routes: [SUPPORT.md](SUPPORT.md) · Offline first: `make self-evolution` · `make check` · CLI defaults `--bench demo` · docs: [docs/README.md](docs/README.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Private advisories only — never public issues. Support routes: [SUPPORT.md](SUPPORT.md) · Offline first: `make self-evolution` · `make check` · `make ci-local` (sculpt-check) · CLI defaults `--bench demo` · docs: [docs/README.md](docs/README.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ## Supported versions
 

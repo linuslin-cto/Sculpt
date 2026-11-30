@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Layout scripts row · SECURITY: ci-local sculpt-check (verified locally)
 - Why-teams Offline first make check (×8)
 - RELEASING/SUPPORT/MAINTAINERS/papers: ci-local sculpt-check note
 - FAQ/CONTRIBUTING/issue Local CI contact: sculpt-check gate
