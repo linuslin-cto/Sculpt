@@ -11,12 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
-- More core Offline FAQ tips (context/eval/prompts/report/runmark); workbuddy + lab OpenCodeBaseBodyStub FAQ tips
-- Core package Offline FAQ tips (library/selection/schedule/spec/judge); ROADMAP FAQ dry-run; go.mod FAQ
-- Deepen FAQ.ja/ko/pt-BR dry-run; fr polish; tree/recursion package FAQ tips
-- Deepen FAQ.de/fr/es `--dry-run`/`--seed`; editorconfig/gitattributes/papers/ledger FAQ tips
-- FAQ stubs ×8 + Status/i18n Multilingual+FAQ; `--dry-run`/`--seed` FAQ + cross-links (README/CLI/EVAL/SETUP/papers/scripts/templates/glossary)
-- FAQ fr/es accent polish; demo package FAQ tip; prior Offline/locale mesh (condensed; see git history)
+- FAQ stubs ×8 + `--dry-run`/`--seed` deepen/cross-links; core/jobbench/lab Offline FAQ tips; i18n keep-beats; ROADMAP/go.mod (condensed; see git history)
 - CLI Offline flag help · SETUP substrate rows · FAQ Actions Offline prose · issue templates · Makefile Offline target comments
 - Layout CITATION · PR/MAINTAINERS · CONTRIBUTING/SECURITY · .env/RELEASING · locale make check mesh (×8)
 - Prior Offline first / make check / locale discoverability pass (condensed; see git history since v0.1.0)
