@@ -244,7 +244,7 @@ uub docs : [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · 
 
 ## Preuve
 
-Reproduire offline : `make self-evolution` · `make check` · [FAQ dry-run/seed](docs/FAQ.fr.md#what-is---dry-run-----seed) · [EVAL](docs/EVAL.md) · [Offline d'abord](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · tableaux : [Bancs](#bancs).
+Reproduire offline : `make self-evolution` · `make check` · `make help` · [FAQ dry-run/seed](docs/FAQ.fr.md#what-is---dry-run-----seed) · [EVAL](docs/EVAL.md) · [Offline d'abord](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · tableaux : [Bancs](#bancs).
 
 Même forme d'évaluation que le demo / guide d'expériences de la recherche · [Preuve](#preuve) · [EVAL](docs/EVAL.md) :
 

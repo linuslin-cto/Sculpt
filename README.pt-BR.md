@@ -244,7 +244,7 @@ Hub de docs: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.pt-BR.md) · [FA
 
 ## Prova
 
-Reproduzir offline: `make self-evolution` · `make check` · [FAQ dry-run/seed](docs/FAQ.pt-BR.md#what-is---dry-run-----seed) · [EVAL](docs/EVAL.md) · [Offline primeiro](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · tabelas: [Bancos](#bancos).
+Reproduzir offline: `make self-evolution` · `make check` · `make help` · [FAQ dry-run/seed](docs/FAQ.pt-BR.md#what-is---dry-run-----seed) · [EVAL](docs/EVAL.md) · [Offline primeiro](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · tabelas: [Bancos](#bancos).
 
 Mesma forma de avaliação do demo / guia de experimentos da pesquisa · [Prova](#prova) · [EVAL](docs/EVAL.md):
 

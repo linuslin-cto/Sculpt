@@ -244,7 +244,7 @@ Implementado en `core/tree` — ver [Estructura](#estructura) · Offline primero
 
 ## Prueba
 
-Reproducir offline: `make self-evolution` · `make check` · [FAQ dry-run/seed](docs/FAQ.es.md#what-is---dry-run-----seed) · [EVAL](docs/EVAL.md) · [Offline primero](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · tablas: [Bancos](#bancos).
+Reproducir offline: `make self-evolution` · `make check` · `make help` · [FAQ dry-run/seed](docs/FAQ.es.md#what-is---dry-run-----seed) · [EVAL](docs/EVAL.md) · [Offline primero](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · tablas: [Bancos](#bancos).
 
 Misma forma de evaluación que el demo / guía de experimentos de la investigación · [Prueba](#prueba) · [EVAL](docs/EVAL.md):
 

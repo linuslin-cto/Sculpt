@@ -243,7 +243,7 @@ flowchart LR
 
 ## 実証
 
-オフライン再現: `make self-evolution` · `make check` · [FAQ dry-run/seed](docs/FAQ.ja.md#what-is---dry-run-----seed) · [EVAL](docs/EVAL.md) · [オフライン優先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · 表: [ベンチマーク](#ベンチマーク)。
+オフライン再現: `make self-evolution` · `make check` · `make help` · [FAQ dry-run/seed](docs/FAQ.ja.md#what-is---dry-run-----seed) · [EVAL](docs/EVAL.md) · [オフライン優先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · 表: [ベンチマーク](#ベンチマーク)。
 
 研究デモ / 実験ガイドと同じ評価形 · [実証](#実証) · [EVAL](docs/EVAL.md)：
 

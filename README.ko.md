@@ -243,7 +243,7 @@ flowchart LR
 
 ## 실증
 
-오프라인 재현: `make self-evolution` · `make check` · [FAQ dry-run/seed](docs/FAQ.ko.md#what-is---dry-run-----seed) · [EVAL](docs/EVAL.md) · [오프라인 우선](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · 표: [벤치마크](#벤치마크).
+오프라인 재현: `make self-evolution` · `make check` · `make help` · [FAQ dry-run/seed](docs/FAQ.ko.md#what-is---dry-run-----seed) · [EVAL](docs/EVAL.md) · [오프라인 우선](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · 표: [벤치마크](#벤치마크).
 
 연구 데모 / 실험 가이드와 같은 평가 형태 · [실증](#실증) · [EVAL](docs/EVAL.md):
 

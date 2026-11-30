@@ -241,7 +241,7 @@ Docs hub: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [FAQ.de](doc
 
 ## Proof
 
-Reproduce offline: `make self-evolution` · `make check` · [FAQ dry-run/seed](docs/FAQ.md#what-is---dry-run-----seed) · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · tables: [Benchmarks](#benchmarks).
+Reproduce offline: `make self-evolution` · `make check` · `make help` · [FAQ dry-run/seed](docs/FAQ.md#what-is---dry-run-----seed) · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · tables: [Benchmarks](#benchmarks).
 
 Same evaluation shape as the research demo · [Proof](#proof) · [EVAL](docs/EVAL.md):
 
