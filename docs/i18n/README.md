@@ -1,6 +1,6 @@
 # Internationalization (i18n)
 
-Eight locales share one English source of truth. Offline first: `make self-evolution` · `make check` · `make help` · FAQ ×8 anchors (dry-run / R=4k / parallel) · [docs hub](../README.md) · [glossary](glossary.md) · [papers](../papers/README.md#sculpt--harness²) · [reading order](../papers/README.md#suggested-reading-order).
+Eight locales share one English source of truth. Offline first: `make self-evolution` · `make check` · `make help` · FAQ ×8 anchors (dry-run / R=4k / parallel / paper-notes / cite) · [docs hub](../README.md) · [glossary](glossary.md) · [papers](../papers/README.md#sculpt--harness²) · [reading order](../papers/README.md#suggested-reading-order).
 
 Sculpt documentation is maintained with a **primary English tree** and
 locale-specific entry points that stay in sync for user-facing pages.
