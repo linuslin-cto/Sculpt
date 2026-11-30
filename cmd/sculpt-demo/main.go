@@ -20,7 +20,7 @@ func main() {
 	mode := flag.String("mode", "both", "parallel | sequential | both")
 	seedFlag := flag.Int("seed", 0, "stream-order / namespace seed; omit for seedless namespaces (docs/FAQ.md)")
 	flag.Usage = func() {
-		fmt.Fprintf(os.Stderr, `Offline first Propose–Probe–Compose demo (no API keys; docs/FAQ.md dry-run/seed):
+		fmt.Fprintf(os.Stderr, `Offline first Propose–Probe–Compose demo (no API keys; docs/FAQ.md#what-is---dry-run-----seed):
   sculpt-demo --output runs/demo --k 1 --seed 7
   # or: make demo · make self-evolution · make check · make help
 
