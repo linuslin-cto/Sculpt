@@ -467,7 +467,7 @@ Method: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notes: [docs/pap
 
 ## Citation
 
-Machine-readable: [CITATION.cff](CITATION.cff) · notes: [docs/papers](docs/papers/README.md) · map: [Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · tags: [RELEASING](docs/RELEASING.md).
+Machine-readable: [CITATION.cff](CITATION.cff) · Offline first: [SUPPORT](SUPPORT.md#offline-first) · notes: [docs/papers](docs/papers/README.md) · map: [Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · tags: [RELEASING](docs/RELEASING.md).
 
 Paper notes in-repo: [English markdown](docs/papers/2610.14224_en.md) · [中文整理](docs/papers/Harness2_zh-CN.md).
 GitHub “Cite this repository” uses [CITATION.cff](CITATION.cff).
