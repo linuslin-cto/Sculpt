@@ -1,6 +1,6 @@
 # Contributing to Sculpt
 
-First hour: `make self-evolution` · `make check` · before a PR: `make ci-local` · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [FAQ dry-run/seed](docs/FAQ.md#what-is---dry-run-----seed) · [scripts](scripts/README.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+First hour: `make self-evolution` · `make check` · before a PR: `make ci-local` · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [FAQ dry-run/seed](docs/FAQ.md#what-is---dry-run-----seed) · [ask for help](docs/FAQ.md#where-should-i-ask-for-help) · [scripts](scripts/README.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 Thanks for helping improve Sculpt. This project is a Go implementation of
 recursive agent harnessing ideas; keep the surface small, tested, and named

@@ -13,7 +13,7 @@ contact_links:
     url: https://github.com/linuslin-cto/Sculpt/security/advisories/new
     about: Privately report vulnerabilities — do not file a public issue
   - name: FAQ (8 locales)
-    url: https://github.com/linuslin-cto/Sculpt/blob/main/docs/FAQ.md
+    url: https://github.com/linuslin-cto/Sculpt/blob/main/docs/FAQ.md#where-should-i-ask-for-help
     about: First-hour Q&A · stubs de/fr/es/ja/ko/pt-BR/zh-CN · anchors dry-run/R=4k/parallel/paper-notes/cite/ask-for-help · Offline: make check · make help
   - name: Local CI
     url: https://github.com/linuslin-cto/Sculpt/blob/main/scripts/README.md
