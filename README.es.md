@@ -469,7 +469,7 @@ El estado lo registra como **READMEs multilingües · 8 idiomas** · **Mermaid d
 
 Método: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notas: [docs/papers](docs/papers/README.md) · orden de lectura: [orden sugerido](docs/papers/README.md#suggested-reading-order) · docs: [docs/README.md](docs/README.md) · plan: [ROADMAP](docs/ROADMAP.md).
 
-- Offline primero: [SUPPORT · Offline primero](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make ci-local` · [FAQ](docs/FAQ.es.md) · [orden de lectura](docs/papers/README.md#suggested-reading-order)
+- Offline primero: [SUPPORT · Offline primero](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help` · `make ci-local` · [FAQ](docs/FAQ.es.md) · [orden de lectura](docs/papers/README.md#suggested-reading-order)
 - Investigación del método: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
 - Documentación: [índice de docs](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [contrato API](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.es.md) · [FAQ EN](docs/FAQ.md) · [FAQ.ja](docs/FAQ.ja.md) · [FAQ.ko](docs/FAQ.ko.md) · [FAQ.pt-BR](docs/FAQ.pt-BR.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Mantenedores](MAINTAINERS.md) · [CI local](scripts/README.md)
@@ -500,7 +500,7 @@ Si usas el método de harnessing recursivo, cita el trabajo original ([arXiv:261
 
 ## Comunidad
 
-Rutas de soporte: [SUPPORT.md](SUPPORT.md) · Offline primero: `make self-evolution` · `make check` · [FAQ](docs/FAQ.es.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · mantenedores: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
+Rutas de soporte: [SUPPORT.md](SUPPORT.md) · Offline primero: `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.es.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · mantenedores: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 Si Sculpt ayuda a tu stack de agentes, [⭐ dale una estrella](https://github.com/linuslin-cto/Sculpt) abre un [issue](https://github.com/linuslin-cto/Sculpt/issues) para bugs/ideas o una [Discussion](https://github.com/linuslin-cto/Sculpt/discussions) para preguntas ([SUPPORT.md](SUPPORT.md) · `make self-evolution` · `make check` · [Offline primero](SUPPORT.md#offline-first)). Traducciones: [docs/i18n](docs/i18n/README.md). Mantenedores: [MAINTAINERS.md](MAINTAINERS.md). Seguridad: [SECURITY.md](SECURITY.md) (advisories privados — no issues públicos).
 

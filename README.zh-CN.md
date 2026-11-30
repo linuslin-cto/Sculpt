@@ -462,7 +462,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 方法：[arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · 笔记：[docs/papers](docs/papers/README.md) · 阅读顺序：[建议阅读顺序](docs/papers/README.md#suggested-reading-order) · 文档入口：[docs/README.md](docs/README.md) · 规划：[ROADMAP](docs/ROADMAP.md)。
 
-- 离线优先：[SUPPORT · 离线优先](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make ci-local` · [FAQ](docs/FAQ.zh-CN.md) · [阅读顺序](docs/papers/README.md#suggested-reading-order)
+- 离线优先：[SUPPORT · 离线优先](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help` · `make ci-local` · [FAQ](docs/FAQ.zh-CN.md) · [阅读顺序](docs/papers/README.md#suggested-reading-order)
 - 方法研究：[Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - 发布：[v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [全部 releases](https://github.com/linuslin-cto/Sculpt/releases)
 - Go 文档：[pkg.go.dev/github.com/linuslin-cto/Sculpt](https://pkg.go.dev/github.com/linuslin-cto/Sculpt)
@@ -494,7 +494,7 @@ GitHub「Cite this repository」见 [CITATION.cff](CITATION.cff)。
 
 ## 社区
 
-支持入口：[SUPPORT.md](SUPPORT.md) · 离线优先：`make self-evolution` · `make check` · [FAQ](docs/FAQ.zh-CN.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · 维护者：[MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+支持入口：[SUPPORT.md](SUPPORT.md) · 离线优先：`make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.zh-CN.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · 维护者：[MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 若 Sculpt 对你的智能体栈有帮助，欢迎 [⭐ Star](https://github.com/linuslin-cto/Sculpt)；缺陷/想法用 [Issues](https://github.com/linuslin-cto/Sculpt/issues)，提问用 [Discussions](https://github.com/linuslin-cto/Sculpt/discussions)（见 [SUPPORT.md](SUPPORT.md) · `make self-evolution` · `make check` · [离线优先](SUPPORT.md#offline-first)）。翻译贡献见 [docs/i18n](docs/i18n/README.md)。维护者：[MAINTAINERS.md](MAINTAINERS.md)。安全报告：[SECURITY.md](SECURITY.md)（私密 advisory，勿开公开 Issue）。
 

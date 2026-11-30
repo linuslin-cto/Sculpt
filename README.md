@@ -463,7 +463,7 @@ Status tracks this as **Multilingual READMEs · 8 locales** · **Architecture Me
 
 Method: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notes: [docs/papers](docs/papers/README.md) · map: [Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · docs hub: [docs/README.md](docs/README.md) · plan: [ROADMAP](docs/ROADMAP.md).
 
-- Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make ci-local` · [FAQ dry-run/seed](docs/FAQ.md#what-is---dry-run-----seed) · [reading order](docs/papers/README.md#suggested-reading-order)
+- Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help` · `make ci-local` · [FAQ dry-run/seed](docs/FAQ.md#what-is---dry-run-----seed) · [reading order](docs/papers/README.md#suggested-reading-order)
 - Method research: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
 - Go docs: [pkg.go.dev/github.com/linuslin-cto/Sculpt](https://pkg.go.dev/github.com/linuslin-cto/Sculpt)
@@ -495,7 +495,7 @@ If you use the recursive harnessing method, please cite the original work ([arXi
 
 ## Community
 
-Support routes: [SUPPORT.md](SUPPORT.md) · Offline first: `make self-evolution` · `make check` · [FAQ](docs/FAQ.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · maintainers: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Support routes: [SUPPORT.md](SUPPORT.md) · Offline first: `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · maintainers: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 If Sculpt helps your agent stack, [⭐ star the repo](https://github.com/linuslin-cto/Sculpt), open an [issue](https://github.com/linuslin-cto/Sculpt/issues) for bugs/ideas, or start a [Discussion](https://github.com/linuslin-cto/Sculpt/discussions) for questions (see [SUPPORT.md](SUPPORT.md) · `make self-evolution` · `make check` · [Offline first](SUPPORT.md#offline-first)). Translations welcome via [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md). Security reports: [SECURITY.md](SECURITY.md) (private advisories — not public issues).
 

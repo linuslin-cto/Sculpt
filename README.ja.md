@@ -468,7 +468,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 手法: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · ノート: [docs/papers](docs/papers/README.md) · 読書順: [推奨読書順](docs/papers/README.md#suggested-reading-order) · docs: [docs/README.md](docs/README.md) · 計画: [ROADMAP](docs/ROADMAP.md)。
 
-- オフライン優先:  [SUPPORT · オフライン優先](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make ci-local` · [FAQ](docs/FAQ.ja.md) · [読書順](docs/papers/README.md#suggested-reading-order)
+- オフライン優先:  [SUPPORT · オフライン優先](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make help` · `make ci-local` · [FAQ](docs/FAQ.ja.md) · [読書順](docs/papers/README.md#suggested-reading-order)
 - 手法研究: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
 - ドキュメント: [docs 索引](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API 契約](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.ja.md) · [FAQ EN](docs/FAQ.md) · [FAQ.ko](docs/FAQ.ko.md) · [FAQ.pt-BR](docs/FAQ.pt-BR.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [メンテナー](MAINTAINERS.md) · [ローカル CI](scripts/README.md)
@@ -499,7 +499,7 @@ GitHub「Cite this repository」は [CITATION.cff](CITATION.cff)。
 
 ## コミュニティ
 
-サポート: [SUPPORT.md](SUPPORT.md) · オフライン優先: `make self-evolution` · `make check` · [FAQ](docs/FAQ.ja.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · メンテナ: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
+サポート: [SUPPORT.md](SUPPORT.md) · オフライン優先: `make self-evolution` · `make check` · `make help` · [FAQ](docs/FAQ.ja.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · メンテナ: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 Sculpt が役に立ったら [⭐ Star](https://github.com/linuslin-cto/Sculpt) を、不具合・提案は [Issues](https://github.com/linuslin-cto/Sculpt/issues)、質問は [Discussions](https://github.com/linuslin-cto/Sculpt/discussions)（[SUPPORT.md](SUPPORT.md) · `make self-evolution` · `make check` · [オフライン優先](SUPPORT.md#offline-first)）。翻訳は [docs/i18n](docs/i18n/README.md)。メンテナー: [MAINTAINERS.md](MAINTAINERS.md)。セキュリティ報告: [SECURITY.md](SECURITY.md)（private advisory、公開 Issue は不可）。
 
