@@ -114,8 +114,8 @@ Comparar: [fine-tuning](#por-que-não-só-fine-tuning) · prova: [Prova](#prova)
 | **Nativo em Go** | Seams `BenchmarkAdapter`, CLIs mono-binário, testes em segundos · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Início rápido](#início-rápido) · [Estrutura](#estrutura) |
 | **Dois modos de recursão** | Paralelo (`agg`) explora · sequencial (`seq`) aprofunda · [Arquitetura](#paralelo-explora--sequencial-aprofunda) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **Orçamentos explícitos** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
-| **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · demo offline · [Bancos](#bancos) · [EVAL](docs/EVAL.md) · [Prova](#prova) |
-| **Offline-first** | Prova **+100 pt** sem API keys (`make self-evolution`) · [Prova](#prova) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) |
+| **Pronto para benches** | JobBench · LAB · WorkBuddy-Bench · demo offline · [Bancos](#bancos) · [EVAL](docs/EVAL.md) · [Prova](#prova) |
+| **Offline primeiro** | Prova **+100 pt** sem API keys (`make self-evolution`) · [Prova](#prova) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) |
 
 ## Arquitetura
 
@@ -362,7 +362,7 @@ Caminho sem chaves: `make self-evolution` · [Prova](#prova) · [SUPPORT · Offl
 
 Pontuação + Δ: [EVAL](docs/EVAL.md) · setup ao vivo: [SETUP](docs/SETUP.md) · picos: [Prova](#prova) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
 
-| Banco · [EVAL](docs/EVAL.md) | Alias | Foco |
+| Banco · [EVAL](docs/EVAL.md) | Apelido | Foco |
 |-----------|-------|------|
 | Demo offline | `demo` | Ledger / PPC determinístico · `make self-evolution` · [Prova](#prova) · [Offline primeiro](SUPPORT.md#offline-first) |
 | JobBench | `jb` | Trabalho profissional · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |

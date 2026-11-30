@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- locale Bench-ready / Offline-first Why-teams labels · de Top-Ergebnisse · zh Offline prose
 - locale de Stand · fr Banc table Focus→Cible
 - locale pt Estado · Benchmark/Flag table column headers
 - locale fr Bancs · de Messreihen + Mitmachen headings · i18n beat

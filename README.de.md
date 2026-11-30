@@ -81,7 +81,7 @@ fix; zwei verschachtelte Schleifen verbessern das Harness — dieselbe Methode w
 | **Task** | Kontrastives **Propose → Probe → Compose** auf derselben Aufgabe — **kein Ground-Truth-Feedback** im Improver · [Architektur](#architektur) · [Blindauswahl](docs/API_CONTRACT.md#blind-selection) |
 | **Harnessing** | Speichert adoptiertes Harness + evidenzgestützte Lessons in einer domainweisen **library** · [Library](docs/API_CONTRACT.md#library) |
 
-### Headline-Ergebnisse
+### Top-Ergebnisse
 
 Peaks & Δ: [Nachweis](#nachweis) · Scoring-Vertrag: [EVAL](docs/EVAL.md).
 
@@ -114,8 +114,8 @@ Vergleich: [Fine-Tuning](#warum-nicht-nur-fine-tuning) · Nachweis: [Nachweis](#
 | **Go-nativ** | `BenchmarkAdapter`-Seams, Single-Binary-CLIs, Tests in Sekunden · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Schnellstart](#schnellstart) · [Struktur](#struktur) |
 | **Zwei Rekursionsmodi** | Parallel (`agg`) exploriert · sequenziell (`seq`) vertieft · [Architektur](#parallel-exploriert--sequenziell-vertieft) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **Explizite Budgets** | `R=4k` Rollouts · `P=3k` Improver-Sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
-| **Bench-ready** | JobBench · LAB · WorkBuddy-Bench · Offline-Demo · [Messreihen](#messreihen) · [EVAL](docs/EVAL.md) · [Nachweis](#nachweis) |
-| **Offline-first** | Beweist **+100 pt** ohne API-Keys (`make self-evolution`) · [Nachweis](#nachweis) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) |
+| **Bench-bereit** | JobBench · LAB · WorkBuddy-Bench · Offline-Demo · [Messreihen](#messreihen) · [EVAL](docs/EVAL.md) · [Nachweis](#nachweis) |
+| **Offline-zuerst** | Beweist **+100 pt** ohne API-Keys (`make self-evolution`) · [Nachweis](#nachweis) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) |
 
 ## Architektur
 
@@ -407,7 +407,7 @@ Diagramm + FAQ: [Architektur · Modi](#parallel-exploriert--sequenziell-vertieft
 | `SCULPT_JUDGE_MODEL` | Live-Judge-Modell-ID · [SETUP](docs/SETUP.md) |
 | `SCULPT_RUNS_DIR` | Überschreibt Runs-Root · [API contract](docs/API_CONTRACT.md#env) |
 
-Volle Liste + Anbieter-Keys: [docs/SETUP.md](docs/SETUP.md) · Vorlage [`.env.example`](.env.example). Live-Schlüssel erst nach   `make self-evolution` · [Offline-zuerst](SUPPORT.md#offline-first).
+Volle Liste + Anbieter-Keys: [docs/SETUP.md](docs/SETUP.md) · Vorlage [`.env.example`](.env.example). Live-Schlüssel erst nach `make self-evolution` · [Offline-zuerst](SUPPORT.md#offline-first).
 
 Denselben Befehl wiederholen zum **Fortsetzen** ([API contract](docs/API_CONTRACT.md#resume)). Bei Modell- oder Task-Änderungen neue Ausgabe-Root nutzen · [Env](docs/API_CONTRACT.md#env).
 
