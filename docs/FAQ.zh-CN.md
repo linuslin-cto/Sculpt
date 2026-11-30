@@ -31,7 +31,7 @@ make demo
 
 ## 并行和串行有何区别？
 
-线上 --modes 之前请先走离线优先（make self-evolution）· [阅读顺序](papers/README.md#suggested-reading-order)。
+线上 --modes 之前请先走离线优先（make self-evolution · make check）· [阅读顺序](papers/README.md#suggested-reading-order)。
 
 | 模式 | Flag | 行为 |
 |------|------|------|

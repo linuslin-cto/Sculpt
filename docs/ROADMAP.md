@@ -13,7 +13,7 @@ Near-term priorities for Sculpt (not a commitment schedule).
 - [x] GitHub Discussions enabled (wiki off)
 - [x] FAQ (EN / zh-CN)
 - [ ] Additional FAQ locales as translators land · method map: [papers](papers/README.md#sculpt--harness²)
-- [x] Offline-first discoverability (SUPPORT · FAQ · EVAL · SETUP · Install · Proof · Quick start · Related · Community · Benchmarks · SECURITY · MAINTAINERS · RELEASING · glossary · Layout/CLI `--bench demo` · `make self-evolution`)
+- [x] Offline-first discoverability (SUPPORT · FAQ · EVAL · SETUP · Install · Proof · Quick start · Related · Community · Benchmarks · SECURITY · MAINTAINERS · RELEASING · glossary · Layout/CLI `--bench demo` · `make self-evolution` · `make check`)
 - [x] Method papers index (docs/papers/README.md · Sculpt ↔ Harness² map · Contents · Status · Layout · Citation · ops hubs)
 - [x] Locale Status/Layout/Benchmarks/Why-teams label pass (Ready · Wired · Offline-first · Local CI · Docs footers)
 - [x] Suggested reading order (map → notes → Offline proof → arXiv) linked from hub / FAQ / locales
@@ -24,7 +24,7 @@ Near-term priorities for Sculpt (not a commitment schedule).
 ## CI & packaging
 
 - [ ] Publish `.github/workflows/ci.yml` once the remote token has `workflow` scope
-      (local draft already includes `gofmt` check · `go vet` · `go test` · self-evolution)
+      (local draft already includes `gofmt` check · `go vet` · `go test` · self-evolution · sculpt-check)
 - [x] Dependabot for Go modules / Actions (+ vulnerability alerts / security updates)
 - [x] `make fmt` / `make vet` contributor shortcuts
 - [x] Document local CI equivalent in CONTRIBUTING / FAQ

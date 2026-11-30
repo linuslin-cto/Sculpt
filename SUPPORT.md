@@ -21,7 +21,7 @@ Issues vs Discussions · Offline first · private security. Docs hub: [docs/READ
 1. Search existing issues for duplicates.
 2. Include Go version (`go version`), OS, and the exact command you ran.
 3. For offline demo / `summarize.py` failures, include `python --version` (or `python3` / `py`)
-   and whether `make self-evolution` passes.
+   and whether `make self-evolution` · `make check` pass.
 4. Prefer a minimal repro; attach `summary.json` paths when relevant (scrub secrets).
 5. Try local CI when practical: `make ci-local` (fmt · vet · test · self-evolution · sculpt-check; or `bash scripts/ci-local.sh` /
    `powershell -File scripts/ci-local.ps1`; see `make help`).

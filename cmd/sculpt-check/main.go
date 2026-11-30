@@ -76,10 +76,10 @@ func report(name, sub string, n int, errors []string) {
 		fmt.Println("FAIL:", e)
 	}
 	if len(errors) > 0 {
-		fmt.Printf("Setup incomplete: %d issue(s). %s/%s; discovered %d tasks.\n", len(errors), name, sub, n)
+		fmt.Printf("Setup incomplete: %d issue(s). %s/%s; discovered %d tasks. Tip: make check · SUPPORT.md#offline-first\n", len(errors), name, sub, n)
 		os.Exit(1)
 	}
-	fmt.Printf("Ready (Offline first when --bench=demo): %s/%s; %d tasks. Model access is not exercised.\n", name, sub, n)
+	fmt.Printf("Ready (Offline first when --bench=demo; make check · make self-evolution): %s/%s; %d tasks. Model access is not exercised.\n", name, sub, n)
 }
 
 func uniq(in []string) []string {
