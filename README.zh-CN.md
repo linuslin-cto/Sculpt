@@ -241,7 +241,7 @@ flowchart LR
 
 ## 实证
 
-离线复现：`make self-evolution` · `make check` · [FAQ dry-run/seed](docs/FAQ.zh-CN.md) · [EVAL](docs/EVAL.zh-CN.md) · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order) · 表：[基准](#基准)。
+离线复现：`make self-evolution` · `make check` · [FAQ dry-run/seed](docs/FAQ.zh-CN.md#what-is---dry-run-----seed) · [EVAL](docs/EVAL.zh-CN.md) · [离线优先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order) · 表：[基准](#基准)。
 
 评测形态对齐研究 demo · [实证](#实证) · [EVAL](docs/EVAL.zh-CN.md)：
 
