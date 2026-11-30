@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Thanks for filing a bug. Scrub secrets from logs and `.env` values.
-        Prefer offline repros when possible (`make self-evolution` · `make check` or `go test ./demo -run TestSelfEvolution`) —
+        Prefer offline repros when possible (`make self-evolution` · `make check` · `make help` or `go test ./demo -run TestSelfEvolution`) —
         see [SUPPORT · Offline first](https://github.com/linuslin-cto/Sculpt/blob/main/SUPPORT.md#offline-first) · [FAQ dry-run/seed](https://github.com/linuslin-cto/Sculpt/blob/main/docs/FAQ.md#what-is---dry-run-----seed) · method map: [papers](https://github.com/linuslin-cto/Sculpt/blob/main/docs/papers/README.md#sculpt--harness²) · [reading order](https://github.com/linuslin-cto/Sculpt/blob/main/docs/papers/README.md#suggested-reading-order).
   - type: textarea
     id: summary
