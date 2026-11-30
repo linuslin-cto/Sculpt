@@ -11,13 +11,10 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
-- CLI Usage Offline tips (check/judge/report/demo); i18n add-language Offline beat
-- sculpt-demo Usage Offline tip; glossary modes/library/adoption Offline
-- Makefile help Offline siblings; ROADMAP/SUPPORT/NOTICE Offline make check tips
-- Locale tables · Dependabot · .github Layout Offline make check (×8)
-- Headline DeepSeek · c1–c8 · editor meta · Task/Harnessing · Status/Proof Offline mesh
-- Fine-tune/Why-teams · flags/SCULPT · API/SETUP/EVAL · CLI Usage Offline tips
-- Prior Offline first / make check / locale pass (condensed; see git history since v0.1.0)
+- .env.example live-keys after Offline; RELEASING Notes Offline gate
+- CLI Usage Offline banners (check/judge/report/demo) · glossary · Makefile/SUPPORT Offline tips
+- Locale/Status/Proof/flags Offline make check mesh (×8) · i18n add-language Offline beat
+- Prior Offline first / make check / locale discoverability pass (condensed; see git history since v0.1.0)
 
 
 #### Community & security
