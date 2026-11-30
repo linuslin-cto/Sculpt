@@ -19,9 +19,9 @@ import (
 )
 
 func main() {
-	bench := flag.String("bench", "demo", "jb | lab | wb | demo")
+	bench := flag.String("bench", "demo", "jb | lab | wb | demo (default demo = Offline first)")
 	substrate := flag.String("substrate", "oc", "oc | cx")
-	output := flag.String("output", "runs", "workspace / runs root parent for adapter construction")
+	output := flag.String("output", "runs", "workspace / runs root (Offline first demo writes under runs/)")
 	k := flag.Int("k", 1, "scale: R=4k rollouts, P=3k improver sessions per task")
 	seedFlag := flag.Int("seed", 0, "stream-order seed; omit for sorted task order")
 	modesRaw := flag.String("modes", "parallel,sequential", "comma list: parallel | sequential (agg | seq)")

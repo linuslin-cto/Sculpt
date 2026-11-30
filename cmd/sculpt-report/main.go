@@ -24,9 +24,9 @@ import (
 )
 
 func main() {
-	bench := flag.String("bench", "demo", "jb | lab | wb | demo")
+	bench := flag.String("bench", "demo", "jb | lab | wb | demo (default demo = Offline first)")
 	substrate := flag.String("substrate", "oc", "oc | cx")
-	output := flag.String("output", "runs", "workspace used when constructing the adapter")
+	output := flag.String("output", "runs", "workspace used when constructing the adapter (Offline first: runs/)")
 	kRaw := flag.String("k", "1", "comma list of scales, e.g. 1,2")
 	seedFlag := flag.Int("seed", 0, "stream-order seed; omit for seedless namespace")
 	modesRaw := flag.String("modes", "parallel,sequential", "comma list: parallel | sequential")
