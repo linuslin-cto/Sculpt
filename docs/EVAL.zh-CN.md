@@ -2,7 +2,7 @@
 
 [English](EVAL.md) · [简体中文](EVAL.zh-CN.md)
 
-判分 → 报告 → Δ。离线契约：`make self-evolution`（+100 pt）· [Proof](../README.zh-CN.md#基准) · [FAQ](FAQ.zh-CN.md) · [论文笔记 · Sculpt ↔ Harness²](papers/README.md#sculpt--harness²) · [阅读顺序](papers/README.md#suggested-reading-order)。
+判分 → 报告 → Δ。离线契约：`make self-evolution`（+100 pt）· [实证](../README.zh-CN.md#实证) · [FAQ](FAQ.zh-CN.md) · [论文笔记 · Sculpt ↔ Harness²](papers/README.md#sculpt--harness²) · [阅读顺序](papers/README.md#suggested-reading-order)。
 
 Sculpt 对齐上游实验管线：
 
