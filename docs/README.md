@@ -54,4 +54,4 @@ Ship / support / security surfaces. Local gate: `make ci-local` · `make check` 
 | [../SECURITY.md](../SECURITY.md) | Private vulnerability reports · Offline: `make check` ([advisory form](https://github.com/linuslin-cto/Sculpt/security/advisories/new)) |
 | [../CONTRIBUTING.md](../CONTRIBUTING.md) · [../MAINTAINERS.md](../MAINTAINERS.md) · [CODEOWNERS](../.github/CODEOWNERS) | Contribute / maintain |
 
-Offline first: `make self-evolution` · `make check` · CLIs default `--bench demo`. Local CI: `make ci-local` · [`scripts/ci-local.sh`](../scripts/ci-local.sh) / [`.ps1`](../scripts/ci-local.ps1) · `make help`.
+Offline first: `make self-evolution` · `make check` · CLIs default `--bench demo`. Local CI: `make ci-local` · [`scripts/ci-local.sh`](../scripts/ci-local.sh) / [`.ps1`](../scripts/ci-local.ps1) · `make help` · FAQ [`--dry-run`/`--seed`](FAQ.md#what-is---dry-run-----seed).

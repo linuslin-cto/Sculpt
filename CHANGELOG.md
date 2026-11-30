@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- SUPPORT/docs hub/RELEASING Offline tips → make help / FAQ dry-run
 - SETUP Offline install comments → make help
 - FAQ ×8 + `--dry-run`/`--seed` + `make help` discoverability across README/SETUP/EVAL/papers/CLIs (condensed; see git history since v0.1.0)
 #### Community & security

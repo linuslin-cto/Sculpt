@@ -42,4 +42,4 @@ make demo
 # also: make help · make ci-local
 ```
 
-CLI defaults (`sculpt* --bench demo`) stay Offline first · `make self-evolution` · `make check`. Prefer `--dry-run` / `--seed` before live substrates ([FAQ](docs/FAQ.md#what-is---dry-run-----seed)). See [README.md](README.md#proof) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · glossary term [Offline-first](docs/i18n/glossary.md).
+CLI defaults (`sculpt* --bench demo`) stay Offline first · `make self-evolution` · `make check`. Prefer `--dry-run` / `--seed` before live substrates ([FAQ](docs/FAQ.md#what-is---dry-run-----seed)). See [README.md](README.md#proof) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · glossary term [Offline-first](docs/i18n/glossary.md) · `make help`.
