@@ -78,7 +78,7 @@ e melhora o harness com dois loops aninhados — o mesmo método de
 
 | Nível · [Arquitetura](#arquitetura) | O que acontece |
 |-------|----------------|
-| **Tarefa** | **Propose → Probe → Compose** contrastivo na *mesma* tarefa — **sem feedback de ground truth** no improver · [Arquitetura](#arquitetura) · [Blind selection](docs/API_CONTRACT.md#blind-selection) |
+| **Tarefa** | **Propose → Probe → Compose** contrastivo na *mesma* tarefa — **sem feedback de ground truth** no improver · [Arquitetura](#arquitetura) · [seleção cega](docs/API_CONTRACT.md#blind-selection) |
 | **Harnessing** | Persiste o harness adotado + lições com evidência numa **library** por domínio · [Library](docs/API_CONTRACT.md#library) |
 
 ### Resultados em destaque
@@ -110,7 +110,7 @@ Comparar: [fine-tuning](#por-que-não-só-fine-tuning) · prova: [Prova](#prova)
 | Capacidade · [Arquitetura](#arquitetura) | Por que importa |
 |------------|-----------------|
 | **Pesos congelados** | Todos os ganhos vêm do sistema *ao redor* do modelo · [fine-tuning](#por-que-não-só-fine-tuning) |
-| **Seleção cega** | O improver não vê o juiz — sem vazamento de GT · `core/selection` · [Layout](#layout) · [Blind selection](docs/API_CONTRACT.md#blind-selection) |
+| **Seleção cega** | O improver não vê o juiz — sem vazamento de GT · `core/selection` · [Layout](#layout) · [seleção cega](docs/API_CONTRACT.md#blind-selection) |
 | **Nativo em Go** | Seams `BenchmarkAdapter`, CLIs mono-binário, testes em segundos · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [Início rápido](#início-rápido) · [Layout](#layout) |
 | **Dois modos de recursão** | Paralelo (`agg`) explora · sequencial (`seq`) aprofunda · [Arquitetura](#paralelo-explora--sequencial-aprofunda) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **Orçamentos explícitos** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
@@ -220,7 +220,7 @@ Implementado em `core/tree` — veja [Layout](#layout) · superfície do método
 
 ## Conteúdo
 
-Hub de docs: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline first](SUPPORT.md#offline-first).
+Hub de docs: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline primeiro](SUPPORT.md#offline-first).
 
 - [Por que não só fine-tuning?](#por-que-não-só-fine-tuning)
 - [Por que Sculpt](#por-que-sculpt)
@@ -242,12 +242,12 @@ Hub de docs: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers �
 
 ## Prova
 
-Reproduzir offline: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · tabelas: [Benchmarks](#benchmarks).
+Reproduzir offline: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline primeiro](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · tabelas: [Benchmarks](#benchmarks).
 
 Mesma forma de avaliação do demo / guia de experimentos da pesquisa · [Prova](#prova) · [EVAL](docs/EVAL.md):
 
 1. **Base falha** — `scripts/summarize.py` só-positivo deixa créditos de fora. · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)
-2. **PPC no nível da tarefa** — propose · probe · compose sem ler `reference_answer.txt`. · [Blind selection](docs/API_CONTRACT.md#blind-selection)
+2. **PPC no nível da tarefa** — propose · probe · compose sem ler `reference_answer.txt`. · [seleção cega](docs/API_CONTRACT.md#blind-selection)
 3. **Nível de harnessing** — harness adotado + experiência caem em `library/` para a próxima tarefa. · [Library](docs/API_CONTRACT.md#library)
 
 ```bash
@@ -261,11 +261,11 @@ make self-evolution
 | Após um passo PPC | **100%** · [EVAL](docs/EVAL.md) |
 | Δ | **+100 pt** · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
 
-Picos do paper em benches live (alvos qualitativos, não gates de CI): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — veja [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
+Picos do paper em benches live (alvos qualitativos, não gates de CI): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — veja [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline primeiro](SUPPORT.md#offline-first) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
 
 ## Status
 
-Gate local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · shipped: [CHANGELOG](CHANGELOG.md).
+Porta local: `make ci-local` · [scripts/README](scripts/README.md) · [Offline primeiro](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · shipped: [CHANGELOG](CHANGELOG.md).
 
 | Área · [Prova](#prova) | Estado |
 |------|--------|
@@ -313,11 +313,11 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 - Python **3.x** no `PATH` (o demo materializa `scripts/summarize.py` **dentro do harness de cada run**, não na raiz do repo · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy))
 - Caminho live opcional: OpenCode ou Codex, datasets, `SCULPT_*` / keys de provedor · [SETUP](docs/SETUP.md)
 
-Veja [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [ordem de leitura](docs/papers/README.md#suggested-reading-order). Copie [`.env.example`](.env.example) → `.env` — nunca faça commit de segredos.
+Veja [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [Offline primeiro](SUPPORT.md#offline-first) · [ordem de leitura](docs/papers/README.md#suggested-reading-order). Copie [`.env.example`](.env.example) → `.env` — nunca faça commit de segredos.
 
 ## Início rápido
 
-Caminho zero-key: [Prova](#prova) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · live: [SETUP](docs/SETUP.md).
+Caminho zero-key: [Prova](#prova) · [Offline primeiro](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order) · live: [SETUP](docs/SETUP.md).
 
 ```bash
 # Propose–Probe–Compose determinístico (sem credenciais)
@@ -356,7 +356,7 @@ Todo CLI aceita `--help` para flags e semântica de retomada · [SETUP](docs/SET
 
 Alvos práticos (GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [Local CI](scripts/README.md) · [Prova](#prova).
 
-Caminho sem chaves: `make self-evolution` · [Prova](#prova) · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
+Caminho sem chaves: `make self-evolution` · [Prova](#prova) · [SUPPORT · Offline primeiro](SUPPORT.md#offline-first) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
 
 ## Benchmarks
 
@@ -364,7 +364,7 @@ Pontuação + Δ: [EVAL](docs/EVAL.md) · setup ao vivo: [SETUP](docs/SETUP.md) 
 
 | Benchmark · [EVAL](docs/EVAL.md) | Alias | Foco |
 |-----------|-------|------|
-| Demo offline | `demo` | Ledger / PPC determinístico · `make self-evolution` · [Prova](#prova) · [Offline first](SUPPORT.md#offline-first) |
+| Demo offline | `demo` | Ledger / PPC determinístico · `make self-evolution` · [Prova](#prova) · [Offline primeiro](SUPPORT.md#offline-first) |
 | JobBench | `jb` | Trabalho profissional · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
 | LAB | `lab` | Trabalho jurídico · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
 | WorkBuddy-Bench | `wb` | Office · web · code · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
@@ -407,7 +407,7 @@ Diagrama + FAQ: [Arquitetura · modos](#paralelo-explora--sequencial-aprofunda) 
 | `SCULPT_JUDGE_MODEL` | Id do modelo judge live · [SETUP](docs/SETUP.md) |
 | `SCULPT_RUNS_DIR` | Sobrescreve a raiz de runs · [API contract](docs/API_CONTRACT.md#env) |
 
-Lista completa e provider keys: [docs/SETUP.md](docs/SETUP.md) · modelo [`.env.example`](.env.example). Chaves live só após `make self-evolution` · [Offline first](SUPPORT.md#offline-first).
+Lista completa e provider keys: [docs/SETUP.md](docs/SETUP.md) · modelo [`.env.example`](.env.example). Chaves live só após `make self-evolution` · [Offline primeiro](SUPPORT.md#offline-first).
 
 Repita o mesmo comando para **retomar** ([API contract](docs/API_CONTRACT.md#resume)). Use uma nova raiz de saída ao mudar modelos ou seleção de tarefas · [Env](docs/API_CONTRACT.md#env).
 
@@ -465,7 +465,7 @@ Status registra isso como **READMEs multilíngues · 8 locales** · **Mermaid de
 
 Método: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notas: [docs/papers](docs/papers/README.md) · ordem de leitura: [ordem sugerida](docs/papers/README.md#suggested-reading-order) · docs: [docs/README.md](docs/README.md) · plano: [ROADMAP](docs/ROADMAP.md).
 
-- Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [ordem de leitura](docs/papers/README.md#suggested-reading-order)
+- Offline primeiro:  [SUPPORT · Offline primeiro](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [ordem de leitura](docs/papers/README.md#suggested-reading-order)
 - Pesquisa do método: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
 - Docs: [docs index](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API contract](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [Local CI](scripts/README.md)
@@ -498,14 +498,14 @@ Se você usa o método de harnessing recursivo, cite o trabalho original ([arXiv
 
 Rotas de suporte: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · maintainers: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
 
-Se o Sculpt ajuda seu stack de agentes, [⭐ dê uma estrela](https://github.com/linuslin-cto/Sculpt) abra uma [issue](https://github.com/linuslin-cto/Sculpt/issues) para bugs/ideias ou uma [Discussion](https://github.com/linuslin-cto/Sculpt/discussions) para perguntas ([SUPPORT.md](SUPPORT.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first)). Traduções: [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md). Segurança: [SECURITY.md](SECURITY.md) (advisories privados — sem issues públicas).
+Se o Sculpt ajuda seu stack de agentes, [⭐ dê uma estrela](https://github.com/linuslin-cto/Sculpt) abra uma [issue](https://github.com/linuslin-cto/Sculpt/issues) para bugs/ideias ou uma [Discussion](https://github.com/linuslin-cto/Sculpt/discussions) para perguntas ([SUPPORT.md](SUPPORT.md) · `make self-evolution` · [Offline primeiro](SUPPORT.md#offline-first)). Traduções: [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md). Segurança: [SECURITY.md](SECURITY.md) (advisories privados — sem issues públicas).
 
 ## Contribuir
 
 Antes de um PR: `make ci-local` · guia: [CONTRIBUTING.md](CONTRIBUTING.md) · vulns: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
 
 Veja [CONTRIBUTING.md](CONTRIBUTING.md). Traduções: [docs/i18n/README.md](docs/i18n/README.md).
-Primeira hora: `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order). Antes do PR: `make ci-local` (ou `scripts/ci-local.sh` / `.ps1`; ver `make help`).
+Primeira hora: `make self-evolution` · [Offline primeiro](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order). Antes do PR: `make ci-local` (ou `scripts/ci-local.sh` / `.ps1`; ver `make help`).
 
 ## Licença
 

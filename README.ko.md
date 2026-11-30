@@ -77,7 +77,7 @@
 
 | 수준 · [아키텍처](#아키텍처) | 무엇이 일어나는가 |
 |------|-------------------|
-| **과제** | 대조적 **Propose → Probe → Compose**: *같은* 과제에서 편집·탐침·합성 — 개선 루프에 **정답 피드백 없음** · [아키텍처](#아키텍처) · [Blind selection](docs/API_CONTRACT.md#blind-selection) |
+| **과제** | 대조적 **Propose → Probe → Compose**: *같은* 과제에서 편집·탐침·합성 — 개선 루프에 **정답 피드백 없음** · [아키텍처](#아키텍처) · [블라인드 선택](docs/API_CONTRACT.md#blind-selection) |
 | **하네싱** | 채택된 하네스와 근거 있는 교훈을 도메인별 **library**에 남겨 다음 과제를 안내 · [Library](docs/API_CONTRACT.md#library) |
 
 ### 헤드라인 결과
@@ -109,7 +109,7 @@
 | 역량 · [아키텍처](#아키텍처) | 왜 중요한가 |
 |------|-------------|
 | **가중치 동결** | 이득은 모두 모델 *주변*에서 · [파인튜닝](#왜-파인튜닝만-하지-않나) |
-| **맹목 선택** | Improver는 채점기를 보지 않음 — GT 누수 없음 · `core/selection` · [레이아웃](#레이아웃) · [Blind selection](docs/API_CONTRACT.md#blind-selection) |
+| **맹목 선택** | Improver는 채점기를 보지 않음 — GT 누수 없음 · `core/selection` · [레이아웃](#레이아웃) · [블라인드 선택](docs/API_CONTRACT.md#blind-selection) |
 | **Go 네이티브** | `BenchmarkAdapter` 시임, 단일 바이너리 CLI, 초 단위 테스트 · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [빠른 시작](#빠른-시작) · [레이아웃](#레이아웃) |
 | **두 가지 재귀 모드** | 병렬(`agg`)은 더 넓게 · 순차(`seq`)는 더 깊게 · [아키텍처](#병렬은-넓게--순차는-깊게) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **명시적 예산** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
@@ -219,7 +219,7 @@ flowchart LR
 
 ## 목차
 
-문서 허브: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline first](SUPPORT.md#offline-first).
+문서 허브: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [오프라인 우선](SUPPORT.md#offline-first).
 
 - [왜 파인튜닝만 하지 않나?](#왜-파인튜닝만-하지-않나)
 - [왜 Sculpt인가](#왜-sculpt인가)
@@ -241,12 +241,12 @@ flowchart LR
 
 ## 실증
 
-오프라인 재현: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · 표: [벤치마크](#벤치마크).
+오프라인 재현: `make self-evolution` · [EVAL](docs/EVAL.md) · [오프라인 우선](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · 표: [벤치마크](#벤치마크).
 
 연구 데모 / 실험 가이드와 같은 평가 형태 · [실증](#실증) · [EVAL](docs/EVAL.md):
 
 1. **베이스 실패** — 양수만 더하는 `scripts/summarize.py`가 대변을 누락. · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)
-2. **과제 수준 PPC** — `reference_answer.txt`를 읽지 않고 propose · probe · compose. · [Blind selection](docs/API_CONTRACT.md#blind-selection)
+2. **과제 수준 PPC** — `reference_answer.txt`를 읽지 않고 propose · probe · compose. · [블라인드 선택](docs/API_CONTRACT.md#blind-selection)
 3. **하네싱 수준** — 채택 하네스와 경험이 `library/`에 들어가 다음 과제를 안내. · [Library](docs/API_CONTRACT.md#library)
 
 ```bash
@@ -260,11 +260,11 @@ make self-evolution
 | PPC 1회 후 | **100%** · [EVAL](docs/EVAL.md) |
 | Δ | **+100 pt** · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
 
-라이브 벤치 논문 피크(정성 목표, CI 게이트 아님): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+라이브 벤치 논문 피크(정성 목표, CI 게이트 아님): WorkBuddy **+11.5**, JobBench **+4.5**, LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · 오프라인 우선](SUPPORT.md#offline-first) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 ## 상태
 
-로컬 게이트: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · 출시: [CHANGELOG](CHANGELOG.md).
+로컬 게이트: `make ci-local` · [scripts/README](scripts/README.md) · [오프라인 우선](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · 출시: [CHANGELOG](CHANGELOG.md).
 
 | 영역 · [실증](#실증) | 상태 |
 |------|------|
@@ -312,11 +312,11 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 - `PATH`의 Python **3.x** (demo가 **각 run harness 안**에 `scripts/summarize.py`를 생성. 저장소 루트 아님 · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy))
 - 선택적 라이브 경로: OpenCode 또는 Codex, 데이터셋, `SCULPT_*` / 프로바이더 키 · [SETUP](docs/SETUP.md)
 
-[docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [읽는 순서](docs/papers/README.md#suggested-reading-order) 참고. [`.env.example`](.env.example) → `.env` 로 복사 — 비밀은 커밋하지 마세요.
+[docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [오프라인 우선](SUPPORT.md#offline-first) · [읽는 순서](docs/papers/README.md#suggested-reading-order) 참고. [`.env.example`](.env.example) → `.env` 로 복사 — 비밀은 커밋하지 마세요.
 
 ## 빠른 시작
 
-제로 키 경로: [실증](#실증) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · 라이브: [SETUP](docs/SETUP.md).
+제로 키 경로: [실증](#실증) · [오프라인 우선](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · 라이브: [SETUP](docs/SETUP.md).
 
 ```bash
 # 결정적 Propose–Probe–Compose (자격 증명 불필요)
@@ -355,7 +355,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 편의 타깃(GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [Local CI](scripts/README.md) · [실증](#실증).
 
-제로 키 경로: `make self-evolution` · [실증](#실증) · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
+제로 키 경로: `make self-evolution` · [실증](#실증) · [SUPPORT · 오프라인 우선](SUPPORT.md#offline-first) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 ## 벤치마크
 
@@ -363,7 +363,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 | 벤치마크 · [EVAL](docs/EVAL.md) | 별칭 | 초점 |
 |----------|------|------|
-| 오프라인 demo | `demo` | 결정적 ledger / PPC · `make self-evolution` · [실증](#실증) · [Offline first](SUPPORT.md#offline-first) |
+| 오프라인 demo | `demo` | 결정적 ledger / PPC · `make self-evolution` · [실증](#실증) · [오프라인 우선](SUPPORT.md#offline-first) |
 | JobBench | `jb` | 전문 업무 · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
 | LAB | `lab` | 법률 업무 · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
 | WorkBuddy-Bench | `wb` | Office · web · code · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
@@ -406,7 +406,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | `SCULPT_JUDGE_MODEL` | Live judge 모델 id · [SETUP](docs/SETUP.md) |
 | `SCULPT_RUNS_DIR` | runs 루트 재정의 · [API contract](docs/API_CONTRACT.md#env) |
 
-전체 목록과 provider keys: [docs/SETUP.md](docs/SETUP.md) · 템플릿 [`.env.example`](.env.example). 라이브 키는 `make self-evolution` · [Offline first](SUPPORT.md#offline-first) 이후.
+전체 목록과 provider keys: [docs/SETUP.md](docs/SETUP.md) · 템플릿 [`.env.example`](.env.example). 라이브 키는 `make self-evolution` · [오프라인 우선](SUPPORT.md#offline-first) 이후.
 
 같은 명령을 반복하면 **재개**됩니다 ([API contract](docs/API_CONTRACT.md#resume)). 모델이나 과제 선택을 바꿀 때는 새 출력 루트를 쓰세요 · [Env](docs/API_CONTRACT.md#env).
 
@@ -464,7 +464,7 @@ Status는 **다국어 README · 8 locales** · **아키텍처 Mermaid (×4)** ·
 
 방법: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · 노트: [docs/papers](docs/papers/README.md) · 읽는 순서: [권장 읽는 순서](docs/papers/README.md#suggested-reading-order) · docs: [docs/README.md](docs/README.md) · 계획: [ROADMAP](docs/ROADMAP.md).
 
-- Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [읽는 순서](docs/papers/README.md#suggested-reading-order)
+- 오프라인 우선:  [SUPPORT · 오프라인 우선](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [읽는 순서](docs/papers/README.md#suggested-reading-order)
 - 방법 연구: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
 - 문서: [docs index](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API contract](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [Local CI](scripts/README.md)
@@ -497,14 +497,14 @@ GitHub 「Cite this repository」는 [CITATION.cff](CITATION.cff).
 
 지원 경로: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · 유지보수: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
-Sculpt가 도움이 되었다면 [⭐ Star](https://github.com/linuslin-cto/Sculpt) 해 주시고, 버그/아이디어는 [Issues](https://github.com/linuslin-cto/Sculpt/issues), 질문은 [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) ([SUPPORT.md](SUPPORT.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first)). 번역은 [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md). 보안 보고: [SECURITY.md](SECURITY.md) (private advisory — 공개 이슈 금지).
+Sculpt가 도움이 되었다면 [⭐ Star](https://github.com/linuslin-cto/Sculpt) 해 주시고, 버그/아이디어는 [Issues](https://github.com/linuslin-cto/Sculpt/issues), 질문은 [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) ([SUPPORT.md](SUPPORT.md) · `make self-evolution` · [오프라인 우선](SUPPORT.md#offline-first)). 번역은 [docs/i18n](docs/i18n/README.md). Maintainers: [MAINTAINERS.md](MAINTAINERS.md). 보안 보고: [SECURITY.md](SECURITY.md) (private advisory — 공개 이슈 금지).
 
 ## 기여
 
 PR 전: `make ci-local` · 가이드: [CONTRIBUTING.md](CONTRIBUTING.md) · 취약점: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 [CONTRIBUTING.md](CONTRIBUTING.md) 참고. 번역은 [docs/i18n/README.md](docs/i18n/README.md).
-첫 시간: `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order). PR 전: `make ci-local` (또는 `scripts/ci-local.sh` / `.ps1`; `make help` 참고).
+첫 시간: `make self-evolution` · [오프라인 우선](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order). PR 전: `make ci-local` (또는 `scripts/ci-local.sh` / `.ps1`; `make help` 참고).
 
 ## 라이선스
 

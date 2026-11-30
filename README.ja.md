@@ -77,7 +77,7 @@
 
 | レベル · [アーキテクチャ](#アーキテクチャ) | 何が起きるか |
 |--------|----------------|
-| **タスク** | 対照的な **Propose → Probe → Compose**：同一タスクで編集・プローブ・合成 — 改善ループに**真値フィードバックなし** · [アーキテクチャ](#アーキテクチャ) · [Blind selection](docs/API_CONTRACT.md#blind-selection) |
+| **タスク** | 対照的な **Propose → Probe → Compose**：同一タスクで編集・プローブ・合成 — 改善ループに**真値フィードバックなし** · [アーキテクチャ](#アーキテクチャ) · [ブラインド選択](docs/API_CONTRACT.md#blind-selection) |
 | **ハーネス化** | 採用ハーネスと根拠付き教訓をドメイン別 **library** に残し、次タスクを導く · [Library](docs/API_CONTRACT.md#library) |
 
 ### ヘッドライン結果
@@ -109,7 +109,7 @@
 | 能力 · [アーキテクチャ](#アーキテクチャ) | なぜ重要か |
 |------|------------|
 | **重みは凍結** | 改善はすべてモデル*周囲*から · [ファインチューン](#なぜファインチューンだけではないのか) |
-| **盲目選択** | Improver は採点器を見ない — 真値リークなし · `core/selection` · [レイアウト](#レイアウト) · [Blind selection](docs/API_CONTRACT.md#blind-selection) |
+| **盲目選択** | Improver は採点器を見ない — 真値リークなし · `core/selection` · [レイアウト](#レイアウト) · [ブラインド選択](docs/API_CONTRACT.md#blind-selection) |
 | **Go ネイティブ** | `BenchmarkAdapter` シーム、単一バイナリ CLI、秒単位のテスト · [pkg.go.dev](https://pkg.go.dev/github.com/linuslin-cto/Sculpt) · [クイックスタート](#クイックスタート) · [レイアウト](#レイアウト) |
 | **2 つの再帰モード** | 並列（`agg`）は広く · 直列（`seq`）は深く · [アーキテクチャ](#並列は広く--直列は深く) · [FAQ](docs/FAQ.md#parallel-vs-sequential) |
 | **明示的予算** | `R=4k` rollouts · `P=3k` improver sessions · [FAQ](docs/FAQ.md#what-does-r4k--p3k-mean) · [Budget identity](docs/API_CONTRACT.md#budget-identity) |
@@ -219,7 +219,7 @@ flowchart LR
 
 ## 目次
 
-ドキュメント入口: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [Offline first](SUPPORT.md#offline-first)。
+ドキュメント入口: [docs/README.md](docs/README.md) · [FAQ](docs/FAQ.md) · [papers · Sculpt ↔ Harness²](docs/papers/README.md#sculpt--harness²) · [オフライン優先](SUPPORT.md#offline-first)。
 
 - [なぜファインチューンだけではないのか？](#なぜファインチューンだけではないのか)
 - [なぜ Sculpt か](#なぜ-sculpt-か)
@@ -241,12 +241,12 @@ flowchart LR
 
 ## 実証
 
-オフライン再現: `make self-evolution` · [EVAL](docs/EVAL.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · 表: [ベンチマーク](#ベンチマーク)。
+オフライン再現: `make self-evolution` · [EVAL](docs/EVAL.md) · [オフライン優先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · 表: [ベンチマーク](#ベンチマーク)。
 
 研究デモ / 実験ガイドと同じ評価形 · [実証](#実証) · [EVAL](docs/EVAL.md)：
 
 1. **ベース失敗** — 正の加算のみの `scripts/summarize.py` が貸方を落とす。 · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)
-2. **タスクレベル PPC** — `reference_answer.txt` を読まず propose · probe · compose。 · [Blind selection](docs/API_CONTRACT.md#blind-selection)
+2. **タスクレベル PPC** — `reference_answer.txt` を読まず propose · probe · compose。 · [ブラインド選択](docs/API_CONTRACT.md#blind-selection)
 3. **ハーネス化レベル** — 採用ハーネスと経験が `library/` に入り次タスクを導く。 · [Library](docs/API_CONTRACT.md#library)
 
 ```bash
@@ -260,11 +260,11 @@ make self-evolution
 | 1 回の PPC 後 | **100%** · [EVAL](docs/EVAL.md) |
 | Δ | **+100 pt** · [EVAL](docs/EVAL.md) · [Adoption](docs/API_CONTRACT.md#adoption) |
 
-ライブベンチの論文ピーク（定性目標、CI ゲートではない）：WorkBuddy **+11.5**、JobBench **+4.5**、LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · Offline first](SUPPORT.md#offline-first)。
+ライブベンチの論文ピーク（定性目標、CI ゲートではない）：WorkBuddy **+11.5**、JobBench **+4.5**、LAB partial **+11.8 pp** — [docs/EVAL.md](docs/EVAL.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [SUPPORT · オフライン優先](SUPPORT.md#offline-first)。
 
 ## ステータス
 
-ローカルゲート: `make ci-local` · [scripts/README](scripts/README.md) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · 出荷: [CHANGELOG](CHANGELOG.md)。
+ローカルゲート: `make ci-local` · [scripts/README](scripts/README.md) · [オフライン優先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · 出荷: [CHANGELOG](CHANGELOG.md)。
 
 | 領域 · [実証](#実証) | 状態 |
 |------|------|
@@ -312,11 +312,11 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 - `PATH` 上の Python **3.x**（demo は **各 run の harness 内**に `scripts/summarize.py` を生成。リポジトリ直下ではない · [FAQ](docs/FAQ.md#where-is-scriptssummarizepy)）
 - 任意のライブ経路：OpenCode または Codex、データセット、`SCULPT_*` / プロバイダキー · [SETUP](docs/SETUP.md)
 
-詳細は [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [読書順](docs/papers/README.md#suggested-reading-order)。[`.env.example`](.env.example) を `.env` にコピー — 秘密情報はコミットしないでください。
+詳細は [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution` · [オフライン優先](SUPPORT.md#offline-first) · [読書順](docs/papers/README.md#suggested-reading-order)。[`.env.example`](.env.example) を `.env` にコピー — 秘密情報はコミットしないでください。
 
 ## クイックスタート
 
-ゼロキー経路: [実証](#実証) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · ライブ: [SETUP](docs/SETUP.md)。
+ゼロキー経路: [実証](#実証) · [オフライン優先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · ライブ: [SETUP](docs/SETUP.md)。
 
 ```bash
 # 決定的 Propose–Probe–Compose（資格情報不要）
@@ -355,7 +355,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 便利ターゲット（GNU Make）: `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [Local CI](scripts/README.md) · [実証](#実証)。
 
-ゼロキー経路：`make self-evolution` · [実証](#実証) · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [読書順](docs/papers/README.md#suggested-reading-order)。
+ゼロキー経路：`make self-evolution` · [実証](#実証) · [SUPPORT · オフライン優先](SUPPORT.md#offline-first) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 ## ベンチマーク
 
@@ -363,7 +363,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 | ベンチマーク · [EVAL](docs/EVAL.md) | 別名 | 焦点 |
 |--------------|------|------|
-| オフライン demo | `demo` | 決定的 ledger / PPC · `make self-evolution` · [実証](#実証) · [Offline first](SUPPORT.md#offline-first) |
+| オフライン demo | `demo` | 決定的 ledger / PPC · `make self-evolution` · [実証](#実証) · [オフライン優先](SUPPORT.md#offline-first) |
 | JobBench | `jb` | 専門業務 · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
 | LAB | `lab` | 法律業務 · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
 | WorkBuddy-Bench | `wb` | Office · web · code · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) |
@@ -406,7 +406,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | `SCULPT_JUDGE_MODEL` | Live judge モデル id · [SETUP](docs/SETUP.md) |
 | `SCULPT_RUNS_DIR` | runs ルートの上書き · [API contract](docs/API_CONTRACT.md#env) |
 
-一覧と provider keys：[docs/SETUP.md](docs/SETUP.md) · 雛形 [`.env.example`](.env.example)。ライブキーは `make self-evolution` · [Offline first](SUPPORT.md#offline-first) の後で。
+一覧と provider keys：[docs/SETUP.md](docs/SETUP.md) · 雛形 [`.env.example`](.env.example)。ライブキーは `make self-evolution` · [オフライン優先](SUPPORT.md#offline-first) の後で。
 
 同じコマンドを繰り返すと **再開** します（[API contract](docs/API_CONTRACT.md#resume)）。モデルやタスク選択を変えるときは新しい出力ルートを使ってください · [Env](docs/API_CONTRACT.md#env)。
 
@@ -464,7 +464,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 手法: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · ノート: [docs/papers](docs/papers/README.md) · 読書順: [推奨読書順](docs/papers/README.md#suggested-reading-order) · docs: [docs/README.md](docs/README.md) · 計画: [ROADMAP](docs/ROADMAP.md)。
 
-- Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [読書順](docs/papers/README.md#suggested-reading-order)
+- オフライン優先:  [SUPPORT · オフライン優先](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [読書順](docs/papers/README.md#suggested-reading-order)
 - 手法研究: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
 - ドキュメント: [docs index](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API contract](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Maintainers](MAINTAINERS.md) · [Local CI](scripts/README.md)
@@ -497,14 +497,14 @@ GitHub「Cite this repository」は [CITATION.cff](CITATION.cff)。
 
 サポート: [SUPPORT.md](SUPPORT.md) · [Discussions](https://github.com/linuslin-cto/Sculpt/discussions) · メンテナ: [MAINTAINERS.md](MAINTAINERS.md) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
-Sculpt が役に立ったら [⭐ Star](https://github.com/linuslin-cto/Sculpt) を、不具合・提案は [Issues](https://github.com/linuslin-cto/Sculpt/issues)、質問は [Discussions](https://github.com/linuslin-cto/Sculpt/discussions)（[SUPPORT.md](SUPPORT.md) · `make self-evolution` · [Offline first](SUPPORT.md#offline-first)）。翻訳は [docs/i18n](docs/i18n/README.md)。Maintainers: [MAINTAINERS.md](MAINTAINERS.md)。セキュリティ報告: [SECURITY.md](SECURITY.md)（private advisory、公開 Issue は不可）。
+Sculpt が役に立ったら [⭐ Star](https://github.com/linuslin-cto/Sculpt) を、不具合・提案は [Issues](https://github.com/linuslin-cto/Sculpt/issues)、質問は [Discussions](https://github.com/linuslin-cto/Sculpt/discussions)（[SUPPORT.md](SUPPORT.md) · `make self-evolution` · [オフライン優先](SUPPORT.md#offline-first)）。翻訳は [docs/i18n](docs/i18n/README.md)。Maintainers: [MAINTAINERS.md](MAINTAINERS.md)。セキュリティ報告: [SECURITY.md](SECURITY.md)（private advisory、公開 Issue は不可）。
 
 ## 貢献
 
 PR 前: `make ci-local` · ガイド: [CONTRIBUTING.md](CONTRIBUTING.md) · 脆弱性: [SECURITY.md](SECURITY.md) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 [CONTRIBUTING.md](CONTRIBUTING.md) を参照。翻訳は [docs/i18n/README.md](docs/i18n/README.md)。
-最初の 1 時間: `make self-evolution` · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。PR 前: `make ci-local`（または `scripts/ci-local.sh` / `.ps1`；`make help` 参照）。
+最初の 1 時間: `make self-evolution` · [オフライン優先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。PR 前: `make ci-local`（または `scripts/ci-local.sh` / `.ps1`；`make help` 参照）。
 
 ## ライセンス
 
