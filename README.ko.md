@@ -440,7 +440,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | 로컬 CI (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) · 오프라인 우선: `make check` |
 | 커뮤니티 메타 | 오프라인 우선: `make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
-| [`CITATION.cff`](CITATION.cff) | GitHub 「Cite this repository」 |
+| [`CITATION.cff`](CITATION.cff) | GitHub 「Cite this repository」 · 오프라인 우선: `make check` |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR 템플릿 · CODEOWNERS · Dependabot · 오프라인 우선: `make check` |
 | [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · 논문 노트 · 오프라인 우선: `make check` |
 

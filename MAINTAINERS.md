@@ -4,7 +4,7 @@ Primary contact for reviews and releases. Offline first: `make self-evolution` Â
 
 | GitHub | Role |
 |--------|------|
-| [@linuslin-cto](https://github.com/linuslin-cto) | Primary maintainer |
+| [@linuslin-cto](https://github.com/linuslin-cto) | Primary maintainer Â· Offline first: `make check` |
 
 ## Contact
 

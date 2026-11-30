@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Layout CITATION.cff Offline tip (×8); PR Notes/MAINTAINERS Offline make check
 - CONTRIBUTING Workflow/docs/Issues Offline tips; SECURITY Supported versions Offline
 - .env.example live-keys after Offline; RELEASING Notes Offline gate
 - CLI Usage Offline banners (check/judge/report/demo) · glossary · Makefile/SUPPORT Offline tips

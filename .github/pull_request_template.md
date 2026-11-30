@@ -16,4 +16,4 @@ Before opening: Offline `make self-evolution` · `make check` · gate `make ci-l
 
 ## Notes
 
-<!-- Substrate (`oc` / `cx`), seeds, or screenshots. Never paste secrets. -->
+<!-- Substrate (`oc` / `cx`), seeds, or screenshots. Never paste secrets. Prefer Offline: make self-evolution · make check before live notes. -->
