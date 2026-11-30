@@ -2,6 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package selection chooses an anonymized final output, then reflects.
+// Blind selection: improver never sees the judge (see docs Offline first path).
 package selection
 
 import (
