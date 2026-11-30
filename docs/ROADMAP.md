@@ -12,7 +12,7 @@ Near-term priorities for Sculpt (not a commitment schedule).
 - [x] CODEOWNERS + enriched issue/PR templates + Dependabot security updates
 - [x] GitHub Discussions enabled (wiki off)
 - [x] FAQ (EN / zh-CN)
-- [x] FAQ locale stubs matching READMEs (EN · zh-CN · [de](FAQ.de.md) · [fr](FAQ.fr.md) · [es](FAQ.es.md) · [ja](FAQ.ja.md) · [ko](FAQ.ko.md) · [pt-BR](FAQ.pt-BR.md); deepen as translators land) · method map: [papers](papers/README.md#sculpt--harness²) · Offline: `make check`
+- [x] FAQ locale stubs matching READMEs (EN · zh-CN · [de](FAQ.de.md) · [fr](FAQ.fr.md) · [es](FAQ.es.md) · [ja](FAQ.ja.md) · [ko](FAQ.ko.md) · [pt-BR](FAQ.pt-BR.md); `--dry-run`/`--seed` deepened in stubs) · method map: [papers](papers/README.md#sculpt--harness²) · Offline: `make check`
 - [x] Offline-first discoverability (SUPPORT · FAQ · EVAL · SETUP · Install · Proof · Quick start · Related · Community · Benchmarks · Status · flags/CLI · locales · SECURITY · MAINTAINERS · RELEASING · glossary · Layout/CLI `--bench demo` · `make self-evolution` · `make check`)
 - [x] Method papers index (docs/papers/README.md · Sculpt ↔ Harness² map · Contents · Status · Layout · Citation · ops hubs)
 - [x] Locale Status/Layout/Benchmarks/Why-teams label pass (Ready · Wired · Offline-first · Local CI · Docs footers)

@@ -2,7 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package library stores per-domain adopted harnesses and lessons.
-// Offline first adoption is covered by make self-evolution · make check.
+// Offline first adoption is covered by make self-evolution · make check. See docs/FAQ.md (experience library).
 // Experience reused across tasks; exercised Offline first by make self-evolution.
 package library
 

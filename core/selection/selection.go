@@ -2,7 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package selection chooses an anonymized final output, then reflects.
-// Offline first demos exercise selection under make self-evolution · make check.
+// Offline first demos exercise selection under make self-evolution · make check. See docs/FAQ.md.
 // Blind selection: improver never sees the judge (see docs Offline first path).
 package selection
 
