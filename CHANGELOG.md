@@ -11,13 +11,10 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
-- Why-teams capability rows Offline make check (×8)
-- Proof Δ table · Live Execute · Layout go.mod/docs Offline (×8)
-- Headline peaks · Status DeepSeek/Tagged/Discussions · Layout scripts Offline (×8)
-- Status Resume/CI/i18n/papers · Tree/CLI/adapters/Mermaid Offline make check (×8)
-- Flags/SCULPT/env/runs · Layout core·spec·schedule·modes · API Budget/Blind Offline mesh
-- SETUP Substrates/adapters · EVAL Live peaks · FAQ R=4k · papers map Offline tips
-- Prior Offline first / make check / locale discoverability pass (condensed; see git history since v0.1.0)
+- Fine-tune comparison · Community meta · Why-teams capabilities Offline make check (×8)
+- Proof Δ · Live Execute · Layout go.mod/docs/scripts · Status/Headline Offline mesh (×8)
+- Flags/SCULPT/env · Layout core·modes · API/SETUP/EVAL/FAQ Offline discoverability
+- Prior Offline first / make check / locale pass (condensed; see git history since v0.1.0)
 
 
 #### Community & security

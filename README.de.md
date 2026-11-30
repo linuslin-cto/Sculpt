@@ -99,9 +99,9 @@ Gewichte bleiben eingefroren — den Harness anpassen · [Nachweis](#nachweis) �
 
 | Ansatz · [Nachweis](#nachweis) | Gewichte anfassen? | Kosten für neue Domain |
 |--------|--------------------|------------------------|
-| Fine-Tuning / RL | Ja | Hoch — Daten, GPUs, Neu-Deploy · [Nachweis](#nachweis) |
-| Nur Prompts | Nein | Niedrig — spröde, kein Memory · [Library](docs/API_CONTRACT.md#library) |
-| **Sculpt (Harnessing-Stufe)** | **Nein** | **Evidenz in Domain-Library wiederverwenden** · [Nachweis](#nachweis) · [Library](docs/API_CONTRACT.md#library) |
+| Fine-Tuning / RL | Ja | Hoch — Daten, GPUs, Neu-Deploy · Offline-zuerst: `make check` · [Nachweis](#nachweis) |
+| Nur Prompts | Nein | Niedrig — spröde, kein Memory · Offline-zuerst: `make check` · [Library](docs/API_CONTRACT.md#library) |
+| **Sculpt (Harnessing-Stufe)** | **Nein** | **Evidenz in Domain-Library wiederverwenden** · Offline-zuerst: `make check` · [Nachweis](#nachweis) · [Library](docs/API_CONTRACT.md#library) |
 
 Harnessing-Spalte offline: [Nachweis](#nachweis) · `make self-evolution` · `make check` · **+100 pt** ohne Gewichtsanpassung.
 
@@ -440,7 +440,7 @@ Modulwurzel: [go.mod](go.mod) · Verträge: [API](docs/API_CONTRACT.md) · Baum:
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | Lokale CI (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) · Offline-zuerst: `make check` |
-| Community-Meta | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
+| Community-Meta | Offline-zuerst: `make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Lesereihenfolge](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub „Cite this repository“ |
 | [`.github/`](.github/CODEOWNERS) | Issue-/PR-Vorlagen · CODEOWNERS · Dependabot |
 | [`docs/`](docs/README.md) | Setup · Eval · FAQ · Roadmap · Releasing · i18n · Paper-Notes · Offline-zuerst: `make check` |

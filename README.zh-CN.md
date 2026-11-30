@@ -96,9 +96,9 @@
 
 | 路径 · [实证](#实证) | 动权重？ | 适配新领域的成本 |
 |------|----------|------------------|
-| 微调 / RL | 是 | 高 — 数据、算力、重新部署 · [实证](#实证) |
-| 只改 Prompt | 否 | 低 — 但脆弱、无记忆 · [Library](docs/API_CONTRACT.zh-CN.md#library) |
-| **Sculpt 装具化** | **否** | **把证据折进领域 library 复用** · [实证](#实证) · [Library](docs/API_CONTRACT.zh-CN.md#library) |
+| 微调 / RL | 是 | 高 — 数据、算力、重新部署 · 离线优先：`make check` · [实证](#实证) |
+| 只改 Prompt | 否 | 低 — 但脆弱、无记忆 · 离线优先：`make check` · [Library](docs/API_CONTRACT.zh-CN.md#library) |
+| **Sculpt 装具化** | **否** | **把证据折进领域 library 复用** · 离线优先：`make check` · [实证](#实证) · [Library](docs/API_CONTRACT.zh-CN.md#library) |
 
 装具化一列可离线验证：[实证](#实证) · `make self-evolution` · `make check` · 不动权重即可 **+100 pt**。
 
@@ -433,7 +433,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 | [`.gitattributes`](.gitattributes) | Linguist：优先统计 Go，而非 Markdown 文档 |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | 本地 CI（`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`） · 离线优先：`make check` |
-| 社区元文件 | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
+| 社区元文件 | 离线优先：`make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub「Cite this repository」 |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR 模板 · CODEOWNERS · Dependabot |
 | [`docs/`](docs/README.md) | 安装 · 评测 · FAQ · 路线图 · 发版 · i18n · 论文笔记 · 离线优先：`make check` |

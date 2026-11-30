@@ -98,9 +98,9 @@
 
 | 접근 · [실증](#실증) | 가중치 변경? | 새 도메인 적응 비용 |
 |------|--------------|---------------------|
-| Fine-tuning / RL | 예 | 높음 — 데이터·GPU·재배포 · [실증](#실증) |
-| Prompt만 | 아니오 | 낮음 — 취약, 기억 없음 · [Library](docs/API_CONTRACT.md#library) |
-| **Sculpt 하네싱** | **아니오** | **증거를 도메인 library에 재사용** · [실증](#실증) · [Library](docs/API_CONTRACT.md#library) |
+| Fine-tuning / RL | 예 | 높음 — 데이터·GPU·재배포 · 오프라인 우선: `make check` · [실증](#실증) |
+| Prompt만 | 아니오 | 낮음 — 취약, 기억 없음 · 오프라인 우선: `make check` · [Library](docs/API_CONTRACT.md#library) |
+| **Sculpt 하네싱** | **아니오** | **증거를 도메인 library에 재사용** · 오프라인 우선: `make check` · [실증](#실증) · [Library](docs/API_CONTRACT.md#library) |
 
 하네싱 열은 오프라인으로 검증: [실증](#실증) · `make self-evolution` · `make check` · 가중치 없이 **+100 pt**.
 
@@ -439,7 +439,7 @@ judge와 report는 동일한 bench, substrate, `--k`, modes, seed를 재사용�
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | 로컬 CI (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) · 오프라인 우선: `make check` |
-| 커뮤니티 메타 | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
+| 커뮤니티 메타 | 오프라인 우선: `make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub 「Cite this repository」 |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR 템플릿 · CODEOWNERS · Dependabot |
 | [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · 논문 노트 · 오프라인 우선: `make check` |

@@ -98,9 +98,9 @@
 
 | 手法 · [実証](#実証) | 重みを触る？ | 新ドメイン適応コスト |
 |------|--------------|----------------------|
-| Fine-tuning / RL | はい | 高 — データ・GPU・再デプロイ · [実証](#実証) |
-| Prompt のみ | いいえ | 低 — 脆く、記憶なし · [Library](docs/API_CONTRACT.md#library) |
-| **Sculpt ハーネス化** | **いいえ** | **証拠をドメイン library に再利用** · [実証](#実証) · [Library](docs/API_CONTRACT.md#library) |
+| Fine-tuning / RL | はい | 高 — データ・GPU・再デプロイ · オフライン優先: `make check` · [実証](#実証) |
+| Prompt のみ | いいえ | 低 — 脆く、記憶なし · オフライン優先: `make check` · [Library](docs/API_CONTRACT.md#library) |
+| **Sculpt ハーネス化** | **いいえ** | **証拠をドメイン library に再利用** · オフライン優先: `make check` · [実証](#実証) · [Library](docs/API_CONTRACT.md#library) |
 
 ハーネス化の列はオフラインで検証可：[実証](#実証) · `make self-evolution` · `make check` · 重みに触れず **+100 pt**。
 
@@ -439,7 +439,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | ローカル CI (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) · オフライン優先: `make check` |
-| コミュニティ関連 | [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
+| コミュニティ関連 | オフライン優先: `make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | GitHub「Cite this repository」 |
 | [`.github/`](.github/CODEOWNERS) | Issue / PR テンプレート · CODEOWNERS · Dependabot |
 | [`docs/`](docs/README.md) | Setup · eval · FAQ · roadmap · releasing · i18n · 論文ノート · オフライン優先: `make check` |
