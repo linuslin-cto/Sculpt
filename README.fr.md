@@ -79,7 +79,7 @@ fixes ; deux boucles imbriquées améliorent le harness — la même méthode qu
 | Niveau · [Architecture](#architecture) | Ce qui se passe |
 |--------|-----------------|
 | **Tâche** | **Propose → Probe → Compose** contrastif sur la *même* tâche — **sans feedback de vérité terrain** dans l'improver · [Architecture](#architecture) · [sélection aveugle](docs/API_CONTRACT.md#blind-selection) |
-| **Harnessing** | Persiste le harness adopté + leçons étayées dans une **library** par domaine · [Library](docs/API_CONTRACT.md#library) |
+| **Niveau harness** | Persiste le harness adopté + leçons étayées dans une **library** par domaine · [Library](docs/API_CONTRACT.md#library) |
 
 ### Résultats phares
 

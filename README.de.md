@@ -79,7 +79,7 @@ fix; zwei verschachtelte Schleifen verbessern das Harness — dieselbe Methode w
 | Ebene · [Architektur](#architektur) | Was passiert |
 |-------|--------------|
 | **Aufgabe** | Kontrastives **Propose → Probe → Compose** auf derselben Aufgabe — **kein Ground-Truth-Feedback** im Improver · [Architektur](#architektur) · [Blindauswahl](docs/API_CONTRACT.md#blind-selection) |
-| **Harnessing** | Speichert adoptiertes Harness + evidenzgestützte Lessons in einer domainweisen **library** · [Library](docs/API_CONTRACT.md#library) |
+| **Harnessing-Stufe** | Speichert adoptiertes Harness + evidenzgestützte Lessons in einer domainweisen **library** · [Library](docs/API_CONTRACT.md#library) |
 
 ### Top-Ergebnisse
 

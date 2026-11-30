@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- locale Why harness-level keys · ROADMAP Offline first + locale-pass checkbox
 - de Forschungsspitzen/CI-Tore · docs hub Offline first wording
 - locale Community Docs: prefix · live-bench peak blurbs
 - locale Local CI Status rows · docs-index / API-contract footer labels

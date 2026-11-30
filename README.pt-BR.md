@@ -79,7 +79,7 @@ e melhora o harness com dois loops aninhados — o mesmo método de
 | Nível · [Arquitetura](#arquitetura) | O que acontece |
 |-------|----------------|
 | **Tarefa** | **Propose → Probe → Compose** contrastivo na *mesma* tarefa — **sem feedback de ground truth** no improver · [Arquitetura](#arquitetura) · [seleção cega](docs/API_CONTRACT.md#blind-selection) |
-| **Harnessing** | Persiste o harness adotado + lições com evidência numa **library** por domínio · [Library](docs/API_CONTRACT.md#library) |
+| **Nível harness** | Persiste o harness adotado + lições com evidência numa **library** por domínio · [Library](docs/API_CONTRACT.md#library) |
 
 ### Resultados em destaque
 

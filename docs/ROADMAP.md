@@ -1,6 +1,6 @@
 # Roadmap
 
-Ship Offline-first + local CI first; Actions publish waits on `workflow`-scoped auth · [RELEASING](RELEASING.md) · [CHANGELOG](../CHANGELOG.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order).
+Ship Offline first + local CI first; Actions publish waits on `workflow`-scoped auth · [RELEASING](RELEASING.md) · [CHANGELOG](../CHANGELOG.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order).
 
 Near-term priorities for Sculpt (not a commitment schedule).
 
@@ -15,6 +15,7 @@ Near-term priorities for Sculpt (not a commitment schedule).
 - [ ] Additional FAQ locales as translators land · method map: [papers](papers/README.md#sculpt--harness²)
 - [x] Offline-first discoverability (SUPPORT · FAQ · EVAL · SETUP · Install · Proof · Quick start · Related · Community · Benchmarks · SECURITY · MAINTAINERS · RELEASING · glossary · `make self-evolution`)
 - [x] Method papers index (docs/papers/README.md · Sculpt ↔ Harness² map · Contents · Status · Layout · Citation · ops hubs)
+- [x] Locale Status/Layout/Benchmarks/Why-teams label pass (Ready · Wired · Offline-first · Local CI · Docs footers)
 - [x] Suggested reading order (map → notes → Offline proof → arXiv) linked from hub / FAQ / locales
 - [x] Local CI discoverability (`ci-local` hero badge · Related · scripts/README · `make help` · `make ci-local` · PR / issue templates · Dependabot tip)
 - [x] First tagged release + Changelog `[0.1.0]` section

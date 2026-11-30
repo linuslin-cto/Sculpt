@@ -79,7 +79,7 @@ y mejora el harness con dos bucles anidados — el mismo método que
 | Nivel · [Arquitectura](#arquitectura) | Qué ocurre |
 |-------|------------|
 | **Tarea** | **Propose → Probe → Compose** contrastivo en la *misma* tarea — **sin feedback de ground truth** en el improver · [Arquitectura](#arquitectura) · [selección ciega](docs/API_CONTRACT.md#blind-selection) |
-| **Harnessing** | Persiste el harness adoptado + lecciones con evidencia en una **library** por dominio · [Library](docs/API_CONTRACT.md#library) |
+| **Nivel harness** | Persiste el harness adoptado + lecciones con evidencia en una **library** por dominio · [Library](docs/API_CONTRACT.md#library) |
 
 ### Resultados destacados
 
