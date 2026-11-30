@@ -318,7 +318,7 @@ Ver [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution
 
 ## Inicio rápido
 
-Ruta sin keys: [Prueba](#prueba) · [Offline primero](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · live: [SETUP](docs/SETUP.md).
+Ruta sin keys: `make self-evolution` · `make check` · [Prueba](#prueba) · [Offline primero](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [orden de lectura](docs/papers/README.md#suggested-reading-order) · live: [SETUP](docs/SETUP.md).
 
 ```bash
 # Propose–Probe–Compose determinista (Offline primero; por defecto --bench demo)

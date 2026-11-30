@@ -5,7 +5,7 @@ Language switchers on the root READMEs link here as **Docs**.
 
 ## 60-second start
 
-Clone → Offline proof (`make self-evolution`) → then [SETUP](SETUP.md) / [FAQ](FAQ.md) · method: [reading order](papers/README.md#suggested-reading-order).
+Clone → Offline proof (`make self-evolution` · `make check`) → then [SETUP](SETUP.md) / [FAQ](FAQ.md) · method: [reading order](papers/README.md#suggested-reading-order).
 
 ```bash
 git clone https://github.com/linuslin-cto/Sculpt.git && cd Sculpt
@@ -24,11 +24,11 @@ Pick a first doc by job — overview, install, FAQ, eval contract, Offline first
 
 | Doc | Why |
 |-----|-----|
-| [../README.md](../README.md) | Product overview, Mermaid ×4 architecture, quick start, Offline-first (`make self-evolution`) · [reading order](papers/README.md#suggested-reading-order) |
+| [../README.md](../README.md) | Product overview, Mermaid ×4 architecture, quick start, Offline-first (`make self-evolution` · `make check`) · [reading order](papers/README.md#suggested-reading-order) |
 | [SETUP.md](SETUP.md) · [SETUP.zh-CN.md](SETUP.zh-CN.md) | Install, env, substrates · then [reading order](papers/README.md#suggested-reading-order) |
 | [FAQ.md](FAQ.md) · [FAQ.zh-CN.md](FAQ.zh-CN.md) | First-hour questions (keys, `summarize.py`, `R=4k`/`P=3k`, parallel vs sequential, CI) · Offline first |
 | [EVAL.md](EVAL.md) · [EVAL.zh-CN.md](EVAL.zh-CN.md) | Judge / report / +100 pt contract · peaks vs [map](papers/README.md#sculpt--harness²) |
-| [../SUPPORT.md#offline-first](../SUPPORT.md#offline-first) | Zero-key path before live benches · `make self-evolution` |
+| [../SUPPORT.md#offline-first](../SUPPORT.md#offline-first) | Zero-key path before live benches · `make self-evolution` · `make check` |
 | [papers/README.md](papers/README.md#sculpt--harness²) | Method ↔ product map (PPC, `R`/`P`, c1–c8) · [reading order](papers/README.md#suggested-reading-order) |
 
 ## Deepen
@@ -54,4 +54,4 @@ Ship / support / security surfaces. Local gate: `make ci-local` · `make check` 
 | [../SECURITY.md](../SECURITY.md) | Private vulnerability reports ([advisory form](https://github.com/linuslin-cto/Sculpt/security/advisories/new)) |
 | [../CONTRIBUTING.md](../CONTRIBUTING.md) · [../MAINTAINERS.md](../MAINTAINERS.md) · [CODEOWNERS](../.github/CODEOWNERS) | Contribute / maintain |
 
-Offline first: `make self-evolution` · CLIs default `--bench demo`. Local CI: `make ci-local` · [`scripts/ci-local.sh`](../scripts/ci-local.sh) / [`.ps1`](../scripts/ci-local.ps1) · `make help`.
+Offline first: `make self-evolution` · `make check` · CLIs default `--bench demo`. Local CI: `make ci-local` · [`scripts/ci-local.sh`](../scripts/ci-local.sh) / [`.ps1`](../scripts/ci-local.ps1) · `make help`.
