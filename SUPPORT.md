@@ -8,7 +8,7 @@ Issues vs Discussions · Offline first (`make self-evolution` · `make check`) �
 |------|--------|
 | Bugs, feature ideas | [GitHub Issues](https://github.com/linuslin-cto/Sculpt/issues) (bug / feature templates) |
 | Questions / show-and-tell | [GitHub Discussions](https://github.com/linuslin-cto/Sculpt/discussions) |
-| Docs / setup | [docs hub](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md) · [FAQ.de](docs/FAQ.de.md) · [FAQ.fr](docs/FAQ.fr.md) · [FAQ.es](docs/FAQ.es.md) · [FAQ.ja](docs/FAQ.ja.md) · [FAQ.ko](docs/FAQ.ko.md) · [FAQ.pt-BR](docs/FAQ.pt-BR.md) (anchors: dry-run / R=4k / parallel / paper-notes / cite) · [FAQ 中文](docs/FAQ.zh-CN.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) |
+| Docs / setup | [docs hub](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [API](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.md#where-should-i-ask-for-help) · [FAQ.de](docs/FAQ.de.md) · [FAQ.fr](docs/FAQ.fr.md) · [FAQ.es](docs/FAQ.es.md) · [FAQ.ja](docs/FAQ.ja.md) · [FAQ.ko](docs/FAQ.ko.md) · [FAQ.pt-BR](docs/FAQ.pt-BR.md) (anchors: dry-run / R=4k / parallel / paper-notes / cite) · [FAQ 中文](docs/FAQ.zh-CN.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) |
 | Releases | [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all](https://github.com/linuslin-cto/Sculpt/releases) · [CHANGELOG](CHANGELOG.md) |
 | Translations | [docs/i18n/README.md](docs/i18n/README.md) — 8 README locales (en · zh-CN · ja · ko · es · fr · de · pt-BR) |
 | Contributing | [CONTRIBUTING.md](CONTRIBUTING.md) |
@@ -42,4 +42,4 @@ make demo
 # also: make help · make ci-local
 ```
 
-CLI defaults (`sculpt* --bench demo`) stay Offline first · `make self-evolution` · `make check` · `make help`. Prefer `--dry-run` / `--seed` before live substrates ([FAQ](docs/FAQ.md#what-is---dry-run-----seed)). See [README.md](README.md#proof) · [FAQ](docs/FAQ.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · glossary term [Offline-first](docs/i18n/glossary.md) · `make help`.
+CLI defaults (`sculpt* --bench demo`) stay Offline first · `make self-evolution` · `make check` · `make help`. Prefer `--dry-run` / `--seed` before live substrates ([FAQ](docs/FAQ.md#what-is---dry-run-----seed)). See [README.md](README.md#proof) · [FAQ](docs/FAQ.md#where-should-i-ask-for-help) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · glossary term [Offline-first](docs/i18n/glossary.md) · `make help`.
