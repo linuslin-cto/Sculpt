@@ -1,6 +1,6 @@
 ﻿# Sculpt documentation
 
-Suggested reading order for newcomers.
+Suggested reading order for newcomers · method path: [papers reading order](papers/README.md#suggested-reading-order).
 Language switchers on the root READMEs link here as **Docs**.
 
 ## 60-second start
@@ -28,7 +28,7 @@ Pick a first doc by job — overview, install, FAQ, eval contract, Offline-first
 | [FAQ.md](FAQ.md) · [FAQ.zh-CN.md](FAQ.zh-CN.md) | First-hour questions (keys, `summarize.py`, `R=4k`/`P=3k`, parallel vs sequential, CI) · Offline-first |
 | [EVAL.md](EVAL.md) · [EVAL.zh-CN.md](EVAL.zh-CN.md) | Judge / report / +100 pt contract |
 | [../SUPPORT.md#offline-first](../SUPPORT.md#offline-first) | Zero-key path before live benches · `make self-evolution` |
-| [papers/README.md](papers/README.md#sculpt--harness²) | Method ↔ product map (PPC, `R`/`P`, c1–c8) |
+| [papers/README.md](papers/README.md#sculpt--harness²) | Method ↔ product map (PPC, `R`/`P`, c1–c8) · [reading order](papers/README.md#suggested-reading-order) |
 
 ## Deepen
 

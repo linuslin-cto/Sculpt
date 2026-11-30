@@ -1,6 +1,6 @@
 ﻿# Roadmap
 
-Ship Offline-first + local CI first; Actions publish waits on `workflow`-scoped auth · [RELEASING](RELEASING.md) · [CHANGELOG](../CHANGELOG.md) · [papers](papers/README.md#sculpt--harness²).
+Ship Offline-first + local CI first; Actions publish waits on `workflow`-scoped auth · [RELEASING](RELEASING.md) · [CHANGELOG](../CHANGELOG.md) · [papers](papers/README.md#sculpt--harness²) · [reading order](papers/README.md#suggested-reading-order).
 
 Near-term priorities for Sculpt (not a commitment schedule).
 
@@ -12,7 +12,7 @@ Near-term priorities for Sculpt (not a commitment schedule).
 - [x] CODEOWNERS + enriched issue/PR templates + Dependabot security updates
 - [x] GitHub Discussions enabled (wiki off)
 - [x] FAQ (EN / zh-CN)
-- [ ] Additional FAQ locales as translators land
+- [ ] Additional FAQ locales as translators land · method map: [papers](papers/README.md#sculpt--harness²)
 - [x] Offline-first discoverability (SUPPORT · FAQ · EVAL · SETUP · Install · Proof · Quick start · Related · Community · Benchmarks · SECURITY · MAINTAINERS · RELEASING · glossary · `make self-evolution`)
 - [x] Method papers index (`docs/papers/README.md` · Sculpt ↔ Harness² map · Contents · Status · Layout · Citation · ops hubs)
 - [x] Local CI discoverability (`ci-local` hero badge · Related · scripts/README · `make help` · `make ci-local` · PR / issue templates · Dependabot tip)
@@ -32,7 +32,7 @@ Near-term priorities for Sculpt (not a commitment schedule).
 ## Product surface
 
 - [x] Offline self-evolution demo (+100 pt contract)
-- [ ] Broader live-bench smoke docs (credentials scrubbed)
-- [ ] More adapter examples beyond jb / lab / wb
+- [ ] Broader live-bench smoke docs (credentials scrubbed) · keep Offline first: `make self-evolution`
+- [ ] More adapter examples beyond jb / lab / wb · benches: [EVAL](EVAL.md) · map: [papers](papers/README.md#sculpt--harness²)
 
-Contributions welcome via [CONTRIBUTING.md](../CONTRIBUTING.md) and [SUPPORT.md](../SUPPORT.md).
+Contributions welcome via [CONTRIBUTING.md](../CONTRIBUTING.md) and [SUPPORT.md](../SUPPORT.md) · method: [reading order](papers/README.md#suggested-reading-order).

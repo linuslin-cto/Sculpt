@@ -1,6 +1,6 @@
 ﻿# Changelog
 
-Release how-to: [RELEASING.md](docs/RELEASING.md) · cite: [CITATION.cff](CITATION.cff) · docs hub: [docs/README.md](docs/README.md) · [papers](docs/papers/README.md).
+Release how-to: [RELEASING.md](docs/RELEASING.md) · cite: [CITATION.cff](CITATION.cff) · docs hub: [docs/README.md](docs/README.md) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- Package-map Offline tip + Disclaimer → map (×8) · API Related reading-order · dependabot papers tip
 - docs/papers Sculpt ↔ Harness² map + Suggested reading order · deep-links across READMEs/ops · dedupe Contents papers+map · Offline/CI map rows · fix Status Method paper notes row · E2E/c1–c8 captions · glossary paper notes
 - Contributing / License / SUPPORT Offline · papers discoverability
 - Why-teams / Benchmarks / Experiments / Community / Quick start · Status papers row · SUPPORT / feature template
