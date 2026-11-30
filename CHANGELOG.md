@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- EN Why Offline first key · scripts Offline first wording
 - locale CI badge alts · Experience/Store blurbs · EN Offline first Status prose
 - locale de Reflexion/Domänen/Punktzahlen · es/pt/fr Scores rows · meta whitespace
 - locale Maintainers labels · es por defecto · de Parallelität env blurbs
