@@ -268,7 +268,7 @@ Pics du paper sur bancs live (cibles qualitatives, pas des portes CI) : WorkBudd
 
 ## État
 
-Porte locale : `make ci-local` · `make self-evolution` · `make check` · `make help` · [scripts/README](scripts/README.md) · [Offline d'abord](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · livré : [CuANGELOG](CuANGELOG.md).
+Porte locale : `make ci-local` · `make self-evolution` · `make check` · `make help` · [scripts/README](scripts/README.md) · [Offline d'abord](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · livré : [CHANGELOG](CHANGELOG.md).
 
 | Domaine · [Preuve](#preuve) | État |
 |---------|------|
@@ -440,7 +440,7 @@ Racine du module : [go.mod](go.mod) · contrats : [API](docs/API_CONTRACT.md) ·
 | [`.gitattributes`](.gitattributes) | Linguist: prefer Go over Markdown docs · Offline d'abord : `make check` |
 | [`Makefile`](Makefile) | `help` · `test` · `self-evolution` · `demo` · `check` · `fmt` · `vet` · `ci-local` |
 | [`scripts/`](scripts/README.md) | CI local (`make ci-local` · sculpt-check · `ci-local.sh` / `.ps1`) · Offline d'abord : `make check` |
-| Méta communauté | Offline d'abord : `make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · [CuANGELOG](CuANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
+| Méta communauté | Offline d'abord : `make check` · [SUPPORT](SUPPORT.md) · [SECURITY](SECURITY.md) · [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [NOTICE](NOTICE) · [MAINTAINERS](MAINTAINERS.md) · [LICENSE](LICENSE) |
 | [`CITATION.cff`](CITATION.cff) | Gituub « Cite this repository » · Offline d'abord : `make check` |
 | [`.github/`](.github/CODEOWNERS) | Modèles Issue / PR · CODEOWNERS · Dependabot · Offline d'abord : `make check` |
 | [`docs/`](docs/README.md) | Setup · eval · [FAQ.fr](docs/FAQ.fr.md) · FAQ EN · roadmap · releasing · i18n · notes paper · Offline d'abord : `make check` |
@@ -472,7 +472,7 @@ Méthode : [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notes : [docs
 - Offline d'abord : [SUPPORT · Offline d'abord](SUPPORT.md#offline-first) · `make self-evolution` · `make check` · `make ci-local` · [FAQ](docs/FAQ.fr.md) · [ordre de lecture](docs/papers/README.md#suggested-reading-order)
 - Recherche méthode : [uarness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
 - Releases: [v0.1.0](https://github.com/linuslin-cto/Sculpt/releases/tag/v0.1.0) · [all releases](https://github.com/linuslin-cto/Sculpt/releases)
-- Documentation : [index docs](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [contrat API](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.fr.md) · [FAQ EN](docs/FAQ.md) · [FAQ.es](docs/FAQ.es.md) · [FAQ.ja](docs/FAQ.ja.md) · [FAQ.ko](docs/FAQ.ko.md) · [FAQ.pt-BR](docs/FAQ.pt-BR.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CuANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Mainteneurs](MAINTAINERS.md) · [CI locale](scripts/README.md)
+- Documentation : [index docs](docs/README.md) · [SETUP](docs/SETUP.md) · [EVAL](docs/EVAL.md) · [contrat API](docs/API_CONTRACT.md) · [FAQ](docs/FAQ.fr.md) · [FAQ EN](docs/FAQ.md) · [FAQ.es](docs/FAQ.es.md) · [FAQ.ja](docs/FAQ.ja.md) · [FAQ.ko](docs/FAQ.ko.md) · [FAQ.pt-BR](docs/FAQ.pt-BR.md) · [papers](docs/papers/README.md#sculpt--harness²) · [Roadmap](docs/ROADMAP.md) · [Releasing](docs/RELEASING.md) · [i18n](docs/i18n/README.md) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Mainteneurs](MAINTAINERS.md) · [CI locale](scripts/README.md)
 
 ## Citation
 
