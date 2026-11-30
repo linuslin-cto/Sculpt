@@ -101,7 +101,7 @@ Gewichte bleiben eingefroren — den Harness anpassen · [Nachweis](#nachweis) �
 |--------|--------------------|------------------------|
 | Fine-Tuning / RL | Ja | Hoch — Daten, GPUs, Neu-Deploy · Offline-zuerst: `make check` · [Nachweis](#nachweis) |
 | Nur Prompts | Nein | Niedrig — spröde, kein Memory · Offline-zuerst: `make check` · [Library](docs/API_CONTRACT.md#library) |
-| **Sculpt (Harnessing-Stufe)** | **Nein** | **Evidenz in Domain-Library wiederverwenden** · Offline-zuerst: `make check` · [Nachweis](#nachweis) · [Library](docs/API_CONTRACT.md#library) |
+| **Sculpt (Harnessing-Stufe)** | **Nein** | **Evidenz in Domain-Library wiederverwenden** · Offline-zuerst: `make check` · [Nachweis](#nachweis) · [Library](docs/API_CONTRACT.md#library)  · [FAQ](docs/FAQ.de.md) |
 
 Harnessing-Spalte offline: [Nachweis](#nachweis) · `make self-evolution` · `make check` · **+100 pt** ohne Gewichtsanpassung.
 

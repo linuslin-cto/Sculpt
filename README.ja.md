@@ -100,7 +100,7 @@
 |------|--------------|----------------------|
 | Fine-tuning / RL | はい | 高 — データ・GPU・再デプロイ · オフライン優先: `make check` · [実証](#実証) |
 | Prompt のみ | いいえ | 低 — 脆く、記憶なし · オフライン優先: `make check` · [Library](docs/API_CONTRACT.md#library) |
-| **Sculpt ハーネス化** | **いいえ** | **証拠をドメイン library に再利用** · オフライン優先: `make check` · [実証](#実証) · [Library](docs/API_CONTRACT.md#library) |
+| **Sculpt ハーネス化** | **いいえ** | **証拠をドメイン library に再利用** · オフライン優先: `make check` · [実証](#実証) · [Library](docs/API_CONTRACT.md#library)  · [FAQ](docs/FAQ.ja.md) |
 
 ハーネス化の列はオフラインで検証可：[実証](#実証) · `make self-evolution` · `make check` · 重みに触れず **+100 pt**。
 

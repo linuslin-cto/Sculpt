@@ -101,7 +101,7 @@ Poids figés — adapter le harness · [Preuve](#preuve) · [Library](docs/API_C
 |----------|--------------------|------------------------------------|
 | Fine-tuning / RL | Oui | Élevé — données, GPUs, redéploiement · Offline d'abord : `make check` · [Preuve](#preuve) |
 | Prompts seuls | Non | Faible — fragile, sans mémoire · Offline d'abord : `make check` · [Library](docs/API_CONTRACT.md#library) |
-| **Sculpt (niveau harness)** | **Non** | **Recycle l'évidence dans une library de domaine** · Offline d'abord : `make check` · [Preuve](#preuve) · [Library](docs/API_CONTRACT.md#library) |
+| **Sculpt (niveau harness)** | **Non** | **Recycle l'évidence dans une library de domaine** · Offline d'abord : `make check` · [Preuve](#preuve) · [Library](docs/API_CONTRACT.md#library)  · [FAQ](docs/FAQ.fr.md) |
 
 Colonne harnessing, offline : [Preuve](#preuve) · `make self-evolution` · `make check` · **+100 pt** sans toucher les poids.
 

@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 #### Docs & README (i18n)
+- Locale Fine-tune Sculpt rows → FAQ; gitattributes FAQ dry-run
 - EN Fine-tune/hero Offline tips; go.mod/editorconfig FAQ dry-run
 - ROADMAP Offline-first discoverability → `--dry-run`/`--seed`; FAQ Actions local-gate tips × locales
 - FAQ ×8 + `--dry-run`/`--seed` + `make help` discoverability across product docs, community files, and CLIs (condensed; see git history since v0.1.0)

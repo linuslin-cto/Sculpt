@@ -101,7 +101,7 @@ Pesos congelados — adapte o harness · [Prova](#prova) · [Library](docs/API_C
 |-----------|-----------------|----------------------------------|
 | Fine-tuning / RL | Sim | Alto — dados, GPUs, reimplantação · Offline primeiro: `make check` · [Prova](#prova) |
 | Só prompts | Não | Baixo — frágil, sem memória · Offline primeiro: `make check` · [Library](docs/API_CONTRACT.md#library) |
-| **Sculpt (nível harness)** | **Não** | **Recicla evidência numa library de domínio** · Offline primeiro: `make check` · [Prova](#prova) · [Library](docs/API_CONTRACT.md#library) |
+| **Sculpt (nível harness)** | **Não** | **Recicla evidência numa library de domínio** · Offline primeiro: `make check` · [Prova](#prova) · [Library](docs/API_CONTRACT.md#library)  · [FAQ](docs/FAQ.pt-BR.md) |
 
 Coluna harnessing, offline: [Prova](#prova) · `make self-evolution` · `make check` · **+100 pt** sem tocar nos pesos.
 

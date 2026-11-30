@@ -100,7 +100,7 @@
 |------|--------------|---------------------|
 | Fine-tuning / RL | 예 | 높음 — 데이터·GPU·재배포 · 오프라인 우선: `make check` · [실증](#실증) |
 | Prompt만 | 아니오 | 낮음 — 취약, 기억 없음 · 오프라인 우선: `make check` · [Library](docs/API_CONTRACT.md#library) |
-| **Sculpt 하네싱** | **아니오** | **증거를 도메인 library에 재사용** · 오프라인 우선: `make check` · [실증](#실증) · [Library](docs/API_CONTRACT.md#library) |
+| **Sculpt 하네싱** | **아니오** | **증거를 도메인 library에 재사용** · 오프라인 우선: `make check` · [실증](#실증) · [Library](docs/API_CONTRACT.md#library)  · [FAQ](docs/FAQ.ko.md) |
 
 하네싱 열은 오프라인으로 검증: [실증](#실증) · `make self-evolution` · `make check` · 가중치 없이 **+100 pt**.
 
