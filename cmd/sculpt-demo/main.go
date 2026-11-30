@@ -15,7 +15,7 @@ import (
 )
 
 func main() {
-	output := flag.String("output", "runs/demo", "demo output root")
+	output := flag.String("output", "runs/demo", "demo output root (Offline first local adapter)")
 	k := flag.Int("k", 2, "task-level recursion budget")
 	mode := flag.String("mode", "both", "parallel | sequential | both")
 	seedFlag := flag.Int("seed", 0, "stream-order / namespace seed; omit for seedless namespaces")
@@ -71,7 +71,7 @@ func main() {
 	report := filepath.Join(root, "demo.json")
 	b, _ := json.MarshalIndent(result, "", "  ")
 	_ = os.WriteFile(report, append(b, '\n'), 0o644)
-	fmt.Printf("Local demo: %v tasks completed; %v failed. %s\n", result["done"], result["failed"], report)
+	fmt.Printf("Offline first demo: %v tasks completed; %v failed. %s\n", result["done"], result["failed"], report)
 	if failed, _ := result["failed"].(int); failed > 0 {
 		os.Exit(1)
 	}

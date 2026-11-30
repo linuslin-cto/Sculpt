@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- substrate Offline first godoc · sculpt-demo Offline first UX strings
 - schedule/config Offline first godoc
 - prompts/runmark/context Offline first godoc
 - tree/spec/eval Offline first godoc
