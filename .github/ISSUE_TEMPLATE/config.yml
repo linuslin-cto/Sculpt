@@ -1,4 +1,4 @@
-﻿blank_issues_enabled: true
+blank_issues_enabled: true
 contact_links:
   - name: Ask a question
     url: https://github.com/linuslin-cto/Sculpt/discussions
@@ -18,3 +18,7 @@ contact_links:
   - name: Method paper notes
     url: https://github.com/linuslin-cto/Sculpt/blob/main/docs/papers/README.md#sculpt--harness²
     about: Sculpt ↔ Harness² map · reading order · arXiv:2610.14224 · EN / zh notes
+
+  - name: Suggested reading order
+    url: https://github.com/linuslin-cto/Sculpt/blob/main/docs/papers/README.md#suggested-reading-order
+    about: Map → notes → Offline proof → arXiv (newcomer path)

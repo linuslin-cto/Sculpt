@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- locale Citation/fine-tune labels · dependabot/issue reading-order · ROADMAP RO checkbox
 - docs hub Start-here/Deepen rows · FAQ.zh cite · RELEASING Offline note → reading order / map
 - locale Install footers (ja/ko/es/pt/de/fr) · scripts Local CI · MAINTAINERS contact → reading order / Offline
 - API/EVAL/glossary intros · EVAL peaks/Related · i18n beat → reading order

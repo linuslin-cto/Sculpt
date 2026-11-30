@@ -90,7 +90,7 @@
 
 ### 为什么不只微调？
 
-权重保持冻结——改装具而非模型 · [实证](#实证) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+权重保持冻结——改装具而非模型 · [实证](#实证) · [Library](docs/API_CONTRACT.md#library) · 方法：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 | 路径 · [实证](#实证) | 动权重？ | 适配新领域的成本 |
 |------|----------|------------------|
@@ -102,7 +102,7 @@
 
 ## 为什么选 Sculpt
 
-对比路径：[微调对比](#为什么不只微调) · 离线证明：[实证](#实证) · 评分：[EVAL](docs/EVAL.zh-CN.md) · method: [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+对比路径：[微调对比](#为什么不只微调) · 离线证明：[实证](#实证) · 评分：[EVAL](docs/EVAL.zh-CN.md) · 方法：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 | 能力 · [架构](#架构) | 为什么重要 |
 |------|------------|
@@ -116,7 +116,7 @@
 
 ## 架构
 
-约定：[API](docs/API_CONTRACT.zh-CN.md) · 包树：[布局](#布局) · 流程：[端到端流水线](#端到端流水线) · method: [papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
+约定：[API](docs/API_CONTRACT.zh-CN.md) · 包树：[布局](#布局) · 流程：[端到端流水线](#端到端流水线) · 方法：[papers](docs/papers/README.md#sculpt--harness²) · [阅读顺序](docs/papers/README.md#suggested-reading-order)。
 
 ### 端到端流水线
 
@@ -456,7 +456,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 相关链接
 
-方法：[arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · 笔记：[docs/papers](docs/papers/README.md) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · 文档入口：[docs/README.md](docs/README.md) · 规划：[ROADMAP](docs/ROADMAP.md)。
+方法：[arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · 笔记：[docs/papers](docs/papers/README.md) · 阅读顺序：[建议阅读顺序](docs/papers/README.md#suggested-reading-order) · 文档入口：[docs/README.md](docs/README.md) · 规划：[ROADMAP](docs/ROADMAP.md)。
 
 - 离线优先：[SUPPORT · 离线优先](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [阅读顺序](docs/papers/README.md#suggested-reading-order)
 - 方法研究：[Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
@@ -466,7 +466,7 @@ go run ./cmd/sculpt --bench jb --substrate oc --k 1 --modes parallel --dry-run
 
 ## 引用
 
-机器可读：[CITATION.cff](CITATION.cff) · 笔记：[docs/papers](docs/papers/README.md) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · 发版：[RELEASING](docs/RELEASING.md)。
+机器可读：[CITATION.cff](CITATION.cff) · 笔记：[docs/papers](docs/papers/README.md) · 阅读顺序：[建议阅读顺序](docs/papers/README.md#suggested-reading-order) · 发版：[RELEASING](docs/RELEASING.md)。
 
 仓库内论文笔记：[英文 Markdown](docs/papers/2610.14224_en.md) · [中文整理](docs/papers/Harness2_zh-CN.md)。
 GitHub「Cite this repository」见 [CITATION.cff](CITATION.cff)。

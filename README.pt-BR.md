@@ -93,7 +93,7 @@ Picos e Δ: [Prova](#prova) · contrato de scoring: [EVAL](docs/EVAL.md).
 
 ### Por que não só fine-tuning?
 
-Pesos congelados — adapte o harness · [Prova](#prova) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Pesos congelados — adapte o harness · [Prova](#prova) · [Library](docs/API_CONTRACT.md#library) · método: [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
 
 | Abordagem · [Prova](#prova) | Mexe nos pesos? | Custo de adaptar um novo domínio |
 |-----------|-----------------|----------------------------------|
@@ -105,7 +105,7 @@ Coluna harnessing, offline: [Prova](#prova) · **+100 pt** sem tocar nos pesos.
 
 ## Por que Sculpt
 
-Comparar: [fine-tuning](#por-que-não-só-fine-tuning) · prova: [Prova](#prova) · scoring: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Comparar: [fine-tuning](#por-que-não-só-fine-tuning) · prova: [Prova](#prova) · scoring: [EVAL](docs/EVAL.md) · método: [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
 
 | Capacidade · [Arquitetura](#arquitetura) | Por que importa |
 |------------|-----------------|
@@ -119,7 +119,7 @@ Comparar: [fine-tuning](#por-que-não-só-fine-tuning) · prova: [Prova](#prova)
 
 ## Arquitetura
 
-Contratos: [API](docs/API_CONTRACT.md) · árvore: [Layout](#layout) · fluxo: [Pipeline ponta a ponta](#pipeline-ponta-a-ponta) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+Contratos: [API](docs/API_CONTRACT.md) · árvore: [Layout](#layout) · fluxo: [Pipeline ponta a ponta](#pipeline-ponta-a-ponta) · método: [papers](docs/papers/README.md#sculpt--harness²) · [ordem de leitura](docs/papers/README.md#suggested-reading-order).
 
 ### Pipeline ponta a ponta
 
@@ -463,7 +463,7 @@ Status registra isso como **READMEs multilíngues · 8 locales** · **Mermaid de
 
 ## Relacionado
 
-Método: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notas: [docs/papers](docs/papers/README.md) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · docs: [docs/README.md](docs/README.md) · plano: [ROADMAP](docs/ROADMAP.md).
+Método: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notas: [docs/papers](docs/papers/README.md) · ordem de leitura: [ordem sugerida](docs/papers/README.md#suggested-reading-order) · docs: [docs/README.md](docs/README.md) · plano: [ROADMAP](docs/ROADMAP.md).
 
 - Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [reading order](docs/papers/README.md#suggested-reading-order)
 - Pesquisa do método: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
@@ -472,7 +472,7 @@ Método: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · notas: [docs/pa
 
 ## Citação
 
-Legível por máquina: [CITATION.cff](CITATION.cff) · notas: [docs/papers](docs/papers/README.md) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · tags: [RELEASING](docs/RELEASING.md).
+Legível por máquina: [CITATION.cff](CITATION.cff) · notas: [docs/papers](docs/papers/README.md) · ordem de leitura: [ordem sugerida](docs/papers/README.md#suggested-reading-order) · tags: [RELEASING](docs/RELEASING.md).
 
 Notas do paper: [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
 GitHub “Cite this repository” usa [CITATION.cff](CITATION.cff).

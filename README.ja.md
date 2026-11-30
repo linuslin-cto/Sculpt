@@ -92,7 +92,7 @@
 
 ### なぜファインチューンだけではないのか？
 
-重みは凍結のまま——ハーネスを適応 · [実証](#実証) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order)。
+重みは凍結のまま——ハーネスを適応 · [実証](#実証) · [Library](docs/API_CONTRACT.md#library) · 手法: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 | 手法 · [実証](#実証) | 重みを触る？ | 新ドメイン適応コスト |
 |------|--------------|----------------------|
@@ -104,7 +104,7 @@
 
 ## なぜ Sculpt か
 
-比較: [ファインチューン](#なぜファインチューンだけではないのか) · 実証: [実証](#実証) · 採点: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order)。
+比較: [ファインチューン](#なぜファインチューンだけではないのか) · 実証: [実証](#実証) · 採点: [EVAL](docs/EVAL.md) · 手法: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 | 能力 · [アーキテクチャ](#アーキテクチャ) | なぜ重要か |
 |------|------------|
@@ -118,7 +118,7 @@
 
 ## アーキテクチャ
 
-契約: [API](docs/API_CONTRACT.md) · パッケージ: [レイアウト](#レイアウト) · 流れ: [エンドツーエンド・パイプライン](#エンドツーエンドパイプライン) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order)。
+契約: [API](docs/API_CONTRACT.md) · パッケージ: [レイアウト](#レイアウト) · 流れ: [エンドツーエンド・パイプライン](#エンドツーエンドパイプライン) · 手法: [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 ### エンドツーエンド・パイプライン
 
@@ -462,7 +462,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## 関連
 
-手法: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · ノート: [docs/papers](docs/papers/README.md) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · docs: [docs/README.md](docs/README.md) · 計画: [ROADMAP](docs/ROADMAP.md)。
+手法: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · ノート: [docs/papers](docs/papers/README.md) · 読書順: [推奨読書順](docs/papers/README.md#suggested-reading-order) · docs: [docs/README.md](docs/README.md) · 計画: [ROADMAP](docs/ROADMAP.md)。
 
 - Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [reading order](docs/papers/README.md#suggested-reading-order)
 - 手法研究: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
@@ -471,7 +471,7 @@ judge / report は同じ bench、substrate、`--k`、modes、seed を再利用�
 
 ## 引用
 
-機械可読: [CITATION.cff](CITATION.cff) · ノート: [docs/papers](docs/papers/README.md) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · タグ: [RELEASING](docs/RELEASING.md)。
+機械可読: [CITATION.cff](CITATION.cff) · ノート: [docs/papers](docs/papers/README.md) · 読書順: [推奨読書順](docs/papers/README.md#suggested-reading-order) · タグ: [RELEASING](docs/RELEASING.md)。
 
 論文ノート：[English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md)。
 GitHub「Cite this repository」は [CITATION.cff](CITATION.cff)。

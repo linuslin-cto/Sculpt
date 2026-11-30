@@ -92,7 +92,7 @@
 
 ### 왜 파인튜닝만 하지 않나?
 
-가중치는 동결 — 하네스를 적응 · [실증](#실증) · [Library](docs/API_CONTRACT.md#library) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+가중치는 동결 — 하네스를 적응 · [실증](#실증) · [Library](docs/API_CONTRACT.md#library) · 방법: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 | 접근 · [실증](#실증) | 가중치 변경? | 새 도메인 적응 비용 |
 |------|--------------|---------------------|
@@ -104,7 +104,7 @@
 
 ## 왜 Sculpt인가
 
-비교: [파인튜닝](#왜-파인튜닝만-하지-않나) · 실증: [실증](#실증) · 채점: [EVAL](docs/EVAL.md) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+비교: [파인튜닝](#왜-파인튜닝만-하지-않나) · 실증: [실증](#실증) · 채점: [EVAL](docs/EVAL.md) · 방법: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 | 역량 · [아키텍처](#아키텍처) | 왜 중요한가 |
 |------|-------------|
@@ -118,7 +118,7 @@
 
 ## 아키텍처
 
-계약: [API](docs/API_CONTRACT.md) · 패키지 트리: [레이아웃](#레이아웃) · 흐름: [엔드투엔드 파이프라인](#엔드투엔드-파이프라인) · method: [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order).
+계약: [API](docs/API_CONTRACT.md) · 패키지 트리: [레이아웃](#레이아웃) · 흐름: [엔드투엔드 파이프라인](#엔드투엔드-파이프라인) · 방법: [papers](docs/papers/README.md#sculpt--harness²) · [읽는 순서](docs/papers/README.md#suggested-reading-order).
 
 ### 엔드투엔드 파이프라인
 
@@ -462,7 +462,7 @@ Status는 **다국어 README · 8 locales** · **아키텍처 Mermaid (×4)** ·
 
 ## 관련
 
-방법: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · 노트: [docs/papers](docs/papers/README.md) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · docs: [docs/README.md](docs/README.md) · 계획: [ROADMAP](docs/ROADMAP.md).
+방법: [arXiv:2610.14224](https://arxiv.org/abs/2610.14224) · 노트: [docs/papers](docs/papers/README.md) · 읽는 순서: [권장 읽는 순서](docs/papers/README.md#suggested-reading-order) · docs: [docs/README.md](docs/README.md) · 계획: [ROADMAP](docs/ROADMAP.md).
 
 - Offline first: [SUPPORT · Offline first](SUPPORT.md#offline-first) · `make self-evolution` · `make ci-local` · [reading order](docs/papers/README.md#suggested-reading-order)
 - 방법 연구: [Harness²](https://github.com/google-research/harness2) · [arXiv:2610.14224](https://arxiv.org/abs/2610.14224)
@@ -471,7 +471,7 @@ Status는 **다국어 README · 8 locales** · **아키텍처 Mermaid (×4)** ·
 
 ## 인용
 
-기계 가독: [CITATION.cff](CITATION.cff) · 노트: [docs/papers](docs/papers/README.md) · reading order: [Suggested reading order](docs/papers/README.md#suggested-reading-order) · 태그: [RELEASING](docs/RELEASING.md).
+기계 가독: [CITATION.cff](CITATION.cff) · 노트: [docs/papers](docs/papers/README.md) · 읽는 순서: [권장 읽는 순서](docs/papers/README.md#suggested-reading-order) · 태그: [RELEASING](docs/RELEASING.md).
 
 논문 노트: [English](docs/papers/2610.14224_en.md) · [中文](docs/papers/Harness2_zh-CN.md).
 GitHub 「Cite this repository」는 [CITATION.cff](CITATION.cff).
