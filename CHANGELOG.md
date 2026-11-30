@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- schedule/config Offline first godoc
 - prompts/runmark/context Offline first godoc
 - tree/spec/eval Offline first godoc
 - library/judge Offline first godoc

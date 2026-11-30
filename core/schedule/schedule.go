@@ -2,6 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package schedule names runs, orders the continual-learning stream, and drives tasks.
+// Offline first demos schedule agg/seq namespaces under runs/ without live keys.
 package schedule
 
 import (

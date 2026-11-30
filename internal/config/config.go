@@ -2,6 +2,7 @@
 // Licensed under the Apache License, Version 2.0
 
 // Package config holds deployment settings. Shell env overrides .env.
+// Offline first needs no provider keys; live benches load .env after self-evolution.
 package config
 
 import (
