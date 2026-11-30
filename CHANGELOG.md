@@ -12,6 +12,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 #### Docs & README (i18n)
 
+- docs hub Start-here/Deepen rows · FAQ.zh cite · RELEASING Offline note → reading order / map
 - locale Install footers (ja/ko/es/pt/de/fr) · scripts Local CI · MAINTAINERS contact → reading order / Offline
 - API/EVAL/glossary intros · EVAL peaks/Related · i18n beat → reading order
 - docs hub 60s/Start-here/ops · FAQ keys/modes/paper-notes · Related Offline · Install footer → reading order
