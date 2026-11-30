@@ -318,7 +318,7 @@ Voir [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolutio
 
 ## Démarrage rapide
 
-Chemin zéro clé : [Preuve](#preuve) · [Offline d'abord](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · live : [SETUP](docs/SETUP.md).
+Chemin zéro clé : `make self-evolution` · `make check` · [Preuve](#preuve) · [Offline d'abord](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [ordre de lecture](docs/papers/README.md#suggested-reading-order) · live : [SETUP](docs/SETUP.md).
 
 ```bash
 # Propose–Probe–Compose déterministe (Offline d'abord; défaut --bench demo)
@@ -357,7 +357,7 @@ Chaque CLI accepte `--help` pour les flags et la sémantique de reprise · [SETU
 
 Cibles pratiques (GNU Make) : `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [CI locale](scripts/README.md) · [Preuve](#preuve).
 
-Chemin sans clé : `make self-evolution` · [Preuve](#preuve) · [SUPPORT · Offline d'abord](SUPPORT.md#offline-first) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
+Chemin sans clé : `make self-evolution` · `make check` · [Preuve](#preuve) · [SUPPORT · Offline d'abord](SUPPORT.md#offline-first) · [ordre de lecture](docs/papers/README.md#suggested-reading-order).
 
 ## Bancs
 

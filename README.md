@@ -311,7 +311,7 @@ See [docs/SETUP.md](docs/SETUP.md) · [FAQ](docs/FAQ.md) · `make self-evolution
 
 ## Quick start
 
-Zero-key path: [Proof](#proof) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · live: [SETUP](docs/SETUP.md).
+Zero-key path: `make self-evolution` · `make check` · [Proof](#proof) · [Offline first](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [reading order](docs/papers/README.md#suggested-reading-order) · live: [SETUP](docs/SETUP.md).
 
 ```bash
 # Deterministic Propose–Probe–Compose (Offline first; defaults --bench demo)
@@ -350,7 +350,7 @@ Every CLI supports `--help` for flags and resume semantics · [SETUP](docs/SETUP
 
 Convenience targets (GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [Local CI](scripts/README.md) · [Proof](#proof).
 
-Zero-key path: `make self-evolution` · [Proof](#proof) · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [reading order](docs/papers/README.md#suggested-reading-order).
+Zero-key path: `make self-evolution` · `make check` · [Proof](#proof) · [SUPPORT · Offline first](SUPPORT.md#offline-first) · [reading order](docs/papers/README.md#suggested-reading-order).
 
 ## Benchmarks
 

@@ -317,7 +317,7 @@ go install github.com/linuslin-cto/Sculpt/cmd/sculpt-check@latest
 
 ## クイックスタート
 
-ゼロキー経路: [実証](#実証) · [オフライン優先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · ライブ: [SETUP](docs/SETUP.md)。
+ゼロキー経路: `make self-evolution` · `make check` · [実証](#実証) · [オフライン優先](SUPPORT.md#offline-first) · [papers](docs/papers/README.md#sculpt--harness²) · [読書順](docs/papers/README.md#suggested-reading-order) · ライブ: [SETUP](docs/SETUP.md)。
 
 ```bash
 # 決定的 Propose–Probe–Compose（オフライン優先；既定 --bench demo）
@@ -356,7 +356,7 @@ go run ./cmd/sculpt-check --bench jb --substrate oc --output runs/check-jb
 
 便利ターゲット（GNU Make）: `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [ローカル CI](scripts/README.md) · [実証](#実証)。
 
-ゼロキー経路：`make self-evolution` · [実証](#実証) · [SUPPORT · オフライン優先](SUPPORT.md#offline-first) · [読書順](docs/papers/README.md#suggested-reading-order)。
+ゼロキー経路：`make self-evolution` · `make check` · [実証](#実証) · [SUPPORT · オフライン優先](SUPPORT.md#offline-first) · [読書順](docs/papers/README.md#suggested-reading-order)。
 
 ## ベンチマーク
 

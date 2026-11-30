@@ -357,7 +357,7 @@ Cada CLI admite `--help` para flags y semántica de reanudación · [SETUP](docs
 
 Targets de conveniencia (GNU Make): `make help` · `make test` · `make self-evolution` · `make demo` · `make check` · `make fmt` · `make vet` · `make ci-local` · [Makefile](Makefile) · [CI local](scripts/README.md) · [Prueba](#prueba).
 
-Ruta sin claves: `make self-evolution` · [Prueba](#prueba) · [SUPPORT · Offline primero](SUPPORT.md#offline-first) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
+Ruta sin claves: `make self-evolution` · `make check` · [Prueba](#prueba) · [SUPPORT · Offline primero](SUPPORT.md#offline-first) · [orden de lectura](docs/papers/README.md#suggested-reading-order).
 
 ## Bancos
 
